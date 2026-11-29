@@ -7,7 +7,7 @@
     {
       "name": "relevant performance entry tuple",
       "href": "https://w3c.github.io/performance-timeline/#relevant-performance-entry-tuple",
-      "html": "In order to get the <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"relevant-performance-entry-tuple\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-relevant-performance-entry-tuple\"></span>relevant performance entry tuple</dfn>, given\n<var>entryType</var> and <var>globalObject</var> as input, run the\nfollowing steps:",
+      "html": "In order to get the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"relevant-performance-entry-tuple\"><span class=\"bs-old-id\" id=\"dfn-relevant-performance-entry-tuple\"></span>relevant performance entry tuple</dfn>, given\n<var>entryType</var> and <var>globalObject</var> as input, run the\nfollowing steps:",
       "rationale": "let",
       "steps": [
         {
@@ -21,7 +21,7 @@
     {
       "name": "initialize a PerformanceEntry",
       "href": "https://w3c.github.io/performance-timeline/#initialize-a-performanceentry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"initialize-a-performanceentry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-initialize-a-performanceentry\"></span>initialize a PerformanceEntry</dfn> <var>entry</var> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑤\">DOMHighResTimeStamp</a></code> <var>startTime</var>,\na <code>DOMString</code> <var>entryType</var>, a <code>DOMString</code> <var>name</var>, and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑥\">DOMHighResTimeStamp</a></code> <var>endTime</var> (default <code>0</code>):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"initialize-a-performanceentry\"><span class=\"bs-old-id\" id=\"dfn-initialize-a-performanceentry\"></span>initialize a PerformanceEntry</dfn> <var>entry</var> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑤\">DOMHighResTimeStamp</a></code> <var>startTime</var>,\na <code>DOMString</code> <var>entryType</var>, a <code>DOMString</code> <var>name</var>, and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑥\">DOMHighResTimeStamp</a></code> <var>endTime</var> (default <code>0</code>):",
       "rationale": "assert",
       "steps": [
         {
@@ -182,7 +182,7 @@
     {
       "name": "queue a PerformanceEntry",
       "href": "https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"dfn-queue-a-performanceentry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">queue a PerformanceEntry</dfn> (<var>newEntry</var>), run\nthese steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"dfn-queue-a-performanceentry\">queue a PerformanceEntry</dfn> (<var>newEntry</var>), run\nthese steps:",
       "rationale": "if",
       "steps": [
         {
@@ -268,7 +268,7 @@
     {
       "name": "queue a navigation PerformanceEntry",
       "href": "https://w3c.github.io/performance-timeline/#dfn-queue-a-navigation-performanceentry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"dfn-queue-a-navigation-performanceentry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">queue a navigation PerformanceEntry</dfn> (<var>newEntry</var>), run\nthese steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"dfn-queue-a-navigation-performanceentry\">queue a navigation PerformanceEntry</dfn> (<var>newEntry</var>), run\nthese steps:",
       "rationale": "let",
       "steps": [
         {
@@ -300,7 +300,7 @@
     {
       "name": "queue the PerformanceObserver task",
       "href": "https://w3c.github.io/performance-timeline/#dfn-queue-the-performanceobserver-task",
-      "html": "When asked to <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-queue-the-performanceobserver-task\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">queue the PerformanceObserver task</dfn>, given\n<var>relevantGlobal</var> as input, run the following steps:",
+      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-queue-the-performanceobserver-task\">queue the PerformanceObserver task</dfn>, given\n<var>relevantGlobal</var> as input, run the following steps:",
       "rationale": "if",
       "steps": [
         {
@@ -310,7 +310,7 @@
           "html": "Set <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#performance-observer-task-queued-flag\" id=\"ref-for-performance-observer-task-queued-flag①\">performance observer task queued flag</a>."
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task\">Queue a task</a> that consists of running the following substeps.\n    The <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#task-source\" id=\"ref-for-task-source\">task source</a> for the queued task is the <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"performance timeline task source\" id=\"dfn-performance-timeline-task-source\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">performance\n    timeline task source</dfn>.",
+          "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task\">Queue a task</a> that consists of running the following substeps.\n    The <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#task-source\" id=\"ref-for-task-source\">task source</a> for the queued task is the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"performance timeline task source\" id=\"dfn-performance-timeline-task-source\">performance\n    timeline task source</dfn>.",
           "rationale": "unset",
           "steps": [
             {
@@ -330,7 +330,7 @@
                   "html": "Let <var>entries</var> be a copy of <var>po</var>’s\n          <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#observer-buffer\" id=\"ref-for-observer-buffer⑤\">observer buffer</a>."
                 },
                 {
-                  "html": "If <var>entries</var> is empty, return."
+                  "html": "If <var>entries</var> is empty, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue\">continue</a>."
                 },
                 {
                   "html": "Empty <var>po</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#observer-buffer\" id=\"ref-for-observer-buffer⑥\">observer buffer</a>."
@@ -389,7 +389,7 @@
     {
       "name": "filter buffer map by name and type",
       "href": "https://w3c.github.io/performance-timeline/#dfn-filter-buffer-map-by-name-and-type",
-      "html": "When asked to run the <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-filter-buffer-map-by-name-and-type\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">filter buffer map by name and type</dfn>\nalgorithm with optional <var>name</var> and <var>type</var>, run the\nfollowing steps:",
+      "html": "When asked to run the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-filter-buffer-map-by-name-and-type\">filter buffer map by name and type</dfn>\nalgorithm with optional <var>name</var> and <var>type</var>, run the\nfollowing steps:",
       "rationale": "let",
       "steps": [
         {
@@ -433,7 +433,7 @@
     {
       "name": "filter buffer by name and type",
       "href": "https://w3c.github.io/performance-timeline/#dfn-filter-buffer-by-name-and-type",
-      "html": "When asked to run the <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-filter-buffer-by-name-and-type\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">filter buffer by name and type</dfn>\nalgorithm, with <var>buffer</var>, <var>name</var>, and <var>type</var>\nas inputs, run the following steps:",
+      "html": "When asked to run the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-filter-buffer-by-name-and-type\">filter buffer by name and type</dfn>\nalgorithm, with <var>buffer</var>, <var>name</var>, and <var>type</var>\nas inputs, run the following steps:",
       "rationale": "let",
       "steps": [
         {
@@ -465,7 +465,7 @@
     {
       "name": "determine if a performance entry buffer is full",
       "href": "https://w3c.github.io/performance-timeline/#dfn-determine-if-a-performance-entry-buffer-is-full",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-determine-if-a-performance-entry-buffer-is-full\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">determine if a performance entry buffer is full</dfn>,\nwith <var>tuple</var> as input, run the following\nsteps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-determine-if-a-performance-entry-buffer-is-full\">determine if a performance entry buffer is full</dfn>,\nwith <var>tuple</var> as input, run the following\nsteps:",
       "rationale": "let",
       "steps": [
         {
@@ -485,7 +485,7 @@
     {
       "name": "generate an id",
       "href": "https://w3c.github.io/performance-timeline/#generate-an-id",
-      "html": "When asked to <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"generate-an-id\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-generate-an-id\"></span>generate an id</dfn> for a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#performanceentry\" id=\"ref-for-performanceentry①⓪\">PerformanceEntry</a></code> <var>entry</var>, run the following steps:",
+      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"generate-an-id\"><span class=\"bs-old-id\" id=\"dfn-generate-an-id\"></span>generate an id</dfn> for a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#performanceentry\" id=\"ref-for-performanceentry①⓪\">PerformanceEntry</a></code> <var>entry</var>, run the following steps:",
       "rationale": "let",
       "steps": [
         {
