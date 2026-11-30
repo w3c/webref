@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-30T06:55:24.836Z",
+  "date": "2026-11-30T12:41:08.533Z",
   "options": {
     "fallback": "ed/index.json",
     "output": "report",
@@ -808,7 +808,7 @@
   },
   "stats": {
     "crawled": 775,
-    "errors": 0
+    "errors": 1
   },
   "crawler": "reffy-21.3.5",
   "results": [
@@ -3149,11 +3149,11 @@
       ],
       "crawled": "https://fetch.spec.whatwg.org/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 20 Nov 2026 13:36:47 GMT"
+        "lastModified": "Mon, 30 Nov 2026 07:37:02 GMT"
       },
       "generator": "bikeshed",
-      "date": "20 November 2026",
-      "revision": "d7fc0fdb1bdc25bec9c3699b57d4bb042f88098e",
+      "date": "30 November 2026",
+      "revision": "d6b1dec85d149401525a3b0f16fe1022a8733218",
       "algorithms": "algorithms/fetch.json",
       "links": "links/fetch.json",
       "refs": "refs/fetch.json",
@@ -9836,7 +9836,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-cs/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "04 August 2025",
@@ -12903,11 +12903,11 @@
       ],
       "crawled": "https://wicg.github.io/cross-origin-storage/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 27 Nov 2026 18:57:39 GMT"
+        "lastModified": "Mon, 30 Nov 2026 11:44:00 GMT"
       },
       "generator": "bikeshed",
-      "date": "27 November 2026",
-      "revision": "7de48a02c92f6042f79f258a36fa07c3936c5ab0",
+      "date": "30 November 2026",
+      "revision": "16bf45c5765ef2d7a51d3febb65aec52fbe7ea94",
       "algorithms": "algorithms/cross-origin-storage.json",
       "links": "links/cross-origin-storage.json",
       "refs": "refs/cross-origin-storage.json",
@@ -17146,9 +17146,6 @@
         "https://www.rfc-editor.org/info/rfc4120/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc4120/",
-      "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 06:35:18 GMT"
-      },
       "date": "30 November 2026",
       "links": "links/rfc4120.json",
       "headings": "headings/rfc4120.json",
@@ -17433,7 +17430,7 @@
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6455/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 06:46:01 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:28:25 GMT"
       },
       "date": "30 November 2026",
       "links": "links/rfc6455.json",
@@ -17479,7 +17476,7 @@
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6797/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 06:48:08 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:22:11 GMT"
       },
       "date": "30 November 2026",
       "links": "links/rfc6797.json",
@@ -17567,9 +17564,6 @@
         "https://www.rfc-editor.org/info/rfc7239/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc7239/",
-      "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 06:49:16 GMT"
-      },
       "date": "30 November 2026",
       "links": "links/rfc7239.json",
       "headings": "headings/rfc7239.json",
@@ -17998,6 +17992,9 @@
         "https://www.rfc-editor.org/info/rfc7932/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc7932/",
+      "crawlCacheInfo": {
+        "lastModified": "Mon, 30 Nov 2026 12:27:24 GMT"
+      },
       "date": "30 November 2026",
       "links": "links/rfc7932.json",
       "headings": "headings/rfc7932.json",
@@ -25854,7 +25851,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-page-3/",
       "crawlCacheInfo": {
-        "lastModified": "Sun, 29 Nov 2026 22:58:11 GMT"
+        "lastModified": "Sun, 29 Nov 2026 22:58:12 GMT"
       },
       "generator": "bikeshed",
       "date": "21 October 2026",
@@ -32638,7 +32635,8 @@
       "dfns": "dfns/json-ld11.json",
       "headings": "headings/json-ld11.json",
       "ids": "ids/json-ld11.json",
-      "cddl": []
+      "cddl": [],
+      "error": "Error: Loading https://w3c.github.io/json-ld-syntax/ triggered HTTP status 503 (Mon, 30 Nov 2026 12:36:31 GMT)\n    at processSpecification (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/util.js:492:19)\n    at async crawlSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:109:22)\n    at async processSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:452:22)\n    at async ThrottledQueue.runThrottled (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/throttled-queue.js:78:22)\n    at async Promise.all (index 551)\n    at async crawlList (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:473:21)"
     },
     {
       "url": "https://www.w3.org/TR/largest-contentful-paint/",
@@ -34809,11 +34807,11 @@
       ],
       "crawled": "https://w3c.github.io/paint-timing/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 23 Nov 2026 12:01:36 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:20:14 GMT"
       },
       "generator": "bikeshed",
-      "date": "23 November 2026",
-      "revision": "935fa664c27c5db98232ef3695f324e9daa45a60",
+      "date": "30 November 2026",
+      "revision": "9b0bcfb8e8671b1b3b91055d7cd3d84b73add41d",
       "algorithms": "algorithms/paint-timing.json",
       "links": "links/paint-timing.json",
       "refs": "refs/paint-timing.json",
@@ -37709,7 +37707,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-core/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37765,7 +37763,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:43 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37820,7 +37818,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-node-expr/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37876,7 +37874,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-profiling/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37932,7 +37930,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-sparql/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37988,7 +37986,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-ui/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -38486,7 +38484,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/sparql12-rl/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 05:26:48 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -41792,11 +41790,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/core/bikeshed/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 17:38:14 GMT"
+        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
       },
       "generator": "bikeshed",
-      "date": "25 November 2026",
-      "revision": "a6788c41ee209d15742f4c4fbd88e1f74b3e9222",
+      "date": "30 November 2026",
+      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
       "algorithms": "algorithms/wasm-core-2.json",
       "links": "links/wasm-core-2.json",
       "refs": "refs/wasm-core-2.json",
@@ -41865,11 +41863,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/js-api/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 17:38:14 GMT"
+        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
       },
       "generator": "bikeshed",
-      "date": "25 November 2026",
-      "revision": "a6788c41ee209d15742f4c4fbd88e1f74b3e9222",
+      "date": "30 November 2026",
+      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
       "algorithms": "algorithms/wasm-js-api-2.json",
       "links": "links/wasm-js-api-2.json",
       "refs": "refs/wasm-js-api-2.json",
@@ -41931,11 +41929,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/web-api/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 17:38:14 GMT"
+        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
       },
       "generator": "bikeshed",
-      "date": "25 November 2026",
-      "revision": "a6788c41ee209d15742f4c4fbd88e1f74b3e9222",
+      "date": "30 November 2026",
+      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
       "algorithms": "algorithms/wasm-web-api-2.json",
       "links": "links/wasm-web-api-2.json",
       "refs": "refs/wasm-web-api-2.json",
