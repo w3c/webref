@@ -21,42 +21,6 @@
     },
     {
       "html": "Steps:",
-      "rationale": "initialize",
-      "steps": [
-        {
-          "html": "Initialize the <strong>prepared scoring graph</strong> as a copy of the <strong>scoring graph</strong>."
-        },
-        {
-          "html": "Let <code>D</code> be the value of the <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#dfn-global-configuration\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-global-configuration-1\">global configuration</a> property <code>shui:defaultWidgetScore</code>.\n            If no such value is given, let <code>D</code> be <code>40</code>, which is the score conventionally used by the\n            <code>shui:WidgetScore</code> instances of the <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#builtin-widgets\">built-in widgets</a> that match an explicitly\n            declared widget."
-        },
-        {
-          "html": "For each property <code>P</code> in <code>shui:editor</code> and <code>shui:viewer</code>",
-          "rationale": "collect",
-          "steps": [
-            {
-              "html": "Collect the set of IRI <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#dfn-value\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-value-1\">values</a> <code>W</code> of the property <code>P</code> of the <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#dfn-shape\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-shape-2\">shapes</a> in the\n                <strong>shapes graph</strong>. These are the widgets that are explicitly declared on a shape. A value of\n                <code>P</code> at a node that is not a shape does not declare a widget and is ignored. A value of\n                <code>P</code> that is not an IRI is also ignored: a widget is identified by an IRI, and a non-IRI value\n                such as a blank node cannot be matched reliably with <code>sh:hasValue</code> across graphs."
-            },
-            {
-              "html": "For each <code>W</code>",
-              "rationale": "if",
-              "steps": [
-                {
-                  "html": "If the <strong>scoring graph</strong> contains an instance of <code>shui:WidgetScore</code> whose <code>shui:widget</code>\n                    value is <code>W</code>, continue with the next <code>W</code>. The <strong>scoring graph</strong>\n                    already defines how <code>W</code> is scored."
-                },
-                {
-                  "html": "Otherwise, add an instance of <code>shui:WidgetScore</code> to the <strong>prepared scoring graph</strong> with\n                    the following:\n                    <ul>\n                      <li><code>W</code> as <code>shui:widget</code>.</li>\n                      <li><code>D</code> as <code>shui:score</code>.</li>\n                      <li>As <code>shui:shapesGraphShape</code>, a <code>sh:NodeShape</code> with a single property shape whose <code>sh:path</code> is\n                        <code>P</code> and whose <code>sh:hasValue</code> is <code>W</code>.\n                      </li>\n                    </ul>"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "html": "Return the <strong>prepared scoring graph</strong>."
-        }
-      ]
-    },
-    {
-      "html": "Steps:",
       "rationale": "if",
       "steps": [
         {
@@ -153,6 +117,9 @@
           "html": "If no such instance <code>M</code> exists, return <code>true</code>."
         },
         {
+          "html": "If no <strong>focus node</strong> is given and <code>M</code> has no value for the\n            <code>shui:shapesGraphShape</code> property, return <code>true</code>."
+        },
+        {
           "html": "Call the matcher function with the following:\n            <ul>\n              <li><strong>Focus node</strong> as <strong>focus node</strong>.</li>\n              <li><strong>Data graph</strong> as <strong>data graph</strong>.</li>\n              <li><strong>Shape node</strong> as <strong>shape node</strong>.</li>\n              <li><strong>Shapes graph</strong> as <strong>shapes graph</strong>.</li>\n              <li><code>M</code> as <strong>matcher node</strong>.</li>\n              <li><strong>Scoring graph</strong> as <strong>scoring graph</strong>.</li>\n            </ul>"
         },
         {
@@ -182,7 +149,7 @@
       ]
     },
     {
-      "html": "To determine the label for a single <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#dfn-value-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-value-node-2\">value node</a> <var>V</var>, implementations <em class=\"rfc2119\">MUST</em>\n            apply the following steps in order, stopping at the first step that yields a result:",
+      "html": "To determine the label for a single <a href=\"https://w3c.github.io/data-shapes/shacl12-ui/#dfn-value-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-value-node-7\">value node</a> <var>V</var>, implementations <em class=\"rfc2119\">MUST</em>\n            apply the following steps in order, stopping at the first step that yields a result:",
       "rationale": "if",
       "steps": [
         {
