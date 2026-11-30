@@ -7,28 +7,28 @@
     {
       "name": "PerformanceResourceTiming/transferSize",
       "href": "https://w3c.github.io/resource-timing/#dom-performanceresourcetiming-transfersize",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"PerformanceResourceTiming\" data-dfn-type=\"attribute\" data-export=\"\" id=\"dom-performanceresourcetiming-transfersize\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code><span class=\"bs-old-id\" id=\"idl-def-performanceresourcetiming-transfersize\"></span><code>transferSize</code></code></dfn> getter steps are:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"PerformanceResourceTiming\" data-dfn-type=\"attribute\" data-export=\"\" id=\"dom-performanceresourcetiming-transfersize\"><code><span class=\"bs-old-id\" id=\"idl-def-performanceresourcetiming-transfersize\"></span><code>transferSize</code></code></dfn> getter steps are:",
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>\n          If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③③\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-cache-mode\" id=\"ref-for-performanceresourcetiming-cache-mode①\">cache\n          mode</a> is \"<code>local</code>\", then return 0.\n        </p>"
+          "html": "<p>\n          If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑦\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-cache-mode\" id=\"ref-for-performanceresourcetiming-cache-mode①\">cache\n          mode</a> is \"<code>local</code>\", then return 0.\n        </p>"
         },
         {
-          "html": "<p>\n          If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③④\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-cache-mode\" id=\"ref-for-performanceresourcetiming-cache-mode②\">cache\n          mode</a> is \"<code>validated</code>\", then return 300.\n        </p>"
+          "html": "<p>\n          If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑧\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-cache-mode\" id=\"ref-for-performanceresourcetiming-cache-mode②\">cache\n          mode</a> is \"<code>validated</code>\", then return 300.\n        </p>"
         },
         {
-          "html": "<p>\n          Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑤\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-resource-info\" id=\"ref-for-performanceresourcetiming-resource-info②\">resource info</a>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-encoded-body-size\" id=\"ref-for-fetch-timing-info-encoded-body-size①\">encoded size</a> plus 300.\n        </p>"
+          "html": "<p>\n          Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑨\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-resource-info\" id=\"ref-for-performanceresourcetiming-resource-info②\">resource info</a>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-encoded-body-size\" id=\"ref-for-fetch-timing-info-encoded-body-size①\">encoded size</a> plus 300.\n        </p>"
         }
       ]
     },
     {
       "name": "Performance/clearResourceTimings",
       "href": "https://w3c.github.io/resource-timing/#performance-clearresourcetimings",
-      "html": "The method <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-export=\"\" id=\"performance-clearresourcetimings\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"idl-def-performance-clearresourcetimings\"></span>clearResourceTimings</dfn> runs the following steps:",
+      "html": "The method <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-export=\"\" id=\"performance-clearresourcetimings\"><span class=\"bs-old-id\" id=\"idl-def-performance-clearresourcetimings\"></span>clearResourceTimings</dfn> runs the following steps:",
       "rationale": "remove",
       "steps": [
         {
-          "html": "Remove all <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③①\">PerformanceResourceTiming</a></code> objects in the\n      <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer\">performance entry buffer</a>."
+          "html": "Remove all <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③②\">PerformanceResourceTiming</a></code> objects in the\n      <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer\">performance entry buffer</a>."
         },
         {
           "html": "Set <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-buffer-current-size\" id=\"ref-for-performance-resource-timing-buffer-current-size\">resource timing buffer current size</a> to 0."
@@ -38,18 +38,18 @@
     {
       "name": "Performance/setResourceTimingBufferSize",
       "href": "https://w3c.github.io/resource-timing/#performance-setresourcetimingbuffersize",
-      "html": "The <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"performance-setresourcetimingbuffersize\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"idl-def-performance-setresourcetimingbuffersize-maxsize\"></span>setResourceTimingBufferSize</dfn> method runs the following\n      steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"performance-setresourcetimingbuffersize\"><span class=\"bs-old-id\" id=\"idl-def-performance-setresourcetimingbuffersize-maxsize\"></span>setResourceTimingBufferSize</dfn> method runs the following\n      steps:",
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-buffer-size-limit\" id=\"ref-for-performance-resource-timing-buffer-size-limit\">resource timing buffer size limit</a> to the\n      <i>maxSize</i> parameter. If the <i>maxSize</i> parameter is less\n      than <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-buffer-current-size\" id=\"ref-for-performance-resource-timing-buffer-current-size①\">resource timing buffer current size</a>, no\n      <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③②\">PerformanceResourceTiming</a></code> objects are to be removed from the\n      <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer①\">performance entry buffer</a>."
+          "html": "Set <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-buffer-size-limit\" id=\"ref-for-performance-resource-timing-buffer-size-limit\">resource timing buffer size limit</a> to the\n      <i>maxSize</i> parameter. If the <i>maxSize</i> parameter is less\n      than <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-buffer-current-size\" id=\"ref-for-performance-resource-timing-buffer-current-size①\">resource timing buffer current size</a>, no\n      <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③③\">PerformanceResourceTiming</a></code> objects are to be removed from the\n      <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer①\">performance entry buffer</a>."
         }
       ]
     },
     {
       "name": "Performance/can add resource timing entry",
       "href": "https://w3c.github.io/resource-timing/#dfn-can-add-resource-timing-entry",
-      "html": "To check if <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-can-add-resource-timing-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">can add resource timing entry</dfn>, run the\n      following steps:",
+      "html": "To check if <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-can-add-resource-timing-entry\">can add resource timing entry</dfn>, run the\n      following steps:",
       "rationale": "if",
       "steps": [
         {
@@ -63,7 +63,7 @@
     {
       "name": "Performance/add a PerformanceResourceTiming entry",
       "href": "https://w3c.github.io/resource-timing/#dfn-add-a-PerformanceResourceTiming-entry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-add-a-PerformanceResourceTiming-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-add-a-performanceresourcetiming-entry\"></span>add a PerformanceResourceTiming entry</dfn> <i>new entry</i>\ninto the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer②\">performance entry buffer</a>, run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-add-a-PerformanceResourceTiming-entry\"><span class=\"bs-old-id\" id=\"dfn-add-a-performanceresourcetiming-entry\"></span>add a PerformanceResourceTiming entry</dfn> <i>new entry</i>\ninto the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer②\">performance entry buffer</a>, run the following steps:",
       "rationale": "if",
       "steps": [
         {
@@ -104,7 +104,7 @@
     {
       "name": "Performance/copy secondary buffer",
       "href": "https://w3c.github.io/resource-timing/#dfn-copy-secondary-buffer",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-copy-secondary-buffer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">copy secondary buffer</dfn>, run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-copy-secondary-buffer\">copy secondary buffer</dfn>, run the following steps:",
       "rationale": "while",
       "steps": [
         {
@@ -112,7 +112,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "Let <i>entry</i> be the oldest\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③③\">PerformanceResourceTiming</a></code> in <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-secondary-buffer\" id=\"ref-for-performance-resource-timing-secondary-buffer②\">resource timing secondary\nbuffer</a>."
+              "html": "Let <i>entry</i> be the oldest\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③④\">PerformanceResourceTiming</a></code> in <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performance-resource-timing-secondary-buffer\" id=\"ref-for-performance-resource-timing-secondary-buffer②\">resource timing secondary\nbuffer</a>."
             },
             {
               "html": "Add <i>entry</i> to the end of <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-performance-entry-buffer\" id=\"ref-for-dfn-performance-entry-buffer④\">performance entry buffer</a>."
@@ -133,7 +133,7 @@
     {
       "name": "Performance/fire a buffer full event",
       "href": "https://w3c.github.io/resource-timing/#dfn-fire-a-buffer-full-event",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-fire-a-buffer-full-event\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">fire a buffer full event</dfn>, run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Performance\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-fire-a-buffer-full-event\">fire a buffer full event</dfn>, run the following steps:",
       "rationale": "while",
       "steps": [
         {
@@ -165,11 +165,11 @@
     {
       "name": "mark resource timing",
       "href": "https://w3c.github.io/resource-timing/#mark-resource-timing",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"mark-resource-timing\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-mark-resource-timing\"></span>mark resource timing</dfn> given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info\" id=\"ref-for-fetch-timing-info②\">fetch timing info</a> <var>timingInfo</var>, a DOMString <var>requestedURL</var>, a DOMString\n    <var>initiatorType</var> a <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#global-object\" id=\"ref-for-global-object\">global object</a> <var>global</var>, a string\n    <var>cacheMode</var>, a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#response-body-info\" id=\"ref-for-response-body-info①\">response body info</a> <var>bodyInfo</var>, a\n    <a href=\"https://fetch.spec.whatwg.org/#concept-status\">status</a>\n    <var>responseStatus</var>, and an optional <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a> <var>deliveryType</var> (by\n    default, the empty string), perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"mark-resource-timing\"><span class=\"bs-old-id\" id=\"dfn-mark-resource-timing\"></span>mark resource timing</dfn> given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info\" id=\"ref-for-fetch-timing-info②\">fetch timing info</a> <var>timingInfo</var>, a DOMString <var>requestedURL</var>, a DOMString\n    <var>initiatorType</var> a <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#global-object\" id=\"ref-for-global-object\">global object</a> <var>global</var>, a string\n    <var>cacheMode</var>, a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#response-body-info\" id=\"ref-for-response-body-info①\">response body info</a> <var>bodyInfo</var>, a\n    <a href=\"https://fetch.spec.whatwg.org/#concept-status\">status</a>\n    <var>responseStatus</var>, and an optional <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a> <var>deliveryType</var> (by\n    default, the empty string), perform the following steps:",
       "rationale": "create",
       "steps": [
         {
-          "html": "Create a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③⑥\">PerformanceResourceTiming</a></code> object <var>entry</var> in\n    <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-global-object-realm\" id=\"ref-for-concept-global-object-realm\">realm</a>."
+          "html": "Create a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③⑦\">PerformanceResourceTiming</a></code> object <var>entry</var> in\n    <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-global-object-realm\" id=\"ref-for-concept-global-object-realm\">realm</a>."
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#setup-the-resource-timing-entry\" id=\"ref-for-setup-the-resource-timing-entry\">Setup the resource timing entry</a> for <var>entry</var>, given\n      <var>initiatorType</var>, <var>requestedURL</var>, <var>timingInfo</var>, <var>cacheMode</var>,\n      <var>bodyInfo</var>, <var>responseStatus</var>, and <var>deliveryType</var>."
@@ -185,7 +185,7 @@
     {
       "name": "setup the resource timing entry",
       "href": "https://w3c.github.io/resource-timing/#setup-the-resource-timing-entry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-export=\"\" id=\"setup-the-resource-timing-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><span class=\"bs-old-id\" id=\"dfn-setup-the-resource-timing-entry\"></span>setup the resource timing entry</dfn> for\n    <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③⑦\">PerformanceResourceTiming</a></code> <var>entry</var> given DOMString\n    <var>initiatorType</var>, DOMString <var>requestedURL</var>, <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info\" id=\"ref-for-fetch-timing-info③\">fetch timing info</a>\n    <var>timingInfo</var>, a DOMString <var>cacheMode</var>, a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#response-body-info\" id=\"ref-for-response-body-info②\">response body info</a>\n    <var>bodyInfo</var>, a <a href=\"https://fetch.spec.whatwg.org/#concept-status\">status</a>\n    <var>responseStatus</var>, and an optional DOMString <var>deliveryType</var> (by\n    default, the empty string), perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"setup-the-resource-timing-entry\"><span class=\"bs-old-id\" id=\"dfn-setup-the-resource-timing-entry\"></span>setup the resource timing entry</dfn> for\n    <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming\" id=\"ref-for-performanceresourcetiming③⑧\">PerformanceResourceTiming</a></code> <var>entry</var> given DOMString\n    <var>initiatorType</var>, DOMString <var>requestedURL</var>, <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info\" id=\"ref-for-fetch-timing-info③\">fetch timing info</a>\n    <var>timingInfo</var>, a DOMString <var>cacheMode</var>, a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#response-body-info\" id=\"ref-for-response-body-info②\">response body info</a>\n    <var>bodyInfo</var>, a <a href=\"https://fetch.spec.whatwg.org/#concept-status\">status</a>\n    <var>responseStatus</var>, and an optional DOMString <var>deliveryType</var> (by\n    default, the empty string), perform the following steps:",
       "rationale": "assert",
       "steps": [
         {
@@ -195,16 +195,16 @@
           "html": "Let <var>global</var> be <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①③\">relevant global object</a>."
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-initialize-a-performanceentry\" id=\"ref-for-dfn-initialize-a-performanceentry\">Initialize</a> <var>entry</var> given the\n    result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#dfn-convert-fetch-timestamp\" id=\"ref-for-dfn-convert-fetch-timestamp①③\">converting</a>\n    <var>timingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-start-time\" id=\"ref-for-fetch-timing-info-start-time\">start time</a> given <var>global</var>,\n    \"<code>resource</code>\", <var>requestedURL</var>, and the result of\n      <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#dfn-convert-fetch-timestamp\" id=\"ref-for-dfn-convert-fetch-timestamp①④\">converting</a> <var>timingInfo</var>’s\n      <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-end-time\" id=\"ref-for-fetch-timing-info-end-time①\">end time</a> given <var>global</var>."
+          "html": "<a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/performance-timeline/#dfn-initialize-a-performanceentry\" id=\"ref-for-dfn-initialize-a-performanceentry\">Initialize</a> <var>entry</var> given the\n    result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#dfn-convert-fetch-timestamp\" id=\"ref-for-dfn-convert-fetch-timestamp①③\">converting</a>\n    <var>timingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-start-time\" id=\"ref-for-fetch-timing-info-start-time①\">start time</a> given <var>global</var>,\n    \"<code>resource</code>\", <var>requestedURL</var>, and the result of\n      <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#dfn-convert-fetch-timestamp\" id=\"ref-for-dfn-convert-fetch-timestamp①④\">converting</a> <var>timingInfo</var>’s\n      <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#fetch-timing-info-end-time\" id=\"ref-for-fetch-timing-info-end-time①\">end time</a> given <var>global</var>."
         },
         {
           "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-initiator-type\" id=\"ref-for-performanceresourcetiming-initiator-type①\">initiator\n    type</a> to <var>initiatorType</var>."
         },
         {
-          "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-requested-url\" id=\"ref-for-performanceresourcetiming-requested-url\">requested\n    URL</a> to <var>requestedURL</var>."
+          "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-requested-url\" id=\"ref-for-performanceresourcetiming-requested-url①\">requested\n    URL</a> to <var>requestedURL</var>."
         },
         {
-          "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-timing-info\" id=\"ref-for-performanceresourcetiming-timing-info①⑨\">timing\n    info</a> to <var>timingInfo</var>."
+          "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-timing-info\" id=\"ref-for-performanceresourcetiming-timing-info②⓪\">timing\n    info</a> to <var>timingInfo</var>."
         },
         {
           "html": "Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/resource-timing/#performanceresourcetiming-resource-info\" id=\"ref-for-performanceresourcetiming-resource-info⑤\">resource\n    info</a> to <var>bodyInfo</var>."
@@ -226,7 +226,7 @@
     {
       "name": "convert fetch timestamp",
       "href": "https://w3c.github.io/resource-timing/#dfn-convert-fetch-timestamp",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-convert-fetch-timestamp\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">convert fetch timestamp</dfn> given <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp①⑥\">DOMHighResTimeStamp</a></code>\n    <var>ts</var> and <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#global-object\" id=\"ref-for-global-object①\">global object</a> <var>global</var>, do the following:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"dfn-convert-fetch-timestamp\">convert fetch timestamp</dfn> given <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp①⑧\">DOMHighResTimeStamp</a></code>\n    <var>ts</var> and <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#global-object\" id=\"ref-for-global-object①\">global object</a> <var>global</var>, do the following:",
       "rationale": "if",
       "steps": [
         {

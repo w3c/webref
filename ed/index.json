@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-11-30T12:43:19.763Z",
+  "date": "2026-11-30T18:41:40.790Z",
   "options": {
     "useCrawl": "curated",
     "output": "curated",
@@ -33,7 +33,7 @@
   },
   "stats": {
     "crawled": 775,
-    "errors": 1
+    "errors": 2
   },
   "crawler": "reffy-21.3.5",
   "results": [
@@ -7403,9 +7403,9 @@
       ],
       "crawled": "https://tc39.es/ecma262/multipage/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 28 Nov 2026 17:22:15 GMT"
+        "lastModified": "Mon, 30 Nov 2026 18:30:54 GMT"
       },
-      "date": "28 November 2026",
+      "date": "30 November 2026",
       "links": "links/ecmascript.json",
       "refs": "refs/ecmascript.json",
       "dfns": "dfns/ecmascript.json",
@@ -7510,9 +7510,9 @@
       ],
       "crawled": "https://tc39.es/ecma426/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 27 Nov 2026 14:07:35 GMT"
+        "lastModified": "Mon, 30 Nov 2026 15:00:50 GMT"
       },
-      "date": "27 November 2026",
+      "date": "30 November 2026",
       "links": "links/ecma-426.json",
       "refs": "refs/ecma-426.json",
       "dfns": "dfns/ecma-426.json",
@@ -9204,7 +9204,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-cs/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "04 August 2025",
@@ -9643,7 +9643,8 @@
       "dfns": "dfns/permissions-registry.json",
       "headings": "headings/permissions-registry.json",
       "ids": "ids/permissions-registry.json",
-      "cddl": []
+      "cddl": [],
+      "error": "Error: Loading https://w3c.github.io/permissions-registry/ triggered HTTP status 503 (Mon, 30 Nov 2026 18:34:13 GMT)\n    at processSpecification (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/util.js:492:19)\n    at async crawlSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:109:22)\n    at async processSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:452:22)\n    at async ThrottledQueue.runThrottled (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/throttled-queue.js:78:22)\n    at async Promise.all (index 175)\n    at async crawlList (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:473:21)"
     },
     {
       "url": "https://w3c.github.io/png/",
@@ -12310,11 +12311,11 @@
       ],
       "crawled": "https://wicg.github.io/cross-origin-storage/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 11:44:00 GMT"
+        "lastModified": "Mon, 30 Nov 2026 13:31:01 GMT"
       },
       "generator": "bikeshed",
       "date": "30 November 2026",
-      "revision": "16bf45c5765ef2d7a51d3febb65aec52fbe7ea94",
+      "revision": "1dfeb63823671e02359eccfdae4823e7642f556a",
       "algorithms": "algorithms/cross-origin-storage.json",
       "links": "links/cross-origin-storage.json",
       "refs": "refs/cross-origin-storage.json",
@@ -16915,9 +16916,6 @@
         "https://www.rfc-editor.org/info/rfc6455/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6455/",
-      "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:28:25 GMT"
-      },
       "date": "30 November 2026",
       "links": "links/rfc6455.json",
       "headings": "headings/rfc6455.json",
@@ -16962,7 +16960,7 @@
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6797/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:22:11 GMT"
+        "lastModified": "Mon, 30 Nov 2026 18:30:32 GMT"
       },
       "date": "30 November 2026",
       "links": "links/rfc6797.json",
@@ -17478,9 +17476,6 @@
         "https://www.rfc-editor.org/info/rfc7932/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc7932/",
-      "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:27:24 GMT"
-      },
       "date": "30 November 2026",
       "links": "links/rfc7932.json",
       "headings": "headings/rfc7932.json",
@@ -29063,10 +29058,10 @@
       ],
       "crawled": "https://w3c.github.io/did-resolution/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 28 Nov 2026 22:41:06 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:46:22 GMT"
       },
       "generator": "respec",
-      "date": "28 November 2026",
+      "date": "30 November 2026",
       "algorithms": "algorithms/did-resolution-1.0.json",
       "links": "links/did-resolution-1.0.json",
       "refs": "refs/did-resolution-1.0.json",
@@ -32341,8 +32336,7 @@
       "dfns": "dfns/json-ld11.json",
       "headings": "headings/json-ld11.json",
       "ids": "ids/json-ld11.json",
-      "cddl": [],
-      "error": "Error: Loading https://w3c.github.io/json-ld-syntax/ triggered HTTP status 503 (Mon, 30 Nov 2026 12:36:31 GMT)\n    at processSpecification (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/util.js:492:19)\n    at async crawlSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:109:22)\n    at async processSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:452:22)\n    at async ThrottledQueue.runThrottled (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/throttled-queue.js:78:22)\n    at async Promise.all (index 551)\n    at async crawlList (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:473:21)"
+      "cddl": []
     },
     {
       "url": "https://www.w3.org/TR/largest-contentful-paint/",
@@ -32652,10 +32646,10 @@
       ],
       "crawled": "https://w3c.github.io/mathml-core/",
       "crawlCacheInfo": {
-        "lastModified": "Thu, 01 Oct 2026 16:37:22 GMT"
+        "lastModified": "Mon, 30 Nov 2026 16:09:00 GMT"
       },
       "generator": "respec",
-      "date": "01 October 2026",
+      "date": "30 November 2026",
       "algorithms": "algorithms/mathml-core.json",
       "links": "links/mathml-core.json",
       "refs": "refs/mathml-core.json",
@@ -36629,11 +36623,11 @@
       ],
       "crawled": "https://w3c.github.io/resource-timing/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 02 Nov 2026 10:36:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:30:10 GMT"
       },
       "generator": "bikeshed",
-      "date": "2 November 2026",
-      "revision": "b689926ce0eeccd5c07c8a08d118e70a902c858a",
+      "date": "30 November 2026",
+      "revision": "4149bac96395de9411d5e043e0cfcc98ac30fcc6",
       "algorithms": "algorithms/resource-timing.json",
       "links": "links/resource-timing.json",
       "refs": "refs/resource-timing.json",
@@ -37034,11 +37028,11 @@
       ],
       "crawled": "https://w3c.github.io/secure-payment-confirmation/",
       "crawlCacheInfo": {
-        "lastModified": "Tue, 24 Nov 2026 18:10:57 GMT"
+        "lastModified": "Mon, 30 Nov 2026 14:43:41 GMT"
       },
       "generator": "bikeshed",
-      "date": "24 November 2026",
-      "revision": "a8afb7170bd3f271a9ab85d75eb3e922e24d5c89",
+      "date": "30 November 2026",
+      "revision": "51b1daf31da2920818a2fc75e892ad49ea579c07",
       "algorithms": "algorithms/secure-payment-confirmation.json",
       "links": "links/secure-payment-confirmation.json",
       "refs": "refs/secure-payment-confirmation.json",
@@ -37501,7 +37495,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-core/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37557,7 +37551,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:43 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37612,7 +37606,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-node-expr/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37668,7 +37662,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-profiling/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37724,7 +37718,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-sparql/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -37780,7 +37774,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/shacl12-ui/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -38278,7 +38272,7 @@
       ],
       "crawled": "https://w3c.github.io/data-shapes/sparql12-rl/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 12:35:42 GMT"
+        "lastModified": "Mon, 30 Nov 2026 12:37:01 GMT"
       },
       "generator": "respec",
       "date": "30 November 2026",
@@ -39865,10 +39859,10 @@
       ],
       "crawled": "https://w3c.github.io/vc-barcodes/",
       "crawlCacheInfo": {
-        "lastModified": "Sat, 22 Aug 2026 20:54:11 GMT"
+        "lastModified": "Mon, 30 Nov 2026 15:20:31 GMT"
       },
       "generator": "respec",
-      "date": "22 August 2026",
+      "date": "30 November 2026",
       "algorithms": "algorithms/vc-barcodes-1.0.json",
       "links": "links/vc-barcodes-1.0.json",
       "refs": "refs/vc-barcodes-1.0.json",
@@ -40583,10 +40577,10 @@
       ],
       "crawled": "https://w3c.github.io/vc-di-quantum-resistant/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 20 Nov 2026 21:58:34 GMT"
+        "lastModified": "Mon, 30 Nov 2026 18:05:24 GMT"
       },
       "generator": "respec",
-      "date": "20 November 2026",
+      "date": "30 November 2026",
       "algorithms": "algorithms/vc-di-quantum-resistant-1.0.json",
       "links": "links/vc-di-quantum-resistant-1.0.json",
       "refs": "refs/vc-di-quantum-resistant-1.0.json",
@@ -41606,11 +41600,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/core/bikeshed/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
+        "lastModified": "Mon, 30 Nov 2026 13:24:34 GMT"
       },
       "generator": "bikeshed",
       "date": "30 November 2026",
-      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
+      "revision": "46062216fd41216ab7800d950edbdfea35e1e46b",
       "algorithms": "algorithms/wasm-core-2.json",
       "links": "links/wasm-core-2.json",
       "refs": "refs/wasm-core-2.json",
@@ -41679,11 +41673,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/js-api/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
+        "lastModified": "Mon, 30 Nov 2026 13:24:34 GMT"
       },
       "generator": "bikeshed",
       "date": "30 November 2026",
-      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
+      "revision": "46062216fd41216ab7800d950edbdfea35e1e46b",
       "algorithms": "algorithms/wasm-js-api-2.json",
       "links": "links/wasm-js-api-2.json",
       "refs": "refs/wasm-js-api-2.json",
@@ -41747,11 +41741,11 @@
       ],
       "crawled": "https://webassembly.github.io/spec/web-api/",
       "crawlCacheInfo": {
-        "lastModified": "Mon, 30 Nov 2026 07:49:50 GMT"
+        "lastModified": "Mon, 30 Nov 2026 13:24:34 GMT"
       },
       "generator": "bikeshed",
       "date": "30 November 2026",
-      "revision": "ba542fb1ba2d1000f61000eb0fd86ae316d1f924",
+      "revision": "46062216fd41216ab7800d950edbdfea35e1e46b",
       "algorithms": "algorithms/wasm-web-api-2.json",
       "links": "links/wasm-web-api-2.json",
       "refs": "refs/wasm-web-api-2.json",
@@ -43759,10 +43753,10 @@
       ],
       "crawled": "https://webaudio.github.io/web-midi-api/",
       "crawlCacheInfo": {
-        "lastModified": "Wed, 25 Nov 2026 17:52:02 GMT"
+        "lastModified": "Mon, 30 Nov 2026 16:35:06 GMT"
       },
       "generator": "respec",
-      "date": "25 November 2026",
+      "date": "30 November 2026",
       "algorithms": "algorithms/webmidi.json",
       "links": "links/webmidi.json",
       "refs": "refs/webmidi.json",
@@ -45902,7 +45896,8 @@
       "dfns": "dfns/tracking-dnt.json",
       "headings": "headings/tracking-dnt.json",
       "ids": "ids/tracking-dnt.json",
-      "cddl": []
+      "cddl": [],
+      "error": "Error: Loading https://w3c.github.io/dnt/drafts/tracking-dnt.html triggered HTTP status 503 (Mon, 30 Nov 2026 18:36:21 GMT)\n    at processSpecification (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/util.js:492:19)\n    at async crawlSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:109:22)\n    at async processSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:452:22)\n    at async ThrottledQueue.runThrottled (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/throttled-queue.js:78:22)\n    at async Promise.all (index 768)\n    at async crawlList (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:473:21)"
     },
     {
       "url": "https://www.rfc-editor.org/info/rfc7230/",
