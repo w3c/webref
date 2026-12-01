@@ -34,7 +34,14 @@ const ignorableAnomalies = [
   // Some of the anomalies reported are (at least temporarily) false positives,
   // e.g., when the unscoped dfn is in a spec that has not yet been published
   // to /TR. Ignoring for now.
-  'cssScoped'
+  'cssScoped',
+
+  // Ignore warnings that are reported in the raw CSS extracts and that, by
+  // definitions, include things that *may* be interesting to look into, though
+  // maybe not. Some of these warnings could lead to syntax patches in Webref,
+  // but there's no reason to block data curation on them. The analysis should
+  // rather be done in Strudy.
+  'cssWarning'
 ];
 
 function writeAnomalies(report) {
