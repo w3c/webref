@@ -69,12 +69,12 @@
               "html": "Set <var>statusListEntry</var> to the <code>BitstringStatusListEntry</code>\n(as defined in the <cite><a data-matched-text=\"[[[VC-BITSTRING-STATUS-LIST]]]\" href=\"https://www.w3.org/TR/vc-bitstring-status-list/\">Bitstring Status List v1.0</a></cite> specification) that the issuer\nwishes to add to the <code>OpticalBarcodeCredential</code>."
             },
             {
-              "html": "Set <var>unsignedCredential</var>.<var>credentialStatus</var> to the result of applying the\nalgorithm in Section <a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#bitstring-to-terse\" data-matched-text=\"[[[#bitstring-to-terse]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.3.2 </bdi><code>BitstringStatusListEntry</code> to <code>TerseBitstringStatusListEntry</code></a> to <var>statusListEntry</var>."
+              "html": "Set <var>unsignedCredential</var>.<var>credentialStatus</var> to the result of applying the\n<a href=\"https://www.w3.org/TR/vc-bitstring-status-list-1.1/#bitstring-to-terse\"><code>BitstringStatusListEntry</code>\nto <code>TerseBitstringStatusListEntry</code></a> algorithm in the\n<cite><a data-matched-text=\"[[[VC-BITSTRING-STATUS-LIST-1.1]]]\" href=\"https://www.w3.org/TR/vc-bitstring-status-list-1.1/\">Bitstring Status List v1.1</a></cite> specification to <var>statusListEntry</var>."
             }
           ]
         },
         {
-          "html": "Set <var>signedCredential</var> to the result of using the algorithm in\n<a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#add-proof-ecdsa-xi-2023\" class=\"sec-ref\"><bdi class=\"secno\">3.2.4.1 </bdi>Add Proof (ecdsa-xi-2023)</a> to sign <var>opticalData</var>\nand <var>unsignedCredential</var>."
+          "html": "Set <var>signedCredential</var> to the result of using the algorithm in\n<a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#add-proof-ecdsa-xi-2023\" class=\"sec-ref\"><bdi class=\"secno\">3.2.3.1 </bdi>Add Proof (ecdsa-xi-2023)</a> to sign <var>opticalData</var>\nand <var>unsignedCredential</var>."
         },
         {
           "html": "Encode <var>signedCredential</var> using CBOR-LD [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/vc-barcodes-1.0/#bib-cbor-ld\" title=\"Compact Binary Object Representation for Linked Data v1.0\">CBOR-LD</a></cite>] and add it to the designated area of the <var>opticalData</var>\nin accordance with the processing rules for the desired value of <var>credentialSubject</var>.<var>type</var> and\nthe use case."
@@ -97,14 +97,14 @@
           "html": "Set <var>credential</var> to the <code>OpticalBarcodeCredential</code> that results from applying\nCBOR-LD decompression [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/vc-barcodes-1.0/#bib-cbor-ld\" title=\"Compact Binary Object Representation for Linked Data v1.0\">CBOR-LD</a></cite>] to <var>cborldBytes</var>, if the payload is\nCBOR-LD compressed; otherwise, set <var>credential</var> to the\n<code>OpticalBarcodeCredential</code> expressed by <var>cborldBytes</var>."
         },
         {
-          "html": "Set <var>verificationResult</var> to the result of applying the algorithm in Section\n<a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#verify-proof-ecdsa-xi-2023\" data-matched-text=\"[[[#verify-proof-ecdsa-xi-2023]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.4.2 </bdi>Verify Proof (ecdsa-xi-2023)</a> to <var>credential</var> and <var>opticalData</var>."
+          "html": "Set <var>verificationResult</var> to the result of applying the algorithm in Section\n<a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#verify-proof-ecdsa-xi-2023\" data-matched-text=\"[[[#verify-proof-ecdsa-xi-2023]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.3.2 </bdi>Verify Proof (ecdsa-xi-2023)</a> to <var>credential</var> and <var>opticalData</var>."
         },
         {
           "html": "Set <var>statusResult</var> to null. If <var>credential</var>.<var>credentialStatus</var> is present:",
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <var>statusListEntry</var> to the result of applying the algorithm in Section\n<a href=\"https://www.w3.org/TR/vc-barcodes-1.0/#terse-to-bitstring\" data-matched-text=\"[[[#terse-to-bitstring]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.3.1 </bdi><code>TerseBitstringStatusListEntry</code> to <code>BitstringStatusListEntry</code></a> to <var>credential</var>."
+              "html": "Set <var>statusListEntry</var> to the result of applying the\n<a href=\"https://www.w3.org/TR/vc-bitstring-status-list-1.1/#terse-to-bitstring\"><code>TerseBitstringStatusListEntry</code>\nto <code>BitstringStatusListEntry</code></a> algorithm in the\n<cite><a data-matched-text=\"[[[VC-BITSTRING-STATUS-LIST-1.1]]]\" href=\"https://www.w3.org/TR/vc-bitstring-status-list-1.1/\">Bitstring Status List v1.1</a></cite> specification to <var>credential</var>."
             },
             {
               "html": "Set <var>statusResult</var> to the result of applying the algorithm in\n<a href=\"https://www.w3.org/TR/vc-bitstring-status-list/#validate-algorithm\">\nBitstring Status List v1.0: Validate Algorithm</a> to <var>statusListEntry</var>."
@@ -113,63 +113,6 @@
         },
         {
           "html": "Return (<var>verificationResult</var>, <var>statusResult</var>)."
-        }
-      ]
-    },
-    {
-      "html": "After <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/vc-data-model-2.0/#dfn-verifiable-credential\">verifiable credential</a> verification has been performed, the\nalgorithm takes an <code>OpticalBarcodeCredential</code> <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/vc-data-model-2.0/#dfn-verifiable-credential\">verifiable credential</a>\n(<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#struct\">struct</a> <var>vc</var>), an integer <var>listLength</var> containing the number of entries\nin the <code>BitstringStatusListCredential</code> associated with <var>vc</var>, and a string\n<var>statusPurpose</var> (e.g., 'revocation', 'suspension'...) as input and returns\na 'BitstringStatusListEntry' object.",
-      "rationale": ".algorithm",
-      "steps": [
-        {
-          "html": "Set <var>result</var> to be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\">map</a>."
-        },
-        {
-          "html": "Set <var>listIndex</var> to <var>vc</var>.<var>credentialStatus</var>.<var>terseStatusListIndex</var>/<var>listLength</var> rounded down\nto the next lowest integer (i.e., apply the <code>floor()</code> operation)."
-        },
-        {
-          "html": "Set <var>statusListIndex</var> to <var>vc</var>.<var>credentialStatus</var>.<var>terseStatusListIndex</var> % <var>listLength</var>."
-        },
-        {
-          "html": "Set <var>result</var>.<var>statusListCredential</var> to the concatenation of the following values:\n<var>vc</var>.<var>credentialStatus</var>.<var>terseStatusListBaseUrl</var>, '/', <var>statusPurpose</var>, '/', <var>listIndex</var>."
-        },
-        {
-          "html": "Set <var>result</var>.<var>type</var> to 'BitstringStatusListEntry'."
-        },
-        {
-          "html": "Set <var>result</var>.<var>statusListIndex</var> to <var>statusListIndex</var>."
-        },
-        {
-          "html": "Set <var>result</var>.<var>statusPurpose</var> to <var>statusPurpose</var>."
-        },
-        {
-          "html": "Return <var>result</var>."
-        }
-      ]
-    },
-    {
-      "html": "The algorithm takes a <code>BitstringStatusListEntry</code> (<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#struct\">struct</a>\n<var>statusListEntry</var>), whose <var>statusListCredential</var> value is expected to be a\nURL of the form <var>terseStatusListBaseUrl</var>, '/', <var>statusPurpose</var>, '/',\n<var>listIndex</var>, and an integer <var>listLength</var> containing the number of entries in\neach <code>BitstringStatusListCredential</code> published by the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/vc-data-model-2.0/#dfn-issuers\">issuer</a> as\ninput, and returns a 'TerseBitstringStatusListEntry' object.",
-      "rationale": ".algorithm",
-      "steps": [
-        {
-          "html": "Set <var>result</var> to be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\">map</a>."
-        },
-        {
-          "html": "Set <var>listIndex</var> to the integer representation of the final path segment of\n<var>statusListEntry</var>.<var>statusListCredential</var>."
-        },
-        {
-          "html": "Set <var>terseStatusListBaseUrl</var> to <var>statusListEntry</var>.<var>statusListCredential</var>\nwith the final two path segments (i.e., '/', <var>statusPurpose</var>, '/',\n<var>listIndex</var>) removed."
-        },
-        {
-          "html": "Set <var>result</var>.<var>type</var> to 'TerseBitstringStatusListEntry'."
-        },
-        {
-          "html": "Set <var>result</var>.<var>terseStatusListBaseUrl</var> to <var>terseStatusListBaseUrl</var>."
-        },
-        {
-          "html": "Set <var>result</var>.<var>terseStatusListIndex</var> to <var>listIndex</var> * <var>listLength</var> + the\ninteger representation of <var>statusListEntry</var>.<var>statusListIndex</var>."
-        },
-        {
-          "html": "Return <var>result</var>."
         }
       ]
     },
