@@ -1,22 +1,19 @@
-From f50c86378b134b8b1081445e13df9500fac6626b Mon Sep 17 00:00:00 2001
+From e712479951978ba20bec54d00f7da20ba1066295 Mon Sep 17 00:00:00 2001
 From: Francois Daoust <fd@tidoust.net>
-Date: Wed, 16 Sep 2026 10:10:49 +0200
+Date: Tue, 1 Dec 2026 20:04:11 +0100
 Subject: [PATCH] Patch IDL of SVG spec
 
 Prefer the `SVGPathElement` in SVG Paths, pending:
 https://github.com/w3c/svgwg/issues/824
-
-Also drop the `hreflang` and `type` attributes for `SVGAElement`, pending:
-https://github.com/w3c/svgwg/pull/1108
 ---
- ed/idl/SVG.idl | 5 -----
- 1 file changed, 5 deletions(-)
+ ed/idl/SVG.idl | 3 ---
+ 1 file changed, 3 deletions(-)
 
 diff --git a/ed/idl/SVG.idl b/ed/idl/SVG.idl
-index 8853565a1..427ddd0ab 100644
+index 1e8fe09d75..4ecbc59b0e 100644
 --- a/ed/idl/SVG.idl
 +++ b/ed/idl/SVG.idl
-@@ -370,9 +370,6 @@ interface SVGAnimatedPreserveAspectRatio {
+@@ -367,9 +367,6 @@ interface SVGAnimatedPreserveAspectRatio {
    [SameObject] readonly attribute SVGPreserveAspectRatio animVal;
  };
  [Exposed=Window]
@@ -26,15 +23,6 @@ index 8853565a1..427ddd0ab 100644
  interface SVGRectElement : SVGGeometryElement {
    [SameObject] readonly attribute SVGAnimatedLength x;
    [SameObject] readonly attribute SVGAnimatedLength y;
-@@ -602,8 +599,6 @@ interface SVGAElement : SVGGraphicsElement {
-   [Reflect] attribute USVString ping;
-   [Reflect] attribute DOMString rel;
-   [Reflect="rel", SameObject, PutForwards=value] readonly attribute DOMTokenList relList;
--  [Reflect] attribute DOMString hreflang;
--  [Reflect] attribute DOMString type;
- 
-   attribute DOMString referrerPolicy;
- };
 -- 
-2.56.0
+2.56.1
 
