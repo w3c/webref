@@ -8195,7 +8195,7 @@
         "environment-intensity",
         "environment-rotate"
       ],
-      "syntax": "[ [ auto | none | <dashed-ident> ] || <number [0,∞]> || <angle> ]#",
+      "syntax": "auto | none | [ <dashed-ident> || <'environment-intensity'> || <'environment-rotate'> ]#",
       "extended": []
     },
     {
@@ -8229,7 +8229,7 @@
         "environment-map",
         "environmentMap"
       ],
-      "syntax": "[ auto | none | <dashed-ident> ]#",
+      "syntax": "auto | none | <dashed-ident>#",
       "extended": []
     },
     {
@@ -8246,7 +8246,7 @@
         "environment-rotate",
         "environmentRotate"
       ],
-      "syntax": "<angle>#",
+      "syntax": "[ <angle> && [ x | y | z | <number>{3} ]? ]#",
       "extended": []
     },
     {
