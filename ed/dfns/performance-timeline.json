@@ -165,15 +165,17 @@
       "links": []
     },
     {
-      "id": "last-performance-entry-id",
-      "href": "https://w3c.github.io/performance-timeline/#last-performance-entry-id",
+      "id": "dfn-current-navigation-id",
+      "href": "https://w3c.github.io/performance-timeline/#dfn-current-navigation-id",
       "linkingText": [
-        "last performance entry id"
+        "current navigation id"
       ],
       "localLinkingText": [],
       "type": "dfn",
-      "for": [],
-      "access": "private",
+      "for": [
+        "Window"
+      ],
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "dfn-performance-timeline",
@@ -185,14 +187,16 @@
       "links": []
     },
     {
-      "id": "most-recent-navigation",
-      "href": "https://w3c.github.io/performance-timeline/#most-recent-navigation",
+      "id": "dfn-navigation-id-increment",
+      "href": "https://w3c.github.io/performance-timeline/#dfn-navigation-id-increment",
       "linkingText": [
-        "most recent navigation"
+        "navigation id increment"
       ],
       "localLinkingText": [],
       "type": "dfn",
-      "for": [],
+      "for": [
+        "Window"
+      ],
       "access": "private",
       "informative": false,
       "heading": {
@@ -420,28 +424,6 @@
       "links": []
     },
     {
-      "id": "dom-performanceentry-id",
-      "href": "https://w3c.github.io/performance-timeline/#dom-performanceentry-id",
-      "linkingText": [
-        "id"
-      ],
-      "localLinkingText": [],
-      "type": "attribute",
-      "for": [
-        "PerformanceEntry"
-      ],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "the-performanceentry-interface",
-        "href": "https://w3c.github.io/performance-timeline/#the-performanceentry-interface",
-        "title": "The PerformanceEntry interface",
-        "number": "3"
-      },
-      "definedIn": "pre",
-      "links": []
-    },
-    {
       "id": "dom-performanceentry-tojson",
       "href": "https://w3c.github.io/performance-timeline/#dom-performanceentry-tojson",
       "linkingText": [
@@ -604,6 +586,28 @@
       "localLinkingText": [],
       "type": "dfn",
       "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "the-performanceentry-interface",
+        "href": "https://w3c.github.io/performance-timeline/#the-performanceentry-interface",
+        "title": "The PerformanceEntry interface",
+        "number": "3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "dfn-navigation-id",
+      "href": "https://w3c.github.io/performance-timeline/#dfn-navigation-id",
+      "linkingText": [
+        "navigation id"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "PerformanceEntry"
+      ],
       "access": "public",
       "informative": false,
       "heading": {
@@ -1471,10 +1475,10 @@
       "links": []
     },
     {
-      "id": "dfn-queue-a-navigation-performanceentry",
-      "href": "https://w3c.github.io/performance-timeline/#dfn-queue-a-navigation-performanceentry",
+      "id": "dfn-increment-the-current-navigation-id",
+      "href": "https://w3c.github.io/performance-timeline/#dfn-increment-the-current-navigation-id",
       "linkingText": [
-        "queue a navigation PerformanceEntry"
+        "increment the current navigation id"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -1482,9 +1486,9 @@
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "queue-a-navigation-performanceentry",
-        "href": "https://w3c.github.io/performance-timeline/#queue-a-navigation-performanceentry",
-        "title": "Queue a navigation PerformanceEntry",
+        "id": "increment-the-current-navigation-id",
+        "href": "https://w3c.github.io/performance-timeline/#increment-the-current-navigation-id",
+        "title": "Increment the current navigation id",
         "number": "5.2"
       },
       "definedIn": "prose",
@@ -1586,26 +1590,6 @@
         "href": "https://w3c.github.io/performance-timeline/#determine-if-a-performance-entry-buffer-is-full",
         "title": "Determine if a performance entry buffer is full",
         "number": "5.6"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "generate-an-id",
-      "href": "https://w3c.github.io/performance-timeline/#generate-an-id",
-      "linkingText": [
-        "generate an id"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "generate-a-performance-entry-id",
-        "href": "https://w3c.github.io/performance-timeline/#generate-a-performance-entry-id",
-        "title": "Generate a Performance Entry id",
-        "number": "5.7"
       },
       "definedIn": "prose",
       "links": []
