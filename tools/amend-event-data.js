@@ -430,6 +430,16 @@ const patches = {
       }
     }
   ],
+  // Spec correctly fires the event at the <model> element, but the extraction
+  // code fails to detect the underlying interface (and "error" is a generic
+  // event)
+  'model-element': [
+    {
+      pattern: { type: 'error' },
+      matched: 1,
+      change: { targets: ['HTMLModelElement'] }
+    }
+  ],
   // Spec uses specific formatting for the definition of the events and code
   // fails to idenfity GlobalEventHandlers as the target because the event
   // handler IDL attributes are defined in a different spec, and pointerevents
