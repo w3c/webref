@@ -2137,7 +2137,7 @@
           "html": "<p>If <var>ret</var> is <a data-link-type=\"dfn\" href=\"https://webassembly.github.io/spec/core/appendix/embedding.html#embed-error\" id=\"ref-for-embed-error①⑧\">error</a>, throw an exception. This exception should be a WebAssembly <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webassembly.github.io/esm-integration/js-api/#exceptiondef-runtimeerror\" id=\"ref-for-exceptiondef-runtimeerror①\">RuntimeError</a></code> exception, unless otherwise indicated by <a href=\"https://webassembly.github.io/esm-integration/js-api/#errors\">the WebAssembly error mapping</a>.</p>"
         },
         {
-          "html": "If <var>ret</var> is <u class=\"link-error\" data-lt=\"exception\" title=\"LINK ERROR: Ambiguous for-less link for 'exception', please see &lt;https://speced.github.io/bikeshed/#ambi-for&gt; for instructions:\nLocal references:\nspec:webassembly; type:dfn; for:/; text:exception\nspec:webassembly; type:dfn; for:tagtype/attribute; text:exception\nfor-less references:\nspec:webidl; type:dfn; for:/; text:exception\">exception</u> <var>exnaddr</var>, then",
+          "html": "If <var>ret</var> is <u class=\"link-error\" title=\"LINK ERROR: Ambiguous for-less link for 'exception', please see &lt;https://speced.github.io/bikeshed/#ambi-for&gt; for instructions:\nLocal references:\nspec:webassembly; type:dfn; for:/; text:exception\nspec:webassembly; type:dfn; for:tagtype/attribute; text:exception\nfor-less references:\nspec:webidl; type:dfn; for:/; text:exception\">exception</u> <var>exnaddr</var>, then",
           "rationale": "let",
           "steps": [
             {
@@ -2999,7 +2999,7 @@
     {
       "name": "a new Exported GC Object",
       "href": "https://webassembly.github.io/esm-integration/js-api/#a-new-exported-gc-object",
-      "html": "To create <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"a-new-exported-gc-object\">a new Exported GC Object</dfn> from a WebAssembly <u class=\"link-error\" data-lt=\"object address\" title=\"LINK ERROR: No 'dfn' refs found for 'object address'.\">object address</u> <var>objectaddr</var> and a string <var>objectkind</var>, perform the following steps:",
+      "html": "To create <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"a-new-exported-gc-object\">a new Exported GC Object</dfn> from a WebAssembly <u class=\"link-error\" title=\"LINK ERROR: No 'dfn' refs found for 'object address'.\">object address</u> <var>objectaddr</var> and a string <var>objectkind</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4066,6 +4066,21 @@
           "html": "<p>Let <var>record</var> be this WebAssembly Module Record.</p>"
         },
         {
+          "html": "For each (<var>importedModuleName</var>, <var>name</var>, <var>type</var>) of the <a data-link-type=\"dfn\" href=\"https://webassembly.github.io/esm-integration/js-api/#external-imports\" id=\"ref-for-external-imports②\">external imports</a> of <var>record</var>.[[ModuleSource]],",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>importedModule</var> be <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/#sec-GetImportedModule\" id=\"ref-for-sec-GetImportedModule\">GetImportedModule</a>(<var>record</var>, <var>importedModuleName</var>).</p>"
+            },
+            {
+              "html": "<p>Let <var>resolution</var> be <var>importedModule</var>.ResolveExport(<var>name</var>).</p>"
+            },
+            {
+              "html": "<p>If <var>resolution</var> is either null or ~ambiguous~, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-syntaxerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-syntaxerror\">SyntaxError</a></code> exception.</p>"
+            }
+          ]
+        },
+        {
           "html": "<p>Let <var>env</var> be <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/#sec-newmoduleenvironment\" id=\"ref-for-sec-newmoduleenvironment\">NewModuleEnvironment</a>(null).</p>"
         },
         {
@@ -4141,7 +4156,7 @@
               ]
             },
             {
-              "html": "<p>Let <var>importedModule</var> be <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/#sec-GetImportedModule\" id=\"ref-for-sec-GetImportedModule\">GetImportedModule</a>(<var>record</var>, <var>importedModuleName</var>).</p>"
+              "html": "<p>Let <var>importedModule</var> be <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/#sec-GetImportedModule\" id=\"ref-for-sec-GetImportedModule①\">GetImportedModule</a>(<var>record</var>, <var>importedModuleName</var>).</p>"
             },
             {
               "html": "<p>Let <var>resolution</var> be <var>importedModule</var>.ResolveExport(<var>name</var>).</p>"
@@ -4316,7 +4331,7 @@
                   "html": "<p>Let <var>requestedModules</var> be a set.</p>"
                 },
                 {
-                  "html": "For each (<var>moduleName</var>, <var>name</var>, <var>type</var>) of the <a data-link-type=\"dfn\" href=\"https://webassembly.github.io/esm-integration/js-api/#external-imports\" id=\"ref-for-external-imports②\">external imports</a> of <var>specifier</var>,",
+                  "html": "For each (<var>moduleName</var>, <var>name</var>, <var>type</var>) of the <a data-link-type=\"dfn\" href=\"https://webassembly.github.io/esm-integration/js-api/#external-imports\" id=\"ref-for-external-imports③\">external imports</a> of <var>specifier</var>,",
                   "rationale": "append",
                   "steps": [
                     {

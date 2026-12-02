@@ -165,7 +165,7 @@
           "html": "<p>Let <var>context</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#document-associated-modelcontext\" id=\"ref-for-document-associated-modelcontext③\">associated\n <code>ModelContext</code></a>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#modelcontext-internal-context\" id=\"ref-for-modelcontext-internal-context①\">internal context</a>.</p>"
         },
         {
-          "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#document-tools-ready\" id=\"ref-for-document-tools-ready\">tools ready</a> to true if <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-promises\" id=\"ref-for-model-context-pending-tool-readiness-promises\">pending tool readiness promises</a> is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty\">empty</a>; otherwise false.</p>"
+          "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#document-tools-ready\" id=\"ref-for-document-tools-ready\">tools ready</a> to true if <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-count\" id=\"ref-for-model-context-pending-tool-readiness-count\">pending tool readiness count</a> is 0; otherwise false.</p>"
         }
       ]
     },
@@ -475,17 +475,26 @@
           "html": "<p>Let <var>context</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧\">this</a>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#modelcontext-internal-context\" id=\"ref-for-modelcontext-internal-context⑨\">internal context</a>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append\">Append</a> <var>promise</var> to <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-promises\" id=\"ref-for-model-context-pending-tool-readiness-promises①\">pending tool readiness promises</a>.</p>"
+          "html": "<p>Increment <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-count\" id=\"ref-for-model-context-pending-tool-readiness-count①\">pending tool readiness count</a> by 1.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#update-the-tools-ready-state\" id=\"ref-for-update-the-tools-ready-state\">Update the tools ready state</a> given <var>document</var>.</p>"
         },
         {
-          "html": "Let <var>settleSteps</var> be the following steps:",
-          "rationale": "remove",
+          "html": "<p>Let <var>released</var> be false.</p>"
+        },
+        {
+          "html": "Let <var>releaseSteps</var> be the following steps:",
+          "rationale": "if",
           "steps": [
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove\">Remove</a> <var>promise</var> from <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-promises\" id=\"ref-for-model-context-pending-tool-readiness-promises②\">pending tool readiness promises</a>.</p>"
+              "html": "<p>If <var>released</var> is true, then return.</p>"
+            },
+            {
+              "html": "<p>Set <var>released</var> to true.</p>"
+            },
+            {
+              "html": "<p>Decrement <var>context</var>’s <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#model-context-pending-tool-readiness-count\" id=\"ref-for-model-context-pending-tool-readiness-count②\">pending tool readiness count</a> by 1.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#update-the-tools-ready-state\" id=\"ref-for-update-the-tools-ready-state①\">Update the tools ready state</a> given <var>document</var>.</p>"
@@ -493,10 +502,10 @@
           ]
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-perform-steps-once-promise-is-settled\" id=\"ref-for-dfn-perform-steps-once-promise-is-settled①\">React</a> to <var>promise</var>:</p>\n      <ul>\n       <li data-md=\"\">\n        <p>If <var>promise</var> was fulfilled or rejected, then run <var>settleSteps</var>.</p>\n      </li></ul>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-perform-steps-once-promise-is-settled\" id=\"ref-for-dfn-perform-steps-once-promise-is-settled①\">React</a> to <var>promise</var>:</p>\n      <ul>\n       <li data-md=\"\">\n        <p>If <var>promise</var> was fulfilled or rejected, then run <var>releaseSteps</var>.</p>\n      </li></ul>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑧\">In parallel</a>, wait an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#implementation-defined\" id=\"ref-for-implementation-defined\">implementation-defined</a> amount of time, then <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task③\">queue a global task</a>\n on the <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#webmcp-task-source\" id=\"ref-for-webmcp-task-source④\">webmcp task source</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a> to run <var>settleSteps</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑧\">In parallel</a>, wait an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#implementation-defined\" id=\"ref-for-implementation-defined\">implementation-defined</a> amount of time, then <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task③\">queue a global task</a>\n on the <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#webmcp-task-source\" id=\"ref-for-webmcp-task-source④\">webmcp task source</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a> to run <var>releaseSteps</var>.</p>"
         }
       ]
     },

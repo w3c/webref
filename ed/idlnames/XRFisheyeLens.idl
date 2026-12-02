@@ -1,0 +1,17 @@
+// Source: WebXR Layers API Level 1 (https://www.w3.org/TR/webxrlayers-1/)
+dictionary XRFisheyeLens {
+  XRFisheyeModel model = "equidistant";
+  required float fieldOfView;
+
+  float focalX;
+  float focalY;
+  float centerX = 0.5;
+  float centerY = 0.5;
+  float skew = 0.0;
+
+  sequence<float> coefficients = [];
+
+  float xi;
+  sequence<float> radialDistortion = [];
+  sequence<float> tangentialDistortion = [];
+};
