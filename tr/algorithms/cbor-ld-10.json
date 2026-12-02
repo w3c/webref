@@ -20,11 +20,11 @@
       ]
     },
     {
-      "html": "This algorithm takes a map <code>typeTable</code>, an integer <code>registryEntryId</code>, and a JSON-LD\ndocument <code>jsonldDocument</code> as inputs, and returns a hexadecimal string <code>cborldBytes</code>.",
+      "html": "This algorithm takes a map <code>typeTable</code>, an integer <code>registryEntryId</code>, and a JSON-LD\ndocument <code>jsonldDocument</code> as inputs, and returns a byte sequence <code>cborldBytes</code>.",
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>prefix</code> to the result of passing <code>registryEntryId</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-cbor-tag-structure-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.6.1 </bdi>Get CBOR Tag Structure Algorithm</a>."
+          "html": "Set <code>prefix</code> to the result of passing <code>registryEntryId</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-cbor-tag-structure-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.6.1 </bdi>Get CBOR Tag Structure Algorithm</a>."
         },
         {
           "html": "Set <code>state</code> to an empty map."
@@ -43,21 +43,21 @@
               "html": "Set <code>state.registryEntryId</code> to <code>registryEntryId</code>."
             },
             {
-              "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.1 </bdi>Initialize Conversion Algorithm</a>."
+              "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.1 </bdi>Initialize Conversion Algorithm</a>."
             },
             {
-              "html": "Set <code>output</code> to the result of passing <code>state</code> and <code>jsonldDocument</code>\nas <code>inputDocuments</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.2 </bdi>Convert Document Algorithm</a>."
+              "html": "Set <code>output</code> to the result of passing <code>state</code> and <code>jsonldDocument</code>\nas <code>inputDocuments</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.2 </bdi>Convert Document Algorithm</a>."
             },
             {
-              "html": "Set <code>suffix</code> to the CBOR encoding of <code>output</code>."
+              "html": "Set <code>suffix</code> to the <a href=\"https://www.w3.org/TR/cbor-ld-10/#serializing-the-internal-representation-in-cbor\">CBOR serialization</a>\nof <code>output</code>."
             }
           ]
         },
         {
-          "html": "Otherwise, set <code>suffix</code> to the CBOR encoding of <code>jsonldDocument</code>."
+          "html": "Otherwise, set <code>suffix</code> to the <a href=\"https://www.w3.org/TR/cbor-ld-10/#serializing-the-internal-representation-in-cbor\">CBOR serialization</a>\nof <code>jsonldDocument</code>."
         },
         {
-          "html": "Set <code>cborldBytes</code> to a hexidecimal encoding of <code>prefix</code> prepended to <code>suffix</code>."
+          "html": "Set <code>cborldBytes</code> to the concatenation of <code>prefix</code> and <code>suffix</code>."
         },
         {
           "html": "Return <code>cborldBytes</code>."
@@ -65,14 +65,14 @@
       ]
     },
     {
-      "html": "This algorithm takes a CBOR-LD payload <code>cborldBytes</code>, and returns a JSON-LD document <code>jsonldDocument</code>.",
+      "html": "This algorithm takes a CBOR-LD payload <code>cborldBytes</code> as a byte sequence,\nand returns a JSON-LD document <code>jsonldDocument</code>.",
       "rationale": "set",
       "steps": [
         {
           "html": "Set <code>state</code> to an empty map."
         },
         {
-          "html": "Set <code>result</code> to the result of passing <code>cborldBytes</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-registry-entry-id-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.6.2 </bdi>Get Registry Entry ID Algorithm</a>."
+          "html": "Set <code>result</code> to the result of passing <code>cborldBytes</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-registry-entry-id-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.6.2 </bdi>Get Registry Entry ID Algorithm</a>."
         },
         {
           "html": "Set <code>state</code>.<code>registryEntryId</code> to <code>result</code>.<code>registryEntryId</code> and <code>suffix</code> to <code>result</code>.<code>suffix</code>."
@@ -88,18 +88,18 @@
               "html": "For each entry <em><code>type</code>: <code>map</code></em> in the <code>typeTables</code> array in the CBOR-LD Registry Entry\nassociated with <code>registryEntryId</code>, add that entry to <code>state</code>.<code>typeTable</code>, and set the value of <code>type</code>\nin <code>state</code>.<code>reverseTypeTable</code> to <code>inverseMap</code>, where <code>inverseMap</code> is <code>map</code> with the mapping inverted."
             },
             {
-              "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.1 </bdi>Initialize Conversion Algorithm</a>."
+              "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.1 </bdi>Initialize Conversion Algorithm</a>."
             },
             {
-              "html": "Set <code>input</code> to the result of decoding <code>suffix</code>. If the result is not a map or an array, throw an error \n<code>ERR_INVALID_PAYLOAD_STRUCTURE</code>."
+              "html": "Set <code>input</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#parsing-cbor-into-the-internal-representation\">parsing</a>\n<code>suffix</code> from CBOR bytes. If the result is not a map or an array, throw an error\n<code>ERR_INVALID_PAYLOAD_STRUCTURE</code>."
             },
             {
-              "html": "Set <code>jsonldDocument</code> to the result of passing <code>state</code> and <code>input</code> as <code>inputDocuments</code>\nto <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.2 </bdi>Convert Document Algorithm</a>."
+              "html": "Set <code>jsonldDocument</code> to the result of passing <code>state</code> and <code>input</code> as <code>inputDocuments</code>\nto <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.2 </bdi>Convert Document Algorithm</a>."
             }
           ]
         },
         {
-          "html": "Otherwise, set <code>jsonldDocument</code> to the result of decoding <code>suffix</code> from bytes to a map."
+          "html": "Otherwise, set <code>jsonldDocument</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#parsing-cbor-into-the-internal-representation\">parsing</a>\n<code>suffix</code> from CBOR bytes to a map."
         },
         {
           "html": "Return <code>jsonldDocument</code>."
@@ -111,10 +111,10 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-context-loader-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.4.1 </bdi>Initialize Context Loader Algorithm</a>."
+          "html": "Set <code>state</code> to the result of passing <code>state</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-context-loader-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.4.1 </bdi>Initialize Context Loader Algorithm</a>."
         },
         {
-          "html": "Set <code>state.initialActiveContext</code> to the result of passing empty maps <code>termMap</code> and\n<code>previousActiveContext</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.1 </bdi>Initialize Active Context Algorithm</a>."
+          "html": "Set <code>state.initialActiveContext</code> to the result of passing empty maps <code>termMap</code> and\n<code>previousActiveContext</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.1 </bdi>Initialize Active Context Algorithm</a>."
         },
         {
           "html": "Set <code>state.typesEncodedAsBytes</code> to an empty set."
@@ -145,7 +145,7 @@
               "html": "Set <code>output</code> to an empty map."
             },
             {
-              "html": "Set <code>result</code> to the result of passing <code>state</code>, <code>input</code>, <code>output</code>, and\n<code>state.initialActiveContext</code> as <code>activeContext</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.3 </bdi>General Conversion Algorithm</a>."
+              "html": "Set <code>result</code> to the result of passing <code>state</code>, <code>input</code>, <code>output</code>, and\n<code>state.initialActiveContext</code> as <code>activeContext</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.3 </bdi>General Conversion Algorithm</a>."
             },
             {
               "html": "Add <code>result.output</code> to <code>outputMaps</code>."
@@ -169,7 +169,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>contextConversionResult</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-contexts-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.5.1 </bdi>Convert Contexts for Compression Algorithm</a>, passing\n<code>state</code>, <code>activeContext</code>, <code>input</code>, and <code>output</code>."
+              "html": "Set <code>contextConversionResult</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-contexts-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.5.1 </bdi>Convert Contexts for Compression Algorithm</a>, passing\n<code>state</code>, <code>activeContext</code>, <code>input</code>, and <code>output</code>."
             },
             {
               "html": "Set <code>activeContext</code> to <code>contextConversionResult.activeContext</code>, <code>output</code>\nto <code>contextConversionResult.output</code>, and <code>state</code> to <code>contextConversionResult.state</code>."
@@ -177,22 +177,22 @@
           ]
         },
         {
-          "html": "Otherwise, set <code>activeContext</code> to\n<code>result.activeContext</code>, <code>output</code> to <code>result.output</code>, and <code>state</code> to <code>result.state</code> of <code>result</code> resulting from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-contexts-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.6.1 </bdi>Convert Contexts for Decompression Algorithm</a>, passing <code>state</code>,\n<code>activeContext</code>, <code>input</code>, and <code>output</code>."
+          "html": "Otherwise, set <code>activeContext</code> to\n<code>result.activeContext</code>, <code>output</code> to <code>result.output</code>, and <code>state</code> to <code>result.state</code> of <code>result</code> resulting from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-contexts-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.6.1 </bdi>Convert Contexts for Decompression Algorithm</a>, passing <code>state</code>,\n<code>activeContext</code>, <code>input</code>, and <code>output</code>."
         },
         {
-          "html": "If <code>state.strategy</code> is set to \"compression\", set\n<code>objectTypes</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-object-types-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.5.4 </bdi>Get Object Types for Compression Algorithm</a>, passing <code>activeContext</code>, and <code>input</code>."
+          "html": "If <code>state.strategy</code> is set to \"compression\", set\n<code>objectTypes</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-object-types-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.5.4 </bdi>Get Object Types for Compression Algorithm</a>, passing <code>activeContext</code>, and <code>input</code>."
         },
         {
-          "html": "Otherwise, set <code>objectTypes</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-object-types-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.6.4 </bdi>Get Object Types for Decompression Algorithm</a>,\npassing <code>state</code>, <code>activeContext</code>, and <code>input</code>."
+          "html": "Otherwise, set <code>objectTypes</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-object-types-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.6.4 </bdi>Get Object Types for Decompression Algorithm</a>,\npassing <code>state</code>, <code>activeContext</code>, and <code>input</code>."
         },
         {
-          "html": "Pass <code>state, </code>activeContext<code>, and </code>objectTypes` to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-type-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.4 </bdi>Apply Type-Scoped Contexts Algorithm</a>, and, from the returned object <code>result</code>, \nset <code>activeContext</code> to <code>result.activeContext</code> and <code>state</code> to <code>result.state</code>."
+          "html": "Pass <code>state, </code>activeContext<code>, and </code>objectTypes` to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-type-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.4 </bdi>Apply Type-Scoped Contexts Algorithm</a>, and, from the returned object <code>result</code>, \nset <code>activeContext</code> to <code>result.activeContext</code> and <code>state</code> to <code>result.state</code>."
         },
         {
-          "html": "If <code>state.strategy</code> is set to \"compression\", set\n<code>termEntries</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-input-entries-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.5.3 </bdi>Get Input Entries for Compression Algorithm</a>, passing <code>state</code>,\n<code>input</code>, and <code>activeContext</code>."
+          "html": "If <code>state.strategy</code> is set to \"compression\", set\n<code>termEntries</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-input-entries-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.5.3 </bdi>Get Input Entries for Compression Algorithm</a>, passing <code>state</code>,\n<code>input</code>, and <code>activeContext</code>."
         },
         {
-          "html": "Otherwise, set\n<code>termEntries</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-input-entries-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.6.3 </bdi>Get Input Entries for Decompression Algorithm</a>,\npassing <code>state</code>, <code>input</code>, output, and <code>activeContext</code>."
+          "html": "Otherwise, set\n<code>termEntries</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#get-input-entries-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.6.3 </bdi>Get Input Entries for Decompression Algorithm</a>,\npassing <code>state</code>, <code>input</code>, output, and <code>activeContext</code>."
         },
         {
           "html": "For <code>[termInfo, value]</code> in <code>termEntries</code>:",
@@ -202,7 +202,7 @@
               "html": "Set <code>term</code> to <code>termInfo.term</code>."
             },
             {
-              "html": "Set <code>valueActiveContext</code> to the result of passing <code>activeContext</code> and <code>term</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-property-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.3 </bdi>Apply Property Scoped Contexts Algorithm</a>."
+              "html": "Set <code>valueActiveContext</code> to the result of passing <code>activeContext</code> and <code>term</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-property-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.3 </bdi>Apply Property Scoped Contexts Algorithm</a>."
             },
             {
               "html": "Set <code>plural</code> to the value of <code>termInfo.plural</code> and <code>termType</code> to the value of <code>@type</code>\nin <code>termInfo.def</code>."
@@ -218,7 +218,7 @@
               "rationale": "set",
               "steps": [
                 {
-                  "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.4 </bdi>Convert Value Algorithm</a>,\npassing <code>state</code>, <code>termType</code>, <code>unconvertedValue</code> as <code>value</code>, and <code>valueActiveContext</code>\nas <code>activeContext</code>."
+                  "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.4 </bdi>Convert Value Algorithm</a>,\npassing <code>state</code>, <code>termType</code>, <code>unconvertedValue</code> as <code>value</code>, and <code>valueActiveContext</code>\nas <code>activeContext</code>."
                 },
                 {
                   "html": "Set <code>state</code> to <code>result.state</code> and add <code>result.output</code> to <code>outputs</code>."
@@ -252,13 +252,13 @@
           "html": "If <code>value</code> is <code>null</code>, return <code>null</code>."
         },
         {
-          "html": "If <code>state</code>.<code>strategy</code> is set to \"compression\", set <code>output</code> to the result of passing <code>state</code>, <code>termType</code>,\n<code>termInfo</code>, and <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.5.2 </bdi>Convert Value for Compression Algorithm</a>."
+          "html": "If <code>state</code>.<code>strategy</code> is set to \"compression\", set <code>output</code> to the result of passing <code>state</code>, <code>termType</code>,\n<code>termInfo</code>, and <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.5.2 </bdi>Convert Value for Compression Algorithm</a>."
         },
         {
-          "html": "Otherwise, set <code>output</code> to the result of passing <code>state</code>, <code>termType</code>,\n<code>termInfo</code>, and <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.6.2 </bdi>Convert Value for Decompression Algorithm</a>."
+          "html": "Otherwise, set <code>output</code> to the result of passing <code>state</code>, <code>termType</code>,\n<code>termInfo</code>, and <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.6.2 </bdi>Convert Value for Decompression Algorithm</a>."
         },
         {
-          "html": "If <code>output</code> is defined, return <code>result</code>, a map contatining <code>state</code> and <code>output</code>."
+          "html": "If <code>output</code> is defined, return <code>result</code>, a map containing <code>state</code> and <code>output</code>."
         },
         {
           "html": "If <code>value</code> is an array:",
@@ -272,7 +272,7 @@
               "rationale": "let",
               "steps": [
                 {
-                  "html": "Let <code>result</code> be the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.4 </bdi>Convert Value Algorithm</a>, passing <code>activeContext</code>, <code>state</code>,\n<code>termInfo</code>, <code>termType</code>, and <code>element</code> as <code>value</code>. Set <code>state</code> to <code>result</code>.<code>state</code> and add <code>result</code>.<code>output</code>\nto <code>outputs</code>."
+                  "html": "Let <code>result</code> be the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.4 </bdi>Convert Value Algorithm</a>, passing <code>activeContext</code>, <code>state</code>,\n<code>termInfo</code>, <code>termType</code>, and <code>element</code> as <code>value</code>. Set <code>state</code> to <code>result</code>.<code>state</code> and add <code>result</code>.<code>output</code>\nto <code>outputs</code>."
                 }
               ]
             },
@@ -288,7 +288,7 @@
           "html": "Set <code>output</code> to an empty map."
         },
         {
-          "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.2.3 </bdi>General Conversion Algorithm</a>, passing <code>state</code>,\n<code>activeContext</code>, <code>value</code> as <code>input</code>, and <code>output</code>."
+          "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.2.3 </bdi>General Conversion Algorithm</a>, passing <code>state</code>,\n<code>activeContext</code>, <code>value</code> as <code>input</code>, and <code>output</code>."
         },
         {
           "html": "Return <code>result</code>."
@@ -300,7 +300,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>applyEmbeddedResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.2 </bdi>Apply Embedded Contexts Algorithm</a>,\npassing <code>state</code>, <code>activeContext</code>, and <code>input</code>."
+          "html": "Set <code>applyEmbeddedResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.2 </bdi>Apply Embedded Contexts Algorithm</a>,\npassing <code>state</code>, <code>activeContext</code>, and <code>input</code>."
         },
         {
           "html": "Set <code>activeContext</code> to <code>applyEmbeddedResult.activeContext</code> and <code>state</code> to\n<code>applyEmbeddedResult.state</code>."
@@ -334,13 +334,13 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>encoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-context-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.1.1 </bdi>Create Context Encoder</a>, passing\n<code>state.typeTable</code> and <code>contextValue</code>."
+              "html": "Set <code>encodedData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-context\" class=\"sec-ref\"><bdi class=\"secno\">7.5.1.1 </bdi>Encode Context</a>, passing\n<code>state.typeTable</code> and <code>contextValue</code>."
             },
             {
-              "html": "If <code>encoderData</code> is an empty map, add <code>contextValue</code> to <code>encodedContexts</code>."
+              "html": "If <code>encodedData</code> is defined, add <code>encodedData</code> to <code>encodedContexts</code>."
             },
             {
-              "html": "Otherwise, add the value of <code>encoderData</code> to <code>encodedContexts</code>."
+              "html": "Otherwise, add <code>contextValue</code> to <code>encodedContexts</code>."
             }
           ]
         },
@@ -366,7 +366,7 @@
           "html": "If <code>valueToEncode</code> is an object, return."
         },
         {
-          "html": "Otherwise, set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-value-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.2.1 </bdi>Create Value Encoder</a>, passing\n<code>state</code>, <code>termInfo</code>, <code>valueToToEncode</code>, and <code>termType</code>."
+          "html": "Otherwise, set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-value\" class=\"sec-ref\"><bdi class=\"secno\">7.5.2.1 </bdi>Encode Value</a>, passing\n<code>state</code>, <code>termInfo</code>, <code>valueToToEncode</code>, and <code>termType</code>."
         },
         {
           "html": "Return <code>result</code>."
@@ -462,13 +462,13 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-context-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.1.3 </bdi>Create Context Decoder</a>, passing <code>state</code>.<code>reverseTypeTable</code>."
+          "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-context-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.1.2 </bdi>Create Context Decoder</a>, passing <code>state</code>.<code>reverseTypeTable</code>."
         },
         {
           "html": "Set <code>contextTermId</code> to the value of \"@context\" in <code>state</code>.<code>keywordsMap</code>."
         },
         {
-          "html": "If <code>contextTermId</code> has an entry in <code>input</code>, set the value of\n\"@context\" in <code>output</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">6.5.1.4 </bdi>Decode Context</a>, passing <code>decoderData</code> and\nthe value of <code>contextTermId</code> in <code>input</code> as <code>value</code>."
+          "html": "If <code>contextTermId</code> has an entry in <code>input</code>, set the value of\n\"@context\" in <code>output</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">7.5.1.3 </bdi>Decode Context</a>, passing <code>decoderData</code> and\nthe value of <code>contextTermId</code> in <code>input</code> as <code>value</code>."
         },
         {
           "html": "Set <code>contextTermIdPlural</code> to the value of <code>contextTermId</code> plus 1."
@@ -487,7 +487,7 @@
               "html": "Set <code>contexts</code> to be an empty array."
             },
             {
-              "html": "For each <code>valueToDecode</code> in <code>encodedContexts</code>, add the result of passing <code>decoderData</code> and <code>valueToDecode</code>\nas <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">6.5.1.4 </bdi>Decode Context</a> to <code>contexts</code>."
+              "html": "For each <code>valueToDecode</code> in <code>encodedContexts</code>, add the result of passing <code>decoderData</code> and <code>valueToDecode</code>\nas <code>value</code> to <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">7.5.1.3 </bdi>Decode Context</a> to <code>contexts</code>."
             },
             {
               "html": "Set the value of \"@context\" in <code>output</code> to <code>contexts</code>."
@@ -495,7 +495,7 @@
           ]
         },
         {
-          "html": "Set <code>embeddedContextResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.2 </bdi>Apply Embedded Contexts Algorithm</a>, passing\n<code>activeContext</code>, <code>output</code> as <code>input</code>, and <code>state</code>."
+          "html": "Set <code>embeddedContextResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.2 </bdi>Apply Embedded Contexts Algorithm</a>, passing\n<code>activeContext</code>, <code>output</code> as <code>input</code>, and <code>state</code>."
         },
         {
           "html": "Set <code>result</code> to <code>embeddedContextResult</code> and <code>result.output</code> to <code>output</code>. Return <code>result</code>."
@@ -510,10 +510,10 @@
           "html": "If <code>value</code> is a map, return."
         },
         {
-          "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.2.3 </bdi>Create Value Decoder</a>, passing <code>valueToDecode</code>,\n<code>state</code>, <code>termInfo</code>, and <code>termType</code>."
+          "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.2.2 </bdi>Create Value Decoder</a>, passing <code>valueToDecode</code>,\n<code>state</code>, <code>termInfo</code>, and <code>termType</code>."
         },
         {
-          "html": "Set <code>decodedValue</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">6.5.2.4 </bdi>Decode Value</a>, passing <code>decoderData</code>."
+          "html": "Set <code>decodedValue</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">7.5.2.3 </bdi>Decode Value</a>, passing <code>decoderData</code>."
         },
         {
           "html": "Return <code>decodedValue</code>."
@@ -626,10 +626,10 @@
               "rationale": "set",
               "steps": [
                 {
-                  "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.2.3 </bdi>Create Value Decoder</a>, passing <code>value</code>,\n<code>termInfo</code>, <code>state</code>, and \"@vocab\" as <code>termType</code>."
+                  "html": "Set <code>decoderData</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.2.2 </bdi>Create Value Decoder</a>, passing <code>value</code>,\n<code>termInfo</code>, <code>state</code>, and \"@vocab\" as <code>termType</code>."
                 },
                 {
-                  "html": "If <code>decoderData</code> exists, add the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">6.5.2.4 </bdi>Decode Value</a>, passing <code>decoderData</code>, to `objectTypes."
+                  "html": "If <code>decoderData</code> exists, add the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">7.5.2.3 </bdi>Decode Value</a>, passing <code>decoderData</code>, to `objectTypes."
                 },
                 {
                   "html": "Otherwise, add <code>value</code> to <code>objectTypes</code>."
@@ -678,7 +678,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>activeContext.termMap</code> as\n<code>activeTermMap</code>, and the value of '@context' in <code>input</code> as <code>contexts</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.5 </bdi>Update Term Map Algorithm</a>."
+          "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>activeContext.termMap</code> as\n<code>activeTermMap</code>, and the value of '@context' in <code>input</code> as <code>contexts</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.5 </bdi>Update Term Map Algorithm</a>."
         },
         {
           "html": "Set <code>state</code> to <code>termMapUpdateResult.state</code>."
@@ -687,7 +687,7 @@
           "html": "Set <code>termMap</code> to <code>termMapUpdateResult.activeTermMap</code>."
         },
         {
-          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
+          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
         },
         {
           "html": "Set <code>result</code> to be a new map, and set <code>result.activeContext</code> to <code>newActiveContext</code> and\n<code>result.state</code> to <code>state</code>."
@@ -702,13 +702,13 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <code>revertedTermMap</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#revert-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.6 </bdi>Revert Term Map Algorithm</a>,\npassing <code>activeContext</code>."
+          "html": "Set <code>revertedTermMap</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#revert-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.6 </bdi>Revert Term Map Algorithm</a>,\npassing <code>activeContext</code>."
         },
         {
           "html": "Set <code>termDef</code> to the value of <code>term</code> in <code>activeContext.termMap</code>. Set <code>contexts</code> to the value of\n\"@context\" in <code>termDef</code>."
         },
         {
-          "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>revertedTermMap</code> as\n<code>activeTermMap</code>, <code>true</code> as <code>propertyScope</code>, and <code>contexts</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.5 </bdi>Update Term Map Algorithm</a>."
+          "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>revertedTermMap</code> as\n<code>activeTermMap</code>, <code>true</code> as <code>propertyScope</code>, and <code>contexts</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.5 </bdi>Update Term Map Algorithm</a>."
         },
         {
           "html": "Set <code>state</code> to <code>termMapUpdateResult.state</code>."
@@ -717,7 +717,7 @@
           "html": "Set <code>termMap</code> to <code>termMapUpdateResult.activeTermMap</code>."
         },
         {
-          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
+          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
         },
         {
           "html": "Set <code>result</code> to be a new map, and set <code>result.activeContext</code> to <code>newActiveContext</code> and\n<code>result.state</code> to <code>state</code>."
@@ -748,7 +748,7 @@
               "html": "Set <code>typeDef</code> to the value of <code>type</code> in <code>newTermMap</code>. Set <code>contexts</code> to the value of\n\"@context\" in <code>typeDef</code>."
             },
             {
-              "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>newTermMap</code> as\n<code>activeTermMap</code>, <code>contexts</code>, and <code>true</code> as <code>typeScope</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.5 </bdi>Update Term Map Algorithm</a>."
+              "html": "Set <code>termMapUpdateResult</code> to the result of passing <code>state</code>, <code>newTermMap</code> as\n<code>activeTermMap</code>, <code>contexts</code>, and <code>true</code> as <code>typeScope</code> to\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.5 </bdi>Update Term Map Algorithm</a>."
             },
             {
               "html": "Set <code>state</code> to <code>termMapUpdateResult.state</code> and <code>newTermMap</code> to\n<code>termMapUpdateResult.activeTermMap</code>."
@@ -756,7 +756,7 @@
           ]
         },
         {
-          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>newTermMap</code> as <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
+          "html": "Set <code>newActiveContext</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <code>newTermMap</code> as <code>termMap</code> and <code>activeContext</code> as <code>previousActiveContext</code>."
         },
         {
           "html": "Set <code>result</code> to be a new map, and set <code>result.activeContext</code> to <code>newActiveContext</code> and\n<code>result.state</code> to <code>state</code>."
@@ -784,7 +784,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>loadResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#load-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.4.2 </bdi>Load Context Algorithm</a>, passing <code>state</code> and\n<code>contextIdentifier</code>."
+              "html": "Set <code>loadResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#load-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.4.2 </bdi>Load Context Algorithm</a>, passing <code>state</code> and\n<code>contextIdentifier</code>."
             },
             {
               "html": "Set <code>entry</code> to <code>loadResult</code>.<code>entry</code>, <code>context</code> to <code>entry</code>.<code>context</code>, and <code>state</code> to <code>loadResult</code>.<code>state</code>."
@@ -883,7 +883,7 @@
               "html": "Set <code>def</code> to the value of <code>term</code> in <code>currentContext.termMap</code>."
             },
             {
-              "html": "While <code>def</code> is not undefined and <code>def.propagate</code> is set to <code>false</code>:",
+              "html": "While <code>def</code> is defined and <code>def.propagate</code> is set to <code>false</code>:",
               "rationale": "set",
               "steps": [
                 {
@@ -895,7 +895,7 @@
               ]
             },
             {
-              "html": "If <code>def</code> is not undefined, set the value of <code>term</code> in <code>newTermMap</code> to <code>def</code>."
+              "html": "If <code>def</code> is defined, set the value of <code>term</code> in <code>newTermMap</code> to <code>def</code>."
             }
           ]
         },
@@ -966,7 +966,7 @@
           "html": "Otherwise, set <code>context</code> to <code>contextIdentifier</code>."
         },
         {
-          "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.4.3 </bdi>Add Context Algorithm</a>, passing\n<code>state</code>, <code>context</code>, and <code>contextUrl</code> if set."
+          "html": "Set <code>result</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.4.3 </bdi>Add Context Algorithm</a>, passing\n<code>state</code>, <code>context</code>, and <code>contextUrl</code> if set."
         },
         {
           "html": "Return <code>result</code>."
@@ -992,7 +992,7 @@
                   "html": "Fetch the context object associated with <code>importUrl</code> and set <code>importContext</code> to the value of\n\"@context\" in that object."
                 },
                 {
-                  "html": "Set <code>importedContextAdditionResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">6.4.3 </bdi>Add Context Algorithm</a>,\npassing <code>state</code>, <code>importContext</code> as <code>context</code>, and <code>importUrl</code> as <code>contextUrl</code>."
+                  "html": "Set <code>importedContextAdditionResult</code> to the result of <a href=\"https://www.w3.org/TR/cbor-ld-10/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">7.4.3 </bdi>Add Context Algorithm</a>,\npassing <code>state</code>, <code>importContext</code> as <code>context</code>, and <code>importUrl</code> as <code>contextUrl</code>."
                 },
                 {
                   "html": "Set <code>state</code> to <code>importedContextAdditionResult.state</code> and <code>importEntry</code> to\n<code>importedContextAdditionResult.entry</code>."
@@ -1091,12 +1091,9 @@
       ]
     },
     {
-      "html": "This algorithm takes a map <code>typeTable</code> and a value <code>contextValue</code> and\nreturns a map <code>encoderData</code>.",
-      "rationale": "initialize",
+      "html": "This algorithm takes a map <code>typeTable</code> and a value <code>contextValue</code> and\nreturns an optional integer.",
+      "rationale": "if",
       "steps": [
-        {
-          "html": "Initialize <code>encoderData</code> to an empty map."
-        },
         {
           "html": "If <code>contextValue</code> is not a string, return."
         },
@@ -1104,22 +1101,10 @@
           "html": "Otherwise, set <code>contextTable</code> to the value of \"context\" in <code>typeTable</code>."
         },
         {
-          "html": "Set <code>encoderData.context</code> to <code>contextValue</code> and <code>encoderData.contextTable</code> to\n<code>contextTable</code>."
+          "html": "If <code>contextValue</code> has an entry in <code>contextTable</code>, return the value of <code>contextValue</code> in <code>contextTable</code>."
         },
         {
-          "html": "Return <code>encoderData</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes a map <code>encoderData</code>, and returns CBOR binary data.",
-      "rationale": "if",
-      "steps": [
-        {
-          "html": "If <code>encoderData</code>.<code>context</code> has an entry in <code>encoderData</code>.<code>contextTable</code>, return a CBOR encoding\nof the value of <code>encoderData</code>.<code>context</code> in <code>encoderData</code> as a Major Type 0 (unsigned integer) object."
-        },
-        {
-          "html": "Otherwise, return a CBOR encoding of the value of <code>encoderData</code>.<code>context</code> as a Major Type 3\n(text string) object."
+          "html": "Otherwise, return."
         }
       ]
     },
@@ -1154,7 +1139,7 @@
       ]
     },
     {
-      "html": "This algorithm takes maps <code>state</code> and <code>termInfo</code>, and values\n<code>termType</code> and <code>valueToEncode</code>, and returns a map <code>encoderData</code> or <code>valueToEncode</code>.",
+      "html": "This algorithm takes maps <code>state</code> and <code>termInfo</code>, and values\n<code>termType</code> and <code>valueToEncode</code>, and returns a value.",
       "rationale": "set",
       "steps": [
         {
@@ -1211,50 +1196,26 @@
             },
             {
               "html": "If <code>intValue</code> is defined:",
-              "rationale": "initialize",
+              "rationale": "if",
               "steps": [
                 {
-                  "html": "Initialize <code>encoderData</code> to an empty map."
+                  "html": "If <code>convertToBytes</code> is <code>true</code>,\nreturn the result of converting <code>intValue</code> to a byte sequence, using the value of <code>includeSign</code> to\ndetermine whether the binary representation of the integer should be signed or unsigned."
                 },
                 {
-                  "html": "Set <code>encoderData</code>.<code>intValue</code> to the value of <code>intValue</code>, <code>encoderData</code>.<code>convertToBytes</code> to\nthe value of <code>convertToBytes</code>, and <code>encoderData</code>.<code>includeSign</code> to the value of <code>includeSign</code>."
-                },
-                {
-                  "html": "Return <code>encoderData</code>."
+                  "html": "Otherwise, return <code>intValue</code>."
                 }
               ]
             }
           ]
         },
         {
-          "html": "If <code>tableType</code> has an entry in <code>state.processingModeTypeEncoders</code>, set <code>encoderData</code> to the result of\ncalling the <code>Create Encoder</code> algorithm associated with that entry's codec."
+          "html": "If <code>tableType</code> has an entry in <code>state.processingModeTypeEncoders</code>, set <code>encodedData</code> to the result of\ncalling the <code>Encode Value</code> algorithm associated with that entry's codec."
         },
         {
-          "html": "If <code>encoderData</code> is defined, return <code>encoderData</code>."
+          "html": "If <code>encodedData</code> is defined, return <code>encodedData</code>."
         },
         {
           "html": "Return <code>valueToEncode</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes a map <code>encoderData</code>, and returns CBOR binary data.",
-      "rationale": "if",
-      "steps": [
-        {
-          "html": "If <code>encoderData</code>.<code>convertToBytes</code> is <code>true</code>:",
-          "rationale": "set",
-          "steps": [
-            {
-              "html": "Set <code>bytes</code> to the result of converting <code>intValue</code> to bytes, using the value of <code>includeSign</code> to\ndetermine whether the binary representation of the integer should be signed or unsigned."
-            },
-            {
-              "html": "Return a CBOR encoding of <code>bytes</code> as a Major Type 2 (byte string) object."
-            }
-          ]
-        },
-        {
-          "html": "Otherwise, return a CBOR encoding of <code>intValue</code> as a Major Type 0 (unsigned integer) object."
         }
       ]
     },
@@ -1358,7 +1319,7 @@
       ]
     },
     {
-      "html": "This algorithm takes a map <code>state</code>, a map <code>termInfo</code>,\nand a string <code>valueToEncode</code>, and returns either an encoder object\nor <code>undefined</code>.",
+      "html": "This algorithm takes a map <code>state</code>, a map <code>termInfo</code>,\nand a string <code>valueToEncode</code>, and optionally returns an integer or an array.",
       "rationale": "if",
       "steps": [
         {
@@ -1368,49 +1329,37 @@
           "html": "Set <code>termId</code> to the result of looking up\n<code>valueToEncode</code> in <code>state.termToId</code>."
         },
         {
-          "html": "If <code>termId</code> is an integer, return an encoder that, when\ninvoked via <a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-url\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.3 </bdi>Encode URL</a>, encodes <code>termId</code> as\na Major Type 0 (unsigned integer) CBOR item."
+          "html": "If <code>termId</code> is defined and is an integer, return it."
         },
         {
-          "html": "Attempt to parse <code>valueToEncode</code> as a URL.\nIf parsing fails (i.e., the value is not a valid URL), return\n<code>undefined</code>."
+          "html": "Attempt to parse <code>valueToEncode</code> as a URL.\nIf parsing fails (i.e., the value is not a valid URL), return."
         },
         {
-          "html": "Set <code>prefix</code> to the entry in the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-2\">URL Prefix Table</a>\nsuch that <code>valueToEncode</code> starts with <code>prefix</code> and\nthe remainder of <code>valueToEncode</code> following <code>prefix</code>\ndoes not contain a \"<code>:</code>\" (U+003A COLON) character. If no such\nentry exists, return <code>undefined</code> (meaning, no compression is\npossible for this URL)."
+          "html": "Set <code>prefix</code> to the entry in the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-2\">URL Prefix Table</a>\nsuch that <code>valueToEncode</code> starts with <code>prefix</code> and\nthe remainder of <code>valueToEncode</code> following <code>prefix</code>\ndoes not contain a \"<code>:</code>\" (U+003A COLON) character. If no such\nentry exists, return (meaning, no compression is\npossible for this URL)."
         },
         {
-          "html": "If <code>prefix</code> is \"<code>https://</code>\" or\n\"<code>http://</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.6.1 </bdi>Create HTTP URL Encoder</a> passing\n<code>valueToEncode</code>."
+          "html": "If <code>prefix</code> is \"<code>https://</code>\" or\n\"<code>http://</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-http-url\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.5.1 </bdi>Encode HTTP URL</a> passing\n<code>valueToEncode</code>."
         },
         {
-          "html": "If <code>prefix</code> is \"<code>urn:uuid:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-uuid-urn-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.7.1 </bdi>Create UUID URN Encoder</a> passing\n<code>valueToEncode</code>."
+          "html": "If <code>prefix</code> is \"<code>urn:uuid:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-uuid-urn\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.6.1 </bdi>Encode UUID URN</a> passing\n<code>valueToEncode</code>."
         },
         {
-          "html": "If <code>prefix</code> is \"<code>data:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-data-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.8.1 </bdi>Create Data URL Encoder</a> passing\n<code>valueToEncode</code>."
+          "html": "If <code>prefix</code> is \"<code>data:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-data-url\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.7.1 </bdi>Encode Data URL</a> passing\n<code>valueToEncode</code>."
         },
         {
-          "html": "If <code>prefix</code> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.9.1 </bdi>Create Base58 DID URL Encoder</a> passing\n<code>valueToEncode</code>."
+          "html": "If <code>prefix</code> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", return the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#encode-base58-did-url\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.8.1 </bdi>Encode Base58 DID URL</a> passing\n<code>valueToEncode</code>."
         },
         {
-          "html": "Return <code>undefined</code> (meaning, no compression&nbsp;is possible for this URL)."
+          "html": "Return (meaning, no compression&nbsp;is possible for this URL)."
         }
       ]
     },
     {
-      "html": "This algorithm takes an encoder object produced by\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.2 </bdi>Create URL Encoder</a>, and returns CBOR binary data.",
+      "html": "This algorithm takes a map <code>state</code>, a map <code>termInfo</code>,\nand a value <code>valueToDecode</code>, and returns an optional decoder object.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If the encoder was created for a term-ID match (step 3 of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.2 </bdi>Create URL Encoder</a>), return a CBOR encoding of\n<code>termId</code> as a Major Type 0 (unsigned integer) object."
-        },
-        {
-          "html": "Otherwise, invoke the <code>encode</code> method of the appropriate\nprefix-specific sub-encoder and return the resulting CBOR binary data."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes a map <code>state</code>, a map <code>termInfo</code>,\nand a value <code>valueToDecode</code>, and returns a decoder object or\n<code>undefined</code>.",
-      "rationale": "if",
-      "steps": [
-        {
-          "html": "If <code>valueToDecode</code> is a string, return <code>undefined</code>\n(meaning, value is already an uncompressed URL string; pass through)."
+          "html": "If <code>valueToDecode</code> is a string, return\n(meaning, value is already an uncompressed URL string; pass through)."
         },
         {
           "html": "If <code>valueToDecode</code> is an array:",
@@ -1423,19 +1372,19 @@
               "html": "Set <code>prefix</code> to the value corresponding to <code>prefixId</code>\nin the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-reverse-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-reverse-table-1\">URL Prefix Reverse Table</a>."
             },
             {
-              "html": "If <code>prefix</code> is \"<code>http://</code>\" or\n\"<code>https://</code>\", set <code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.6.3 </bdi>Create HTTP URL Decoder</a> passing\n<code>valueToDecode</code>."
+              "html": "If <code>prefix</code> is \"<code>http://</code>\" or\n\"<code>https://</code>\", set <code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.5.2 </bdi>Create HTTP URL Decoder</a> passing\n<code>valueToDecode</code>."
             },
             {
-              "html": "Otherwise, if <code>prefix</code> is \"<code>urn:uuid:</code>\", set\n<code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-uuid-urn-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.7.3 </bdi>Create UUID URN Decoder</a> passing\n<code>valueToDecode</code>."
+              "html": "Otherwise, if <code>prefix</code> is \"<code>urn:uuid:</code>\", set\n<code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-uuid-urn-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.6.2 </bdi>Create UUID URN Decoder</a> passing\n<code>valueToDecode</code>."
             },
             {
-              "html": "Otherwise, if <code>prefix</code> is \"<code>data:</code>\", set\n<code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-data-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.8.3 </bdi>Create Data URL Decoder</a> passing\n<code>valueToDecode</code>."
+              "html": "Otherwise, if <code>prefix</code> is \"<code>data:</code>\", set\n<code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-data-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.7.2 </bdi>Create Data URL Decoder</a> passing\n<code>valueToDecode</code>."
             },
             {
-              "html": "Otherwise, if <code>prefix</code> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", set <code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.9.4 </bdi>Create Base58 DID URL Decoder</a> passing\n<code>valueToDecode</code>."
+              "html": "Otherwise, if <code>prefix</code> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", set <code>decoder</code> to the result of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> passing\n<code>valueToDecode</code>."
             },
             {
-              "html": "If <code>prefix</code> did not match any of the above (including when\n<code>prefixId</code> has no entry in the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-reverse-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-reverse-table-2\">URL Prefix Reverse Table</a>), or if <code>decoder</code> is\n<code>undefined</code> (meaning, the sub-decoder rejected the shape of\n<code>valueToDecode</code>), throw an\n<code>ERR_UNKNOWN_COMPRESSED_VALUE</code> error."
+              "html": "If <code>prefix</code> did not match any of the above (including when\n<code>prefixId</code> has no entry in the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-reverse-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-reverse-table-2\">URL Prefix Reverse Table</a>), or if <code>decoder</code> is\nnot defined (meaning, the sub-decoder rejected the shape of\n<code>valueToDecode</code>), throw an\n<code>ERR_UNKNOWN_COMPRESSED_VALUE</code> error."
             },
             {
               "html": "Return <code>decoder</code>."
@@ -1443,19 +1392,19 @@
           ]
         },
         {
-          "html": "If <code>valueToDecode</code> is an integer, set <code>term</code> to the\nresult of looking up <code>valueToDecode</code> in\n<code>state.idToTerm</code> and return a decoder whose\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-url\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.5 </bdi>Decode URL</a> invocation returns <code>term</code>."
+          "html": "If <code>valueToDecode</code> is an integer, set <code>term</code> to the\nresult of looking up <code>valueToDecode</code> in\n<code>state.idToTerm</code> and return a decoder whose\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#decode-url\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.4 </bdi>Decode URL</a> invocation returns <code>term</code>."
         },
         {
-          "html": "Return <code>undefined</code>."
+          "html": "Return."
         }
       ]
     },
     {
-      "html": "This algorithm takes a decoder object produced by\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.4 </bdi>Create URL Decoder</a>, and returns a string value.",
+      "html": "This algorithm takes a decoder object produced by\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.3 </bdi>Create URL Decoder</a>, and returns a string value.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If the decoder was created for an integer term-ID value (step 3 of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.4 </bdi>Create URL Decoder</a>), return the associated\n<code>term</code> string."
+          "html": "If the decoder was created for an integer term-ID value (step 3 of\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.3 </bdi>Create URL Decoder</a>), return the associated\n<code>term</code> string."
         },
         {
           "html": "Otherwise, invoke the <code>decode</code> method of the appropriate\nprefix-specific sub-decoder and return the resulting string."
@@ -1463,7 +1412,7 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an\nencoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a string <code>value</code>, and returns an\noptional array.",
       "rationale": "if",
       "steps": [
         {
@@ -1473,30 +1422,21 @@
           "html": "Otherwise, if <code>value</code> starts with <code>\"http://\"</code>, set\n<code>prefix</code> to <code>\"http://\"</code>."
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         },
         {
-          "html": "Return an encoder object containing <code>value</code> and\n<code>prefix</code>."
+          "html": "Set <code>prefixId</code> to the value of <code>prefix</code>\nin the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-4\">URL Prefix Table</a>."
+        },
+        {
+          "html": "Set <code>rest</code> to the substring of <code>value</code>\nbeginning after <code>encoderData.prefix</code>."
+        },
+        {
+          "html": "Return a two-element array\n<code>[prefixId, rest]</code>."
         }
       ]
     },
     {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.6.1 </bdi>Create HTTP URL Encoder</a>, and returns CBOR binary data.",
-      "rationale": "set",
-      "steps": [
-        {
-          "html": "Set <code>prefixId</code> to the value of <code>encoderData.prefix</code>\nin the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-4\">URL Prefix Table</a>."
-        },
-        {
-          "html": "Set <code>rest</code> to the substring of <code>encoderData.value</code>\nbeginning after <code>encoderData.prefix</code>."
-        },
-        {
-          "html": "Return a CBOR encoding of a two-element array\n<code>[prefixId, rest]</code>: Major Type 4 (array) containing a\nMajor Type 0 (unsigned integer) item followed by a Major Type 3\n(text string) item."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and\nreturns a decoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and\nreturns an optional decoder object.",
       "rationale": "if",
       "steps": [
         {
@@ -1512,12 +1452,12 @@
           ]
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
     {
-      "html": "This algorithm takes a decoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.6.3 </bdi>Create HTTP URL Decoder</a> and a CBOR array\n<code>valueToDecode</code>, and returns a string.",
+      "html": "This algorithm takes a decoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.5.2 </bdi>Create HTTP URL Decoder</a> and a CBOR array\n<code>valueToDecode</code>, and returns a string.",
       "rationale": "return",
       "steps": [
         {
@@ -1526,26 +1466,17 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an encoder\nobject or <code>undefined</code>.",
+      "html": "This algorithm takes a string <code>value</code>, and returns an optional array.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>value</code> does not start with <code>\"urn:uuid:\"</code>,\nreturn <code>undefined</code>."
+          "html": "If <code>value</code> does not start with <code>\"urn:uuid:\"</code>,\nreturn."
         },
-        {
-          "html": "Return an encoder object containing <code>value</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object, and returns CBOR binary data.",
-      "rationale": "set",
-      "steps": [
         {
           "html": "Set <code>prefixId</code> to <code>3</code> (the entry for\n<code>\"urn:uuid:\"</code> in the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-5\">URL Prefix Table</a>)."
         },
         {
-          "html": "Set <code>rest</code> to the substring of <code>encoderData.value</code>\nbeginning after <code>\"urn:uuid:\"</code>."
+          "html": "Set <code>rest</code> to the substring of <code>value</code>\nbeginning after <code>\"urn:uuid:\"</code>."
         },
         {
           "html": "If <code>rest</code> contains no uppercase characters (i.e., it is\nequal to its lowercase form):",
@@ -1565,14 +1496,14 @@
       ]
     },
     {
-      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\na decoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\nan optional decoder object.",
       "rationale": "if",
       "steps": [
         {
           "html": "If <code>valueToDecode</code> has exactly two elements, and the second\nelement is either a byte string or a text string, return a decoder object."
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
@@ -1592,11 +1523,14 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an encoder\nobject or <code>undefined</code>.",
+      "html": "This algorithm takes a string <code>value</code>, and returns an optional array.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>value</code> does not start with <code>\"data:\"</code>, return\n<code>undefined</code>."
+          "html": "If <code>value</code> does not start with <code>\"data:\"</code>, return."
+        },
+        {
+          "html": "Set <code>base64</code> to <code>false</code>."
         },
         {
           "html": "Attempt to match <code>value</code> against the regular expression\n<code>^data:(?&lt;mediatype&gt;.*);base64,(?&lt;data&gt;.*)$</code>,\nwhere each <code>.*</code> is greedy (i.e., if the string\n\"<code>;base64,</code>\" occurs more than once, the\n<code>mediatype</code> group extends to the last occurrence)."
@@ -1606,34 +1540,25 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>data</code> to the value of the <code>data</code> capture\ngroup."
+              "html": "Set <code>mediatype</code> and <code>data</code> to the value of the corresponding capture\ngroup."
             },
             {
-              "html": "Verify round-trip integrity: decode <code>data</code> from base64 and\nre-encode to base64. If the result equals <code>data</code>, return an\nencoder object with <code>value</code> and <code>base64</code> set to\n<code>true</code>."
+              "html": "Set <code>dataBytes</code> to the decoding of <code>data</code> from base64 into a byte sequence, or leave it undefined if the decoding fails."
+            },
+            {
+              "html": "Verify round-trip integrity: if <code>dataBytes</code> is defined,\nand its encoding to base64 equals <code>data</code> fr, set <code>base64</code> to\n<code>true</code>."
             }
           ]
         },
         {
-          "html": "Return an encoder object with <code>value</code> and <code>base64</code>\nset to <code>false</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-data-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.8.1 </bdi>Create Data URL Encoder</a>, and returns CBOR binary data.",
-      "rationale": "set",
-      "steps": [
-        {
           "html": "Set <code>prefixId</code> to <code>4</code> (the entry for\n<code>\"data:\"</code> in the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-6\">URL Prefix Table</a>)."
         },
         {
-          "html": "If <code>encoderData.base64</code> is <code>true</code>:",
-          "rationale": "parse",
+          "html": "If <code>base64</code> is <code>true</code>:",
+          "rationale": "return",
           "steps": [
             {
-              "html": "Parse <code>encoderData.value</code> to extract <code>mediatype</code>\n(the substring between <code>\"data:\"</code> and <code>\";base64,\"</code>)\nand <code>dataBytes</code> (the binary decoding of the base64 data\nportion)."
-            },
-            {
-              "html": "Return a CBOR encoding of a three-element array\n<code>[prefixId, mediatype, dataBytes]</code>: Major Type 4 (array)\ncontaining a Major Type 0 integer, a Major Type 3 text string, and a\nMajor Type 2 byte string."
+              "html": "Return a three-element array\n<code>[prefixId, mediatype, dataBytes]</code>."
             }
           ]
         },
@@ -1642,17 +1567,17 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>rest</code> to the substring of <code>encoderData.value</code>\nbeginning after <code>\"data:\"</code>."
+              "html": "Set <code>rest</code> to the substring of <code>value</code>\nbeginning after <code>\"data:\"</code>."
             },
             {
-              "html": "Return a CBOR encoding of a two-element array\n<code>[prefixId, rest]</code>: Major Type 4 (array) containing a\nMajor Type 0 integer and a Major Type 3 text string."
+              "html": "Return a two-element array\n<code>[prefixId, rest]</code>."
             }
           ]
         }
       ]
     },
     {
-      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\na decoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\nan optional decoder object.",
       "rationale": "if",
       "steps": [
         {
@@ -1662,7 +1587,7 @@
           "html": "Otherwise, if <code>valueToDecode</code> has exactly two elements and\nthe second element is a text string, return a decoder object\n(non-base64 mode)."
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
@@ -1691,29 +1616,17 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an\nencoder object or <code>undefined</code>.",
-      "rationale": "for",
+      "html": "This algorithm takes a string <code>value</code>, and returns an optional\narray.",
+      "rationale": "/^otherwise(\\,| )/i",
       "steps": [
         {
-          "html": "For each <code>[prefix, prefixId]</code> pair in the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-8\">URL Prefix Table</a> where the prefix starts with\n<code>\"did:\"</code>:",
-          "rationale": "if",
-          "steps": [
-            {
-              "html": "If <code>value</code> starts with <code>prefix</code>, return an encoder\nobject containing <code>value</code>, <code>prefix</code>, and\n<code>prefixId</code>."
-            }
-          ]
+          "html": "Look for a <code>[prefix, prefixId]</code> pair in the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-8\">URL Prefix Table</a> where the prefix starts with\n<code>\"did:\"</code> and <code>value</code> starts with <code>prefix</code>."
         },
         {
-          "html": "Return <code>undefined</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.9.1 </bdi>Create Base58 DID URL Encoder</a>, and returns CBOR binary\ndata.",
-      "rationale": "set",
-      "steps": [
+          "html": "Otherwise, return."
+        },
         {
-          "html": "Set <code>suffix</code> to the substring of <code>encoderData.value</code>\nbeginning after <code>encoderData.prefix</code>."
+          "html": "Set <code>suffix</code> to the substring of <code>value</code>\nbeginning after <code>prefix</code>."
         },
         {
           "html": "Split <code>suffix</code> on the first occurrence of <code>'#'</code>\nto produce <code>authority</code> and, if present,\n<code>fragment</code>."
@@ -1722,7 +1635,7 @@
           "html": "Set <code>authorityEncoded</code> to the result of applying the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-multibase-base58-to-cbor-token\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-multibase-base58-to-cbor-token-1\">Multibase Base58 to CBOR Token</a> algorithm to\n<code>authority</code>."
         },
         {
-          "html": "Initialize <code>entries</code> to\n<code>[encoderData.prefixId, authorityEncoded]</code>."
+          "html": "Initialize <code>entries</code> to the array\n<code>[prefixId, authorityEncoded]</code>."
         },
         {
           "html": "If <code>fragment</code> is defined:",
@@ -1737,14 +1650,14 @@
           ]
         },
         {
-          "html": "Return a CBOR encoding of <code>entries</code> as a Major Type 4\n(array)."
+          "html": "Return <code>entries</code>."
         }
       ]
     },
     {
       "name": "Multibase Base58 to CBOR Token",
       "href": "https://www.w3.org/TR/cbor-ld-10/#dfn-multibase-base58-to-cbor-token",
-      "html": "The <dfn id=\"dfn-multibase-base58-to-cbor-token\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">Multibase Base58 to CBOR Token</dfn> algorithm takes a string\n<code>str</code> and returns either a Major Type 2 (byte string) CBOR\ntoken (if the value is a base58btc multibase string) or a Major Type 3\n(text string) CBOR token.",
+      "html": "The <dfn id=\"dfn-multibase-base58-to-cbor-token\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">Multibase Base58 to CBOR Token</dfn> algorithm takes a string\n<code>str</code> and returns either a byte sequence or a string.",
       "rationale": "if",
       "steps": [
         {
@@ -1752,20 +1665,20 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>decoded</code> to the result of decoding the base58btc content\nof <code>str</code> (i.e. <code>str[1:]</code>)."
+              "html": "Set <code>decoded</code> to the result of decoding the base58btc content\nof <code>str</code> (i.e. <code>str[1:]</code>) into a byte sequence."
             },
             {
-              "html": "If decoding succeeds, return a Major Type 2 (byte string) CBOR token\nfor <code>decoded</code>."
+              "html": "If decoding succeeds, return\n<code>decoded</code>."
             }
           ]
         },
         {
-          "html": "Return a Major Type 3 (text string) CBOR token for <code>str</code>."
+          "html": "Return <code>str</code>."
         }
       ]
     },
     {
-      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\na decoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a CBOR array <code>valueToDecode</code>, and returns\na decoder object.",
       "rationale": "if",
       "steps": [
         {
@@ -1781,12 +1694,12 @@
           ]
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
     {
-      "html": "This algorithm takes a decoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.3.9.4 </bdi>Create Base58 DID URL Decoder</a> and a CBOR array\n<code>valueToDecode</code>, and returns a string.",
+      "html": "This algorithm takes a decoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">7.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> and a CBOR array\n<code>valueToDecode</code>, and returns a string.",
       "rationale": "set",
       "steps": [
         {
@@ -1816,29 +1729,20 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an encoder\nobject or <code>undefined</code>.",
+      "html": "This algorithm takes a string <code>value</code>, and optionally returns a string or a number.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>value</code> contains the character <code>'T'</code> (indicating\na time component), return <code>undefined</code> (this value is\ncompressed instead by the <a href=\"https://www.w3.org/TR/cbor-ld-10/#xsd-datetime-codec\">XSD DateTime\nCodec</a>)."
+          "html": "If <code>value</code> contains the character <code>'T'</code> (indicating\na time component), return (this value is\ncompressed instead by the <a href=\"https://www.w3.org/TR/cbor-ld-10/#xsd-datetime-codec\">XSD DateTime\nCodec</a>)."
         },
         {
           "html": "Set <code>parsed</code> to the result of parsing <code>value</code> as\nan ISO 8601 date string, expressed as the number of milliseconds since\nthe Unix epoch."
         },
         {
-          "html": "If <code>parsed</code> is not a valid number, return\n<code>undefined</code>."
+          "html": "If <code>parsed</code> is not a valid number, return."
         },
         {
-          "html": "Return an encoder object containing <code>value</code> and\n<code>parsed</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-xsd-date-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.4.1 </bdi>Create XSD Date Encoder</a>, and returns CBOR binary data.",
-      "rationale": "set",
-      "steps": [
-        {
-          "html": "Set <code>secondsSinceEpoch</code> to\n<code>floor(encoderData.parsed / 1000)</code>."
+          "html": "Set <code>secondsSinceEpoch</code> to\n<code>floor(parsed / 1000)</code>."
         },
         {
           "html": "Set <code>reconstituted</code> to the ISO 8601 string for the instant\n<code>secondsSinceEpoch × 1000</code> milliseconds since the Unix\nepoch."
@@ -1847,25 +1751,22 @@
           "html": "Set <code>expectedDate</code> to the substring of\n<code>reconstituted</code> preceding the first occurrence of\n<code>'T'</code>."
         },
         {
-          "html": "If <code>encoderData.value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return a CBOR\nencoding of <code>encoderData.value</code> as a Major Type 3 (text\nstring) object."
+          "html": "If <code>value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return <code>value</code>."
         },
         {
-          "html": "If <code>secondsSinceEpoch</code> is greater than or equal to\n<code>0</code>, return a CBOR encoding of\n<code>secondsSinceEpoch</code> as a Major Type 0 (unsigned integer)\nobject."
-        },
-        {
-          "html": "Otherwise, return a CBOR encoding of <code>secondsSinceEpoch</code>\nas a Major Type 1 (negative integer) object."
+          "html": "Otherwise, return <code>secondsSinceEpoch</code>."
         }
       ]
     },
     {
-      "html": "This algorithm takes a value <code>valueToDecode</code>, and returns a\ndecoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a value <code>valueToDecode</code>, and optionally returns a\ndecoder object.",
       "rationale": "if",
       "steps": [
         {
           "html": "If <code>valueToDecode</code> is an integer (positive, negative, or\nzero), return a decoder object."
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
@@ -1882,45 +1783,33 @@
       ]
     },
     {
-      "html": "This algorithm takes a string <code>value</code>, and returns an encoder\nobject or <code>undefined</code>.",
+      "html": "This algorithm takes a string <code>value</code>, and optionally returns a number or an array.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>value</code> does not contain the character <code>'T'</code>,\nreturn <code>undefined</code> (this value is compressed instead by the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#xsd-date-codec\">XSD Date Codec</a>)."
+          "html": "If <code>value</code> does not contain the character <code>'T'</code>,\nreturn (this value is compressed instead by the\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#xsd-date-codec\">XSD Date Codec</a>)."
         },
         {
           "html": "Set <code>parsed</code> to the result of parsing <code>value</code> as an\nISO 8601 datetime string, expressed as the number of milliseconds since\nthe Unix epoch."
         },
         {
-          "html": "If <code>parsed</code> is not a valid number, return\n<code>undefined</code>."
+          "html": "If <code>parsed</code> is not a valid number, return."
         },
         {
-          "html": "Return an encoder object containing <code>value</code> and\n<code>parsed</code>."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-xsd-datetime-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.5.1 </bdi>Create XSD DateTime Encoder</a>, and returns CBOR binary\ndata.",
-      "rationale": "set",
-      "steps": [
-        {
-          "html": "Set <code>secondsSinceEpoch</code> to\n<code>floor(encoderData.parsed / 1000)</code>."
+          "html": "Set <code>secondsSinceEpoch</code> to\n<code>floor(parsed / 1000)</code>."
         },
         {
-          "html": "If <code>encoderData.value</code> does not contain the character\n<code>'.'</code> (no millisecond component):",
+          "html": "If <code>value</code> does not contain the character\n<code>'.'</code> (no millisecond component):",
           "rationale": "set",
           "steps": [
             {
               "html": "Set <code>expectedDate</code> to the ISO 8601 string for the instant\n<code>secondsSinceEpoch * 1000</code> milliseconds since the Unix\nepoch, with the substring <code>\".000Z\"</code> replaced by\n<code>\"Z\"</code>."
             },
             {
-              "html": "If <code>encoderData.value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return a\nCBOR encoding of <code>encoderData.value</code> as a Major Type 3\n(text string) object."
+              "html": "If <code>value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return\n<code>value</code>."
             },
             {
-              "html": "If <code>secondsSinceEpoch</code> is greater than or equal to\n<code>0</code>, return a CBOR encoding of\n<code>secondsSinceEpoch</code> as a Major Type 0 (unsigned integer)\nobject."
-            },
-            {
-              "html": "Otherwise, return a CBOR encoding of <code>secondsSinceEpoch</code> as\na Major Type 1 (negative integer) object."
+              "html": "Otherwise, return <code>secondsSinceEpoch</code>."
             }
           ]
         },
@@ -1929,26 +1818,26 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <code>millisecondIndex</code> to the index of the first\n<code>'.'</code> in <code>encoderData.value</code>."
+              "html": "Set <code>millisecondIndex</code> to the index of the first\n<code>'.'</code> in <code>value</code>."
             },
             {
-              "html": "Set <code>milliseconds</code> to the integer value of the digits of\n<code>encoderData.value</code> beginning at position\n<code>millisecondIndex + 1</code>."
+              "html": "Set <code>milliseconds</code> to the integer value of the digits of\n<code>value</code> beginning at position\n<code>millisecondIndex + 1</code>."
             },
             {
               "html": "Set <code>expectedDate</code> to the ISO 8601 string for the instant\n<code>secondsSinceEpoch * 1000 + milliseconds</code> milliseconds\nsince the Unix epoch."
             },
             {
-              "html": "If <code>encoderData.value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return a\nCBOR encoding of <code>encoderData.value</code> as a Major Type 3\n(text string) object."
+              "html": "If <code>value</code> is not equal to\n<code>expectedDate</code>, the compression would be lossy. Return\n<code>value</code>."
             },
             {
-              "html": "Return a CBOR encoding of the two-element array\n<code>[secondsSinceEpoch, milliseconds]</code>: Major Type 4 (array)\ncontaining two Major Type 0 (unsigned integer) items."
+              "html": "Otherwise, return the two-element array\n<code>[secondsSinceEpoch, milliseconds]</code>."
             }
           ]
         }
       ]
     },
     {
-      "html": "This algorithm takes a value <code>valueToDecode</code>, and returns a\ndecoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a value <code>valueToDecode</code>, and returns an optional\ndecoder object.",
       "rationale": "if",
       "steps": [
         {
@@ -1958,7 +1847,7 @@
           "html": "If <code>valueToDecode</code> is an array of exactly two elements where\nboth elements are numbers, return a decoder object."
         },
         {
-          "html": "Otherwise, return <code>undefined</code>."
+          "html": "Otherwise, return."
         }
       ]
     },
@@ -1996,32 +1885,23 @@
       ]
     },
     {
-      "html": "This algorithm takes a value <code>value</code>, and returns an encoder\nobject or <code>undefined</code>.",
+      "html": "This algorithm takes a value <code>value</code>, and returns an optional byte sequence.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>value</code> is not a string, return <code>undefined</code>."
+          "html": "If <code>value</code> is not a string, return."
         },
         {
-          "html": "If the first character of <code>value</code> is <code>'z'</code>,\n<code>'u'</code>, or <code>'M'</code>, return an encoder object\ncontaining <code>value</code>."
+          "html": "Set <code>prefixChar</code> to the first character of\n<code>value</code>."
         },
         {
-          "html": "Otherwise, return <code>undefined</code> (unsupported multibase\nencoding)."
-        }
-      ]
-    },
-    {
-      "html": "This algorithm takes an encoder object from\n<a href=\"https://www.w3.org/TR/cbor-ld-10/#create-multibase-encoder\" class=\"sec-ref\"><bdi class=\"secno\">6.5.6.1 </bdi>Create Multibase Encoder</a>, and returns CBOR binary data.",
-      "rationale": "set",
-      "steps": [
-        {
-          "html": "Set <code>prefixChar</code> to the first character of\n<code>encoderData.value</code>."
+          "html": "If <code>prefixChar</code> is neither <code>'z'</code>,\n<code>'u'</code>, nor <code>'M'</code>, return."
         },
         {
           "html": "Set <code>prefixByte</code> to the <a href=\"https://www.w3.org/TR/cbor-ld-10/#dfn-multibase-prefix-byte\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-multibase-prefix-byte-2\">Multibase Prefix Byte</a>\ncorresponding to <code>prefixChar</code>."
         },
         {
-          "html": "Set <code>content</code> to the substring of\n<code>encoderData.value</code> beginning after the first character."
+          "html": "Set <code>content</code> to the substring of\n<code>value</code> beginning after the first character."
         },
         {
           "html": "If <code>prefixChar</code> is <code>'z'</code>, set\n<code>suffixBytes</code> to the base58btc decoding of\n<code>content</code>."
@@ -2036,22 +1916,22 @@
           "html": "Set <code>bytes</code> to a byte array of length\n<code>1 + length(suffixBytes)</code>, with the first byte set to\n<code>prefixByte</code> and the remaining bytes set to\n<code>suffixBytes</code>."
         },
         {
-          "html": "Return a CBOR encoding of <code>bytes</code> as a Major Type 2 (byte\nstring) object."
+          "html": "Return <code>bytes</code>."
         }
       ]
     },
     {
-      "html": "This algorithm takes a value <code>valueToDecode</code>, and returns a\ndecoder object or <code>undefined</code>.",
+      "html": "This algorithm takes a value <code>valueToDecode</code>, and returns an optional\ndecoder object.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <code>valueToDecode</code> is not a byte string, return\n<code>undefined</code>."
+          "html": "If <code>valueToDecode</code> is not a byte string, return."
         },
         {
           "html": "If the first byte of <code>valueToDecode</code> is <code>0x7a</code>,\n<code>0x75</code>, or <code>0x4d</code>, return a decoder object."
         },
         {
-          "html": "Otherwise, return <code>undefined</code> (unsupported multibase\nprefix byte)."
+          "html": "Otherwise, return (unsupported multibase\nprefix byte)."
         }
       ]
     },
@@ -2112,7 +1992,7 @@
       ]
     },
     {
-      "html": "This algorithm takes an encoded CBOR-LD payload <code>cborldBytes</code> as input, and returns\n<code>suffix</code>, the main data to be decoded, as well as the <code>registryEntryId</code> value that\nshould be used to decompress <code>suffix</code>.",
+      "html": "This algorithm takes a byte sequence <code>cborldBytes</code> as input, and returns\na byte sequence <code>suffix</code>, the main data to be decoded, and the <code>registryEntryId</code> value that\nshould be used to decompress <code>suffix</code>.",
       "rationale": "if",
       "steps": [
         {

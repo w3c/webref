@@ -13,8 +13,26 @@
         ]
       },
       "https://github.com/digitalbazaar/cborld/": {},
+      "https://infra.spec.whatwg.org/": {
+        "anchors": [
+          "list",
+          "ordered-map",
+          "javascript-string",
+          "boolean",
+          "nulls",
+          "byte-sequence"
+        ],
+        "specShortname": "infra"
+      },
       "https://json-ld.github.io/cborld-registry/": {},
       "https://lists.w3.org/Archives/Public/public-linked-json/": {},
+      "https://tc39.es/ecma262/multipage/": {
+        "anchors": [
+          "sec-terms-and-definitions-number-value",
+          "sec-number.issafeinteger"
+        ],
+        "specShortname": "ecmascript"
+      },
       "https://w3c.github.io/cbor-ld/": {
         "anchors": [
           "cbor-tags-for-cbor-ld"
@@ -31,6 +49,12 @@
       "https://www.rfc-editor.org/info/rfc4122/": {},
       "https://www.rfc-editor.org/info/rfc8174/": {},
       "https://www.w3.org/TR/": {},
+      "https://www.w3.org/TR/json-ld11-api/": {
+        "anchors": [
+          "dfn-internal-representation"
+        ],
+        "specShortname": "json-ld11-api"
+      },
       "https://www.w3.org/groups/wg/json-ld": {},
       "https://www.w3.org/groups/wg/json-ld/ipr": {},
       "https://www.w3.org/policies/patent-policy/": {
@@ -46,6 +70,24 @@
         ]
       }
     },
-    "autolinks": {}
+    "autolinks": {
+      "https://infra.spec.whatwg.org/": {
+        "anchors": [
+          "byte-sequence",
+          "javascript-string",
+          "list",
+          "ordered-map",
+          "boolean",
+          "nulls"
+        ],
+        "specShortname": "infra"
+      },
+      "https://tc39.es/ecma262/multipage/": {
+        "anchors": [
+          "sec-terms-and-definitions-number-value"
+        ],
+        "specShortname": "ecmascript"
+      }
+    }
   }
 }
