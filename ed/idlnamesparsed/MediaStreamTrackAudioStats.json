@@ -6,7 +6,7 @@
       "title": "Media Capture and Streams Extensions",
       "url": "https://w3c.github.io/mediacapture-extensions/"
     },
-    "fragment": "[Exposed=(Window,DedicatedWorker)]\ninterface MediaStreamTrackAudioStats {\n  readonly attribute DOMHighResTimeStamp latency;\n  readonly attribute DOMHighResTimeStamp averageLatency;\n  readonly attribute DOMHighResTimeStamp minimumLatency;\n  readonly attribute DOMHighResTimeStamp maximumLatency;\n  undefined resetLatency();\n  [Default] object toJSON();\n};",
+    "fragment": "[Exposed=(Window,DedicatedWorker)]\ninterface MediaStreamTrackAudioStats {\n  readonly attribute DOMHighResTimeStamp latency;\n  readonly attribute DOMHighResTimeStamp averageLatency;\n  readonly attribute DOMHighResTimeStamp minimumLatency;\n  readonly attribute DOMHighResTimeStamp maximumLatency;\n  undefined resetLatency();\n  readonly attribute double? voiceIsolationEffort;\n  readonly attribute double? averageVoiceIsolationEffort;\n  readonly attribute double? minimumVoiceIsolationEffort;\n  readonly attribute double? maximumVoiceIsolationEffort;\n  undefined resetVoiceIsolationEffort();\n  [Default] object toJSON();\n};",
     "href": "https://w3c.github.io/mediacapture-extensions/#dom-mediastreamtrackaudiostats"
   },
   "extended": [],

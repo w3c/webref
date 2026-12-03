@@ -67,6 +67,23 @@
       ]
     },
     {
+      "name": "voice isolation effort",
+      "href": "https://w3c.github.io/mediacapture-extensions/#dfn-voice-isolation-effort",
+      "html": "The <dfn id=\"dfn-voice-isolation-effort\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">voice isolation effort</dfn> represents how much\n              non-voice signal the user agent is currently removing from the\n              track's audio as a result of <a href=\"https://w3c.github.io/mediacapture-extensions/#voiceisolation-constraint\">voice isolation</a>. It is either\n              <code>null</code> or a number from 0.0 to 1.0, inclusive. It is\n              computed over a window of the most recent audio. The window is\n              short enough, and the value is updated often enough, for the\n              application to follow its changes in real time, for example in a\n              visual indicator.",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>N</var> be the power of the non-voice signal that\n                  voice isolation removes during the window, measured at the\n                  point in the user agent's processing where voice isolation is\n                  applied.</p>"
+        },
+        {
+          "html": "<p>Let <var>R</var> be 10 ·\n                  log<sub>10</sub>(max(<var>N</var>,\n                  <var>N<sub>ref</sub></var>) / <var>N<sub>ref</sub></var>),\n                  where <var>N<sub>ref</sub></var> is a fixed, positive\n                  reference power at that same point, at or below which the\n                  removed signal counts as negligible.</p>"
+        },
+        {
+          "html": "<p>The <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/mediacapture-extensions/#dfn-voice-isolation-effort\" class=\"internalDFN\" id=\"ref-for-dfn-voice-isolation-effort-4\">voice isolation effort</a> is min(1, <var>R</var> /\n                  <var>D</var>), where <var>D</var> is a positive number of\n                  decibels: the level above <var>N<sub>ref</sub></var>\n                  corresponding to extreme, overpowering non-voice sounds, at\n                  which the effort reaches 1.0.</p>"
+        }
+      ]
+    },
+    {
       "name": "a change of configuration",
       "href": "https://w3c.github.io/mediacapture-extensions/#change-track-configuration",
       "html": "When the <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"user-agent\" href=\"https://infra.spec.whatwg.org/#user-agent\">User Agent</a> detects <dfn data-export=\"\" id=\"change-track-configuration\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">a change of configuration</dfn>\n       in a <var>track</var>'s underlying source, the <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"user-agent\" href=\"https://infra.spec.whatwg.org/#user-agent\">User Agent</a> <em class=\"rfc2119\">MUST</em> run the following steps:",

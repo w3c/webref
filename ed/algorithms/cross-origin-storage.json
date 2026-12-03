@@ -639,7 +639,16 @@
           "html": "<p>If <var>artifact</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-page-chosen-inputs\" id=\"ref-for-derived-artifact-page-chosen-inputs①\">page-chosen inputs</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty\">is empty</a>, return true.</p>"
         },
         {
-          "html": "<p>If the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#charge-a-cross-site-lookup\" id=\"ref-for-charge-a-cross-site-lookup①\">charge a cross-site lookup</a> given <var>partition</var> is true, return\n true.</p>"
+          "html": "If the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#charge-a-cross-site-lookup\" id=\"ref-for-charge-a-cross-site-lookup①\">charge a cross-site lookup</a> given <var>partition</var> is true:",
+          "rationale": "append",
+          "steps": [
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append④\">Append</a> <var>partition</var> to <var>artifact</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-producers\" id=\"ref-for-derived-artifact-producers④\">producers</a>.</p>"
+            },
+            {
+              "html": "<p>Return true.</p>"
+            }
+          ]
         },
         {
           "html": "<p>Return false.</p>"
@@ -737,7 +746,7 @@
               "html": "<p>If <var>url</var> is failure, <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-scheme\" id=\"ref-for-concept-url-scheme①\">scheme</a> is neither \"<code>http</code>\" nor \"<code>https</code>\", or\n  <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③①\">origin</a> is not a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-secure-contexts/#potentially-trustworthy-origin\" id=\"ref-for-potentially-trustworthy-origin②\">potentially trustworthy origin</a>, return an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①⓪\">set</a>.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append④\">Append</a> <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③②\">origin</a> to <var>ceiling</var>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append⑤\">Append</a> <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③②\">origin</a> to <var>ceiling</var>.</p>"
             }
           ]
         },
