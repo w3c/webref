@@ -17221,7 +17221,7 @@
     {
       "name": "prepare content patching",
       "href": "https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching",
-      "html": "To <dfn id=\"prepare-content-patching\">prepare content patching</dfn> given an <code id=\"the-template-element:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> or\n  <code id=\"the-template-element:documentfragment-9\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> <var>scope</var> and a <code id=\"the-template-element:the-template-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element\n  <var>template</var>:",
+      "html": "To <dfn id=\"prepare-content-patching\">prepare content patching</dfn> given an <code id=\"the-template-element:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> or\n  <code id=\"the-template-element:documentfragment-9\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> <var>scope</var>, a <code id=\"the-template-element:the-template-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element\n  <var>template</var>, and a <code id=\"the-template-element:document-11\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>parserDocument</var>:",
       "rationale": "assert",
       "steps": [
         {
@@ -17273,6 +17273,15 @@
           ]
         },
         {
+          "html": "<p>Let <var>scopeDocument</var> be <var>scope</var>'s <a id=\"the-template-element:node-document-6\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
+        },
+        {
+          "html": "<p>Increment <var>scopeDocument</var>'s <a id=\"the-template-element:throw-on-dynamic-markup-insertion-counter\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n   counter</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>parserDocument</var> is not <var>scopeDocument</var>, then increment\n    <var>parserDocument</var>'s <a id=\"the-template-element:throw-on-dynamic-markup-insertion-counter-2\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion counter</a>.</p>"
+        },
+        {
           "html": "For each <var>node</var> of <var>removedNodes</var>:",
           "rationale": "if",
           "steps": [
@@ -17280,6 +17289,12 @@
               "html": "<p>If <var>node</var>'s <a id=\"the-template-element:parent-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is not null, then <a href=\"https://dom.spec.whatwg.org/#concept-node-remove\" id=\"the-template-element:concept-node-remove\" data-x-internal=\"concept-node-remove\">remove</a> <var>node</var>.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>If <var>parserDocument</var> is not <var>scopeDocument</var>, then decrement\n   <var>parserDocument</var>'s <a id=\"the-template-element:throw-on-dynamic-markup-insertion-counter-3\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion counter</a>.</p>"
+        },
+        {
+          "html": "<p>Decrement <var>scopeDocument</var>'s <a id=\"the-template-element:throw-on-dynamic-markup-insertion-counter-4\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n   counter</a>.</p>"
         },
         {
           "html": "<p>Return true.</p>"
@@ -33820,6 +33835,9 @@
           "html": "<p>For each <code id=\"unloading-documents:webtransport\"><a data-x-internal=\"webtransport\" href=\"https://w3c.github.io/webtransport/#webtransport\">WebTransport</a></code> object <var>transport</var> whose <a id=\"unloading-documents:concept-relevant-global-9\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\">relevant global\n   object</a> is <var>window</var>, run the <a id=\"unloading-documents:context-cleanup-steps\" href=\"https://w3c.github.io/webtransport/#context-cleanup-steps\" data-x-internal=\"context-cleanup-steps\">context cleanup steps</a> given\n   <var>transport</var>.</p>"
         },
         {
+          "html": "<p>Run the <a id=\"unloading-documents:digital-credentials-unloading-steps\" href=\"https://w3c-fedid.github.io/digital-credentials/#dfn-digital-credentials-unloading-steps\" data-x-internal=\"digital-credentials-unloading-steps\">digital credentials unloading steps</a> given <var>document</var>.</p>"
+        },
+        {
           "html": "If <var>document</var>'s <i id=\"unloading-documents:concept-document-salvageable-7\"><a href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#concept-document-salvageable\">salvageable</a></i>\n    state is false:",
           "rationale": "for",
           "steps": [
@@ -48316,11 +48334,17 @@
           "html": "<p>Let <var>willExecuteScript</var> be true if <var>definition</var> is non-null and the\n   parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-element\" id=\"creating-and-inserting-nodes:fragment-context-element\">fragment context element</a> is null; otherwise false.</p>"
         },
         {
+          "html": "<p>Let <var>parserDocument</var> be the parser's <code id=\"creating-and-inserting-nodes:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>.</p>"
+        },
+        {
           "html": "If <var>willExecuteScript</var> is true:",
           "rationale": "increment",
           "steps": [
             {
               "html": "<p>Increment <var>document</var>'s <a id=\"creating-and-inserting-nodes:throw-on-dynamic-markup-insertion-counter\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n     counter</a>.</p>"
+            },
+            {
+              "html": "<p>If <var>parserDocument</var> is not <var>document</var>, then increment\n     <var>parserDocument</var>'s <a id=\"creating-and-inserting-nodes:throw-on-dynamic-markup-insertion-counter-2\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion counter</a>.</p>"
             },
             {
               "html": "<p>If the <a id=\"creating-and-inserting-nodes:javascript-execution-context-stack\" href=\"https://tc39.es/ecma262/#execution-context-stack\" data-x-internal=\"javascript-execution-context-stack\">JavaScript execution context stack</a> is empty, then <a id=\"creating-and-inserting-nodes:perform-a-microtask-checkpoint\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#perform-a-microtask-checkpoint\">perform a\n     microtask checkpoint</a>.</p>"
@@ -48353,7 +48377,10 @@
               "html": "<p><a id=\"creating-and-inserting-nodes:invoke-custom-element-reactions\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#invoke-custom-element-reactions\">Invoke custom element reactions</a> in <var>queue</var>.</p>"
             },
             {
-              "html": "<p>Decrement <var>document</var>'s <a id=\"creating-and-inserting-nodes:throw-on-dynamic-markup-insertion-counter-3\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n     counter</a>.</p>"
+              "html": "<p>If <var>parserDocument</var> is not <var>document</var>, then decrement\n     <var>parserDocument</var>'s <a id=\"creating-and-inserting-nodes:throw-on-dynamic-markup-insertion-counter-4\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion counter</a>.</p>"
+            },
+            {
+              "html": "<p>Decrement <var>document</var>'s <a id=\"creating-and-inserting-nodes:throw-on-dynamic-markup-insertion-counter-5\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n     counter</a>.</p>"
             }
           ]
         },
@@ -48410,7 +48437,7 @@
           "html": "<p>Let (<var>targetParent</var>, <var>referenceChild</var>) be the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#adjusted-insertion-location\" id=\"creating-and-inserting-nodes:adjusted-insertion-location-2\">adjusted insertion\n   location</a> given <var>overrideLocation</var>.</p>"
         },
         {
-          "html": "<p>If any of the following are true:</p>\n\n    <ul><li><var>element</var>'s <a id=\"creating-and-inserting-nodes:parent-6\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is non-null;</li><li><var>element</var> is a <a id=\"creating-and-inserting-nodes:host-including-inclusive-ancestor\" href=\"https://dom.spec.whatwg.org/#concept-tree-host-including-inclusive-ancestor\" data-x-internal=\"host-including-inclusive-ancestor\">host-including inclusive ancestor</a> of\n     <var>targetParent</var>; or</li><li><var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> node that already has an element\n     child,</li></ul>\n\n    <p>then return.</p>"
+          "html": "<p>If any of the following are true:</p>\n\n    <ul><li><var>element</var>'s <a id=\"creating-and-inserting-nodes:parent-6\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is non-null;</li><li><var>element</var> is a <a id=\"creating-and-inserting-nodes:host-including-inclusive-ancestor\" href=\"https://dom.spec.whatwg.org/#concept-tree-host-including-inclusive-ancestor\" data-x-internal=\"host-including-inclusive-ancestor\">host-including inclusive ancestor</a> of\n     <var>targetParent</var>; or</li><li><var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> node that already has an element\n     child,</li></ul>\n\n    <p>then return.</p>"
         },
         {
           "html": "If <var>alreadySanitized</var> is false and the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-sanitizer-configuration\" id=\"creating-and-inserting-nodes:parser-sanitizer-configuration-2\">parser sanitizer\n    configuration</a> is not null:",
@@ -48429,7 +48456,7 @@
               ]
             },
             {
-              "html": "<p><a id=\"creating-and-inserting-nodes:assert-3\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: if <var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>, then\n     <var>action</var> is not \"<a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#sanitizer-action-replace-with-children\" id=\"creating-and-inserting-nodes:sanitizer-action-replace-with-children-3\">Replace with\n     children</a>\".</p>"
+              "html": "<p><a id=\"creating-and-inserting-nodes:assert-3\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: if <var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>, then\n     <var>action</var> is not \"<a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#sanitizer-action-replace-with-children\" id=\"creating-and-inserting-nodes:sanitizer-action-replace-with-children-3\">Replace with\n     children</a>\".</p>"
             },
             {
               "html": "Switch on <var>action</var>:",
@@ -48518,7 +48545,7 @@
           "html": "<p>Let (<var>targetParent</var>, <var>referenceChild</var>) be\n   <var>insertionLocation</var>.</p>"
         },
         {
-          "html": "<p>If <var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> node, then return.</p>"
+          "html": "<p>If <var>targetParent</var> is a <code id=\"creating-and-inserting-nodes:document-6\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> node, then return.</p>"
         },
         {
           "html": "<p>If the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-parser-abort-requested\" id=\"creating-and-inserting-nodes:fragment-parser-abort-requested-3\">fragment parser abort requested</a> is true, or if\n   <var>referenceChild</var> is non-null and <var>referenceChild</var>'s <a id=\"creating-and-inserting-nodes:parent-8\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is not\n   <var>targetParent</var>, then return.</p>"
@@ -49008,7 +49035,7 @@
                                   "html": "<p>If <var>scope</var> is <a id=\"parsing-main-inhead:the-body-element-2\" href=\"https://html.spec.whatwg.org/multipage/dom.html#the-body-element-2\">the body element</a> of its <a id=\"parsing-main-inhead:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n            document</a> and <var>scope</var> is in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inhead:stack-of-open-elements-9\">stack of open elements</a>, then\n            set <var>scope</var> to its <a id=\"parsing-main-inhead:parent-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a>.</p>"
                                 },
                                 {
-                                  "html": "<p>Let <var>success</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching\" id=\"parsing-main-inhead:prepare-content-patching-2\">preparing content patching</a> given <var>scope</var> and\n           <var>template</var>.</p>"
+                                  "html": "<p>Let <var>success</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching\" id=\"parsing-main-inhead:prepare-content-patching-2\">preparing content patching</a> given <var>scope</var>, <var>template</var>,\n           and the parser's <code id=\"parsing-main-inhead:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>.</p>"
                                 },
                                 {
                                   "html": "<p>If <var>success</var> is false, then <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insert-an-element-at-the-adjusted-insertion-location\" id=\"parsing-main-inhead:insert-an-element-at-the-adjusted-insertion-location-5\">insert an element at the\n           adjusted insertion location</a> with <var>template</var>,\n           <var>insertionLocation</var>, and true.</p>"
