@@ -5,47 +5,9 @@
   },
   "algorithms": [
     {
-      "name": "increment the current navigation id",
-      "href": "https://wicg.github.io/soft-navigations/#increment-the-current-navigation-id",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"increment-the-current-navigation-id\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">increment the current navigation id</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window③\">Window</a></code> <var>window</var>:",
-      "rationale": ".algorithm",
-      "steps": [
-        {
-          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-navigation-count\" id=\"ref-for-window-navigation-count\">navigation count</a> to <var>window</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-navigation-count\" id=\"ref-for-window-navigation-count①\">navigation count</a> plus 1.</p>"
-        },
-        {
-          "html": "<p>Let <var>newId</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-initial-navigation-id-value\" id=\"ref-for-window-initial-navigation-id-value②\">initial navigation id value</a> plus\n (<var>window</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-navigation-count\" id=\"ref-for-window-navigation-count②\">navigation count</a> times\n <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-navigation-id-increment\" id=\"ref-for-window-navigation-id-increment①\">navigation id increment</a>).</p>"
-        },
-        {
-          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-current-navigation-id\" id=\"ref-for-window-current-navigation-id\">current navigation id</a> to <var>newId</var>.</p>"
-        }
-      ]
-    },
-    {
-      "html": "In <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">queue a PerformanceEntry</a>, after step 1 (initializing the entry), add the following steps:",
-      "rationale": "if",
-      "steps": [
-        {
-          "html": "If <var>newEntry</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#performanceentry-navigation-id\" id=\"ref-for-performanceentry-navigation-id①\">navigation id</a> is 0:",
-          "rationale": "if",
-          "steps": [
-            {
-              "html": "If <var>global</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window④\">Window</a></code> object:",
-              "rationale": "set",
-              "steps": [
-                {
-                  "html": "<p>Set <var>newEntry</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#performanceentry-navigation-id\" id=\"ref-for-performanceentry-navigation-id②\">navigation id</a> to\n <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#window-current-navigation-id\" id=\"ref-for-window-current-navigation-id①\">current navigation id</a>.</p>"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "get the current interaction context",
       "href": "https://wicg.github.io/soft-navigations/#get-the-current-interaction-context",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-current-interaction-context\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">get the current interaction context</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①\">Document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-current-interaction-context\">get the current interaction context</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①\">Document</a> <var>document</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -62,7 +24,7 @@
     {
       "name": "get or create the context for an interaction",
       "href": "https://wicg.github.io/soft-navigations/#get-or-create-the-context-for-an-interaction",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-or-create-the-context-for-an-interaction\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">get or create the context for an interaction</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②\">Document</a> <var>document</var> and a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming\">PerformanceEventTiming</a></code> <var>timing entry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-or-create-the-context-for-an-interaction\">get or create the context for an interaction</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②\">Document</a> <var>document</var> and a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming\">PerformanceEventTiming</a></code> <var>timing entry</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -97,7 +59,7 @@
     {
       "name": "update the interaction contexts for an event",
       "href": "https://wicg.github.io/soft-navigations/#update-the-interaction-contexts-for-an-event",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-contexts-for-an-event\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">update the interaction contexts for an event</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document③\">Document</a> <var>document</var> and an\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event\">Event</a> <var>event</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-contexts-for-an-event\">update the interaction contexts for an event</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document③\">Document</a> <var>document</var> and an\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event\">Event</a> <var>event</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -141,7 +103,7 @@
     {
       "name": "set the current interaction context for event dispatch",
       "href": "https://wicg.github.io/soft-navigations/#set-the-current-interaction-context-for-event-dispatch",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-the-current-interaction-context-for-event-dispatch\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">set the current interaction context for event dispatch</dfn> given null or a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①\">PerformanceEventTiming</a></code> object <var>timing entry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-the-current-interaction-context-for-event-dispatch\">set the current interaction context for event dispatch</dfn> given null or a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①\">PerformanceEventTiming</a></code> object <var>timing entry</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -176,7 +138,7 @@
     {
       "name": "unset the current interaction context after event dispatch",
       "href": "https://wicg.github.io/soft-navigations/#unset-the-current-interaction-context-after-event-dispatch",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"unset-the-current-interaction-context-after-event-dispatch\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">unset the current interaction context after event dispatch</dfn>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"unset-the-current-interaction-context-after-event-dispatch\">unset the current interaction context after event dispatch</dfn>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -187,7 +149,7 @@
     {
       "name": "create an interaction contentful paint entry",
       "href": "https://wicg.github.io/soft-navigations/#create-an-interaction-contentful-paint-entry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-interaction-contentful-paint-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">create an interaction contentful paint entry</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑤\">Window</a></code> <var>window</var>, an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext③\">InteractionContext</a> <var>interaction context</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/largest-contentful-paint/#largestcontentfulpaint\" id=\"ref-for-largestcontentfulpaint③\">LargestContentfulPaint</a></code> <var>lcpEntry</var>, and a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-interaction-contentful-paint-entry\">create an interaction contentful paint entry</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①\">Window</a></code> <var>window</var>, an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext③\">InteractionContext</a> <var>interaction context</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/largest-contentful-paint/#largestcontentfulpaint\" id=\"ref-for-largestcontentfulpaint③\">LargestContentfulPaint</a></code> <var>lcpEntry</var>, and a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -210,7 +172,7 @@
     {
       "name": "process a new attributed contentful paint candidate",
       "href": "https://wicg.github.io/soft-navigations/#process-a-new-attributed-contentful-paint-candidate",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-a-new-attributed-contentful-paint-candidate\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">process a new attributed contentful paint candidate</dfn> given a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#largest-contentful-paint-candidate\" id=\"ref-for-largest-contentful-paint-candidate①\">largest contentful paint candidate</a> <var>lcpCandidate</var>, a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④\">Document</a> <var>document</var>, an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext④\">InteractionContext</a> <var>interaction context</var>, and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑤\">paint timing info</a> <var>paintTimingInfo</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-a-new-attributed-contentful-paint-candidate\">process a new attributed contentful paint candidate</dfn> given a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#largest-contentful-paint-candidate\" id=\"ref-for-largest-contentful-paint-candidate①\">largest contentful paint candidate</a> <var>lcpCandidate</var>, a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④\">Document</a> <var>document</var>, an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext④\">InteractionContext</a> <var>interaction context</var>, and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑤\">paint timing info</a> <var>paintTimingInfo</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -232,10 +194,7 @@
           "html": "<p>Let <var>icpEntry</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#create-an-interaction-contentful-paint-entry\" id=\"ref-for-create-an-interaction-contentful-paint-entry\">creating an interaction contentful paint entry</a> given\n <var>global</var>, <var>interaction context</var>, <var>lcpEntry</var>, and <var>paint timing info</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry①\">Queue</a> <var>icpEntry</var>.</p>"
-        },
-        {
-          "html": "<p>Add <var>icpEntry</var> to <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#performance-entry-buffer\" id=\"ref-for-performance-entry-buffer\">performance entry buffer</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">Queue</a> <var>icpEntry</var>.</p>"
         },
         {
           "html": "If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-contentful-paint\" id=\"ref-for-interactioncontext-first-contentful-paint\">first contentful paint</a> is null:",
@@ -257,7 +216,7 @@
     {
       "name": "report interaction contentful paints and soft navigations",
       "href": "https://wicg.github.io/soft-navigations/#report-interaction-contentful-paints-and-soft-navigations",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"report-interaction-contentful-paints-and-soft-navigations\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">report interaction contentful paints and soft navigations</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code>\n  <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑦\">paint timing info</a> <var>paintTimingInfo</var>, an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set\">ordered set</a> of\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record\">pending image records</a> <var>paintedImages</var>, and an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element\">elements</a>\n  <var>paintedTextNodes</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"report-interaction-contentful-paints-and-soft-navigations\">report interaction contentful paints and soft navigations</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code>\n  <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑦\">paint timing info</a> <var>paintTimingInfo</var>, an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set\">ordered set</a> of\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record\">pending image records</a> <var>paintedImages</var>, and an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element\">elements</a>\n  <var>paintedTextNodes</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -323,7 +282,7 @@
                   "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#process-a-new-attributed-contentful-paint-candidate\" id=\"ref-for-process-a-new-attributed-contentful-paint-candidate\">Process a new attributed contentful paint candidate</a> given <var>newCandidate</var>, <var>document</var>,\n and <var>interaction context</var>, and <var>paintTimingInfo</var>.</p>"
                 },
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission\" id=\"ref-for-evaluate-soft-navigation-emission\">Evaluate soft navigation emission</a> given <var>document</var> and <var>interaction context</var>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission\" id=\"ref-for-evaluate-soft-navigation-emission①\">Evaluate soft navigation emission</a> given <var>document</var> and <var>interaction context</var>.</p>"
                 }
               ]
             }
@@ -334,7 +293,7 @@
     {
       "name": "more recent than",
       "href": "https://wicg.github.io/soft-navigations/#more-recent-than",
-      "html": "To determine if an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate\">InteractionPaintTimingNodeState</a> <var>node state</var> is <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"more-recent-than\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">more recent than</dfn>\n  an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate①\">InteractionPaintTimingNodeState</a> or null <var>other node state</var>:",
+      "html": "To determine if an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate\">InteractionPaintTimingNodeState</a> <var>node state</var> is <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"more-recent-than\">more recent than</dfn>\n  an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate①\">InteractionPaintTimingNodeState</a> or null <var>other node state</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -345,7 +304,7 @@
     {
       "name": "get the paint attribution interaction context",
       "href": "https://wicg.github.io/soft-navigations/#get-the-paint-attribution-interaction-context",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-paint-attribution-interaction-context\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">get the paint attribution interaction context</dfn> for a given <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node\">Node</a> <var>node</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-paint-attribution-interaction-context\">get the paint attribution interaction context</dfn> for a given <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node\">Node</a> <var>node</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -362,7 +321,7 @@
     {
       "name": "record a node as modified for interaction paint timing",
       "href": "https://wicg.github.io/soft-navigations/#record-a-node-as-modified-for-interaction-paint-timing",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"record-a-node-as-modified-for-interaction-paint-timing\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">record a node as modified for interaction paint timing</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①\">Node</a>\n  <var>target node</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"record-a-node-as-modified-for-interaction-paint-timing\">record a node as modified for interaction paint timing</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①\">Node</a>\n  <var>target node</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -415,7 +374,7 @@
     {
       "name": "update the interaction context for a document and its descendants",
       "href": "https://wicg.github.io/soft-navigations/#update-the-interaction-context-for-a-document-and-its-descendants",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-context-for-a-document-and-its-descendants\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">update the interaction context for a document and its descendants</dfn> given a\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤\">Document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-context-for-a-document-and-its-descendants\">update the interaction context for a document and its descendants</dfn> given a\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤\">Document</a> <var>document</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -432,7 +391,7 @@
     {
       "name": "update the interaction context for a node and its descendants",
       "href": "https://wicg.github.io/soft-navigations/#update-the-interaction-context-for-a-node-and-its-descendants",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-context-for-a-node-and-its-descendants\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">update the interaction context for a node and its descendants</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②\">Node</a>\n  <var>node</var> and an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate③\">InteractionPaintTimingNodeState</a> <var>inherited node state</var> or null:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-interaction-context-for-a-node-and-its-descendants\">update the interaction context for a node and its descendants</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②\">Node</a>\n  <var>node</var> and an <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate③\">InteractionPaintTimingNodeState</a> <var>inherited node state</var> or null:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -494,7 +453,7 @@
     {
       "name": "evaluate soft navigation emission",
       "href": "https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"evaluate-soft-navigation-emission\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">evaluate soft navigation emission</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥\">Document</a> <var>document</var> and an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext⑨\">InteractionContext</a> <var>interaction context</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"evaluate-soft-navigation-emission\">evaluate soft navigation emission</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥\">Document</a> <var>document</var> and an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext⑨\">InteractionContext</a> <var>interaction context</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -513,10 +472,13 @@
           "html": "<p>Let <var>window</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a>.</p>"
         },
         {
-          "html": "<p>Let <var>entry</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#create-a-soft-navigation-entry\" id=\"ref-for-create-a-soft-navigation-entry\">creating a soft navigation entry</a> given <var>window</var> and\n <var>interaction context</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-increment-the-current-navigation-id\" id=\"ref-for-dfn-increment-the-current-navigation-id②\">Increment the current navigation id</a> given <var>window</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#emit-a-soft-navigation-entry\" id=\"ref-for-emit-a-soft-navigation-entry\">Emit a soft navigation entry</a> given <var>window</var> and <var>entry</var>.</p>"
+          "html": "<p>Let <var>entry</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#create-a-soft-navigation-entry\" id=\"ref-for-create-a-soft-navigation-entry①\">creating a soft navigation entry</a> given <var>window</var> and\n <var>interaction context</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#emit-a-soft-navigation-entry\" id=\"ref-for-emit-a-soft-navigation-entry\">Emit a soft navigation entry</a> given <var>entry</var>.</p>"
         },
         {
           "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-emitted\" id=\"ref-for-interactioncontext-emitted①\">emitted</a> to true.</p>"
@@ -526,11 +488,11 @@
     {
       "name": "create a soft navigation entry",
       "href": "https://wicg.github.io/soft-navigations/#create-a-soft-navigation-entry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-soft-navigation-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">create a soft navigation entry</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑥\">Window</a></code> <var>window</var>, and an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext①⓪\">InteractionContext</a> <var>interaction context</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-soft-navigation-entry\">create a soft navigation entry</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window②\">Window</a></code> <var>window</var>, and an\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-interactioncontext\" id=\"ref-for-interactioncontext-interactioncontext①⓪\">InteractionContext</a> <var>interaction context</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>entry</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/soft-navigations/#performancesoftnavigation\" id=\"ref-for-performancesoftnavigation③\">PerformanceSoftNavigation</a></code> object in <var>window</var>’s\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-global-object-realm\" id=\"ref-for-concept-global-object-realm①\">realm</a>.</p>"
+          "html": "<p>Let <var>entry</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/soft-navigations/#performancesoftnavigation\" id=\"ref-for-performancesoftnavigation④\">PerformanceSoftNavigation</a></code> object in <var>window</var>’s\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-global-object-realm\" id=\"ref-for-concept-global-object-realm①\">realm</a>.</p>"
         },
         {
           "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#performancesoftnavigation-context\" id=\"ref-for-performancesoftnavigation-context⑥\">context</a> to <var>interaction context</var>.</p>"
@@ -552,24 +514,18 @@
     {
       "name": "emit a soft navigation entry",
       "href": "https://wicg.github.io/soft-navigations/#emit-a-soft-navigation-entry",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"emit-a-soft-navigation-entry\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">emit a soft navigation entry</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑦\">Window</a></code> <var>window</var> and a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/soft-navigations/#performancesoftnavigation\" id=\"ref-for-performancesoftnavigation④\">PerformanceSoftNavigation</a></code> <var>entry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"emit-a-soft-navigation-entry\">emit a soft navigation entry</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/soft-navigations/#performancesoftnavigation\" id=\"ref-for-performancesoftnavigation⑤\">PerformanceSoftNavigation</a></code> <var>entry</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#increment-the-current-navigation-id\" id=\"ref-for-increment-the-current-navigation-id①\">Increment the current navigation id</a> given <var>window</var>.</p>"
-        },
-        {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry②\">Queue</a> <var>entry</var>.</p>"
-        },
-        {
-          "html": "<p>Add <var>entry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#performance-entry-buffer\" id=\"ref-for-performance-entry-buffer①\">performance entry buffer</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry①\">Queue</a> <var>entry</var>.</p>"
         }
       ]
     },
     {
       "name": "process a same document commit",
       "href": "https://wicg.github.io/soft-navigations/#process-a-same-document-commit",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-a-same-document-commit\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">process a same document commit</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑦\">Document</a> <var>document</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a> <var>url</var>,\n  and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#navigationtype\" id=\"ref-for-navigationtype②\">NavigationType</a></code> <var>navigation type</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-a-same-document-commit\">process a same document commit</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑦\">Document</a> <var>document</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a> <var>url</var>,\n  and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#navigationtype\" id=\"ref-for-navigationtype②\">NavigationType</a></code> <var>navigation type</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -603,7 +559,7 @@
           "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-active-soft-navigation-candidate\" id=\"ref-for-document-active-soft-navigation-candidate①\">active soft navigation candidate</a> to <var>interaction context</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission\" id=\"ref-for-evaluate-soft-navigation-emission①\">Evaluate soft navigation emission</a> given <var>document</var> and <var>interaction context</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission\" id=\"ref-for-evaluate-soft-navigation-emission②\">Evaluate soft navigation emission</a> given <var>document</var> and <var>interaction context</var>.</p>"
         }
       ]
     },
@@ -620,7 +576,7 @@
     {
       "name": "get the next interactionId",
       "href": "https://wicg.github.io/soft-navigations/#get-the-next-interactionid",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-next-interactionid\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">get the next interactionId</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①⓪\">Window</a></code> <var>window</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-next-interactionid\">get the next interactionId</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window③\">Window</a></code> <var>window</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -679,7 +635,7 @@
     {
       "name": "reset paint tracking",
       "href": "https://wicg.github.io/soft-navigations/#reset-paint-tracking",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reset-paint-tracking\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">reset paint tracking</dfn> for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦\">Node</a> <var>node</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reset-paint-tracking\">reset paint tracking</dfn> for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦\">Node</a> <var>node</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -693,7 +649,7 @@
     {
       "name": "get the attribution element",
       "href": "https://wicg.github.io/soft-navigations/#get-the-attribution-element",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-attribution-element\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">get the attribution element</dfn> for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧\">Node</a> <var>node</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-attribution-element\">get the attribution element</dfn> for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧\">Node</a> <var>node</var>:",
       "rationale": ".algorithm",
       "steps": [
         {

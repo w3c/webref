@@ -40,9 +40,6 @@
       "https://w3c.github.io/largest-contentful-paint/": {
         "specShortname": "largest-contentful-paint"
       },
-      "https://w3c.github.io/navigation-timing/": {
-        "specShortname": "navigation-timing-2"
-      },
       "https://w3c.github.io/paint-timing/": {
         "specShortname": "paint-timing"
       },
@@ -51,9 +48,6 @@
       },
       "https://webidl.spec.whatwg.org/": {
         "specShortname": "webidl"
-      },
-      "https://www.w3.org/TR/navigation-timing/": {
-        "specShortname": "navigation-timing-2"
       },
       "https://www.w3.org/community/about/agreements/cla/": {},
       "https://www.w3.org/community/wicg/": {}
@@ -100,16 +94,15 @@
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
-          "global-object",
           "concept-relevant-global",
           "concept-global-object-realm"
         ]
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
-          "64-bit-unsigned-integer",
           "struct",
           "struct-item",
+          "64-bit-unsigned-integer",
           "assert",
           "map-exists",
           "map-set",
@@ -160,12 +153,6 @@
         ],
         "specShortname": "largest-contentful-paint"
       },
-      "https://w3c.github.io/navigation-timing/": {
-        "anchors": [
-          "performancenavigationtiming"
-        ],
-        "specShortname": "navigation-timing-2"
-      },
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
           "paint-timing-mixin",
@@ -182,13 +169,15 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
+          "dom-performanceentry-navigationid",
           "performanceentry",
-          "dfn-queue-a-performanceentry",
+          "dfn-current-navigation-id",
+          "dfn-increment-the-current-navigation-id",
           "dom-performanceentry-starttime",
           "dom-performanceentry-name",
           "dom-performanceentry-entrytype",
           "dom-performanceentry-duration",
-          "performance-entry-buffer"
+          "dfn-queue-a-performanceentry"
         ],
         "specShortname": "performance-timeline"
       },
@@ -196,9 +185,9 @@
         "anchors": [
           "Exposed",
           "idl-unsigned-long-long",
-          "this",
           "Default",
           "idl-object",
+          "this",
           "default-tojson-steps"
         ],
         "specShortname": "webidl"

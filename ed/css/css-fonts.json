@@ -1083,6 +1083,13 @@
       "animationType": "discrete",
       "values": [
         {
+          "name": "normal",
+          "prose": "specifies that when rendering with OpenType fonts, the content language of the element is used to infer the OpenType language system",
+          "href": "https://drafts.csswg.org/css-fonts-4/#font-language-override-normal-value",
+          "type": "value",
+          "value": "normal"
+        },
+        {
           "name": "<string>",
           "prose": "single four-character case-sensitive OpenType language system tag, specifies the OpenType language system to be used instead of the language system implied by the language of the element. If the string is shorter than four characters, it is padded at the end with space (U+0020) characters such that the length is 4, before being matched.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-language-override-string-value",
@@ -1895,17 +1902,6 @@
       "href": "https://drafts.csswg.org/css-fonts-4/#funcdef-palette-mix",
       "type": "function",
       "value": "palette-mix( <color-interpolation-method>? , [ <'font-palette'> && <percentage [0,100]>? ]# )"
-    }
-  ],
-  "warnings": [
-    {
-      "msg": "Dangling value",
-      "name": "normal",
-      "prose": "specifies that when rendering with OpenType fonts, the content language of the element is used to infer the OpenType language system",
-      "href": "https://drafts.csswg.org/css-fonts-4/#font-language-override-normal-value",
-      "type": "value",
-      "value": "normal",
-      "for": "font-language override"
     }
   ]
 }
