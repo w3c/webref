@@ -9,9 +9,9 @@
 
 import { describe, it } from 'node:test';
 import { strict as assert } from 'node:assert';
+import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import css from '@webref/css6';
 import index from '../../curated/index.json' with { type: 'json' };
 import { definitionSyntax } from 'css-tree';
 import { study } from 'strudy';
@@ -50,9 +50,14 @@ function writeAnomalies(report) {
 }
 
 describe(`The curated view of CSS extracts`, async () => {
-  let all;
+  // Load and parse individual CSS extracts from the curated folder
+  const all = {};
   try {
-    all = await css.listAll({ folder: curatedFolder });
+    const files = await fs.readdir(curatedFolder);
+    for (const f of files) {
+      const text = await fs.readFile(path.join(curatedFolder, f), 'utf8');
+      all[path.basename(f, '.json')] = JSON.parse(text);
+    }
   } catch (err) {
     it('contains valid JSON data', () => {throw err;});
   }
