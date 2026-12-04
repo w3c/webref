@@ -1,6 +1,6 @@
-From 7b889062708e624edcfff2e0288784fbf466dc3c Mon Sep 17 00:00:00 2001
+From 886f6de510a2c1262f74b39e8fd797c0ec6ce7c1 Mon Sep 17 00:00:00 2001
 From: Francois Daoust <fd@tidoust.net>
-Date: Mon, 5 Jan 2026 09:25:21 +0100
+Date: Fri, 4 Dec 2026 11:32:44 +0100
 Subject: [PATCH] Drop `<font-feature-value-type>` type syntax
 
 The syntax is valid but references to at-rules are not supported by CSSTree
@@ -14,19 +14,19 @@ a big deal in the meantime.
  1 file changed, 1 insertion(+), 2 deletions(-)
 
 diff --git a/ed/css/css-fonts.json b/ed/css/css-fonts.json
-index d8a0033300..d52e95fb58 100644
+index 18a9eadedd..d40114d3cc 100644
 --- a/ed/css/css-fonts.json
 +++ b/ed/css/css-fonts.json
-@@ -1435,8 +1435,7 @@
+@@ -1442,8 +1442,7 @@
          {
            "name": "<font-feature-value-type>",
            "href": "https://drafts.csswg.org/css-fonts-4/#typedef-font-feature-values-font-feature-value-type",
 -          "type": "type",
--          "value": "<@stylistic> | <@historical-forms> | <@styleset> | <@character-variant> | <@swash> | <@ornaments> | <@annotation>"
+-          "value": "<@stylistic> | <@styleset> | <@character-variant> | <@swash> | <@ornaments> | <@annotation>"
 +          "type": "type"
          }
        ]
      },
 -- 
-2.52.0
+2.56.1
 
