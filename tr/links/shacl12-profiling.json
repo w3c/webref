@@ -16,34 +16,21 @@
       "https://github.com/w3c/data-shapes/issues/1259": {},
       "https://github.com/w3c/data-shapes/issues/1260": {},
       "https://github.com/w3c/data-shapes/issues/1381": {},
-      "https://github.com/w3c/data-shapes/issues/1388": {},
       "https://github.com/w3c/data-shapes/issues/1416": {},
       "https://github.com/w3c/data-shapes/issues/1421": {},
       "https://github.com/w3c/data-shapes/issues/1441": {},
       "https://github.com/w3c/data-shapes/issues/1464": {},
-      "https://github.com/w3c/data-shapes/issues/242": {},
-      "https://github.com/w3c/data-shapes/issues/321": {},
-      "https://github.com/w3c/data-shapes/issues/582": {},
-      "https://github.com/w3c/data-shapes/issues/602": {},
+      "https://github.com/w3c/data-shapes/issues/1467": {},
       "https://github.com/w3c/data-shapes/issues/643": {},
-      "https://github.com/w3c/data-shapes/issues/669": {},
-      "https://github.com/w3c/data-shapes/issues/670": {},
-      "https://github.com/w3c/data-shapes/issues/850": {},
-      "https://github.com/w3c/data-shapes/issues/874": {},
       "https://github.com/w3c/data-shapes/issues/891": {},
       "https://github.com/w3c/data-shapes/issues/920": {},
-      "https://github.com/w3c/data-shapes/issues/923": {},
-      "https://github.com/w3c/data-shapes/issues/973": {},
-      "https://github.com/w3c/data-shapes/issues/985": {},
       "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22Administrative%22": {},
-      "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22For+SHACL+Community%22": {},
-      "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22Postponed%22": {},
       "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22Profiling%22": {},
       "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22Propose+Closing%22": {},
-      "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22UCR%22": {},
       "https://github.com/w3c/data-shapes/issues/?q=is%3Aissue+is%3Aopen+label%3A%22Waiting+for+Commenter%22": {},
       "https://github.com/w3c/shacl-resources": {},
       "https://linked.data.gov.au/org/idn": {},
+      "https://prez.dev/": {},
       "https://pypi.org/project/pyshacl": {},
       "https://schema.org/": {},
       "https://w3c.github.io/data-shapes/shacl12-core/": {
@@ -55,6 +42,11 @@
       "https://w3c.github.io/data-shapes/shacl12-overview/": {
         "anchors": [
           "shacl-shacl"
+        ]
+      },
+      "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/": {
+        "anchors": [
+          "Standard"
         ]
       },
       "https://www.ogc.org/": {},
@@ -78,6 +70,7 @@
       "https://www.w3.org/TR/dx-prof-1.0/": {
         "anchors": [
           "dfn-null-profile",
+          "dfn-profile",
           "Role:specification",
           "Role:validation",
           "Role:schema",
@@ -85,6 +78,9 @@
           "dfn-standard"
         ],
         "specShortname": "dx-prof-1.0"
+      },
+      "https://www.w3.org/TR/dx-prof-conneg/": {
+        "specShortname": "dx-prof-conneg"
       },
       "https://www.w3.org/TR/dx-prof/": {
         "specShortname": "dx-prof-1.0"
@@ -110,7 +106,8 @@
         "anchors": [
           "starting-points-figure",
           "generated",
-          "wasGeneratedBy"
+          "wasGeneratedBy",
+          "wasAssociatedWith"
         ]
       },
       "https://www.w3.org/TR/rdf-schema/": {
@@ -119,7 +116,8 @@
       "https://www.w3.org/TR/rdf12-concepts/": {
         "anchors": [
           "dfn-named-graph",
-          "dfn-iri"
+          "dfn-iri",
+          "dfn-blank-node"
         ],
         "specShortname": "rdf12-concepts"
       },
@@ -136,24 +134,23 @@
           "shapes-graph",
           "data-graph",
           "results-graph",
-          "validation-report",
           "syntactic-variations-of-shapes-and-classes",
           "dfn-property-shape",
           "dfn-blank-node",
-          "dfn-validation",
           "dfn-processing",
-          "dfn-processor",
-          "validation-definition",
+          "validation-report",
           "conforms",
-          "validationAgent",
-          "validationActivity",
-          "usedDataGraph",
-          "usedShapesGraph",
-          "shapes"
+          "shapes",
+          "focus-node"
         ],
         "specShortname": "shacl12-core"
       },
       "https://www.w3.org/TR/shacl12-inference-rules/": {
+        "anchors": [
+          "dfn-rule",
+          "rules-graph",
+          "dfn-inference-graph"
+        ],
         "specShortname": "shacl12-inference-rules"
       },
       "https://www.w3.org/TR/shacl12-node-expr/": {
@@ -197,11 +194,15 @@
           "ShapesGraph",
           "DataGraph",
           "conformsToShapesGraph",
+          "RulesGraph",
+          "InferenceGraph",
           "ValidationReport",
           "conforms",
-          "ValidationAgent",
-          "ValidationActivity",
+          "ShaclAgent",
+          "ShaclActivity",
           "usedDataGraph",
+          "usedShapesGraph",
+          "usedRulesGraph",
           "Shape"
         ]
       },
