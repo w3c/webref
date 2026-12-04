@@ -31,7 +31,7 @@
           "html": "<p>Let <var>root</var> be <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-root\" id=\"ref-for-concept-tree-root\">root</a>.</p>"
         },
         {
-          "html": "<p>If <var>root</var> is not a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document③\">Document</a></code>, return.</p>"
+          "html": "<p>If <var>root</var> is not a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document④\">Document</a></code>, return.</p>"
         },
         {
           "html": "<p>Let <var>now</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time\">current high resolution time</a> given <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global\">relevant global object</a>.</p>"
@@ -50,6 +50,9 @@
       "html": "To know whether <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②\">Document</a> <var>document</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"should-report-first-paint\">should report first paint</dfn>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
+        {
+          "html": "<p>If the user agent is not configured to mark <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#first-paint\" id=\"ref-for-first-paint①\">first paint</a>, then return false.</p>"
+        },
         {
           "html": "<p>If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-previously-reported-paints\" id=\"ref-for-set-of-previously-reported-paints\">set of previously reported paints</a> contains <code class=\"highlight\"><c- u=\"\">\"first-paint\"</c-></code>, then return false.</p>"
         },
@@ -138,35 +141,68 @@
           "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#current-frame-timing-info\" id=\"ref-for-current-frame-timing-info①\">current frame timing info</a> to null.</p>"
         },
         {
-          "html": "Let <var>flushPaintTimings</var> be the following steps:",
-          "rationale": "if",
+          "html": "If <var>document</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#should-report-first-paint\" id=\"ref-for-should-report-first-paint\">should report first paint</a>, then:",
+          "rationale": "report",
           "steps": [
             {
-              "html": "If <var>document</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#should-report-first-paint\" id=\"ref-for-should-report-first-paint\">should report first paint</a>, then:",
-              "rationale": "report",
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing\">Report paint timing</a> given <var>document</var> and <code class=\"highlight\"><c- u=\"\">\"first-paint\"</c-></code>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "If <var>document</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#should-report-first-contentful-paint\" id=\"ref-for-should-report-first-contentful-paint\">should report first contentful paint</a>, then:",
+          "rationale": "report",
+          "steps": [
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing①\">Report paint timing</a> given <var>document</var> and <code class=\"highlight\"><c- u=\"\">\"first-contentful-paint\"</c-></code>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">Report largest contentful paint</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">Report element timing</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>frameTimingInfo</var> is not null, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#queue-a-long-animation-frame-entry\" id=\"ref-for-queue-a-long-animation-frame-entry\">queue a long animation frame entry</a> given <var>document</var>, <var>frameTimingInfo</var>, and <var>paintTimingInfo</var>.</p>"
+        },
+        {
+          "html": "<p>Let <var>pendingEntries</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-clone\" id=\"ref-for-list-clone\">clone</a> of <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries\">pending paint-timed entries</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty\">Empty</a> <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries①\">pending paint-timed entries</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>window</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global②\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>navigationId</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-current-navigation-id\" id=\"ref-for-dfn-current-navigation-id\">current navigation id</a>.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
+          "rationale": "set",
+          "steps": [
+            {
+              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info③\">paint timing info</a> to <var>paintTimingInfo</var>.</p>"
+            },
+            {
+              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-navigation-id\" id=\"ref-for-dfn-navigation-id\">navigation id</a> to <var>navigationId</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "Let <var>flushPaintTimings</var> be the following steps:",
+          "rationale": "for",
+          "steps": [
+            {
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
+              "rationale": "queue",
               "steps": [
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing\">Report paint timing</a> given <var>document</var>, <code class=\"highlight\"><c- u=\"\">\"first-paint\"</c-></code>, and <var>paintTimingInfo</var>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">Queue</a> <var>entry</var>.</p>"
                 }
               ]
-            },
-            {
-              "html": "If <var>document</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#should-report-first-contentful-paint\" id=\"ref-for-should-report-first-contentful-paint\">should report first contentful paint</a>, then:",
-              "rationale": "report",
-              "steps": [
-                {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing①\">Report paint timing</a> given <var>document</var>, <code class=\"highlight\"><c- u=\"\">\"first-contentful-paint\"</c-></code>, and <var>paintTimingInfo</var>.</p>"
-                }
-              ]
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">Report largest contentful paint</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">Report element timing</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
-            },
-            {
-              "html": "<p>If <var>frameTimingInfo</var> is not null, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#queue-a-long-animation-frame-entry\" id=\"ref-for-queue-a-long-animation-frame-entry\">queue a long animation frame entry</a> given <var>document</var>, <var>frameTimingInfo</var>, and <var>paintTimingInfo</var>.</p>"
             }
           ]
         },
@@ -181,7 +217,7 @@
               "html": "<p>Wait until an implementation-defined time when the current frame has been presented to the user.</p>"
             },
             {
-              "html": "<p>Set <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time②\">implementation-defined presentation time</a> to the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global②\">relevant global object</a>.</p>"
+              "html": "<p>Set <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time②\">implementation-defined presentation time</a> to the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a> given <var>window</var>.</p>"
             },
             {
               "html": "If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-settings-object-cross-origin-isolated-capability\" id=\"ref-for-concept-settings-object-cross-origin-isolated-capability\">cross-origin isolated capability</a> is false, then:",
@@ -196,15 +232,34 @@
               ]
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task\">Queue a global task</a> on the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-performance-timeline-task-source\" id=\"ref-for-dfn-performance-timeline-task-source\">performance timeline task source</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a> to run <var>flushPaintTimings</var>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task\">Queue a global task</a> on the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-performance-timeline-task-source\" id=\"ref-for-dfn-performance-timeline-task-source\">performance timeline task source</a> given <var>window</var> to run <var>flushPaintTimings</var>.</p>"
             }
           ]
         }
       ]
     },
     {
+      "name": "Queue a paint-timed PerformanceEntry",
+      "html": "To <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#queue-a-paint-timed-performanceentry\" id=\"ref-for-queue-a-paint-timed-performanceentry②\">queue a paint-timed PerformanceEntry</a> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#performanceentry\" id=\"ref-for-performanceentry④\">PerformanceEntry</a></code> <var>entry</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>global</var> be <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert\">Assert</a>: <var>global</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window\">Window</a></code> object.</p>"
+        },
+        {
+          "html": "<p>Let <var>document</var> be <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"ref-for-concept-document-window\">associated document</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">Append</a> <var>entry</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries②\">pending paint-timed entries</a>.</p>"
+        }
+      ]
+    },
+    {
       "name": "Report paint timing",
-      "html": "To <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing②\">report paint timing</a> given <var>document</var>, <var>paintType</var>, and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var> as arguments, perform the following steps:",
+      "html": "To <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#report-paint-timing\" id=\"ref-for-report-paint-timing②\">report paint timing</a> given <var>document</var> and <var>paintType</var> as arguments, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -218,21 +273,15 @@
               "html": "<p>Set <var>newEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-entrytype\" id=\"ref-for-dom-performanceentry-entrytype①\">entryType</a></code> attribute to <code class=\"highlight\"><c- u=\"\">\"paint\"</c-></code>.</p>"
             },
             {
-              "html": "<p>Set <var>newEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-starttime\" id=\"ref-for-dom-performanceentry-starttime②\">startTime</a></code> attribute to the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#default-paint-timestamp\" id=\"ref-for-default-paint-timestamp①\">default paint timestamp</a> given <var>paintTimingInfo</var>.</p>"
-            },
-            {
               "html": "<p>Set <var>newEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-duration\" id=\"ref-for-dom-performanceentry-duration①\">duration</a></code> attribute to 0.</p>"
             }
           ]
         },
         {
-          "html": "<p>Set <var>newEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info②\">paint timing info</a> to <var>paintTimingInfo</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#queue-a-paint-timed-performanceentry\" id=\"ref-for-queue-a-paint-timed-performanceentry①\">Queue a paint-timed PerformanceEntry</a> given <var>newEntry</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">Queue</a> <var>newEntry</var> in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm①\">relevant realm</a>.</p>"
-        },
-        {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">Append</a> <var>paintType</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-previously-reported-paints\" id=\"ref-for-set-of-previously-reported-paints②\">set of previously reported paints</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">Append</a> <var>paintType</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-previously-reported-paints\" id=\"ref-for-set-of-previously-reported-paints②\">set of previously reported paints</a>.</p>"
         }
       ]
     },
@@ -245,7 +294,7 @@
           "html": "<p>If <var>node</var> is not <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#connected\" id=\"ref-for-connected\">connected</a>, return false.</p>"
         },
         {
-          "html": "<p>If <var>document</var> is null, let <var>document</var> be <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-settings-object\" id=\"ref-for-relevant-settings-object\">relevant settings object</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"ref-for-concept-document-window\">associated document</a>.</p>"
+          "html": "<p>If <var>document</var> is null, let <var>document</var> be <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-settings-object\" id=\"ref-for-relevant-settings-object\">relevant settings object</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"ref-for-concept-document-window①\">associated document</a>.</p>"
         },
         {
           "html": "<p>If <var>document</var> is not <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\" id=\"ref-for-fully-active\">fully active</a>, return false.</p>"

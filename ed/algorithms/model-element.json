@@ -192,8 +192,40 @@
       ]
     },
     {
+      "name": "get-model-environment-map-rotation",
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmaprotation\" id=\"ref-for-dom-htmlmodelelement-environmentmaprotation①\">environmentMapRotation</a></code> getter steps are:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Return this element’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#stored-environment-map-rotation\" id=\"ref-for-stored-environment-map-rotation①\">stored environment map rotation</a>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "set-model-environment-map-rotation",
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmaprotation\" id=\"ref-for-dom-htmlmodelelement-environmentmaprotation②\">environmentMapRotation</a></code> setter steps, given <var>value</var>, are:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③④\">model</a></code> element.</p>"
+        },
+        {
+          "html": "<p>Let <var>matrix</var> be a copy of <var>value</var>’s 16 matrix components.</p>"
+        },
+        {
+          "html": "<p>If <var>matrix</var> is not a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#pure-rotation-matrix\" id=\"ref-for-pure-rotation-matrix\">pure rotation matrix</a>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror\">NotSupportedError</a></code> exception.</p>"
+        },
+        {
+          "html": "<p>Let <var>rotation</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dommatrixreadonly\" id=\"ref-for-dommatrixreadonly③\">DOMMatrixReadOnly</a></code> initialized with the\ncomponents of <var>matrix</var>, with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dom-dommatrixreadonly-is2d\" id=\"ref-for-dom-dommatrixreadonly-is2d①\">is2D</a></code> set to false.</p>"
+        },
+        {
+          "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#stored-environment-map-rotation\" id=\"ref-for-stored-environment-map-rotation②\">stored environment map rotation</a> to <var>rotation</var>.</p>"
+        }
+      ]
+    },
+    {
       "name": "get-model-entity-transform",
-      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform④\">entityTransform</a></code> getter steps are:",
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform⑤\">entityTransform</a></code> getter steps are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -203,11 +235,11 @@
     },
     {
       "name": "set-model-entity-transform",
-      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform⑥\">entityTransform</a></code> setter steps, given <var>value</var>, are:",
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform⑦\">entityTransform</a></code> setter steps, given <var>value</var>, are:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③④\">model</a></code> element.</p>"
+          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑥\">model</a></code> element.</p>"
         },
         {
           "html": "<p>If <var>element</var> is in <code>orbit</code> mode, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror\">InvalidStateError</a></code> exception.</p>"
@@ -219,7 +251,7 @@
           "html": "<p>Let <var>matrix</var> be a copy of <var>value</var>’s 16 matrix components.</p>"
         },
         {
-          "html": "<p>If <var>matrix</var> does not satisfy the matrix restrictions above, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror\">NotSupportedError</a></code> exception.</p>"
+          "html": "<p>If <var>matrix</var> does not satisfy the matrix restrictions above, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror①\">NotSupportedError</a></code> exception.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-entity-transform\" id=\"ref-for-update-the-model-entity-transform①\">Update the model entity transform</a> for <var>element</var>, given <var>matrix</var>.</p>"
@@ -232,11 +264,11 @@
     {
       "name": "update-model-entity-transform",
       "href": "https://immersive-web.github.io/model-element/#update-the-model-entity-transform",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-entity-transform\">update the model entity transform</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑤\">model</a></code> element\n<var>element</var>, given a matrix <var>matrix</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-entity-transform\">update the model entity transform</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑦\">model</a></code> element\n<var>element</var>, given a matrix <var>matrix</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>transform</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dommatrixreadonly\" id=\"ref-for-dommatrixreadonly③\">DOMMatrixReadOnly</a></code> initialized with the 16\ncomponents of <var>matrix</var>, with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dom-dommatrixreadonly-is2d\" id=\"ref-for-dom-dommatrixreadonly-is2d①\">is2D</a></code> set to false.</p>"
+          "html": "<p>Let <var>transform</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dommatrixreadonly\" id=\"ref-for-dommatrixreadonly⑦\">DOMMatrixReadOnly</a></code> initialized with the 16\ncomponents of <var>matrix</var>, with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dom-dommatrixreadonly-is2d\" id=\"ref-for-dom-dommatrixreadonly-is2d③\">is2D</a></code> set to false.</p>"
         },
         {
           "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#stored-entity-transform\" id=\"ref-for-stored-entity-transform②\">stored entity transform</a> to <var>transform</var>.</p>"
@@ -312,7 +344,7 @@
           "html": "<p>Let <var>center</var> be the center of <var>bounds</var>.</p>"
         },
         {
-          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter③\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space④\">element space</a>.</p>"
+          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter③\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑥\">element space</a>.</p>"
         },
         {
           "html": "<p>Let <var>xScale</var> be <var>width</var> divided by <var>extents</var>.x, or positive infinity if <var>extents</var>.x is zero.</p>"
@@ -340,7 +372,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#automatic-fitting-enabled\" id=\"ref-for-automatic-fitting-enabled⑤\">automatic fitting enabled</a> is false, preserve\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform①④\">entityTransform</a></code> and return.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#automatic-fitting-enabled\" id=\"ref-for-automatic-fitting-enabled⑤\">automatic fitting enabled</a> is false, preserve\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform①⑤\">entityTransform</a></code> and return.</p>"
         },
         {
           "html": "<p>If the element is in <code>orbit</code> mode, apply the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#orbit-fit-algorithm\" id=\"ref-for-orbit-fit-algorithm②\">orbit fit algorithm</a>, preserving the\ncurrent rotation.</p>"
@@ -369,7 +401,7 @@
           "html": "<p>Let <var>diameter</var> be the Euclidean length of <var>extents</var>:\nsqrt(<var>extents</var>.x² + <var>extents</var>.y² + <var>extents</var>.z²). This is the diameter of a sphere\ncentered on <var>center</var> that encloses the bounding box.</p>"
         },
         {
-          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter④\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑤\">element space</a>.</p>"
+          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter④\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑦\">element space</a>.</p>"
         },
         {
           "html": "<p>Let <var>scale</var> be the minimum of <var>width</var> and <var>height</var>, divided by <var>diameter</var>. If <var>diameter</var>\nis zero, set <var>scale</var> to 1. If either viewport dimension is zero, set <var>scale</var> to 0.</p>"
@@ -391,7 +423,7 @@
     {
       "name": "determine-model-natural-dimensions",
       "href": "https://immersive-web.github.io/model-element/#determine-model-natural-dimensions",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-model-natural-dimensions\">determine model natural dimensions</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑦\">model</a></code> element\n<var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-model-natural-dimensions\">determine model natural dimensions</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑨\">model</a></code> element\n<var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -403,7 +435,7 @@
       ]
     },
     {
-      "html": "A <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑨\">model</a></code> element MUST represent the content given by the first matching\ncondition below:",
+      "html": "A <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④①\">model</a></code> element MUST represent the content given by the first matching\ncondition below:",
       "rationale": "if",
       "steps": [
         {
@@ -422,7 +454,7 @@
     },
     {
       "name": "model-adopting-steps",
-      "html": "The <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"ref-for-concept-node-adopt-ext\">adopting steps</a> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤③\">model</a></code> element, given <var>node</var> and\n<var>oldDocument</var>, are:",
+      "html": "The <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"ref-for-concept-node-adopt-ext\">adopting steps</a> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑤\">model</a></code> element, given <var>node</var> and\n<var>oldDocument</var>, are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -436,7 +468,7 @@
     {
       "name": "block-model-resource-loading",
       "href": "https://immersive-web.github.io/model-element/#block-model-resource-loading",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"block-model-resource-loading\">block model resource loading</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤④\">model</a></code> element\n<var>element</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"block-model-resource-loading\">block model resource loading</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑥\">model</a></code> element\n<var>element</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -449,7 +481,7 @@
           "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-selected-source-url\" id=\"ref-for-model-selected-source-url②\">selected source URL</a> to null.</p>"
         },
         {
-          "html": "<p>Reject any unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready⑥\">ready</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmapready\" id=\"ref-for-dom-htmlmodelelement-environmentmapready①\">environmentMapReady</a></code> promises of <var>element</var>, if they\nexist, with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror\">SecurityError</a></code> exception.</p>"
+          "html": "<p>Reject any unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready⑥\">ready</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmapready\" id=\"ref-for-dom-htmlmodelelement-environmentmapready②\">environmentMapReady</a></code> promises of <var>element</var>, if they\nexist, with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror\">SecurityError</a></code> exception.</p>"
         },
         {
           "html": "<p>Make <var>element</var> represent its <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/dom.html#fallback-content\" id=\"ref-for-fallback-content④\">fallback content</a> instead of\nthe model.</p>"
@@ -459,7 +491,7 @@
     {
       "name": "configure-model-request",
       "href": "https://immersive-web.github.io/model-element/#configure-a-model-request",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"configure-a-model-request\">configure a model request</dfn>, given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request\" id=\"ref-for-concept-request①\">request</a> <var>request</var>\nand a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑤\">model</a></code> element <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"configure-a-model-request\">configure a model request</dfn>, given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request\" id=\"ref-for-concept-request①\">request</a> <var>request</var>\nand a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑦\">model</a></code> element <var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {

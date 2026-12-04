@@ -477,7 +477,7 @@
     {
       "name": "font-synthesis",
       "href": "https://drafts.csswg.org/css-fonts-4/#propdef-font-synthesis",
-      "value": "none | [ weight || style || small-caps || position]",
+      "value": "none | [ weight || [ style | oblique-only ] || small-caps || position ]",
       "initial": "weight style small-caps position",
       "appliesTo": "all elements and text",
       "inherited": "yes",
@@ -543,7 +543,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "A value of normal specifies that common default features are enabled, as described in detail in the next section. For OpenType fonts, common ligatures and contextual forms are on by default, discretionary and historical ligatures are not.",
+          "prose": "A value of normal means that no features are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged. If no earlier step changes them, the default features apply: for OpenType fonts, common ligatures and contextual forms are on by default, discretionary and historical ligatures are not.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-ligatures-normal-value",
           "type": "value",
           "value": "normal"
@@ -631,7 +631,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "None of the features listed below are enabled.",
+          "prose": "None of the features listed below are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-position-normal-value",
           "type": "value",
           "value": "normal"
@@ -670,7 +670,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "None of the features listed below are enabled.",
+          "prose": "None of the features listed below are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-caps-normal-value",
           "type": "value",
           "value": "normal"
@@ -737,7 +737,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "None of the features listed below are enabled.",
+          "prose": "None of the features listed below are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-numeric-normal-value",
           "type": "value",
           "value": "normal"
@@ -818,7 +818,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "None of the features listed below are enabled.",
+          "prose": "None of the features listed below are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-alternates-normal-value",
           "type": "value",
           "value": "normal"
@@ -886,7 +886,7 @@
       "values": [
         {
           "name": "normal",
-          "prose": "None of the features listed below are enabled.",
+          "prose": "None of the features listed below are enabled or disabled by this property; settings from earlier steps of § 7.2 Feature and variation precedence are left unchanged.",
           "href": "https://drafts.csswg.org/css-fonts-4/#font-variant-east-asian-normal-value",
           "type": "value",
           "value": "normal"
@@ -1402,13 +1402,6 @@
           "value": "@stylistic { <declaration-list> }"
         },
         {
-          "name": "@historical-forms",
-          "href": "https://drafts.csswg.org/css-fonts-4/#at-ruledef-font-feature-values-historical-forms",
-          "type": "at-rule",
-          "for": "@font-feature-values",
-          "value": "@historical-forms { <declaration-list> }"
-        },
-        {
           "name": "@styleset",
           "href": "https://drafts.csswg.org/css-fonts-4/#at-ruledef-font-feature-values-styleset",
           "type": "at-rule",
@@ -1450,7 +1443,7 @@
           "name": "<font-feature-value-type>",
           "href": "https://drafts.csswg.org/css-fonts-4/#typedef-font-feature-values-font-feature-value-type",
           "type": "type",
-          "value": "<@stylistic> | <@historical-forms> | <@styleset> | <@character-variant> | <@swash> | <@ornaments> | <@annotation>"
+          "value": "<@stylistic> | <@styleset> | <@character-variant> | <@swash> | <@ornaments> | <@annotation>"
         }
       ]
     },
