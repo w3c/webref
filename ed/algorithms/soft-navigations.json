@@ -125,7 +125,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#update-the-interaction-contexts-for-an-event\" id=\"ref-for-update-the-interaction-contexts-for-an-event\">Update the interaction contexts for an event</a> given <var>document</var> and <var>event</var>.</p>"
         },
         {
-          "html": "<p>Let <var>interaction context</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#get-or-create-the-context-for-an-interaction\" id=\"ref-for-get-or-create-the-context-for-an-interaction\">getting or createing the context for an interaction</a> given <var>document</var> and\n <var>timing entry</var>.</p>"
+          "html": "<p>Let <var>interaction context</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#get-or-create-the-context-for-an-interaction\" id=\"ref-for-get-or-create-the-context-for-an-interaction\">getting or creating the context for an interaction</a> given <var>document</var> and\n <var>timing entry</var>.</p>"
         },
         {
           "html": "<p>Set the value of the internal <code class=\"highlight\">AsyncContext<c- p=\"\">.</c->Variable</code> <code class=\"highlight\"><c- p=\"\">[[</c->ActiveInteractionContext<c- p=\"\">]]</c-></code> to\n <var>interaction context</var>.</p>"
@@ -337,7 +337,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>document</var> be <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document①\">node document</a>.</p>"
+          "html": "<p>Let <var>document</var> be <var>target node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document①\">node document</a>.</p>"
         },
         {
           "html": "<p>If <var>target node</var> is not <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#exposed-for-paint-timing\" id=\"ref-for-exposed-for-paint-timing\">exposed for paint timing</a> given <var>document</var>, return.</p>"
@@ -367,7 +367,7 @@
           "html": "<p>If <var>previous node state</var> is not null and <var>previous node state</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-modification-id\" id=\"ref-for-interactionpainttimingnodestate-modification-id②\">modification id</a> equals <var>document</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-current-modification-generation-id\" id=\"ref-for-document-current-modification-generation-id①\">current modification generation id</a>, return.</p>"
         },
         {
-          "html": "<p>Let <var>node state</var> to a new <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate②\">InteractionPaintTimingNodeState</a>.</p>"
+          "html": "<p>Let <var>node state</var> be a new <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-interactionpainttimingnodestate\" id=\"ref-for-interactionpainttimingnodestate-interactionpainttimingnodestate②\">InteractionPaintTimingNodeState</a>.</p>"
         },
         {
           "html": "<p>Set <var>node state</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-context\" id=\"ref-for-interactionpainttimingnodestate-context①\">context</a> to <var>interaction context</var>.</p>"
@@ -376,7 +376,7 @@
           "html": "<p>Set <var>node state</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-modification-id\" id=\"ref-for-interactionpainttimingnodestate-modification-id③\">modification id</a> to\n <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-current-modification-generation-id\" id=\"ref-for-document-current-modification-generation-id②\">current modification generation id</a>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set①\">Set</a> <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-marked-node-state\" id=\"ref-for-document-marked-node-state①\">marked node state</a>[<var>node</var>] to <var>node state</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set①\">Set</a> <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-marked-node-state\" id=\"ref-for-document-marked-node-state①\">marked node state</a>[<var>target node</var>] to <var>node state</var>.</p>"
         },
         {
           "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-is-interaction-paint-timing-dirty\" id=\"ref-for-document-is-interaction-paint-timing-dirty\">is interaction paint timing dirty</a> to true.</p>"
@@ -410,7 +410,7 @@
           "html": "<p>Let <var>document</var> be <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document②\">node document</a>.</p>"
         },
         {
-          "html": "<p>Let <var>node state</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-marked-node-state\" id=\"ref-for-document-marked-node-state②\">marked node state</a>[<var>node</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default②\">with default</a> null.</p>"
+          "html": "<p>Let <var>node state</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-marked-node-state\" id=\"ref-for-document-marked-node-state②\">marked node state</a>[<var>node</var>]\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default②\">with default</a> null.</p>"
         },
         {
           "html": "If <var>node state</var> is not null:",
@@ -441,14 +441,14 @@
               "html": "<p>Let <var>attribution element</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#get-the-attribution-element\" id=\"ref-for-get-the-attribution-element\">getting the attribution element</a> for <var>node</var>.</p>"
             },
             {
-              "html": "<p>Let <var>previous propagated state</var> be <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-propagated-node-state\" id=\"ref-for-document-propagated-node-state①\">propagated node state</a>[<var>attribution element</var>]\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default③\">with default</a> null.</p>"
+              "html": "<p>Let <var>previous propagated state</var> be <var>document</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-propagated-node-state\" id=\"ref-for-document-propagated-node-state①\">propagated node state</a>[<var>attribution element</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default③\">with default</a> null.</p>"
             },
             {
               "html": "If <var>inherited node state</var> is <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#more-recent-than\" id=\"ref-for-more-recent-than①\">more recent than</a> <var>previous propagated state</var>:",
               "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-propagated-node-state\" id=\"ref-for-document-propagated-node-state②\">propagated node state</a>[<var>attribution element</var>] to <var>inherited node state</var>.</p>"
+                  "html": "<p>Set <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-propagated-node-state\" id=\"ref-for-document-propagated-node-state②\">propagated node state</a>[<var>attribution element</var>] to\n <var>inherited node state</var>.</p>"
                 },
                 {
                   "html": "<p>If <var>previous propagated state</var> is null or <var>previous propagated state</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-context\" id=\"ref-for-interactionpainttimingnodestate-context②\">context</a> is not equal to <var>inherited node state</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactionpainttimingnodestate-context\" id=\"ref-for-interactionpainttimingnodestate-context③\">context</a>, then <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#reset-paint-tracking\" id=\"ref-for-reset-paint-tracking\">reset paint tracking</a> for\n <var>attribution element</var>.</p>"
@@ -469,10 +469,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-emitted\" id=\"ref-for-interactioncontext-emitted\">emitted</a> is true, return.</p>"
+          "html": "<p>If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-committed\" id=\"ref-for-interactioncontext-committed\">committed</a> is true, return.</p>"
         },
         {
-          "html": "<p>If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-active-soft-navigation-candidate\" id=\"ref-for-document-active-soft-navigation-candidate\">active soft navigation candidate</a> is not <var>interaction context</var>, return.</p>"
+          "html": "<p>If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#document-active-soft-navigation-candidate\" id=\"ref-for-document-active-soft-navigation-candidate\">active soft navigation candidate</a> is not <var>interaction context</var>,\n return.</p>"
         },
         {
           "html": "<p>If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-value\" id=\"ref-for-interactioncontext-first-url-value①\">first URL value</a> is null, return.</p>"
@@ -490,7 +490,7 @@
           "html": "<p>Let <var>entry</var> be the result of <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#create-a-soft-navigation-entry\" id=\"ref-for-create-a-soft-navigation-entry①\">creating a soft navigation entry</a> given <var>window</var> and\n <var>interaction context</var>.</p>"
         },
         {
-          "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-emitted\" id=\"ref-for-interactioncontext-emitted①\">emitted</a> to true.</p>"
+          "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-committed\" id=\"ref-for-interactioncontext-committed①\">committed</a> to true.</p>"
         },
         {
           "html": "If <var>paintTimingInfo</var> is not null:",
@@ -601,14 +601,14 @@
           "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-last-url-value\" id=\"ref-for-interactioncontext-last-url-value\">last URL value</a> to <var>url</var>.</p>"
         },
         {
-          "html": "If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-update-timestamp\" id=\"ref-for-interactioncontext-first-url-update-timestamp\">first URL update timestamp</a> is null:",
+          "html": "If <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-value\" id=\"ref-for-interactioncontext-first-url-value②\">first URL value</a> is null:",
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-update-timestamp\" id=\"ref-for-interactioncontext-first-url-update-timestamp①\">first URL update timestamp</a> to the\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time①\">current high resolution time</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>.</p>"
+              "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-update-timestamp\" id=\"ref-for-interactioncontext-first-url-update-timestamp\">first URL update timestamp</a> to the\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time①\">current high resolution time</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>.</p>"
             },
             {
-              "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-value\" id=\"ref-for-interactioncontext-first-url-value②\">first URL value</a> to <var>url</var>.</p>"
+              "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-first-url-value\" id=\"ref-for-interactioncontext-first-url-value③\">first URL value</a> to <var>url</var>.</p>"
             },
             {
               "html": "<p>Set <var>interaction context</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/soft-navigations/#interactioncontext-navigation-type\" id=\"ref-for-interactioncontext-navigation-type①\">navigation type</a> to <var>navigation type</var>.</p>"
