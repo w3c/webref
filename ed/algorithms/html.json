@@ -33988,7 +33988,7 @@
               "html": "<p>Set <var>document</var>'s <a id=\"aborting-a-document-load:active-parser-was-aborted\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#active-parser-was-aborted\">active parser was aborted</a> to true.</p>"
             },
             {
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#abort-a-parser\" id=\"aborting-a-document-load:abort-a-parser\">Abort that parser</a>.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#abort-a-parser\" id=\"aborting-a-document-load:abort-a-parser\">Abort that parser</a> with <i id=\"aborting-a-document-load:abort-a-parser-updatereadiness\"><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#abort-a-parser-updatereadiness\">updateReadiness</a></i> set to true.</p>"
             },
             {
               "html": "<p><a id=\"aborting-a-document-load:make-document-unsalvageable-2\" href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#make-document-unsalvageable\">Make document unsalvageable</a> given <var>document</var> and\n     \"<code id=\"aborting-a-document-load:blocking-parser-aborted\"><a href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#blocking-parser-aborted\">parser-aborted</a></code>\".</p>"
@@ -38857,6 +38857,9 @@
         },
         {
           "html": "<p>If <var>document</var> is the <a href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"opening-the-input-stream:concept-document-window-2\">associated\n   <code>Document</code></a> of <var>document</var>'s <a id=\"opening-the-input-stream:concept-relevant-global\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\">relevant global object</a>, then\n   <a id=\"opening-the-input-stream:erase-all-event-listeners-and-handlers-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#erase-all-event-listeners-and-handlers\">erase all event listeners and handlers</a> given <var>document</var>'s <a id=\"opening-the-input-stream:concept-relevant-global-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\">relevant\n   global object</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>document</var> has an <a id=\"opening-the-input-stream:active-parser-3\" href=\"https://html.spec.whatwg.org/multipage/dom.html#active-parser\">active parser</a>, then <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#abort-a-parser\" id=\"opening-the-input-stream:abort-a-parser\">abort that parser</a>.</p>"
         },
         {
           "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-node-replace-all\" id=\"opening-the-input-stream:concept-node-replace-all\" data-x-internal=\"concept-node-replace-all\">Replace all</a> with null within\n   <var>document</var>.</p>"
@@ -51424,7 +51427,7 @@
     {
       "name": "abort a parser",
       "href": "https://html.spec.whatwg.org/multipage/parsing.html#abort-a-parser",
-      "html": "When the user agent is to <dfn id=\"abort-a-parser\">abort a parser</dfn>, it must run the following steps:",
+      "html": "To <dfn id=\"abort-a-parser\">abort a parser</dfn>, with an optional boolean <dfn id=\"abort-a-parser-updatereadiness\"><var>updateReadiness</var></dfn> (default false):",
       "rationale": "assert",
       "steps": [
         {
@@ -51458,13 +51461,13 @@
           ]
         },
         {
-          "html": "<p><a id=\"the-end:update-the-current-document-readiness-3\" href=\"https://html.spec.whatwg.org/multipage/dom.html#update-the-current-document-readiness\">Update the current document readiness</a> to \"<code>interactive</code>\".</p>"
+          "html": "<p>If <var>updateReadiness</var> is true, then <a id=\"the-end:update-the-current-document-readiness-3\" href=\"https://html.spec.whatwg.org/multipage/dom.html#update-the-current-document-readiness\">update the current document\n   readiness</a> to \"<code>interactive</code>\".</p>"
         },
         {
           "html": "<p>Repeatedly <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"the-end:pop-the-current-node-2\">pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"the-end:stack-of-open-elements-3\">stack of open elements</a>\n   until it is empty.</p>"
         },
         {
-          "html": "<p><a id=\"the-end:update-the-current-document-readiness-4\" href=\"https://html.spec.whatwg.org/multipage/dom.html#update-the-current-document-readiness\">Update the current document readiness</a> to \"<code>complete</code>\".</p>"
+          "html": "<p>If <var>updateReadiness</var> is true, then <a id=\"the-end:update-the-current-document-readiness-4\" href=\"https://html.spec.whatwg.org/multipage/dom.html#update-the-current-document-readiness\">update the current document\n   readiness</a> to \"<code>complete</code>\".</p>"
         }
       ]
     },
