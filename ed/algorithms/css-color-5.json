@@ -82,7 +82,7 @@
       "rationale": "To <dfn>"
     },
     {
-      "html": "The serialization of a the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
+      "html": "The serialization of the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
       "rationale": "for",
       "steps": [
         {
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "html": "The serialization of a the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
+      "html": "The serialization of the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
       "rationale": "for",
       "steps": [
         {
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "html": "The serialization of a the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
+      "html": "The serialization of the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
       "rationale": "for",
       "steps": [
         {
@@ -109,11 +109,29 @@
       ]
     },
     {
-      "html": "The serialization of the declared value of a relative color is:",
+      "html": "The serialization of the declared value of a color\nused as the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#origin-color\" id=\"ref-for-origin-color④①\">origin color</a> inside of another color function \nas components of a declared value is:",
       "rationale": "for",
       "steps": [
         {
-          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgb\" id=\"ref-for-funcdef-rgb⑧\">rgb()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgba\" id=\"ref-for-funcdef-rgba⑦\">rgba()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsl\" id=\"ref-for-funcdef-hsl⑧\">hsl()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsla\" id=\"ref-for-funcdef-hsla⑧\">hsla()</a></p>"
+          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-light-dark\" id=\"ref-for-funcdef-light-dark③\">light-dark()</a></p>"
+        }
+      ]
+    },
+    {
+      "html": "At computed-value time,\na <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-light-dark\" id=\"ref-for-funcdef-light-dark⑤\">light-dark()</a> origin color\nis replaced by whichever of its two colors\nis selected by the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-adjust-1/#element-color-scheme\" id=\"ref-for-element-color-scheme⑤\">element color scheme</a>,\nas described in <a href=\"https://drafts.csswg.org/css-color-5/#light-dark\">§ 7 Reacting to the used color-scheme: the light-dark() Function</a>.\nThe other color has no further effect.\nThe relative color is then resolved\nas described in <a href=\"https://drafts.csswg.org/css-color-5/#resolving-rcs\">§ 10.2 Resolving Relative Color Syntax Values</a>;\nin particular, if the selected color uses <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#valdef-color-currentcolor\" id=\"ref-for-valdef-color-currentcolor④\">currentColor</a>,\nthe result remains a <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#relative-color\" id=\"ref-for-relative-color①⑥\">relative color</a>,\nwith the selected color as its origin color.",
+      "rationale": "for",
+      "steps": [
+        {
+          "html": "<p>For an <u class=\"link-error\" title=\"LINK ERROR: No 'dfn' refs found for 'srgb-interpolating color'.\">sRGB-interpolating color</u>\nwhich is not written using\n<a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgb\" id=\"ref-for-funcdef-rgb⑧\">rgb()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgba\" id=\"ref-for-funcdef-rgba⑦\">rgba()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsl\" id=\"ref-for-funcdef-hsl⑧\">hsl()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsla\" id=\"ref-for-funcdef-hsla⑧\">hsla()</a> or <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-hwb\" id=\"ref-for-funcdef-hwb⑥\">hwb()</a>\n(that is, a <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-4/#hex-color\" id=\"ref-for-hex-color\">hex color</a>, a <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-4/#named-color\" id=\"ref-for-named-color\">named color</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#valdef-color-transparent\" id=\"ref-for-valdef-color-transparent\">transparent</a>,\n<a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#valdef-color-currentcolor\" id=\"ref-for-valdef-color-currentcolor⑤\">currentcolor</a>, a <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-4/#css-system-colors\" id=\"ref-for-css-system-colors①\">system color</a>\nor a <a href=\"https://drafts.csswg.org/css-color-4/#deprecated-system-colors\">deprecated system color</a>)</p>"
+        }
+      ]
+    },
+    {
+      "html": "At computed-value time,\na <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-light-dark\" id=\"ref-for-funcdef-light-dark⑤\">light-dark()</a> origin color\nis replaced by whichever of its two colors\nis selected by the <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-adjust-1/#element-color-scheme\" id=\"ref-for-element-color-scheme⑤\">element color scheme</a>,\nas described in <a href=\"https://drafts.csswg.org/css-color-5/#light-dark\">§ 7 Reacting to the used color-scheme: the light-dark() Function</a>.\nThe other color has no further effect.\nThe relative color is then resolved\nas described in <a href=\"https://drafts.csswg.org/css-color-5/#resolving-rcs\">§ 10.2 Resolving Relative Color Syntax Values</a>;\nin particular, if the selected color uses <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#valdef-color-currentcolor\" id=\"ref-for-valdef-color-currentcolor④\">currentColor</a>,\nthe result remains a <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#relative-color\" id=\"ref-for-relative-color①⑥\">relative color</a>,\nwith the selected color as its origin color.",
+      "rationale": "for",
+      "steps": [
+        {
+          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-color-mix\" id=\"ref-for-funcdef-color-mix①②\">color-mix()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-contrast-color\" id=\"ref-for-funcdef-contrast-color⑥\">contrast-color()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-device-cmyk\" id=\"ref-for-funcdef-device-cmyk①①\">device-cmyk()</a>\nand <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-color-5/#relative-color\" id=\"ref-for-relative-color①⑦\">relative color</a> functions (including <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-alpha\" id=\"ref-for-funcdef-alpha③\">alpha()</a>)</p>"
         }
       ]
     },
@@ -122,7 +140,16 @@
       "rationale": "for",
       "steps": [
         {
-          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-hwb\" id=\"ref-for-funcdef-hwb⑥\">hwb()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-lab\" id=\"ref-for-funcdef-lab⑤\">lab()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-lch\" id=\"ref-for-funcdef-lch⑥\">lch()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-oklab\" id=\"ref-for-funcdef-oklab④\">oklab()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-oklch\" id=\"ref-for-funcdef-oklch⑥\">oklch()</a></p>"
+          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgb\" id=\"ref-for-funcdef-rgb⑨\">rgb()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-rgba\" id=\"ref-for-funcdef-rgba⑧\">rgba()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsl\" id=\"ref-for-funcdef-hsl⑨\">hsl()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-4/#funcdef-hsla\" id=\"ref-for-funcdef-hsla⑨\">hsla()</a></p>"
+        }
+      ]
+    },
+    {
+      "html": "The serialization of the declared value of a relative color is:",
+      "rationale": "for",
+      "steps": [
+        {
+          "html": "<p>For <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-hwb\" id=\"ref-for-funcdef-hwb⑦\">hwb()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-lab\" id=\"ref-for-funcdef-lab⑤\">lab()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-lch\" id=\"ref-for-funcdef-lch⑥\">lch()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-oklab\" id=\"ref-for-funcdef-oklab④\">oklab()</a>, <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-oklch\" id=\"ref-for-funcdef-oklch⑥\">oklch()</a></p>"
         }
       ]
     },
@@ -140,7 +167,7 @@
       "rationale": "for",
       "steps": [
         {
-          "html": "<p>for <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-alpha\" id=\"ref-for-funcdef-alpha③\">alpha()</a></p>"
+          "html": "<p>for <a class=\"css\" data-link-type=\"maybe\" href=\"https://drafts.csswg.org/css-color-5/#funcdef-alpha\" id=\"ref-for-funcdef-alpha④\">alpha()</a></p>"
         }
       ]
     }
