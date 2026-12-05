@@ -160,23 +160,23 @@
     {
       "name": "process the id member",
       "href": "https://www.w3.org/TR/appmanifest/#dfn-process-the-id-member",
-      "html": "To <dfn id=\"dfn-process-the-id-member\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">process the <code>id</code> member</dfn>, given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-index-term-ordered-map-13\">ordered map</a>\n          <var data-type=\"JSON\">json</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-index-term-ordered-map-14\">ordered map</a> <var data-type=\"ordered map\">manifest</var>:",
+      "html": "To <dfn id=\"dfn-process-the-id-member\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">process the <code>id</code> member</dfn>, given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-index-term-ordered-map-13\">ordered map</a>\n          <var data-type=\"ordered map\">json</var> and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-index-term-ordered-map-14\">ordered map</a> <var data-type=\"ordered map\">manifest</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "Set <var data-type=\"ordered map\">manifest</var>[\"id\"] to <var data-type=\"ordered map\">manifest</var>[\"start_url\"]."
         },
         {
-          "html": "If the type of <var data-type=\"JSON\">json</var>[\"id\"] is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-13\">string</a>, return."
+          "html": "If the type of <var data-type=\"ordered map\">json</var>[\"id\"] is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-13\">string</a>, return."
         },
         {
-          "html": "If <var data-type=\"JSON\">json</var>[\"id\"] is the empty string, return."
+          "html": "If <var data-type=\"ordered map\">json</var>[\"id\"] is the empty string, return."
         },
         {
           "html": "Let <var>base origin</var> be <var data-type=\"ordered map\">manifest</var>[\"start_url\"]'s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-index-term-origin-for-url-1\">origin</a>."
         },
         {
-          "html": "Let <var data-type=\"URL\">id</var> be the result of <a data-link-type=\"dfn\" data-lt=\"URL Parser\" href=\"https://url.spec.whatwg.org/#concept-url-parser\" id=\"ref-for-index-term-url-parser-5\">parsing</a> <var data-type=\"JSON\">json</var>[\"id\"]\n          with <var>base origin</var> as the base URL."
+          "html": "Let <var data-type=\"URL\">id</var> be the result of <a data-link-type=\"dfn\" data-lt=\"URL Parser\" href=\"https://url.spec.whatwg.org/#concept-url-parser\" id=\"ref-for-index-term-url-parser-5\">parsing</a> <var data-type=\"ordered map\">json</var>[\"id\"]\n          with <var>base origin</var> as the base URL."
         },
         {
           "html": "If <var data-type=\"URL\">id</var> is failure, return."
@@ -425,7 +425,7 @@
           "html": "<a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-process-the-id-member\" class=\"internalDFN\" id=\"ref-for-dfn-process-the-id-member-3\">Process the <code>id</code> member</a> passing <var data-type=\"ordered map\">json</var> and <var data-type=\"ordered map\">manifest</var>."
         },
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-3\">document</a>'s <a data-link-type=\"dfn\" data-lt=\"document\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-4\">processed manifest</a> is not\n            null, and <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-5\">document</a>'s <a data-link-type=\"dfn\" data-lt=\"document\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-6\">processed manifest</a>'s id is\n            not <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-equals\" id=\"ref-for-index-term-equal-for-url-2\">equal</a> to <var data-type=\"ordered map\">manifest</var>[\"id\"], return."
+          "html": "If the <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-3\">document</a>'s <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-1\">processed manifest</a> is not\n            null, and <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-4\">document</a>'s <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-2\">processed manifest</a>'s id is\n            not <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-equals\" id=\"ref-for-index-term-equal-for-url-2\">equal</a> to <var data-type=\"ordered map\">manifest</var>[\"id\"], return."
         },
         {
           "html": "<a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-process-the-scope-member\" class=\"internalDFN\" id=\"ref-for-dfn-process-the-scope-member-1\">Process the <code>scope</code> member</a> passing <var data-type=\"ordered map\">json</var>, <var data-type=\"ordered map\">manifest</var>, and\n            <var data-type=\"URL\">manifest URL</var>."
@@ -461,7 +461,7 @@
           "html": "Set <var data-type=\"ordered map\">manifest</var>'s <dfn data-dfn-for=\"application manifest\" id=\"dfn-client\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">client</dfn> to <var>client</var>."
         },
         {
-          "html": "Let <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-7\">document</a>'s <dfn data-export=\"\" data-dfn-for=\"Document\" id=\"dfn-processed-manifest\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">\n              processed manifest</dfn> be <var data-type=\"ordered map\">manifest</var>."
+          "html": "Let <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-index-term-document-5\">document</a>'s <dfn data-export=\"\" data-dfn-for=\"Document\" id=\"dfn-processed-manifest\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">\n              processed manifest</dfn> be <var data-type=\"ordered map\">manifest</var>."
         }
       ]
     },
@@ -472,13 +472,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "If <var data-type=\"ordered map\">json</var>[member] doesn't <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-index-term-exist-for-map-16\">exist</a> or <var data-type=\"ordered map\">json</var>[member] is\n            not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-28\">string</a>, return."
+          "html": "If <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>] doesn't <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-index-term-exist-for-map-16\">exist</a> or <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>]\n            is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-28\">string</a>, return."
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#strip-leading-and-trailing-ascii-whitespace\" id=\"ref-for-index-term-strip-leading-and-trailing-ascii-whitespace-8\">Strip leading and trailing ASCII whitespace</a> from\n            <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>]."
         },
         {
-          "html": "Let <var>color</var> be the result of <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/css-syntax-3/#css-parse-something-according-to-a-css-grammar\" id=\"ref-for-index-term-parsing-for-css-1\">parsing</a> the value of\n            <var data-type=\"ordered map\">json</var>[member] as a CSS color."
+          "html": "Let <var>color</var> be the result of <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/css-syntax-3/#css-parse-something-according-to-a-css-grammar\" id=\"ref-for-index-term-parsing-for-css-1\">parsing</a> the value of\n            <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>] as a CSS color."
         },
         {
           "html": "If <var>color</var> is failure, return."
@@ -490,7 +490,7 @@
           "html": "If <var>color</var> is not <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/css-color-4/#sRGB-space\" id=\"ref-for-index-term-srgb-6\">sRGB</a> color, return."
         },
         {
-          "html": "Set <var data-type=\"ordered map\">map</var>[member] to <var>color</var>."
+          "html": "Set <var data-type=\"ordered map\">map</var>[<var data-type=\"string\">member</var>] to <var>color</var>."
         }
       ]
     },
@@ -501,7 +501,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "If <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>] doesn't <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-index-term-exist-for-map-17\">exists</a> or <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>]\n            is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-30\">string</a>, return."
+          "html": "If <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>] doesn't <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-index-term-exist-for-map-17\">exist</a> or <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>]\n            is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-index-term-string-30\">string</a>, return."
         },
         {
           "html": "Let <var data-type=\"scalar value string\">value</var> be the result of\n            <a data-link-type=\"dfn\" data-lt=\"convert\" href=\"https://infra.spec.whatwg.org/#javascript-string-convert\" id=\"ref-for-index-term-convert-for-string-2\">converting</a> <var data-type=\"ordered map\">json</var>[<var data-type=\"string\">member</var>] into a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-index-term-scalar-value-string-5\">scalar value string</a>."
@@ -510,7 +510,7 @@
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#strip-leading-and-trailing-ascii-whitespace\" id=\"ref-for-index-term-strip-leading-and-trailing-ascii-whitespace-9\">Strip leading and trailing ASCII whitespace</a> from <var data-type=\"scalar value string\">value</var>."
         },
         {
-          "html": "Set <var data-type=\"ordered map\">map</var>[member] to <var data-type=\"scalar value string\">value</var>."
+          "html": "Set <var data-type=\"ordered map\">map</var>[<var data-type=\"string\">member</var>] to <var data-type=\"scalar value string\">value</var>."
         }
       ]
     },
@@ -591,7 +591,7 @@
           "html": "Let <var data-type=\"List&lt;Image&nbsp;Resources&gt;\">imageResources</var> be a new\n          <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-index-term-list-10\">list</a>."
         },
         {
-          "html": "Set <var data-type=\"ordered map\">map</var>[member] to <var data-type=\"List&lt;Image&nbsp;Resources&gt;\">imageResources</var>."
+          "html": "Set <var data-type=\"ordered map\">map</var>[<var data-type=\"string\">member</var>] to <var data-type=\"List&lt;Image&nbsp;Resources&gt;\">imageResources</var>."
         },
         {
           "html": "If <var data-type=\"list\">images</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-index-term-list-11\">list</a>, return."
@@ -641,7 +641,7 @@
           "html": "If <var data-type=\"URL\">url</var> is not <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-within-scope\" class=\"internalDFN\" id=\"ref-for-dfn-within-scope-8\">within scope</a> of <var data-type=\"URL\">scope</var>, return failure."
         },
         {
-          "html": "Let <var data-type=\"ordered map\">shortcut</var> be <var>ordered map</var> «[ \"url\" → <var data-type=\"URL\">url</var> ]»."
+          "html": "Let <var data-type=\"ordered map\">shortcut</var> be <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-index-term-ordered-map-48\">ordered map</a> «[ \"url\" → <var data-type=\"URL\">url</var>\n          ]»."
         },
         {
           "html": "<a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-process-a-text-member\" class=\"internalDFN\" id=\"ref-for-dfn-process-a-text-member-6\">Process a text member</a> passing <var data-type=\"ordered\n          map\">item</var>, <var data-type=\"ordered map\">shortcut</var>, and \"name\"."
@@ -687,7 +687,7 @@
     {
       "name": "create a new application context",
       "href": "https://www.w3.org/TR/appmanifest/#dfn-create-a-new-application-context",
-      "html": "The steps to <dfn data-export=\"\" id=\"dfn-create-a-new-application-context\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a new application\n          context</dfn> is given by the following algorithm. The algorithm\n          takes a <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-5\">processed manifest</a> <var data-type=\"processed\n          manifest\">manifest</var>, an optional <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-index-term-url-14\">URL</a> <var data-type=\"URL\">target URL</var>, an optional <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#post-resource\" id=\"ref-for-index-term-post-resource-2\">POST resource</a> <var>POST resource</var> and returns an <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-application-context\" class=\"internalDFN\" id=\"ref-for-dfn-application-context-12\">application context</a>.",
+      "html": "The steps to <dfn data-export=\"\" id=\"dfn-create-a-new-application-context\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a new application\n          context</dfn> are given by the following algorithm. The algorithm\n          takes a <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-7\">processed manifest</a> <var data-type=\"processed\n          manifest\">manifest</var>, an optional <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-index-term-url-14\">URL</a> <var data-type=\"URL\">target URL</var>, an optional <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#post-resource\" id=\"ref-for-index-term-post-resource-2\">POST resource</a> <var>POST resource</var> and returns an <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-application-context\" class=\"internalDFN\" id=\"ref-for-dfn-application-context-12\">application context</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -727,7 +727,7 @@
     {
       "name": "steps for determining the web app's chosen display mode",
       "href": "https://www.w3.org/TR/appmanifest/#dfn-steps-for-determining-the-web-app-s-chosen-display-mode",
-      "html": "The <dfn id=\"dfn-steps-for-determining-the-web-app-s-chosen-display-mode\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">steps for determining the web app's chosen display mode</dfn>\n        is given by the following algorithm. The algorithm takes a\n        <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-10\">processed manifest</a> <var data-type=\"processed manifest\">manifest</var> and\n        returns a <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-display-mode\" class=\"internalDFN\" id=\"ref-for-dfn-display-mode-15\">display mode</a>.",
+      "html": "The <dfn id=\"dfn-steps-for-determining-the-web-app-s-chosen-display-mode\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">steps for determining the web app's chosen display mode</dfn>\n        are given by the following algorithm. The algorithm takes a\n        <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-processed-manifest\" class=\"internalDFN\" id=\"ref-for-dfn-processed-manifest-12\">processed manifest</a> <var data-type=\"processed manifest\">manifest</var> and\n        returns a <a data-link-type=\"dfn|abstract-op\" href=\"https://www.w3.org/TR/appmanifest/#dfn-display-mode\" class=\"internalDFN\" id=\"ref-for-dfn-display-mode-15\">display mode</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
