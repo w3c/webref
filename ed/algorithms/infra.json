@@ -7,13 +7,13 @@
     {
       "name": "byte-lowercase",
       "href": "https://infra.spec.whatwg.org/#byte-lowercase",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"byte-lowercase\">byte-lowercase</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑥\">byte sequence</a>, increase each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte⑤\">byte</a> it\ncontains, in the range 0x41 (A) to 0x5A (Z), inclusive, by 0x20.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"byte-lowercase\">byte-lowercase</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑥\">byte sequence</a>), increase each\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte⑤\">byte</a> <var>input</var> contains, in the range 0x41 (A) to 0x5A (Z), inclusive, by 0x20.",
       "rationale": "To <dfn>"
     },
     {
       "name": "byte-uppercase",
       "href": "https://infra.spec.whatwg.org/#byte-uppercase",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"byte-uppercase\">byte-uppercase</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑦\">byte sequence</a>, subtract each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte⑥\">byte</a> it\ncontains, in the range 0x61 (a) to 0x7A (z), inclusive, by 0x20.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"byte-uppercase\">byte-uppercase</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑦\">byte sequence</a>), subtract each\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte⑥\">byte</a> <var>input</var> contains, in the range 0x61 (a) to 0x7A (z), inclusive, by 0x20.",
       "rationale": "To <dfn>"
     },
     {
@@ -77,19 +77,19 @@
     {
       "name": "isomorphic decode",
       "href": "https://infra.spec.whatwg.org/#isomorphic-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"isomorphic-decode\">isomorphic decode</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑤\">byte sequence</a> <var>input</var>, return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string①①\">string</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-code-point-length\" id=\"ref-for-string-code-point-length\">code point length</a> is equal to <var>input</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\" id=\"ref-for-byte-sequence-length②\">length</a> and whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point①\">code points</a> have the same\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point-value\" id=\"ref-for-code-point-value\">values</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-value\" id=\"ref-for-byte-value①\">values</a> of <var>input</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①①\">bytes</a>, in\nthe same order.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"isomorphic-decode\">isomorphic decode</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑤\">byte sequence</a>), return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string①②\">string</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-code-point-length\" id=\"ref-for-string-code-point-length\">code point length</a> is equal to <var>input</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\" id=\"ref-for-byte-sequence-length②\">length</a> and whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point①\">code points</a> have the same\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point-value\" id=\"ref-for-code-point-value\">values</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-value\" id=\"ref-for-byte-value①\">values</a> of <var>input</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①①\">bytes</a>, in\nthe same order.",
       "rationale": "To <dfn>"
     },
     {
       "name": "string/convert",
       "href": "https://infra.spec.whatwg.org/#javascript-string-convert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string,JavaScript string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"javascript-string-convert\">convert</dfn> a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string②②\">string</a> into a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string②\">scalar value string</a>, replace any <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#surrogate\" id=\"ref-for-surrogate①\">surrogates</a> with U+FFFD (�).",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string,JavaScript string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"javascript-string-convert\">convert</dfn>\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string②③\">string</a>) into a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string②\">scalar value string</a>, replace any <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#surrogate\" id=\"ref-for-surrogate①\">surrogates</a>\nin <var>input</var> with U+FFFD (�).",
       "rationale": "To <dfn>"
     },
     {
       "name": "code unit prefix",
       "href": "https://infra.spec.whatwg.org/#code-unit-prefix",
-      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③①\">string</a> <var>potentialPrefix</var> is a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-prefix\">code unit prefix</dfn> of a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③②\">string</a> <var>input</var> if the following steps return true:",
+      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③②\">string</a> <var>potentialPrefix</var> is a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-prefix\">code unit prefix</dfn> of a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③③\">string</a> <var>input</var> if the following steps return true:",
       "rationale": "let",
       "steps": [
         {
@@ -124,7 +124,7 @@
     {
       "name": "code unit suffix",
       "href": "https://infra.spec.whatwg.org/#code-unit-suffix",
-      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③③\">string</a> <var>potentialSuffix</var> is a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-suffix\">code unit suffix</dfn> of a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③④\">string</a> <var>input</var> if the following steps return true:",
+      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③④\">string</a> <var>potentialSuffix</var> is a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-suffix\">code unit suffix</dfn> of a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑤\">string</a> <var>input</var> if the following steps return true:",
       "rationale": "let",
       "steps": [
         {
@@ -165,7 +165,7 @@
     {
       "name": "code unit less than",
       "href": "https://infra.spec.whatwg.org/#code-unit-less-than",
-      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑤\">string</a> <var>a</var> is <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-less-than\">code unit less than</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑥\">string</a>\n<var>b</var> if the following steps return true:",
+      "html": "A <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑥\">string</a> <var>a</var> is <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-less-than\">code unit less than</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑦\">string</a>\n<var>b</var> if the following steps return true:",
       "rationale": "if",
       "steps": [
         {
@@ -188,7 +188,7 @@
     {
       "name": "code unit substring",
       "href": "https://infra.spec.whatwg.org/#code-unit-substring",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-substring\">code unit substring</dfn> from <var>start</var> with length <var>length</var>\nwithin a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑦\">string</a> <var>string</var> is determined as follows:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-unit-substring\">code unit substring</dfn> from <var>start</var> with length <var>length</var>\nwithin <var>string</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③⑧\">string</a>) is determined as follows:",
       "rationale": "assert",
       "steps": [
         {
@@ -211,7 +211,7 @@
     {
       "name": "code point substring",
       "href": "https://infra.spec.whatwg.org/#code-point-substring",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-point-substring\">code point substring</dfn> within a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⓪\">string</a> <var>string</var> from\n<var>start</var> with length <var>length</var> is determined as follows:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"code-point-substring\">code point substring</dfn> within <var>string</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④①\">string</a>) from\n<var>start</var> with length <var>length</var> is determined as follows:",
       "rationale": "assert",
       "steps": [
         {
@@ -234,31 +234,31 @@
     {
       "name": "isomorphic encode",
       "href": "https://infra.spec.whatwg.org/#isomorphic-encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"isomorphic-encode\">isomorphic encode</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#isomorphic-string\" id=\"ref-for-isomorphic-string①\">isomorphic string</a> <var>input</var>: return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑥\">byte sequence</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\" id=\"ref-for-byte-sequence-length③\">length</a> is equal to <var>input</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-code-point-length\" id=\"ref-for-string-code-point-length③\">code point length</a> and whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①②\">bytes</a> have the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-value\" id=\"ref-for-byte-value②\">values</a> as\nthe <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point-value\" id=\"ref-for-code-point-value①\">values</a> of <var>input</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑤\">code points</a>, in the same order.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"isomorphic-encode\">isomorphic encode</dfn> <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#isomorphic-string\" id=\"ref-for-isomorphic-string①\">isomorphic string</a>): return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑥\">byte sequence</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\" id=\"ref-for-byte-sequence-length③\">length</a> is equal to <var>input</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-code-point-length\" id=\"ref-for-string-code-point-length③\">code point length</a> and whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①②\">bytes</a> have the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-value\" id=\"ref-for-byte-value②\">values</a> as\nthe <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point-value\" id=\"ref-for-code-point-value①\">values</a> of <var>input</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑤\">code points</a>, in the same order.",
       "rationale": "To <dfn>"
     },
     {
       "name": "ASCII lowercase",
       "href": "https://infra.spec.whatwg.org/#ascii-lowercase",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-lowercase\">ASCII lowercase</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④④\">string</a>, replace all <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-upper-alpha\" id=\"ref-for-ascii-upper-alpha①\">ASCII upper alphas</a> in\nthe <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⑤\">string</a> with their corresponding <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑥\">code point</a> in <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-lower-alpha\" id=\"ref-for-ascii-lower-alpha①\">ASCII lower alpha</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-lowercase\">ASCII lowercase</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⑤\">string</a>), replace all\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-upper-alpha\" id=\"ref-for-ascii-upper-alpha①\">ASCII upper alphas</a> in <var>input</var> with their corresponding <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑥\">code point</a> in\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-lower-alpha\" id=\"ref-for-ascii-lower-alpha①\">ASCII lower alpha</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "ASCII uppercase",
       "href": "https://infra.spec.whatwg.org/#ascii-uppercase",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-uppercase\">ASCII uppercase</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⑥\">string</a>, replace all <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-lower-alpha\" id=\"ref-for-ascii-lower-alpha②\">ASCII lower alphas</a> in\nthe <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⑦\">string</a> with their corresponding <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑦\">code point</a> in <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-upper-alpha\" id=\"ref-for-ascii-upper-alpha②\">ASCII upper alpha</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-uppercase\">ASCII uppercase</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④⑥\">string</a>), replace all\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-lower-alpha\" id=\"ref-for-ascii-lower-alpha②\">ASCII lower alphas</a> in <var>input</var> with their corresponding <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑦\">code point</a> in\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-upper-alpha\" id=\"ref-for-ascii-upper-alpha②\">ASCII upper alpha</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "ASCII encode",
       "href": "https://infra.spec.whatwg.org/#ascii-encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-encode\">ASCII encode</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①\">ASCII string</a> <var>input</var>: return the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#isomorphic-encode\" id=\"ref-for-isomorphic-encode①\">isomorphic encoding</a> of <var>input</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-encode\">ASCII encode</dfn> <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①\">ASCII string</a>): return the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#isomorphic-encode\" id=\"ref-for-isomorphic-encode①\">isomorphic encoding</a> of <var>input</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "ASCII decode",
       "href": "https://infra.spec.whatwg.org/#ascii-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-decode\">ASCII decode</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑧\">byte sequence</a> <var>input</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"ascii-decode\">ASCII decode</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑧\">byte sequence</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -272,35 +272,35 @@
     {
       "name": "strip newlines",
       "href": "https://infra.spec.whatwg.org/#strip-newlines",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-newlines\">strip newlines</dfn> from a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤①\">string</a>, remove any U+000A LF and U+000D CR\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑧\">code points</a> from the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤②\">string</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-newlines\">strip newlines</dfn> from <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⓪\">string</a>), remove any\nU+000A LF and U+000D CR <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑧\">code points</a> from <var>input</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "normalize newlines",
       "href": "https://infra.spec.whatwg.org/#normalize-newlines",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"normalize-newlines\">normalize newlines</dfn> in a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤③\">string</a>, replace every U+000D CR U+000A LF\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑨\">code point</a> pair with a single U+000A LF <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⓪\">code point</a>, and then replace every remaining\nU+000D CR <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④①\">code point</a> with a U+000A LF <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④②\">code point</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"normalize-newlines\">normalize newlines</dfn> in <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤①\">string</a>), replace every\nU+000D CR U+000A LF <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point③⑨\">code point</a> pair in <var>input</var> with a single U+000A LF\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⓪\">code point</a>, and then replace every remaining U+000D CR <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④①\">code point</a> with a U+000A LF\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④②\">code point</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "strip leading and trailing ASCII whitespace",
       "href": "https://infra.spec.whatwg.org/#strip-leading-and-trailing-ascii-whitespace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-leading-and-trailing-ascii-whitespace\">strip leading and trailing ASCII whitespace</dfn> from a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤④\">string</a>, remove all\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace①\">ASCII whitespace</a> that are at the start or the end of the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑤\">string</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-leading-and-trailing-ascii-whitespace\">strip leading and trailing ASCII whitespace</dfn> from <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤②\">string</a>), remove all <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace①\">ASCII whitespace</a> that are at the start or the end of\n<var>input</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "strip and collapse ASCII whitespace",
       "href": "https://infra.spec.whatwg.org/#strip-and-collapse-ascii-whitespace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-and-collapse-ascii-whitespace\">strip and collapse ASCII whitespace</dfn> in a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑥\">string</a>, replace any sequence\nof one or more consecutive <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④③\">code points</a> that are <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace②\">ASCII whitespace</a> in the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑦\">string</a>\nwith a single U+0020 SPACE <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④④\">code point</a>, and then remove any leading and trailing\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace③\">ASCII whitespace</a> from that string.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"strip-and-collapse-ascii-whitespace\">strip and collapse ASCII whitespace</dfn> in <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤③\">string</a>),\nreplace any sequence of one or more consecutive <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④③\">code points</a> that are <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace②\">ASCII whitespace</a>\nin <var>input</var> with a single U+0020 SPACE <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④④\">code point</a>, and then remove any leading and\ntrailing <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace③\">ASCII whitespace</a> from <var>input</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "collect a sequence of code points",
       "href": "https://infra.spec.whatwg.org/#collect-a-sequence-of-code-points",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"collect a sequence of code points|collecting a sequence of code\npoints\" id=\"collect-a-sequence-of-code-points\">collect a sequence of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⑤\">code points</a></dfn> meeting a condition <var>condition</var> from\na <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑧\">string</a> <var>input</var>, given a <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-position-variable\">position variable</dfn>\n<var>position</var> tracking the position of the calling algorithm within <var>input</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"collect a sequence of code points|collecting a sequence of code\npoints\" id=\"collect-a-sequence-of-code-points\">collect a sequence of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⑤\">code points</a></dfn> meeting <var>condition</var> from\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑥\">string</a>), given <var>position</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable\">position variable</a> for\n<var>input</var>):",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>result</var> be the empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑨\">string</a>.\n\n </p>"
+          "html": "<p>Let <var>result</var> be the empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑦\">string</a>.\n\n </p>"
         },
         {
           "html": "While <var>position</var> doesn’t point past the end of <var>input</var> and the\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⑥\">code point</a> at <var>position</var> within <var>input</var> meets the condition\n  <var>condition</var>:",
@@ -322,20 +322,20 @@
     {
       "name": "skip ASCII whitespace",
       "href": "https://infra.spec.whatwg.org/#skip-ascii-whitespace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"skip-ascii-whitespace\">skip ASCII whitespace</dfn> within a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⓪\">string</a> <var>input</var> given a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable①\">position variable</a> <var>position</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#collect-a-sequence-of-code-points\" id=\"ref-for-collect-a-sequence-of-code-points\">collect a sequence of code points</a> that are\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace④\">ASCII whitespace</a> from <var>input</var> given <var>position</var>. The collected\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⑨\">code points</a> are not used, but <var>position</var> is still updated.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"skip-ascii-whitespace\">skip ASCII whitespace</dfn> within <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑧\">string</a>) given\n<var>position</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable②\">position variable</a> for <var>input</var>),\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#collect-a-sequence-of-code-points\" id=\"ref-for-collect-a-sequence-of-code-points\">collect a sequence of code points</a> that are <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" id=\"ref-for-ascii-whitespace④\">ASCII whitespace</a> from <var>input</var>\ngiven <var>position</var>. The collected <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point④⑨\">code points</a> are not used, but <var>position</var>\nis still updated.",
       "rationale": "To <dfn>"
     },
     {
       "name": "strictly split",
       "href": "https://infra.spec.whatwg.org/#strictly-split",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"strictly split|strictly split a string\" id=\"strictly-split\">strictly split a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥①\">string</a></dfn>\n<var>input</var> on a particular delimiter <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point⑤⓪\">code point</a> <var>delimiter</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"strictly split|strictly split a string\" id=\"strictly-split\">strictly split</dfn>\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤⑨\">string</a>) on <var>delimiter</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-point\" id=\"ref-for-code-point⑤⓪\">code point</a>):",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable②\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
+          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable③\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥②\">strings</a>, initially empty.\n\n </p>"
+          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⓪\">strings</a>, initially empty.\n\n </p>"
         },
         {
           "html": "<p>Let <var>token</var> be the result of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#collect-a-sequence-of-code-points\" id=\"ref-for-collect-a-sequence-of-code-points①\">collecting a sequence of code points</a> that are\n not equal to <var>delimiter</var> from <var>input</var>, given <var>position</var>.\n\n </p>"
@@ -369,14 +369,14 @@
     {
       "name": "split on ASCII whitespace",
       "href": "https://infra.spec.whatwg.org/#split-on-ascii-whitespace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split on ASCII whitespace|split a string on ASCII whitespace\" id=\"split-on-ascii-whitespace\">split a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥③\">string</a> <var>input</var> on ASCII whitespace</dfn>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split on ASCII whitespace|split a string on ASCII whitespace\" id=\"split-on-ascii-whitespace\">split\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥①\">string</a>) on ASCII whitespace</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable③\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
+          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable④\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⓪\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥④\">strings</a>, initially empty.\n\n </p>"
+          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⓪\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥②\">strings</a>, initially empty.\n\n </p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#skip-ascii-whitespace\" id=\"ref-for-skip-ascii-whitespace\">Skip ASCII whitespace</a> within <var>input</var> given <var>position</var>.\n\n </p>"
@@ -404,14 +404,14 @@
     {
       "name": "split on commas",
       "href": "https://infra.spec.whatwg.org/#split-on-commas",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split on commas|split a string on commas\" id=\"split-on-commas\">split a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑤\">string</a>\n<var>input</var> on commas</dfn>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split on commas|split a string on commas\" id=\"split-on-commas\">split <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥③\">string</a>) on commas</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable④\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
+          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable⑤\">position variable</a> for <var>input</var>, initially\n pointing at the start of <var>input</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑥\">strings</a>, initially empty.\n\n </p>"
+          "html": "<p>Let <var>tokens</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥④\">strings</a>, initially empty.\n\n </p>"
         },
         {
           "html": "While <var>position</var> is not past the end of <var>input</var>:",
@@ -448,7 +448,7 @@
     {
       "name": "string/concatenate",
       "href": "https://infra.spec.whatwg.org/#string-concatenate",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"concatenate|concatenation\" id=\"string-concatenate\">concatenate</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a> of\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑦\">strings</a> <var>list</var>, using an optional separator string <var>separator</var>, run\nthese steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"concatenate|concatenation\" id=\"string-concatenate\">concatenate</dfn> <var>list</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑤\">strings</a>), given an optional <var>separator</var> (a string):",
       "rationale": "if",
       "steps": [
         {
@@ -458,51 +458,51 @@
           "html": "<p>If <var>separator</var> is not given, then set <var>separator</var> to the empty string.\n\n </p>"
         },
         {
-          "html": "<p>Return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑧\">string</a> whose contents are <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item\">items</a>, in\n order, separated from each other by <var>separator</var>.\n</p>"
+          "html": "<p>Return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑥⑥\">string</a> whose contents are <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item\">items</a>, in\n order, separated from each other by <var>separator</var>.\n</p>"
         }
       ]
     },
     {
       "name": "list/append",
       "href": "https://infra.spec.whatwg.org/#list-append",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-append\">append</dfn> to a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②③\">list</a> that is not an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①\">ordered set</a> is to\nadd the given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑤\">item</a> to the end of the list.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-append\">append</dfn> <var>item</var> to <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②④\">list</a> that is not an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①\">ordered set</a>) is to add <var>item</var> to the end of <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/extend",
       "href": "https://infra.spec.whatwg.org/#list-extend",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-extend\">extend</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②④\">list</a> that is not an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set②\">ordered set</a> <var>A</var> with a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑤\">list</a> <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">for each</a> <var>item</var> of <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①④\">append</a> <var>item</var> to <var>A</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-extend\">extend</dfn> <var>A</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑤\">list</a> that is not an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set②\">ordered set</a>) with\n<var>B</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑥\">list</a>), <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">for each</a> <var>item</var> of <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①④\">append</a> <var>item</var> to <var>A</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/prepend",
       "href": "https://infra.spec.whatwg.org/#list-prepend",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-prepend\">prepend</dfn> to a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑥\">list</a> that is not an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③\">ordered set</a> is to\nadd the given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑥\">item</a> to the beginning of the list.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-prepend\">prepend</dfn> <var>item</var> to <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑦\">list</a> that is not an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③\">ordered set</a>) is to add <var>item</var> to the beginning of <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/replace",
       "href": "https://infra.spec.whatwg.org/#list-replace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-replace\">replace</dfn> within a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑦\">list</a> that is not an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set④\">ordered set</a> is\nto replace all items from the list that match a given condition with the given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑦\">item</a>,\nor do nothing if none do.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-replace\">replace</dfn> within <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑧\">list</a> that is not an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set④\">ordered set</a>), given <var>condition</var> and <var>item</var>, is to replace all items from <var>list</var> that match\n<var>condition</var> with <var>item</var>, or do nothing if none do.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/insert",
       "href": "https://infra.spec.whatwg.org/#list-insert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-insert\">insert</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑧\">item</a> into a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑨\">list</a> before an\nindex is to add the given item to the list between the given index − 1 and the given index. If\nthe given index is 0, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend\">prepend</a> the given item to the list.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-insert\">insert</dfn> <var>item</var> into <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⓪\">list</a>) before <var>index</var> is to\nadd <var>item</var> to <var>list</var> between <var>index</var> − 1 and <var>index</var>. If <var>index</var> is 0, then\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend\">prepend</a> <var>item</var> to <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list,set/remove",
       "href": "https://infra.spec.whatwg.org/#list-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-remove\">remove</dfn> zero or more <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑨\">items</a> from a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⓪\">list</a>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-remove\">remove</dfn> zero or more <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑤\">items</a> from <var>list</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③①\">list</a>), given <var>condition</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>Let <var>sizeBefore</var> be <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑦\">size</a>.\n\n </p>"
         },
         {
-          "html": "<p>Remove all items from the list that match a given condition, or do nothing if none do.\n\n </p>"
+          "html": "<p>Remove all items from <var>list</var> that match <var>condition</var>, or do nothing if none do.\n\n </p>"
         },
         {
           "html": "<p>Return true if <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑧\">size</a> is less than <var>sizeBefore</var>; otherwise false.\n</p>"
@@ -512,25 +512,25 @@
     {
       "name": "list/empty",
       "href": "https://infra.spec.whatwg.org/#list-empty",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-empty\">empty</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③③\">list</a> is to <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove②\">remove</a>\nall of its <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⓪\">items</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-empty\">empty</dfn> <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③④\">list</a>) is to\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove②\">remove</a> all of <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑥\">items</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/get the indices",
       "href": "https://infra.spec.whatwg.org/#list-get-the-indices",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get the indices|indices\" id=\"list-get-the-indices\">get the indices</dfn> of a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⑧\">list</a>, return <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#the-exclusive-range\" id=\"ref-for-the-exclusive-range②\">the range</a> from 0 to the list’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size①⓪\">size</a>, exclusive.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get the indices|indices\" id=\"list-get-the-indices\">get the indices</dfn> of\n<var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⑨\">list</a>), return <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#the-exclusive-range\" id=\"ref-for-the-exclusive-range②\">the range</a> from 0 to <var>list</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size①⓪\">size</a>, exclusive.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/iterate",
       "href": "https://infra.spec.whatwg.org/#list-iterate",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"iterate|for each\" id=\"list-iterate\">iterate</dfn> over a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⑨\">list</a>, performing a\nset of steps on each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①④\">item</a> in order, use phrasing of the form\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑦\">For each</a> <var>item</var> of <var>list</var>\", and then operate on <var>item</var> in the\nsubsequent prose.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"iterate|for each\" id=\"list-iterate\">iterate</dfn> over a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⓪\">list</a>, performing a\nset of steps on each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⓪\">item</a> in order, use phrasing of the form\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑦\">For each</a> <var>item</var> of <var>list</var>\", and then operate on <var>item</var> in the\nsubsequent prose.",
       "rationale": "To <dfn>"
     },
     {
       "name": "slice",
       "href": "https://infra.spec.whatwg.org/#list-slice",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice\">slice</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⓪\">list</a> <var>list</var>, with an optional\ninteger <dfn class=\"dfn-paneled\" data-dfn-for=\"list/slice\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice-from\"><var>from</var></dfn> (default 0) and an optional integer\n<dfn class=\"dfn-paneled\" data-dfn-for=\"list/slice\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice-to\"><var>to</var></dfn> (default <var>list</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size①①\">size</a>), perform the\nfollowing steps. They return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④①\">list</a> of the same designation as <var>list</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice\">slice</dfn> <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④①\">list</a>), given\n<dfn class=\"dfn-paneled\" data-dfn-for=\"list/slice\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice-from\"><var>from</var></dfn> (an integer) with default 0 and\n<dfn class=\"dfn-paneled\" data-dfn-for=\"list/slice\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-slice-to\"><var>to</var></dfn> (an integer) with default <var>list</var>’s\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size①①\">size</a>, perform the following steps. They return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④②\">list</a> of the same designation\nas <var>list</var>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -543,7 +543,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②⓪\">Assert</a>: <var>to</var> is greater than or equal to <var>from</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>slice</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④②\">list</a> of the same designation as <var>list</var>.\n\n </p>"
+          "html": "<p>Let <var>slice</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④③\">list</a> of the same designation as <var>list</var>.\n\n </p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑧\">For each</a> <var>i</var> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#the-exclusive-range\" id=\"ref-for-the-exclusive-range③\">the range</a> <var>from</var> to <var>to</var>,\n exclusive: <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⑤\">append</a> <var>list</var>[<var>i</var>] to <var>slice</var>.\n\n </p>"
@@ -556,7 +556,7 @@
     {
       "name": "list/has duplicates",
       "href": "https://infra.spec.whatwg.org/#list-has-duplicates",
-      "html": "To check if a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④③\">list</a> <var>list</var> <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-has-duplicates\">has duplicates</dfn>:",
+      "html": "To check if <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④④\">list</a>) <dfn class=\"dfn-paneled\" data-dfn-for=\"list\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-has-duplicates\">has duplicates</dfn>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -582,61 +582,61 @@
     {
       "name": "list/clone",
       "href": "https://infra.spec.whatwg.org/#list-clone",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-clone\">clone</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④④\">list</a> <var>list</var> is to return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-slice\" id=\"ref-for-list-slice\">slice</a> of <var>list</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-clone\">clone</dfn> <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑤\">list</a>) is to return a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-slice\" id=\"ref-for-list-slice\">slice</a> of <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/reverse",
       "href": "https://infra.spec.whatwg.org/#list-reverse",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-reverse\">reverse</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑤\">list</a> <var>list</var> is to create a new\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑥\">list</a> <var>reversed</var>, of the same designation, and, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①⓪\">for each</a> <var>item</var> of <var>list</var>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend①\">prepend</a> <var>item</var> to <var>reversed</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"list-reverse\">reverse</dfn> <var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑥\">list</a>) is to create a new\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑦\">list</a> <var>reversed</var>, of the same designation, and, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①⓪\">for each</a> <var>item</var> of <var>list</var>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend①\">prepend</a> <var>item</var> to <var>reversed</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/sort in ascending order",
       "href": "https://infra.spec.whatwg.org/#list-sort-in-ascending-order",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in ascending order|sorting in ascending order|sort|sorting\" id=\"list-sort-in-ascending-order\">sort in ascending order</dfn>\na <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑦\">list</a> <var>list</var>, with a less than algorithm <var>lessThanAlgo</var>, is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑧\">list</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑥\">items</a> as <var>list</var> but sorted so that according to\n<var>lessThanAlgo</var>, each item is less than the one following it, if any. For items that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>list</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in ascending order|sorting in ascending order|sort|sorting\" id=\"list-sort-in-ascending-order\">sort in ascending order</dfn>\n<var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑧\">list</a>), given <var>lessThanAlgo</var> (a less than algorithm), is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑨\">list</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①②\">items</a> as <var>list</var> but sorted so that according to\n<var>lessThanAlgo</var>, each item is less than the one following it, if any. For items that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "list/sort in descending order",
       "href": "https://infra.spec.whatwg.org/#list-sort-in-descending-order",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in descending order|sorting in descending order\" id=\"list-sort-in-descending-order\">sort in descending order</dfn>\na <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④⑨\">list</a> <var>list</var>, with a less than algorithm <var>lessThanAlgo</var>, is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤⓪\">list</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑦\">items</a> as <var>list</var> but sorted so that according to\n<var>lessThanAlgo</var>, each item is less than the one preceding it, if any. For items that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>list</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"list,stack,queue,set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in descending order|sorting in descending order\" id=\"list-sort-in-descending-order\">sort in descending order</dfn>\n<var>list</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤⓪\">list</a>), given <var>lessThanAlgo</var> (a less than algorithm), is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤①\">list</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①③\">items</a> as <var>list</var> but sorted so that according to\n<var>lessThanAlgo</var>, each item is less than the one preceding it, if any. For items that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>list</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "stack/push",
       "href": "https://infra.spec.whatwg.org/#stack-push",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-push\">push</dfn> onto a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack\">stack</a> is to <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⑧\">append</a> to it.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-push\">push</dfn> <var>item</var> onto <var>stack</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack\">stack</a>) is to\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⑧\">append</a> <var>item</var> to <var>stack</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "stack/pop",
       "href": "https://infra.spec.whatwg.org/#stack-pop",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-pop\">pop</dfn> from a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack①\">stack</a>: if the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack②\">stack</a>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">is not empty</a>, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove④\">remove</a> its last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑧\">item</a> and return\nit; otherwise, return nothing.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-pop\">pop</dfn> from <var>stack</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack①\">stack</a>): if <var>stack</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">is not empty</a>, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove④\">remove</a> its last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①④\">item</a> and return\nit; otherwise, return nothing.",
       "rationale": "To <dfn>"
     },
     {
       "name": "stack/peek",
       "href": "https://infra.spec.whatwg.org/#stack-peek",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-peek\">peek</dfn> into a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack③\">stack</a>: if the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack④\">stack</a>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is not empty</a>, then return its last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑨\">item</a>; otherwise, return\nnothing.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"stack\" data-dfn-type=\"dfn\" data-export=\"\" id=\"stack-peek\">peek</dfn> into <var>stack</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#stack\" id=\"ref-for-stack②\">stack</a>): if <var>stack</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is not empty</a>, then return its last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑤\">item</a>; otherwise, return\nnothing.",
       "rationale": "To <dfn>"
     },
     {
       "name": "queue/enqueue",
       "href": "https://infra.spec.whatwg.org/#queue-enqueue",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"queue-enqueue\">enqueue</dfn> in a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#queue\" id=\"ref-for-queue\">queue</a> is to <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②⓪\">append</a> to it.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"queue-enqueue\">enqueue</dfn> <var>item</var> in <var>queue</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#queue\" id=\"ref-for-queue\">queue</a>) is to\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②⓪\">append</a> <var>item</var> to <var>queue</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "queue/dequeue",
       "href": "https://infra.spec.whatwg.org/#queue-dequeue",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"queue-dequeue\">dequeue</dfn> from a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#queue\" id=\"ref-for-queue①\">queue</a> is to <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove⑥\">remove</a> its first\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②⓪\">item</a> and return it, if the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#queue\" id=\"ref-for-queue②\">queue</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty③\">is not empty</a>, or to return\nnothing if it is.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"queue-dequeue\">dequeue</dfn> from <var>queue</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#queue\" id=\"ref-for-queue①\">queue</a>) is to <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove⑥\">remove</a>\nits first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑥\">item</a> and return it, if <var>queue</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty③\">is not empty</a>, or to\nreturn nothing if it is.",
       "rationale": "To <dfn>"
     },
     {
       "name": "set/create",
       "href": "https://infra.spec.whatwg.org/#set-create",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-create\">create</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set⑧\">set</a>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥③\">list</a> <var>input</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-create\">create</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set⑧\">set</a>, given <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥④\">list</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -653,31 +653,31 @@
     {
       "name": "set/append",
       "href": "https://infra.spec.whatwg.org/#set-append",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-append\">append</dfn> to an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①⓪\">ordered set</a>: if the set <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑤\">contains</a>\nthe given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②②\">item</a>, then do nothing; otherwise, perform the normal <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥④\">list</a>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②①\">append</a> operation.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-append\">append</dfn> <var>item</var> to <var>set</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①⓪\">ordered set</a>): if <var>set</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑤\">contains</a> <var>item</var>, then do nothing; otherwise, perform the normal <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑤\">list</a>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②①\">append</a> operation.",
       "rationale": "To <dfn>"
     },
     {
       "name": "set/extend",
       "href": "https://infra.spec.whatwg.org/#set-extend",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-extend\">extend</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①①\">ordered set</a> <var>A</var> with a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑤\">list</a> <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①④\">for each</a>\n<var>item</var> of <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append③\">append</a> <var>item</var> to <var>A</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-extend\">extend</dfn> <var>A</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①①\">ordered set</a>) with <var>B</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑥\">list</a>),\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①④\">for each</a> <var>item</var> of <var>B</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append③\">append</a> <var>item</var> to <var>A</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "set/prepend",
       "href": "https://infra.spec.whatwg.org/#set-prepend",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-prepend\">prepend</dfn> to an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①②\">ordered set</a>: if the set\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑥\">contains</a> the given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②③\">item</a>, then do nothing; otherwise, perform the\nnormal <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑥\">list</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend④\">prepend</a> operation.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-prepend\">prepend</dfn> <var>item</var> to <var>set</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①②\">ordered set</a>): if <var>set</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑥\">contains</a> <var>item</var>, then do nothing; otherwise, perform the normal <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑦\">list</a>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-prepend\" id=\"ref-for-list-prepend④\">prepend</a> operation.",
       "rationale": "To <dfn>"
     },
     {
       "name": "set/replace",
       "href": "https://infra.spec.whatwg.org/#set-replace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"replace|replacing\" id=\"set-replace\">replace</dfn> within an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①③\">ordered set</a>\n<var>set</var>, given <var>item</var> and <var>replacement</var>: if <var>set</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑦\">contains</a> <var>item</var> or <var>replacement</var>, then replace the first instance\nof either with <var>replacement</var> and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove⑦\">remove</a> all other instances.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"set\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"replace|replacing\" id=\"set-replace\">replace</dfn> within <var>set</var> (an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①③\">ordered set</a>), given <var>item</var> and <var>replacement</var>: if <var>set</var>\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑦\">contains</a> <var>item</var> or <var>replacement</var>, then replace the first instance\nof either with <var>replacement</var> and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove⑦\">remove</a> all other instances.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/get",
       "href": "https://infra.spec.whatwg.org/#map-get",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get|get the value\" id=\"map-get\">get the value of an entry</dfn> in an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑧\">ordered map</a> <var>map</var> given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key②\">key</a> <var>key</var> and an optional\n<var>default</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get|get the value\" id=\"map-get\">get the value of an entry</dfn> in <var>map</var>\n(an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑨\">ordered map</a>) given <var>key</var> and an optional <var>default</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -687,68 +687,68 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②①\">Assert</a>: <var>map</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①\">contains</a> <var>key</var>.\n\n </p>"
         },
         {
-          "html": "<p>Return the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-value\" id=\"ref-for-map-value②\">value</a> of the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry③\">entry</a> in <var>map</var> whose\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key③\">key</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#equal\" id=\"ref-for-equal①③\">equals</a> <var>key</var>.\n</p>"
+          "html": "<p>Return the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-value\" id=\"ref-for-map-value②\">value</a> of the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry③\">entry</a> in <var>map</var> whose\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key②\">key</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#equal\" id=\"ref-for-equal①③\">equals</a> <var>key</var>.\n</p>"
         }
       ]
     },
     {
       "name": "map/set",
       "href": "https://infra.spec.whatwg.org/#map-set",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"set|set the value\" id=\"map-set\">set the value of an entry</dfn> in an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①①\">ordered map</a> to a given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-value\" id=\"ref-for-map-value③\">value</a> is to update the value of any existing\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry④\">entry</a> if the map <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists③\">contains</a> an entry with the given <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key⑤\">key</a>,\nor if none such exists, to add a new entry with the given key/value to the end of the map. We can\nalso denote this by saying, for an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②\">ordered map</a> <var>map</var>, key <var>key</var>, and value <var>value</var>,\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set\">set</a> <var>map</var>[<var>key</var>] to <var>value</var>\".",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"set|set the value\" id=\"map-set\">set the value of an entry</dfn> in <var>map</var> (an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②\">ordered map</a>) to <var>value</var>, given <var>key</var>, is to update the value of any existing\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry④\">entry</a> if <var>map</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists③\">contains</a> an entry with <var>key</var>, or if none such exists,\nto add a new entry with <var>key</var>/<var>value</var> to the end of <var>map</var>. We can also denote this by saying\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set\">set</a> <var>map</var>[<var>key</var>] to <var>value</var>\".",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/remove",
       "href": "https://infra.spec.whatwg.org/#map-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"remove\" id=\"map-remove\">remove an entry</dfn> from an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①③\">ordered map</a> is to remove\nall <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑤\">entries</a> from the map that match a given condition, or do nothing if none do. If\nthe condition is having a certain <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key⑥\">key</a>, then we can also denote this by saying, for\nan <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①④\">ordered map</a> <var>map</var> and key <var>key</var>, \"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove\">remove</a> <var>map</var>[<var>key</var>]\".",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"remove\" id=\"map-remove\">remove an entry</dfn> from <var>map</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①③\">ordered map</a>), given\n<var>condition</var>, is to remove all <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑤\">entries</a> from <var>map</var> that match <var>condition</var>, or do\nnothing if none do. If <var>condition</var> is having a certain <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-key\" id=\"ref-for-map-key④\">key</a> <var>key</var>, then we can also\ndenote this by saying \"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove\">remove</a> <var>map</var>[<var>key</var>]\".",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/clear",
       "href": "https://infra.spec.whatwg.org/#map-clear",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" id=\"map-clear\">clear</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑤\">ordered map</a> is to remove all <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑥\">entries</a>\nfrom the map.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" id=\"map-clear\">clear</dfn> <var>map</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①④\">ordered map</a>) is to remove all\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑥\">entries</a> from <var>map</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/getting the keys",
       "href": "https://infra.spec.whatwg.org/#map-getting-the-keys",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"getting the keys|get the keys|keys\" id=\"map-getting-the-keys\">get the keys</dfn> of an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑧\">ordered map</a>, return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③⓪\">ordered set</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②⑤\">items</a> are each of the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-keys\" id=\"ref-for-map-getting-the-keys\">keys</a> in the map’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑧\">entries</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"getting the keys|get the keys|keys\" id=\"map-getting-the-keys\">get the keys</dfn> of <var>map</var> (an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑦\">ordered map</a>), return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③③\">ordered set</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑨\">items</a> are each of the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-keys\" id=\"ref-for-map-getting-the-keys\">keys</a> in <var>map</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑧\">entries</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/getting the values",
       "href": "https://infra.spec.whatwg.org/#map-getting-the-values",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"getting the values|get the values|values\" id=\"map-getting-the-values\">get the values</dfn> of an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑨\">ordered map</a>, return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑧\">list</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②⑥\">items</a> are each of the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values\">values</a> in the map’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑨\">entries</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"getting the values|get the values|values\" id=\"map-getting-the-values\">get the values</dfn> of\n<var>map</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑧\">ordered map</a>), return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥⑨\">list</a> whose <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②⓪\">items</a> are each of the\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values\">values</a> in <var>map</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry⑨\">entries</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/iterate",
       "href": "https://infra.spec.whatwg.org/#map-iterate",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"iterate|for each\" id=\"map-iterate\">iterate</dfn> over an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②②\">ordered map</a>, performing\na set of steps on each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①⓪\">entry</a> in order, use phrasing of the form\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate①\">For each</a> <var>key</var> → <var>value</var> of <var>map</var>\", and then operate on <var>key</var> and <var>value</var> in the\nsubsequent prose.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"iterate|for each\" id=\"map-iterate\">iterate</dfn> over an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②①\">ordered map</a>, performing\na set of steps on each <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①⓪\">entry</a> in order, use phrasing of the form\n\"<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate①\">For each</a> <var>key</var> → <var>value</var> of <var>map</var>\", and then operate on <var>key</var> and <var>value</var> in the\nsubsequent prose.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/clone",
       "href": "https://infra.spec.whatwg.org/#map-clone",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" id=\"map-clone\">clone</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②③\">ordered map</a> <var>map</var> is to create a new\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②④\">ordered map</a> <var>clone</var>, and, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate②\">for each</a> <var>key</var> → <var>value</var> of <var>map</var>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set①\">set</a> <var>clone</var>[<var>key</var>] to <var>value</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" id=\"map-clone\">clone</dfn> <var>map</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②②\">ordered map</a>) is to create a new\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②③\">ordered map</a> <var>clone</var>, and, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate②\">for each</a> <var>key</var> → <var>value</var> of <var>map</var>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set①\">set</a> <var>clone</var>[<var>key</var>] to <var>value</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/sort in ascending order",
       "href": "https://infra.spec.whatwg.org/#map-sort-in-ascending-order",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in ascending order|sorting in ascending order|sort|sorting\" id=\"map-sort-in-ascending-order\">sort in ascending order</dfn>\na <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑦\">map</a> <var>map</var>, with a less than algorithm <var>lessThanAlgo</var>, is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑧\">map</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①①\">entries</a> as <var>map</var> but sorted so that according to\n<var>lessThanAlgo</var>, each entry is less than the one following it, if any. For entries that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>map</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in ascending order|sorting in ascending order|sort|sorting\" id=\"map-sort-in-ascending-order\">sort in ascending order</dfn>\n<var>map</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑥\">map</a>), given <var>lessThanAlgo</var> (a less than algorithm), is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑦\">map</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①①\">entries</a> as <var>map</var> but sorted so that according to\n<var>lessThanAlgo</var>, each entry is less than the one following it, if any. For entries that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>map</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "map/sort in descending order",
       "href": "https://infra.spec.whatwg.org/#map-sort-in-descending-order",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in descending order|sorting in descending order\" id=\"map-sort-in-descending-order\">sort in descending order</dfn>\na <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑨\">map</a> <var>map</var>, with a less than algorithm <var>lessThanAlgo</var>, is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③⓪\">map</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①②\">entries</a> as <var>map</var> but sorted so that according to\n<var>lessThanAlgo</var>, each entry is less than the one preceding it, if any. For entries that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>map</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"map\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"sort in descending order|sorting in descending order\" id=\"map-sort-in-descending-order\">sort in descending order</dfn>\n<var>map</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑧\">map</a>), given <var>lessThanAlgo</var> (a less than algorithm), is to create a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②⑨\">map</a>\n<var>sorted</var>, containing the same <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-entry\" id=\"ref-for-map-entry①②\">entries</a> as <var>map</var> but sorted so that according to\n<var>lessThanAlgo</var>, each entry is less than the one preceding it, if any. For entries that sort the same\n(i.e., for which <var>lessThanAlgo</var> returns false for both comparisons), their relative order in\n<var>sorted</var> must be the same as it was in <var>map</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "parse a JSON string to a JavaScript value",
       "href": "https://infra.spec.whatwg.org/#parse-a-json-string-to-a-javascript-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-json-string-to-a-javascript-value\">parse a JSON string to a JavaScript value</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦②\">string</a> <var>string</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-json-string-to-a-javascript-value\">parse a JSON string to a JavaScript value</dfn>, given <var>string</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⓪\">string</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -759,7 +759,7 @@
     {
       "name": "parse JSON bytes to a JavaScript value",
       "href": "https://infra.spec.whatwg.org/#parse-json-bytes-to-a-javascript-value",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"parse JSON bytes to a JavaScript value|parse JSON from bytes\" id=\"parse-json-bytes-to-a-javascript-value\">parse JSON bytes to a JavaScript value</dfn>,\ngiven a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②⓪\">byte sequence</a> <var>bytes</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"parse JSON bytes to a JavaScript value|parse JSON from bytes\" id=\"parse-json-bytes-to-a-javascript-value\">parse JSON bytes to a JavaScript value</dfn>,\ngiven <var>bytes</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②⓪\">byte sequence</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -773,7 +773,7 @@
     {
       "name": "serialize a JavaScript value to a JSON string",
       "href": "https://infra.spec.whatwg.org/#serialize-a-javascript-value-to-a-json-string",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-javascript-value-to-a-json-string\">serialize a JavaScript value to a JSON string</dfn>, given a JavaScript value\n<var>value</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-javascript-value-to-a-json-string\">serialize a JavaScript value to a JSON string</dfn>, given <var>value</var> (a\nJavaScript value):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -783,7 +783,7 @@
           "html": "<p>If <var>result</var> is undefined, then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror①\">TypeError</a></code>.\n\n  </p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②④\">Assert</a>: <var>result</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦③\">string</a>.\n\n </p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②④\">Assert</a>: <var>result</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦①\">string</a>.\n\n </p>"
         },
         {
           "html": "<p>Return <var>result</var>.\n</p>"
@@ -793,7 +793,7 @@
     {
       "name": "serialize a JavaScript value to JSON bytes",
       "href": "https://infra.spec.whatwg.org/#serialize-a-javascript-value-to-json-bytes",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"serialize a JavaScript value to JSON bytes|serialize JSON to bytes\" id=\"serialize-a-javascript-value-to-json-bytes\">serialize a JavaScript value to JSON bytes</dfn>,\ngiven a JavaScript value <var>value</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"serialize a JavaScript value to JSON bytes|serialize JSON to bytes\" id=\"serialize-a-javascript-value-to-json-bytes\">serialize a JavaScript value to JSON bytes</dfn>,\ngiven <var>value</var> (a JavaScript value):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -807,7 +807,7 @@
     {
       "name": "parse a JSON string to an Infra value",
       "href": "https://infra.spec.whatwg.org/#parse-a-json-string-to-an-infra-value",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"parse a JSON string to an Infra value|parse JSON into Infra values\" id=\"parse-a-json-string-to-an-infra-value\">parse a JSON string to an Infra value</dfn>,\ngiven a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑤\">string</a> <var>string</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"parse a JSON string to an Infra value|parse JSON into Infra values\" id=\"parse-a-json-string-to-an-infra-value\">parse a JSON string to an Infra value</dfn>,\ngiven <var>string</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦③\">string</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -821,7 +821,7 @@
     {
       "name": "parse JSON bytes to an Infra value",
       "href": "https://infra.spec.whatwg.org/#parse-json-bytes-to-an-infra-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-json-bytes-to-an-infra-value\">parse JSON bytes to an Infra value</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②①\">byte sequence</a> <var>bytes</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-json-bytes-to-an-infra-value\">parse JSON bytes to an Infra value</dfn>, given <var>bytes</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②①\">byte sequence</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -835,7 +835,7 @@
     {
       "name": "convert a JSON-derived JavaScript value to an Infra value",
       "href": "https://infra.spec.whatwg.org/#convert-a-json-derived-javascript-value-to-an-infra-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-a-json-derived-javascript-value-to-an-infra-value\">convert a JSON-derived JavaScript value to an Infra value</dfn>, given a JavaScript value\n<var>jsValue</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-a-json-derived-javascript-value-to-an-infra-value\">convert a JSON-derived JavaScript value to an Infra value</dfn>, given <var>jsValue</var> (a\nJavaScript value):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -846,7 +846,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>result</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦①\">list</a>.\n\n    </p>"
+              "html": "<p>Let <var>result</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦②\">list</a>.\n\n    </p>"
             },
             {
               "html": "<p>Let <var>length</var> be ! <a data-link-type=\"abstract-op\" href=\"https://tc39.github.io/ecma262/#sec-tolength\" id=\"ref-for-sec-tolength\">ToLength</a>(! <a data-link-type=\"abstract-op\" href=\"https://tc39.github.io/ecma262/#sec-get-o-p\" id=\"ref-for-sec-get-o-p\">Get</a>(<var>jsValue</var>, \"<code>length</code>\")).\n\n    </p>"
@@ -875,7 +875,7 @@
           ]
         },
         {
-          "html": "<p>Let <var>result</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③③\">ordered map</a>.\n\n </p>"
+          "html": "<p>Let <var>result</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③②\">ordered map</a>.\n\n </p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②①\">For each</a> <var>key</var> of ! <var>jsValue</var>.[[OwnPropertyKeys]]():",
@@ -900,7 +900,7 @@
     {
       "name": "serialize an Infra value to a JSON string",
       "href": "https://infra.spec.whatwg.org/#serialize-an-infra-value-to-a-json-string",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-an-infra-value-to-a-json-string\">serialize an Infra value to a JSON string</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑥\">string</a>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean④\">boolean</a>, number, null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦②\">list</a>, or <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑦\">string</a>-keyed <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③④\">map</a> <var>value</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-an-infra-value-to-a-json-string\">serialize an Infra value to a JSON string</dfn>, given <var>value</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦④\">string</a>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean④\">boolean</a>, number, null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦③\">list</a>, or <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑤\">string</a>-keyed <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③③\">map</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -914,7 +914,7 @@
     {
       "name": "serialize an Infra value to JSON bytes",
       "href": "https://infra.spec.whatwg.org/#serialize-an-infra-value-to-json-bytes",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-an-infra-value-to-json-bytes\">serialize an Infra value to JSON bytes</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑧\">string</a>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean⑤\">boolean</a>, number, null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦③\">list</a>, or <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑨\">string</a>-keyed <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③⑤\">map</a> <var>value</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-an-infra-value-to-json-bytes\">serialize an Infra value to JSON bytes</dfn>, given <var>value</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑥\">string</a>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean⑤\">boolean</a>, number, null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦④\">list</a>, or <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑦\">string</a>-keyed <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③④\">map</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -932,10 +932,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑧⓪\">string</a>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean⑥\">boolean</a>, number, or null, then return <var>value</var>.\n\n </p>"
+          "html": "<p>If <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑧\">string</a>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#boolean\" id=\"ref-for-boolean⑥\">boolean</a>, number, or null, then return <var>value</var>.\n\n </p>"
         },
         {
-          "html": "If <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦④\">list</a>:",
+          "html": "If <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦⑤\">list</a>:",
           "rationale": "let",
           "steps": [
             {
@@ -965,7 +965,7 @@
           ]
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②⑤\">Assert</a>: <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③⑥\">map</a>.\n\n </p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②⑤\">Assert</a>: <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③⑤\">map</a>.\n\n </p>"
         },
         {
           "html": "<p>Let <var>jsValue</var> be ! <a data-link-type=\"abstract-op\" href=\"https://tc39.github.io/ecma262/#sec-ordinaryobjectcreate\" id=\"ref-for-sec-ordinaryobjectcreate\">OrdinaryObjectCreate</a>(null).\n\n </p>"
@@ -975,7 +975,7 @@
           "rationale": "assert",
           "steps": [
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②⑥\">Assert</a>: <var>mapKey</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑧①\">string</a>.\n\n   </p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②⑥\">Assert</a>: <var>mapKey</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦⑨\">string</a>.\n\n   </p>"
             },
             {
               "html": "<p>Let <var>mapValueJSValue</var> be the result of\n   <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#convert-an-infra-value-to-a-json-compatible-javascript-value\" id=\"ref-for-convert-an-infra-value-to-a-json-compatible-javascript-value②\">converting an Infra value to a JSON-compatible JavaScript value</a>, given <var>mapValue</var>.\n\n   </p>"
@@ -993,13 +993,13 @@
     {
       "name": "forgiving-base64 encode",
       "href": "https://infra.spec.whatwg.org/#forgiving-base64-encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"forgiving-base64-encode\">forgiving-base64 encode</dfn> given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②②\">byte sequence</a> <var>data</var>, apply\nthe base64 algorithm defined in section 4 of RFC 4648 to <var>data</var> and return the result.\n<a data-link-type=\"biblio\" href=\"https://infra.spec.whatwg.org/#biblio-rfc4648\" title=\"The Base16, Base32, and Base64 Data Encodings\">[RFC4648]</a>",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"forgiving-base64-encode\">forgiving-base64 encode</dfn> given <var>data</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②②\">byte sequence</a>),\napply the base64 algorithm defined in section 4 of RFC 4648 to <var>data</var> and return the\nresult. <a data-link-type=\"biblio\" href=\"https://infra.spec.whatwg.org/#biblio-rfc4648\" title=\"The Base16, Base32, and Base64 Data Encodings\">[RFC4648]</a>",
       "rationale": "To <dfn>"
     },
     {
       "name": "forgiving-base64 decode",
       "href": "https://infra.spec.whatwg.org/#forgiving-base64-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"forgiving-base64-decode\">forgiving-base64 decode</dfn> given a string <var>data</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"forgiving-base64-decode\">forgiving-base64 decode</dfn> given <var>data</var> (a string):",
       "rationale": "remove",
       "steps": [
         {
@@ -1027,7 +1027,7 @@
           "html": "<p>Let <var>buffer</var> be an empty buffer that can have bits appended to it.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable⑤\">position variable</a> for <var>data</var>, initially\n pointing at the start of <var>data</var>.\n\n </p>"
+          "html": "<p>Let <var>position</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" id=\"ref-for-string-position-variable⑥\">position variable</a> for <var>data</var>, initially\n pointing at the start of <var>data</var>.\n\n </p>"
         },
         {
           "html": "While <var>position</var> does not point past the end of <var>data</var>:",

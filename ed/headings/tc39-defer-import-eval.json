@@ -5,6 +5,27 @@
   },
   "headings": [
     {
+      "id": "sec-syntax-directed-operations",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-syntax-directed-operations",
+      "title": "Syntax-Directed Operations",
+      "level": 1,
+      "number": "8"
+    },
+    {
+      "id": "sec-syntax-directed-operations-scope-analysis",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-syntax-directed-operations-scope-analysis",
+      "title": "Scope Analysis",
+      "level": 2,
+      "number": "8.2"
+    },
+    {
+      "id": "sec-static-semantics-boundnames",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-static-semantics-boundnames",
+      "title": "Static Semantics: BoundNames",
+      "level": 3,
+      "number": "8.2.1"
+    },
+    {
       "id": "sec-ordinary-and-exotic-objects-behaviours",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-ordinary-and-exotic-objects-behaviours",
       "title": "Ordinary and Exotic Objects Behaviours",
@@ -124,32 +145,32 @@
       "number": "13.3.10.1"
     },
     {
+      "id": "sec-evaluate-import-call",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-evaluate-import-call",
+      "title": "EvaluateImportCall ( args, phase, specifierExpr [ , optionsExpr ] )",
+      "level": 4,
+      "number": "13.3.10.2"
+    },
+    {
+      "id": "sec-ContinueDynamicImport",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-ContinueDynamicImport",
+      "title": "ContinueDynamicImport ( promiseCapability, moduleCompletion, phase )",
+      "level": 4,
+      "number": "13.3.10.3"
+    },
+    {
       "id": "sec-import-call-runtime-semantics-EvaluateImportCallSpecifier",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-import-call-runtime-semantics-EvaluateImportCallSpecifier",
       "title": "Runtime Semantics: EvaluateImportCallSpecifier",
       "level": 4,
-      "number": "13.3.10.2"
+      "number": "13.3.10.4"
     },
     {
       "id": "sec-import-call-runtime-semantics-EvaluateImportCallOptions",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-import-call-runtime-semantics-EvaluateImportCallOptions",
       "title": "Runtime Semantics: EvaluateImportCallOptions",
       "level": 4,
-      "number": "13.3.10.3"
-    },
-    {
-      "id": "sec-evaluate-import-call",
-      "href": "https://tc39.es/proposal-defer-import-eval/#sec-evaluate-import-call",
-      "title": "EvaluateImportCall ( arguments, phase, specifierExpr [ , optionsExpr ] )",
-      "level": 4,
-      "number": "13.3.10.4"
-    },
-    {
-      "id": "sec-ContinueDynamicImport",
-      "href": "https://tc39.es/proposal-defer-import-eval/#sec-ContinueDynamicImport",
-      "title": "ContinueDynamicImport ( promiseCapability, moduleCompletion, phase )",
-      "level": 5,
-      "number": "13.3.10.4.1"
+      "number": "13.3.10.5"
     },
     {
       "id": "sec-ecmascript-language-scripts-and-modules",
@@ -177,147 +198,189 @@
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-modulerequest-record",
       "title": "ModuleRequest Records",
       "level": 4,
-      "number": "16.2.1.1"
+      "number": "16.2.1.3"
     },
     {
       "id": "del-sec-ModuleRequestsEqual",
       "href": "https://tc39.es/proposal-defer-import-eval/#del-sec-ModuleRequestsEqual",
-      "title": "ModuleRequestsEqual ( left, right )",
+      "title": "ModuleRequestsEqual ( x, y )",
       "level": 5,
-      "number": "16.2.1.1.1"
+      "number": "16.2.1.3.1"
     },
     {
       "id": "sec-ModuleRequestsKeyEqual",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-ModuleRequestsKeyEqual",
-      "title": "ModuleRequestsKeyEqual ( left, right )",
+      "title": "ModuleRequestsKeyEqual ( x, y )",
       "level": 5,
-      "number": "16.2.1.1.2"
+      "number": "16.2.1.3.2"
     },
     {
       "id": "sec-static-semantics-modulerequests",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-static-semantics-modulerequests",
       "title": "Static Semantics: ModuleRequests",
       "level": 4,
-      "number": "16.2.1.3"
+      "number": "16.2.1.4"
     },
     {
       "id": "sec-abstract-module-records",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-abstract-module-records",
       "title": "Abstract Module Records",
       "level": 4,
-      "number": "16.2.1.4"
+      "number": "16.2.1.5"
     },
     {
       "id": "sec-EvaluateModuleSync",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-EvaluateModuleSync",
       "title": "EvaluateModuleSync ( module )",
       "level": 5,
-      "number": "16.2.1.4.1"
+      "number": "16.2.1.5.1"
     },
     {
       "id": "sec-IsModuleSCCEvaluated",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-IsModuleSCCEvaluated",
       "title": "IsModuleSCCEvaluated ( module )",
       "level": 6,
-      "number": "16.2.1.4.1.1"
+      "number": "16.2.1.5.1.1"
     },
     {
       "id": "sec-ReadyForSyncExecution",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-ReadyForSyncExecution",
       "title": "ReadyForSyncExecution ( module [ , seen ] )",
       "level": 6,
-      "number": "16.2.1.4.1.2"
+      "number": "16.2.1.5.1.2"
     },
     {
       "id": "sec-cyclic-module-records",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-cyclic-module-records",
       "title": "Cyclic Module Records",
       "level": 4,
-      "number": "16.2.1.5"
+      "number": "16.2.1.6"
+    },
+    {
+      "id": "sec-cyclic-module-record-module-record-methods",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-cyclic-module-record-module-record-methods",
+      "title": "Implementation of Module Record Abstract Methods",
+      "level": 5,
+      "number": "16.2.1.6.1"
     },
     {
       "id": "sec-LoadRequestedModules",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-LoadRequestedModules",
       "title": "LoadRequestedModules ( [ hostDefined ] )",
-      "level": 5,
-      "number": "16.2.1.5.1"
+      "level": 6,
+      "number": "16.2.1.6.1.1"
     },
     {
       "id": "sec-InnerModuleLoading",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-InnerModuleLoading",
       "title": "InnerModuleLoading ( state, module )",
-      "level": 6,
-      "number": "16.2.1.5.1.1"
+      "level": 7,
+      "number": "16.2.1.6.1.1.1"
     },
     {
       "id": "sec-moduledeclarationlinking",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-moduledeclarationlinking",
       "title": "Link ( )",
-      "level": 5,
-      "number": "16.2.1.5.2"
+      "level": 6,
+      "number": "16.2.1.6.1.2"
     },
     {
       "id": "sec-InnerModuleLinking",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-InnerModuleLinking",
       "title": "InnerModuleLinking ( module, stack, index )",
-      "level": 6,
-      "number": "16.2.1.5.2.1"
+      "level": 7,
+      "number": "16.2.1.6.1.2.1"
     },
     {
       "id": "sec-moduleevaluation",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-moduleevaluation",
       "title": "Evaluate ( )",
-      "level": 5,
-      "number": "16.2.1.5.3"
+      "level": 6,
+      "number": "16.2.1.6.1.3"
     },
     {
       "id": "sec-innermoduleevaluation",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-innermoduleevaluation",
       "title": "InnerModuleEvaluation ( module, stack, index )",
-      "level": 6,
-      "number": "16.2.1.5.3.1"
+      "level": 7,
+      "number": "16.2.1.6.1.3.1"
     },
     {
       "id": "sec-GatherAsynchronousTransitiveDependencies",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-GatherAsynchronousTransitiveDependencies",
       "title": "GatherAsynchronousTransitiveDependencies ( module [ , seen ] )",
-      "level": 6,
-      "number": "16.2.1.5.3.2"
+      "level": 7,
+      "number": "16.2.1.6.1.3.2"
     },
     {
       "id": "sec-example-cyclic-module-record-graphs",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-example-cyclic-module-record-graphs",
       "title": "Example Cyclic Module Record Graphs",
       "level": 5,
-      "number": "16.2.1.5.4"
+      "number": "16.2.1.6.2"
     },
     {
       "id": "sec-example-cyclic-module-record-graphs-deferred-imports",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-example-cyclic-module-record-graphs-deferred-imports",
       "title": "Example Cyclic Module Record Graphs with Deferred Imports",
       "level": 6,
-      "number": "16.2.1.5.4.1"
+      "number": "16.2.1.6.2.1"
     },
     {
       "id": "sec-source-text-module-records",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-source-text-module-records",
       "title": "Source Text Module Records",
       "level": 4,
-      "number": "16.2.1.6"
+      "number": "16.2.1.7"
     },
     {
-      "id": "sec-source-text-module-record-initialize-environment",
-      "href": "https://tc39.es/proposal-defer-import-eval/#sec-source-text-module-record-initialize-environment",
-      "title": "InitializeEnvironment ( )",
+      "id": "sec-parsemodule",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-parsemodule",
+      "title": "ParseModule ( sourceText, realm, hostDefined )",
       "level": 5,
-      "number": "16.2.1.6.1"
+      "number": "16.2.1.7.1"
+    },
+    {
+      "id": "sec-source-text-module-record-module-record-methods",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-source-text-module-record-module-record-methods",
+      "title": "Implementation of Module Record Abstract Methods",
+      "level": 5,
+      "number": "16.2.1.7.2"
     },
     {
       "id": "sec-resolveexport",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-resolveexport",
       "title": "ResolveExport ( exportName [ , resolveSet ] )",
+      "level": 6,
+      "number": "16.2.1.7.2.2"
+    },
+    {
+      "id": "sec-source-text-module-record-cyclic-module-record-methods",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-source-text-module-record-cyclic-module-record-methods",
+      "title": "Implementation of Cyclic Module Record Abstract Methods",
       "level": 5,
-      "number": "16.2.1.6.2"
+      "number": "16.2.1.7.3"
+    },
+    {
+      "id": "sec-source-text-module-record-initialize-environment",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-source-text-module-record-initialize-environment",
+      "title": "InitializeEnvironment ( )",
+      "level": 6,
+      "number": "16.2.1.7.3.1"
+    },
+    {
+      "id": "sec-synthetic-module-records",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-synthetic-module-records",
+      "title": "Synthetic Module Records",
+      "level": 4,
+      "number": "16.2.1.8"
+    },
+    {
+      "id": "sec-create-default-export-synthetic-module",
+      "href": "https://tc39.es/proposal-defer-import-eval/#sec-create-default-export-synthetic-module",
+      "title": "CreateDefaultExportSyntheticModule ( defaultExport )",
+      "level": 5,
+      "number": "16.2.1.8.1"
     },
     {
       "id": "sec-FinishLoadingImportedModule",
@@ -366,42 +429,42 @@
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-promise-objects",
       "title": "Promise Objects",
       "level": 2,
-      "number": "27.2"
+      "number": "27.5"
     },
     {
       "id": "sec-properties-of-the-promise-constructor",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-properties-of-the-promise-constructor",
       "title": "Properties of the Promise Constructor",
       "level": 3,
-      "number": "27.2.4"
+      "number": "27.5.4"
     },
     {
       "id": "sec-promise.all",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-promise.all",
       "title": "Promise.all ( iterable )",
       "level": 4,
-      "number": "27.2.4.1"
+      "number": "27.5.4.1"
     },
     {
       "id": "sec-create-promise-all-resolve-element",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-create-promise-all-resolve-element",
       "title": "CreatePromiseAllResolveElement ( index, values, resultCapability, remainingElementsCount )",
       "level": 5,
-      "number": "27.2.4.1.1"
+      "number": "27.5.4.1.1"
     },
     {
       "id": "sec-performpromiseall",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-performpromiseall",
       "title": "PerformPromiseAll ( iteratorRecord, ctor, resultCapability, promiseResolve )",
       "level": 5,
-      "number": "27.2.4.1.2"
+      "number": "27.5.4.1.2"
     },
     {
       "id": "sec-safe-perform-promise-all",
       "href": "https://tc39.es/proposal-defer-import-eval/#sec-safe-perform-promise-all",
       "title": "SafePerformPromiseAll ( promises )",
       "level": 5,
-      "number": "27.2.4.1.3"
+      "number": "27.5.4.1.3"
     },
     {
       "id": "sec-reflection",

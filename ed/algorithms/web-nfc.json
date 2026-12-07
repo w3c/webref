@@ -166,7 +166,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var data-type=\"Promise\">p</var> was settled (fulfilled or rejected), then clear the\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-3\">pending write tuple</a> if it exists."
+              "html": "If <var data-type=\"Promise\">p</var> was settled (fulfilled or rejected) and there is a\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-3\">pending write tuple</a> whose promise is <var data-type=\"Promise\">p</var>, then clear the\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-4\">pending write tuple</a>."
             }
           ]
         },
@@ -202,7 +202,7 @@
               "html": "Set <code>this</code>.<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-writemessage\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dfn-writemessage-1\">[[WriteMessage]]</a> to <var>output</var>."
             },
             {
-              "html": "Set <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-4\">pending write tuple</a> to (<code>this</code>, <var data-type=\"Promise\">p</var>)."
+              "html": "Set <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-5\">pending write tuple</a> to (<var data-type=\"Promise\">p</var>, <code>this</code>)."
             },
             {
               "html": "Run the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-start-the-nfc-write\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-start-the-nfc-write-1\">start the NFC write</a> steps whenever an\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-nfc-tag\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-nfc-tag-25\">NFC tag</a> <var>device</var> comes within communication range."
@@ -218,10 +218,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Let <var data-type=\"Promise\">p</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-5\">pending write tuple</a>'s promise."
+          "html": "Let <var data-type=\"Promise\">p</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-6\">pending write tuple</a>'s promise."
         },
         {
-          "html": "Let <var>writer</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-6\">pending write tuple</a>'s writer."
+          "html": "Let <var>writer</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-7\">pending write tuple</a>'s writer."
         },
         {
           "html": "Let <var data-type=\"NDEFWriteOptions\">options</var> be <var>writer</var>.<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-writeoptions\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dfn-writeoptions-2\">[[WriteOptions]]</a>."
@@ -272,7 +272,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "Let <var>ndef</var> be the result of running <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-create-ndef-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-create-ndef-record-1\">create NDEF record</a>\n              given <var data-type=\"NDEFRecordInit\">record</var>, <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var> or\n              make sure the underlying platform provides equivalent values to\n              <var>ndef</var>. If the algorithm throws an exception <var>e</var>, reject\n              <var>promise</var> with <var>e</var> and abort these steps."
+              "html": "Let <var>ndef</var> be the result of running <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-create-ndef-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-create-ndef-record-1\">create NDEF record</a>\n              given <var data-type=\"NDEFRecordInit\">record</var>, <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var> or\n              make sure the underlying platform provides equivalent values to\n              <var>ndef</var>."
             },
             {
               "html": "Add <var>ndef</var> to <var>output</var>."
@@ -280,7 +280,7 @@
           ]
         },
         {
-          "html": "If running <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-check-created-records\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-check-created-records-1\">check created records</a> given <var>output</var> and <var data-type=\"string\">context</var>\n          throw an <var data-type=\"Error\">error</var>, reject <var>promise</var> with <var data-type=\"Error\">error</var> and abort these\n          steps."
+          "html": "<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-check-created-records\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-check-created-records-1\">Check created records</a> given <var>output</var> and <var data-type=\"string\">context</var>."
         },
         {
           "html": "Return <var>output</var>."
@@ -314,13 +314,13 @@
           "html": "If <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-id\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-id-2\"><code>id</code></a> is not undefined:\n            <ul>\n              <li>\n                Let <var>identifier</var> be <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-id\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-id-3\"><code>id</code></a>.\n              </li>\n              <li>\n                Set <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-il-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-il-field-3\">IL field</a> to <code>1</code>.\n              </li>\n              <li>\n                Set <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-id-length-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-id-length-field-3\">ID LENGTH field</a> to the length of\n                <var>identifier</var>.\n              </li>\n              <li>\n                Set <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-id-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-id-field-7\">ID field</a> to <var>identifier</var>.\n              </li>\n            </ul>"
         },
         {
-          "html": "Switching on <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-3\"><code>recordType</code></a>, invoke the algorithm\n            specified below with <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>, <var data-type=\"string\">context</var> and <var data-type=\"unsigned short\">recordsDepth</var>\n            and return the result. If an exception <var>e</var> is thrown, reject <var>promise</var>\n            with <var>e</var> and abort these steps.\n            <dl>\n              <dt>\"<code>empty</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-empty-record-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-empty-record-to-ndef-1\">map empty record to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>text</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-text-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-text-to-ndef-1\">map text to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>url</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-a-url-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-a-url-to-ndef-1\">map a URL to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>mime</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-binary-data-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-binary-data-to-ndef-1\">map binary data to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>smart-poster</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-smart-poster-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-smart-poster-to-ndef-1\">map smart poster to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>absolute-url</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-absolute-url-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-absolute-url-to-ndef-1\">map absolute-URL to NDEF</a>.\n                </li>\n              </ul>\n            </dl>"
+          "html": "Switching on <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-3\"><code>recordType</code></a>, invoke the algorithm\n            specified below with <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>, <var data-type=\"string\">context</var> and <var data-type=\"unsigned short\">recordsDepth</var>\n            and return the result.\n            <dl>\n              <dt>\"<code>empty</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-empty-record-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-empty-record-to-ndef-1\">map empty record to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>text</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-text-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-text-to-ndef-1\">map text to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>url</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-a-url-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-a-url-to-ndef-1\">map a URL to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>mime</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-binary-data-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-binary-data-to-ndef-1\">map binary data to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>smart-poster</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-smart-poster-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-smart-poster-to-ndef-1\">map smart poster to NDEF</a>.\n                </li>\n              </ul>\n              <dt>\"<code>absolute-url</code>\"</dt>\n              <ul>\n                <li>\n                  <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-absolute-url-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-absolute-url-to-ndef-1\">map absolute-URL to NDEF</a>.\n                </li>\n              </ul>\n            </dl>"
         },
         {
-          "html": "If <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-4\"><code>recordType</code></a> starts with a colon <code>U+003A</code> (<code>:</code>):\n            <ul>\n              <li>\n                If <var data-type=\"string\">context</var> is <code>\"\"</code> (i.e. <var data-type=\"NDEFRecordInit\">record</var> is not a payload to another\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-ndef-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-ndef-record-17\">NDEF record</a>), reject <var>promise</var> with a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a> and\n                abort these steps.\n              </li>\n              <li>\n                If running the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-local-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-local-type-1\">validate local type</a> steps on <var data-type=\"NDEFRecordInit\">record</var>'s\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-5\"><code>recordType</code></a> returns false, reject <var>promise</var> with a\n                <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a> and abort these steps.\n              </li>\n              <li>\n                Return the result of running\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-local-type-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-local-type-to-ndef-1\">map local type to NDEF</a> given <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>,\n                <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var>. If that throws an exception <var>e</var>,\n                reject <var>promise</var> with <var>e</var> and abort these steps.\n              </li>\n            </ul>"
+          "html": "If <var data-type=\"NDEFRecordInit\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-4\"><code>recordType</code></a> starts with a colon <code>U+003A</code> (<code>:</code>):\n            <ul>\n              <li>\n                If <var data-type=\"string\">context</var> is <code>\"\"</code> (i.e. <var data-type=\"NDEFRecordInit\">record</var> is not a payload to another\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-ndef-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-ndef-record-17\">NDEF record</a>), <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a> and\n                abort these steps.\n              </li>\n              <li>\n                If running the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-local-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-local-type-1\">validate local type</a> steps on <var data-type=\"NDEFRecordInit\">record</var>'s\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-5\"><code>recordType</code></a> returns false, <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a\n                <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a> and abort these steps.\n              </li>\n              <li>\n                Return the result of running\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-local-type-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-local-type-to-ndef-1\">map local type to NDEF</a> given <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>,\n                <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var>.\n              </li>\n            </ul>"
         },
         {
-          "html": "If running <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-external-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-external-type-2\">validate external type</a> on <var data-type=\"NDEFRecordInit\">record</var>'s\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-6\"><code>recordType</code></a> returns true,\n            return <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-external-data-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-external-data-to-ndef-1\">map external data to NDEF</a> given <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>,\n            <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var>. If that throws an exception <var>e</var>,\n            reject <var>promise</var> with <var>e</var> and abort these steps."
+          "html": "If running <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-external-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-external-type-2\">validate external type</a> on <var data-type=\"NDEFRecordInit\">record</var>'s\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecordinit-recordtype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecordinit-recordtype-6\"><code>recordType</code></a> returns true,\n            return <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-map-external-data-to-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-map-external-data-to-ndef-1\">map external data to NDEF</a> given <var data-type=\"NDEFRecordInit\">record</var>, <var>ndef</var>,\n            <var data-type=\"string\">context</var>, and <var data-type=\"unsigned short\">recordsDepth</var>."
         },
         {
           "html": "Otherwise, <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a> and abort\n            these steps."
@@ -524,22 +524,16 @@
           "html": "Set <var data-type=\"unsigned long\">length</var> to the <a data-link-type=\"dfn\" data-link-for=\"byte sequence\" data-xref-for=\"byte sequence\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence-length\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\">length</a>\n            of <var data-type=\"byte sequence\">data</var>."
         },
         {
-          "html": "",
-          "rationale": "set",
-          "steps": [
-            {
-              "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-tnf-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-tnf-field-9\">TNF field</a> to <code>1</code> (\n                <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c-cg.github.io/web-nfc/#dfn-well-known-type-record\" class=\"internalDFN\" id=\"ref-for-dfn-well-known-type-record-14\">well-known type record</a>)."
-            },
-            {
-              "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-type-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-type-field-14\">TYPE field</a> to \"<code>T</code>\" (<code>0x54</code>)."
-            },
-            {
-              "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-length-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-length-field-5\">PAYLOAD LENGTH field</a> to <var data-type=\"unsigned long\">length</var>."
-            },
-            {
-              "html": "If <var data-type=\"unsigned long\">length</var> &gt; <code>0</code>, set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-12\">PAYLOAD field</a>\n                to <var data-type=\"byte sequence\">data</var>."
-            }
-          ]
+          "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-tnf-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-tnf-field-9\">TNF field</a> to <code>1</code> (\n            <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c-cg.github.io/web-nfc/#dfn-well-known-type-record\" class=\"internalDFN\" id=\"ref-for-dfn-well-known-type-record-14\">well-known type record</a>)."
+        },
+        {
+          "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-type-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-type-field-14\">TYPE field</a> to \"<code>T</code>\" (<code>0x54</code>)."
+        },
+        {
+          "html": "Set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-length-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-length-field-5\">PAYLOAD LENGTH field</a> to <var data-type=\"unsigned long\">length</var>."
+        },
+        {
+          "html": "If <var data-type=\"unsigned long\">length</var> &gt; <code>0</code>, set the <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-12\">PAYLOAD field</a>\n            to <var data-type=\"byte sequence\">data</var>."
         },
         {
           "html": "Return <var>ndef</var>."
@@ -868,7 +862,7 @@
           "html": "If not currently executing in the currently active <a data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"top-level-browsing-context\" data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-browsing-context\">top-level\n            browsing context</a>, then reject <var data-type=\"Promise\">p</var> with and\n            \"<a data-link-type=\"exception\" data-cite=\"webidl\" data-xref-type=\"exception\" data-cite-path=\"\" data-cite-frag=\"invalidstateerror\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\"><code>InvalidStateError</code></a>\" and return <var data-type=\"Promise\">p</var>."
         },
         {
-          "html": "Let <var data-type=\"NDEFMakeReadOnlyOptions\">options</var> be the second argument."
+          "html": "Let <var data-type=\"NDEFMakeReadOnlyOptions\">options</var> be the first argument."
         },
         {
           "html": "Let <var data-type=\"AbortSignal\">signal</var> be the <var data-type=\"NDEFMakeReadOnlyOptions\">options</var>’ dictionary member\n            of the same name if present, or null otherwise."
@@ -890,7 +884,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var data-type=\"Promise\">p</var> was settled (fulfilled or rejected), then clear the\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-write-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-write-tuple-7\">pending write tuple</a> if it exists."
+              "html": "If <var data-type=\"Promise\">p</var> was settled (fulfilled or rejected) and there is a\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-3\">pending makeReadOnly tuple</a> whose promise is <var data-type=\"Promise\">p</var>, then clear the\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-4\">pending makeReadOnly tuple</a>."
             }
           ]
         },
@@ -914,7 +908,7 @@
               "html": "Attempt to <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-abort-a-pending-make-read-only-operation\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-abort-a-pending-make-read-only-operation-4\">abort a pending make read-only operation</a>."
             },
             {
-              "html": "Set <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-3\">pending makeReadOnly tuple</a> to (<code>this</code>, <var data-type=\"Promise\">p</var>)."
+              "html": "Set <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-5\">pending makeReadOnly tuple</a> to (<var data-type=\"Promise\">p</var>, <code>this</code>)."
             },
             {
               "html": "Run the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-start-the-nfc-make-read-only\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-start-the-nfc-make-read-only-1\">start the NFC make read-only</a> steps whenever an\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-nfc-tag\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-nfc-tag-32\">NFC tag</a> <var>device</var> comes within communication range."
@@ -930,7 +924,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Let <var data-type=\"Promise\">p</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-4\">pending makeReadOnly tuple</a>'s promise."
+          "html": "Let <var data-type=\"Promise\">p</var> be the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-pending-makereadonly-tuple\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-pending-makereadonly-tuple-6\">pending makeReadOnly tuple</a>'s promise."
         },
         {
           "html": "If the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-nfc-tag\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-nfc-tag-34\">NFC tag</a> in proximity range does not expose\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-ndef\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-ndef-9\">NDEF</a> technology for formatting, then\n            reject <var data-type=\"Promise\">p</var> with a \"<a data-link-type=\"exception\" data-cite=\"webidl\" data-xref-type=\"exception\" data-cite-path=\"\" data-cite-frag=\"notsupportederror\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\"><code>NotSupportedError</code></a>\" and\n            return <var data-type=\"Promise\">p</var>."
@@ -944,6 +938,9 @@
           "steps": [
             {
               "html": "Make <var>device</var> permanently read-only, using the\n                <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-nfc-adapter\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-nfc-adapter-14\">NFC adapter</a> in communication range with <var>device</var>."
+            },
+            {
+              "html": "If the operation fails, reject <var data-type=\"Promise\">p</var> with\n                \"<a data-link-type=\"exception\" data-cite=\"webidl\" data-xref-type=\"exception\" data-cite-path=\"\" data-cite-frag=\"networkerror\" href=\"https://webidl.spec.whatwg.org/#networkerror\"><code>NetworkError</code></a>\"\n                and abort these steps."
             },
             {
               "html": "When the operation has completed, resolve <var data-type=\"Promise\">p</var>."
@@ -1165,13 +1162,13 @@
             },
             {
               "html": "If <var data-type=\"boolean\">messageEnd</var> is true,",
-              "rationale": "if",
+              "rationale": "check",
               "steps": [
                 {
-                  "html": "If <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-check-parsed-records\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-check-parsed-records-1\">check parsed records</a> given <var>records</var> and <var data-type=\"string\">context</var>\n                throws an <var>error</var>, reject <var>promise</var> with <var>error</var> and abort these\n                steps."
+                  "html": "<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-check-parsed-records\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-check-parsed-records-1\">Check parsed records</a> given <var>records</var> and <var data-type=\"string\">context</var>."
                 },
                 {
-                  "html": "Otherwise abort these sub-steps (terminate the loop)."
+                  "html": "Abort these sub-steps (terminate the loop)."
                 }
               ]
             }
@@ -1227,29 +1224,29 @@
           ]
         },
         {
-          "html": "If <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>1</code> (<a data-link-type=\"dfn|abstract-op\" href=\"https://w3c-cg.github.io/web-nfc/#dfn-well-known-type-record\" class=\"internalDFN\" id=\"ref-for-dfn-well-known-type-record-18\">well-known type record</a>), then",
+          "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>1</code> (<a data-link-type=\"dfn|abstract-op\" href=\"https://w3c-cg.github.io/web-nfc/#dfn-well-known-type-record\" class=\"internalDFN\" id=\"ref-for-dfn-well-known-type-record-18\">well-known type record</a>), then",
           "rationale": "if",
           "steps": [
             {
               "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>T</code>\" (<code>0x54</code>)</strong>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-text-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-text-record-1\">parse an NDEF text record</a> on <var>ndef</var>."
             },
             {
-              "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>U</code>\" (<code>0x55</code>)</strong>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-url-record-1\">parse an NDEF URL record</a> on <var>ndef</var>."
+              "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>U</code>\" (<code>0x55</code>)</strong>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-url-record-1\">parse an NDEF URL record</a> on <var>ndef</var>."
             },
             {
-              "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>Sp</code>\" (<code>0x53</code> <code>0x70</code>)</strong>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-smart-poster-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-smart-poster-record-1\">parse an NDEF smart-poster record</a> on <var>ndef</var>."
+              "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>Sp</code>\" (<code>0x53</code> <code>0x70</code>)</strong>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-smart-poster-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-smart-poster-record-1\">parse an NDEF smart-poster record</a> on <var>ndef</var>."
             },
             {
-              "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>s</code>\" (<code>0x73</code>)</strong>\n            and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-size-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-size-record-1\">parse a smart-poster size record</a> on <var>ndef</var>."
+              "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>s</code>\" (<code>0x73</code>)</strong>\n            and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-size-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-size-record-1\">parse a smart-poster size record</a> on <var>ndef</var>."
             },
             {
-              "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>t</code>\" (<code>0x74</code>)</strong>\n            and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-type-record-1\">parse a smart-poster type record</a> on <var>ndef</var>."
+              "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>t</code>\" (<code>0x74</code>)</strong>\n            and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-type-record-1\">parse a smart-poster type record</a> on <var>ndef</var>."
             },
             {
-              "html": "If <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>act</code>\" (<code>0x61</code> <code>0x63</code> <code>0x74</code>)\n            </strong> and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-action-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-action-record-1\">parse a smart-poster action record</a> on <var>ndef</var>."
+              "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"string\">type</var> is <strong>\"<code>act</code>\" (<code>0x61</code> <code>0x63</code> <code>0x74</code>)\n            </strong> and if <var data-type=\"string\">context</var> is equal to <code>\"smart-poster\"</code>,\n            set <var data-type=\"NDEFRecord\">record</var> to the result of running\n            <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-a-smart-poster-action-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-a-smart-poster-action-record-1\">parse a smart-poster action record</a> on <var>ndef</var>."
             },
             {
-              "html": "If running the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-local-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-local-type-2\">validate local type</a> steps on\n            <var>ndef</var>'s <var data-type=\"string\">type</var> returns true,",
+              "html": "Otherwise, if running the <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-validate-local-type\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-local-type-2\">validate local type</a> steps on\n            <var>ndef</var>'s <var data-type=\"string\">type</var> returns true,",
               "rationale": "if",
               "steps": [
                 {
@@ -1266,19 +1263,22 @@
           ]
         },
         {
-          "html": "If <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>2</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-mime-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-mime-type-record-7\">MIME type record</a>), then\n        set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-mime-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-mime-type-record-1\">parse an NDEF MIME type record</a> on <var>ndef</var>, or make sure that\n        the underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var>\n        object's properties."
+          "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>2</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-mime-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-mime-type-record-7\">MIME type record</a>), then\n        set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-mime-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-mime-type-record-1\">parse an NDEF MIME type record</a> on <var>ndef</var>, or make sure that\n        the underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var>\n        object's properties."
         },
         {
-          "html": "If <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>3</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-absolute-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-absolute-url-record-6\">absolute-URL record</a>),\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-absolute-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-absolute-url-record-1\">parse an NDEF absolute-URL record</a> on <var>ndef</var>."
+          "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>3</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-absolute-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-absolute-url-record-6\">absolute-URL record</a>),\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-absolute-url-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-absolute-url-record-1\">parse an NDEF absolute-URL record</a> on <var>ndef</var>."
         },
         {
-          "html": "If <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>4</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-external-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-external-type-record-7\">external type record</a>),\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-external-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-external-type-record-1\">parse an NDEF external type record</a> on <var>ndef</var>, or make sure that\n        the underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var>\n        object's properties."
+          "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>4</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-external-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-external-type-record-7\">external type record</a>),\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-external-type-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-external-type-record-1\">parse an NDEF external type record</a> on <var>ndef</var>, or make sure that\n        the underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var>\n        object's properties."
         },
         {
-          "html": "If <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>5</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-unknown-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-unknown-record-5\">unknown record</a>)\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-unknown-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-unknown-record-1\">parse an NDEF unknown record</a> on <var>ndef</var>, or make sure that the\n        underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var> object's\n        properties."
+          "html": "Otherwise, if <var>ndef</var>'s <var data-type=\"number\">typeNameField</var> is <code>5</code> (<a href=\"https://w3c-cg.github.io/web-nfc/#dfn-unknown-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-unknown-record-5\">unknown record</a>)\n        then set <var data-type=\"NDEFRecord\">record</var> to the result of running\n        <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-parse-an-ndef-unknown-record\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-parse-an-ndef-unknown-record-1\">parse an NDEF unknown record</a> on <var>ndef</var>, or make sure that the\n        underlying platform provides equivalent values to the <var data-type=\"NDEFRecord\">record</var> object's\n        properties."
         },
         {
           "html": "Otherwise <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a>."
+        },
+        {
+          "html": "Return <var data-type=\"NDEFRecord\">record</var>."
         }
       ]
     },
@@ -1307,7 +1307,7 @@
           "html": "Let <var data-type=\"string\">language</var> be the result of running <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ascii-decode\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-decode\">ASCII decode</a>\n        on second <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\">byte</a> to the <var data-type=\"octet\">languageLength</var> + <code>1</code> byte, inclusive."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of the rest of the\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-28\">PAYLOAD field</a> (excluding <var data-type=\"byte\">header</var> and <var data-type=\"octet\">languageLength</var> number of bytes)."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of the rest of the\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-28\">PAYLOAD field</a> (excluding <var data-type=\"byte\">header</var> and <var data-type=\"octet\">languageLength</var> number of bytes)."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-lang\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-lang-3\"><code>lang</code></a> to <var data-type=\"string\">language</var>."
@@ -1339,7 +1339,7 @@
           "html": "If <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-29\">PAYLOAD field</a> is not present,\n        set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-11\"><code>data</code></a> to null and return <var data-type=\"NDEFRecord\">record</var>."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-30\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-30\">PAYLOAD field</a>."
         },
         {
           "html": "Let <var data-type=\"byte\">prefixByte</var> be the value of the first <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\">byte</a> of\n        <var data-type=\"byte sequence\">buffer</var>."
@@ -1380,7 +1380,7 @@
           "html": "If <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-31\">PAYLOAD field</a> is not present, set\n        <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-14\"><code>data</code></a> to null and return <var data-type=\"NDEFRecord\">record</var>."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-32\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-32\">PAYLOAD field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-15\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1406,7 +1406,7 @@
           "html": "If <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-33\">PAYLOAD field</a> has not exactly 4 bytes,\n        <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a>."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-34\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-34\">PAYLOAD field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-17\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1429,7 +1429,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-10\"><code>mediaType</code></a> to null."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-35\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-35\">PAYLOAD field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-18\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1455,7 +1455,7 @@
           "html": "If <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-36\">PAYLOAD field</a> has not exactly 1 byte,\n        <a data-link-type=\"dfn\" data-link-for=\"exception\" data-xref-for=\"exception\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"dfn-throw\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\">throw</a> a <a data-xref-type=\"_IDL_\" data-link-type=\"exception\" data-lt=\"TypeError\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"exceptiondef-typeerror\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\"><code>TypeError</code></a>."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-37\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-37\">PAYLOAD field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-19\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1478,7 +1478,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-12\"><code>mediaType</code></a> to null."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-38\">PAYLOAD field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n        <var>ndef</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-38\">PAYLOAD field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-20\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1501,7 +1501,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-13\"><code>mediaType</code></a> to the\n          result of <a data-cite=\"mimesniff\" data-cite-path=\"\" data-cite-frag=\"serialize-a-mime-type\" data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#serialize-a-mime-type\">serialize a MIME type</a> with <var>mimeType</var> as\n          the input."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-39\">PAYLOAD field</a> if that exists, or otherwise\n          null."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-39\">PAYLOAD field</a> if that exists, or otherwise\n          null."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-21\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1524,7 +1524,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-14\"><code>mediaType</code></a> to null."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-type-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-type-field-22\">TYPE field</a>."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-type-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-type-field-22\">TYPE field</a>."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-22\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1556,7 +1556,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-15\"><code>mediaType</code></a> to null."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-40\">PAYLOAD field</a> if that exists, or otherwise\n          null."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-40\">PAYLOAD field</a> if that exists, or otherwise\n          null."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-23\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."
@@ -1579,7 +1579,7 @@
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-mediatype\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-mediatype-16\"><code>mediaType</code></a> to null."
         },
         {
-          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecords</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-41\">PAYLOAD field</a> if that exists, or otherwise\n          null."
+          "html": "Let <var data-type=\"byte sequence\">buffer</var> be the <a data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"byte-sequence\" data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\">byte sequence</a> of\n          <var>ndefRecord</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dfn-payload-field\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-payload-field-41\">PAYLOAD field</a> if that exists, or otherwise\n          null."
         },
         {
           "html": "Set <var data-type=\"NDEFRecord\">record</var>'s <a href=\"https://w3c-cg.github.io/web-nfc/#dom-ndefrecord-data\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dom-ndefrecord-data-24\"><code>data</code></a> to <var data-type=\"byte sequence\">buffer</var>."

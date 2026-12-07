@@ -27,6 +27,11 @@
       "https://github.com/w3c/long-animation-frames": {},
       "https://github.com/w3c/long-animation-frames/issues": {},
       "https://html.spec.whatwg.org/multipage/": {},
+      "https://html.spec.whatwg.org/multipage/webappapis.html": {
+        "anchors": [
+          "hostloadimportedmodule"
+        ]
+      },
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
       },
@@ -46,6 +51,12 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "specShortname": "performance-timeline"
+      },
+      "https://w3c.github.io/timing-entrytypes-registry/": {
+        "anchors": [
+          "registry"
+        ],
+        "specShortname": "timing-entrytypes-registry"
       },
       "https://w3c.github.io/uievents/": {
         "specShortname": "uievents"
@@ -121,11 +132,11 @@
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
           "fully-active",
-          "node-navigable",
           "ancestor-navigables",
-          "nav-top",
           "nav-document",
-          "concept-document-bc"
+          "node-navigable",
+          "concept-document-bc",
+          "nav-top"
         ]
       },
       "https://html.spec.whatwg.org/multipage/iframe-embed-object.html": {
@@ -140,16 +151,14 @@
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
-          "concept-document-window",
           "window",
-          "dom-document-2"
+          "concept-document-window"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
           "concept-task",
           "concept-relevant-global",
-          "concept-relevant-realm",
           "classic-script",
           "concept-script",
           "concept-script-base-url",
@@ -158,6 +167,7 @@
           "concept-settings-object-global",
           "relevant-settings-object",
           "concept-settings-object-cross-origin-isolated-capability",
+          "concept-relevant-realm",
           "concept-settings-object-time-origin",
           "concept-realm-settings-object",
           "settings-object",
@@ -173,14 +183,14 @@
           "list-is-empty",
           "list-append",
           "list-iterate",
-          "list",
-          "list-contain",
           "string-concatenate",
           "struct",
           "struct-item",
           "stack",
+          "list",
           "assert",
           "list-empty",
+          "list-contain",
           "stack-push",
           "stack-pop",
           "implementation-defined",
@@ -225,18 +235,15 @@
         ],
         "specShortname": "hr-time-3"
       },
-      "https://w3c.github.io/longtasks/": {
-        "anchors": [
-          "long-task"
-        ]
-      },
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
           "painttimingmixin",
           "dom-painttimingmixin-painttime",
-          "paint-timing-info",
           "paint-timing-eligible",
-          "painttimingmixin-paint-timing-info"
+          "paint-timing-info",
+          "queue-a-paint-timed-performanceentry",
+          "painttimingmixin-paint-timing-info",
+          "rendering-update-end-time"
         ],
         "specShortname": "paint-timing"
       },
@@ -246,6 +253,10 @@
           "dom-performanceentry-starttime",
           "dom-performanceentry-duration",
           "supportedentrytypes-attribute",
+          "dom-performanceentry-entrytype",
+          "dfn-maxbuffersize",
+          "dfn-availablefromtimeline",
+          "dfn-should-add-entry",
           "dfn-queue-a-performanceentry"
         ],
         "specShortname": "performance-timeline"
@@ -266,18 +277,25 @@
           "idl-object",
           "this",
           "idl-long-long",
+          "dfn-create-frozen-array",
           "dfn-callback-function",
           "dfn-identifier",
           "Function",
+          "dfn-interface",
           "idl-promise",
           "dfn-attribute",
           "dfn-regular-operation",
           "dfn-static-operation",
-          "dfn-interface",
           "resolve",
           "reject"
         ],
         "specShortname": "webidl"
+      },
+      "https://wicg.github.io/longtasks/": {
+        "anchors": [
+          "long-task"
+        ],
+        "specShortname": "longtasks"
       }
     }
   }
