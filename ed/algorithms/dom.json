@@ -7,7 +7,7 @@
     {
       "name": "ordered set parser",
       "href": "https://dom.spec.whatwg.org/#concept-ordered-set-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-ordered-set-parser\">ordered set parser</dfn> takes a string\n<var>input</var> and then runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-ordered-set-parser\">ordered set parser</dfn> takes <var>input</var> (a\nstring) and then runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -27,7 +27,7 @@
     {
       "name": "scope-match a selectors string",
       "href": "https://dom.spec.whatwg.org/#scope-match-a-selectors-string",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"scope-match-a-selectors-string\">scope-match a selectors string</dfn> given a string <var>selectors</var> against a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node\">node</a> <var>node</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"scope-match-a-selectors-string\">scope-match a selectors string</dfn> given <var>selectors</var> (a string) against\n<var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -76,7 +76,7 @@
     {
       "name": "validate and extract",
       "href": "https://dom.spec.whatwg.org/#validate-and-extract",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-and-extract\">validate and extract</dfn> a <var>namespace</var> and <var>qualifiedName</var>, given a\n<var>context</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-and-extract\">validate and extract</dfn> <var>namespace</var> and <var>qualifiedName</var>, given\n<var>context</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -254,7 +254,7 @@
     {
       "name": "Event/initialize",
       "href": "https://dom.spec.whatwg.org/#concept-event-initialize",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-initialize\">initialize</dfn> an <var>event</var>, with\n<var>type</var>, <var>bubbles</var>, and <var>cancelable</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-initialize\">initialize</dfn> <var>event</var>, given\n<var>type</var>, <var>bubbles</var>, and <var>cancelable</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -331,7 +331,7 @@
     {
       "name": "creating an event",
       "href": "https://dom.spec.whatwg.org/#concept-event-create",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating an event|create an event\" id=\"concept-event-create\">create an event</dfn>\nusing <var>eventInterface</var>, which must be either <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event①①\">Event</a></code> or an interface that inherits from\nit, and optionally given a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm\">realm</a> <var>realm</var>, run these steps:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating an event|create an event\" id=\"concept-event-create\">create an event</dfn>\ngiven <var>eventInterface</var> (<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event①①\">Event</a></code> or an interface that inherits from it) and an optional\n<var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm\">realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -354,7 +354,7 @@
     {
       "name": "inner event creation steps",
       "href": "https://dom.spec.whatwg.org/#inner-event-creation-steps",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"inner-event-creation-steps\">inner event creation steps</dfn>, given an <var>eventInterface</var>,\n<var>realm</var>, <var>time</var>, and <var>dictionary</var>, are as follows:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"inner-event-creation-steps\">inner event creation steps</dfn>, given <var>eventInterface</var>,\n<var>realm</var>, <var>time</var>, and <var>dictionary</var>, are as follows:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -380,7 +380,7 @@
     {
       "name": "Event/flatten",
       "href": "https://dom.spec.whatwg.org/#concept-flatten-options",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-flatten-options\">flatten</dfn> <var>options</var>, run these\nsteps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-flatten-options\">flatten</dfn> <var>options</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -394,7 +394,7 @@
     {
       "name": "Event/flatten more",
       "href": "https://dom.spec.whatwg.org/#event-flatten-more",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"event-flatten-more\">flatten more</dfn> <var>options</var>, run these\nsteps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Event\" data-dfn-type=\"dfn\" data-export=\"\" id=\"event-flatten-more\">flatten more</dfn> <var>options</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -429,7 +429,7 @@
     {
       "name": "default passive value",
       "href": "https://dom.spec.whatwg.org/#default-passive-value",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"default-passive-value\">default passive value</dfn>, given an event type <var>type</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget①⑨\">EventTarget</a></code>\n<var>eventTarget</var>, is determined as follows:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"default-passive-value\">default passive value</dfn>, given <var>type</var> (a string) and <var>eventTarget</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget①⑨\">EventTarget</a></code>), is determined as follows:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -443,7 +443,7 @@
     {
       "name": "add an event listener",
       "href": "https://dom.spec.whatwg.org/#add-an-event-listener",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"add-an-event-listener\">add an event listener</dfn>, given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②⓪\">EventTarget</a></code> object\n<var>eventTarget</var> and an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener①⑥\">event listener</a> <var>listener</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"add-an-event-listener\">add an event listener</dfn>, given <var>eventTarget</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②⓪\">EventTarget</a></code>\nobject) and <var>listener</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener①⑥\">event listener</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -489,7 +489,7 @@
     {
       "name": "remove an event listener",
       "href": "https://dom.spec.whatwg.org/#remove-an-event-listener",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"remove-an-event-listener\">remove an event listener</dfn>, given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②①\">EventTarget</a></code> object\n<var>eventTarget</var> and an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener①⑨\">event listener</a> <var>listener</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"remove-an-event-listener\">remove an event listener</dfn>, given <var>eventTarget</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②①\">EventTarget</a></code>\nobject) and <var>listener</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener①⑨\">event listener</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -503,7 +503,7 @@
     {
       "name": "remove all event listeners",
       "href": "https://dom.spec.whatwg.org/#remove-all-event-listeners",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"remove-all-event-listeners\">remove all event listeners</dfn>, given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②②\">EventTarget</a></code> object\n<var>eventTarget</var>: <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">for each</a> <var>listener</var> of <var>eventTarget</var>’s\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#eventtarget-event-listener-list\" id=\"ref-for-eventtarget-event-listener-list⑤\">event listener list</a>: <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#remove-an-event-listener\" id=\"ref-for-remove-an-event-listener①\">remove an event listener</a> with\n<var>eventTarget</var> and <var>listener</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"remove-all-event-listeners\">remove all event listeners</dfn>, given <var>eventTarget</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②②\">EventTarget</a></code>\nobject): <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">for each</a> <var>listener</var> of <var>eventTarget</var>’s\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#eventtarget-event-listener-list\" id=\"ref-for-eventtarget-event-listener-list⑤\">event listener list</a>: <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#remove-an-event-listener\" id=\"ref-for-remove-an-event-listener①\">remove an event listener</a> with\n<var>eventTarget</var> and <var>listener</var>.",
       "rationale": "To <dfn>"
     },
     {
@@ -540,7 +540,7 @@
     {
       "name": "legacy-obtain service worker fetch event listener callbacks",
       "href": "https://dom.spec.whatwg.org/#legacy-obtain-service-worker-fetch-event-listener-callbacks",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"legacy-obtain-service-worker-fetch-event-listener-callbacks\">legacy-obtain service worker fetch event listener callbacks</dfn> given a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/ServiceWorker/#serviceworkerglobalscope\" id=\"ref-for-serviceworkerglobalscope②\">ServiceWorkerGlobalScope</a></code> <var>global</var>, run these steps. They return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤\">list</a> of\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#callbackdef-eventlistener\" id=\"ref-for-callbackdef-eventlistener④\">EventListener</a></code> objects.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"legacy-obtain-service-worker-fetch-event-listener-callbacks\">legacy-obtain service worker fetch event listener callbacks</dfn> given\n<var>global</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/ServiceWorker/#serviceworkerglobalscope\" id=\"ref-for-serviceworkerglobalscope②\">ServiceWorkerGlobalScope</a></code>), run these steps. They return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤\">list</a>\nof <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#callbackdef-eventlistener\" id=\"ref-for-callbackdef-eventlistener④\">EventListener</a></code> objects.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -557,7 +557,7 @@
     {
       "name": "dispatch",
       "href": "https://dom.spec.whatwg.org/#concept-event-dispatch",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-dispatch\">dispatch</dfn> an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event④⑧\">event</a> <var>event</var> to an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②③\">EventTarget</a></code> object <var>target</var>, with an optional <var>legacy target override flag</var> and\nan optional <var>legacyOutputDidListenersThrowFlag</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-dispatch\">dispatch</dfn> <var>event</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event④⑧\">event</a>) to\n<var>target</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②③\">EventTarget</a></code> object), given an optional\n<var>legacy target override flag</var> and an optional <var>legacyOutputDidListenersThrowFlag</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -769,7 +769,7 @@
     {
       "name": "append to an event path",
       "href": "https://dom.spec.whatwg.org/#concept-event-path-append",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-path-append\">append to an event path</dfn>, given an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event④⑨\">event</a> <var>event</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②⑤\">EventTarget</a></code> object <var>invocationTarget</var>, a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑥\">potential event target</a> <var>shadowAdjustedTarget</var>, a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑦\">potential event target</a>\n<var>relatedTarget</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑧\">potential event targets</a>\n<var>touchTargets</var>, and a boolean <var>slotInClosedTree</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-path-append\">append to an event path</dfn>, given\n<var>event</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event④⑨\">event</a>), <var>invocationTarget</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget②⑤\">EventTarget</a></code> object),\n<var>shadowAdjustedTarget</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑥\">potential event target</a>), <var>relatedTarget</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑦\">potential event target</a>), <var>touchTargets</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a> of\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#potential-event-target\" id=\"ref-for-potential-event-target⑧\">potential event targets</a>), and <var>slotInClosedTree</var> (a boolean):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -792,7 +792,7 @@
     {
       "name": "invoke",
       "href": "https://dom.spec.whatwg.org/#concept-event-listener-invoke",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-listener-invoke\">invoke</dfn>, given an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#event-path-item\" id=\"ref-for-event-path-item③\">event path item</a>\n<var>pathItem</var>, an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event⑤⓪\">event</a> <var>event</var>, a string <var>phase</var>, and an optional\n<var>legacyOutputDidListenersThrowFlag</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-listener-invoke\">invoke</dfn>, given <var>pathItem</var> (an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#event-path-item\" id=\"ref-for-event-path-item③\">event path item</a>), <var>event</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event⑤⓪\">event</a>), <var>phase</var> (a string), and an\noptional <var>legacyOutputDidListenersThrowFlag</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -848,7 +848,7 @@
     {
       "name": "inner invoke",
       "href": "https://dom.spec.whatwg.org/#concept-event-listener-inner-invoke",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-listener-inner-invoke\">inner invoke</dfn>, given an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event⑤①\">event</a> <var>event</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener②⑦\">event listeners</a> <var>listeners</var>, a\nstring <var>phase</var>, a boolean <var>invocationTargetInShadowTree</var>, and an optional\n<var>legacyOutputDidListenersThrowFlag</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-event-listener-inner-invoke\">inner invoke</dfn>, given\n<var>event</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event\" id=\"ref-for-concept-event⑤①\">event</a>), <var>listeners</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a> of\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-listener\" id=\"ref-for-concept-event-listener②⑦\">event listeners</a>), <var>phase</var> (a string), <var>invocationTargetInShadowTree</var> (a\nboolean), and an optional <var>legacyOutputDidListenersThrowFlag</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -934,7 +934,7 @@
     {
       "name": "fire an event",
       "href": "https://dom.spec.whatwg.org/#concept-event-fire",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-fire\">fire an event</dfn> named <var>e</var> at <var>target</var>,\noptionally using an <var>eventConstructor</var>, with a description of how IDL attributes are to be\ninitialized, and a <var>legacy target override flag</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-event-fire\">fire an event</dfn> named <var>e</var> at <var>target</var>,\noptionally using an <var>eventConstructor</var>, with a description of how IDL attributes are to be\ninitialized, and a <var>legacy target override flag</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -989,7 +989,7 @@
     {
       "name": "AbortController/signal abort",
       "href": "https://dom.spec.whatwg.org/#abortcontroller-signal-abort",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortController\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortcontroller-signal-abort\">signal abort</dfn> on an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortcontroller\" id=\"ref-for-abortcontroller⑤\">AbortController</a></code>\n<var>controller</var> with an optional <var>reason</var>, <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-signal-abort\" id=\"ref-for-abortsignal-signal-abort\">signal abort</a> on\n<var>controller</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortcontroller-signal\" id=\"ref-for-abortcontroller-signal②\">signal</a> with <var>reason</var> if it is given.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortController\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortcontroller-signal-abort\">signal abort</dfn> on <var>controller</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortcontroller\" id=\"ref-for-abortcontroller⑤\">AbortController</a></code>) given an optional <var>reason</var>, <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-signal-abort\" id=\"ref-for-abortsignal-signal-abort\">signal abort</a> on\n<var>controller</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortcontroller-signal\" id=\"ref-for-abortcontroller-signal②\">signal</a> with <var>reason</var> if it is given.",
       "rationale": "To <dfn>"
     },
     {
@@ -1038,7 +1038,7 @@
     {
       "name": "AbortSignal/add",
       "href": "https://dom.spec.whatwg.org/#abortsignal-add",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortsignal-add\">add</dfn> an algorithm <var>algorithm</var> to an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④⓪\">AbortSignal</a></code>\nobject <var>signal</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortsignal-add\">add</dfn> <var>algorithm</var> (an algorithm) to <var>signal</var>\n(an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④⓪\">AbortSignal</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1052,13 +1052,13 @@
     {
       "name": "AbortSignal/remove",
       "href": "https://dom.spec.whatwg.org/#abortsignal-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortsignal-remove\">remove</dfn> an algorithm <var>algorithm</var> from an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④①\">AbortSignal</a></code> <var>signal</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove①\">remove</a> <var>algorithm</var> from\n<var>signal</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-abort-algorithms\" id=\"ref-for-abortsignal-abort-algorithms②\">abort algorithms</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-export=\"\" id=\"abortsignal-remove\">remove</dfn> <var>algorithm</var> (an algorithm) from\n<var>signal</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④①\">AbortSignal</a></code>), <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove①\">remove</a> <var>algorithm</var> from\n<var>signal</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-abort-algorithms\" id=\"ref-for-abortsignal-abort-algorithms②\">abort algorithms</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "AbortSignal/signal abort",
       "href": "https://dom.spec.whatwg.org/#abortsignal-signal-abort",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"abortsignal-signal-abort\">signal abort</dfn>, given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④②\">AbortSignal</a></code> object <var>signal</var> and\nan optional <var>reason</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"AbortSignal\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"abortsignal-signal-abort\">signal abort</dfn>, given <var>signal</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④②\">AbortSignal</a></code> object)\nand an optional <var>reason</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1099,7 +1099,7 @@
     {
       "name": "run the abort steps",
       "href": "https://dom.spec.whatwg.org/#run-the-abort-steps",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"run-the-abort-steps\">run the abort steps</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④③\">AbortSignal</a></code> <var>signal</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"run-the-abort-steps\">run the abort steps</dfn> for <var>signal</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④③\">AbortSignal</a></code>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1116,7 +1116,7 @@
     {
       "name": "create a dependent abort signal",
       "href": "https://dom.spec.whatwg.org/#create-a-dependent-abort-signal",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-dependent-abort-signal\">create a dependent abort signal</dfn> from a list of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④④\">AbortSignal</a></code> objects\n<var>signals</var>, using <var>signalInterface</var>, which must be either <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④⑤\">AbortSignal</a></code> or an\ninterface that inherits from it, and a <var>realm</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-dependent-abort-signal\">create a dependent abort signal</dfn> from <var>signals</var> (a list of\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④④\">AbortSignal</a></code> objects), given <var>signalInterface</var> (<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#abortsignal\" id=\"ref-for-abortsignal④⑤\">AbortSignal</a></code> or an interface that\ninherits from it) and <var>realm</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1169,7 +1169,7 @@
     {
       "name": "Node/length",
       "href": "https://dom.spec.whatwg.org/#concept-node-length",
-      "html": "To determine the <dfn class=\"dfn-paneled\" data-dfn-for=\"Node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-length\">length</dfn> of a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤\">node</a>\n<var>node</var>, run these steps:",
+      "html": "To determine the <dfn class=\"dfn-paneled\" data-dfn-for=\"Node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-length\">length</dfn> of <var>node</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤\">node</a>):",
       "rationale": "if",
       "steps": [
         {
@@ -1249,7 +1249,7 @@
     {
       "name": "find a slot",
       "href": "https://dom.spec.whatwg.org/#find-a-slot",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-slot\">find a slot</dfn> for a given <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slotable\" id=\"ref-for-concept-slotable①⓪\">slottable</a> <var>slottable</var> and an optional\nboolean <var>open</var> (default false):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-slot\">find a slot</dfn> for <var>slottable</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slotable\" id=\"ref-for-concept-slotable①⓪\">slottable</a>) given\n<var>open</var> (a boolean) with default false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1275,7 +1275,7 @@
     {
       "name": "find slottables",
       "href": "https://dom.spec.whatwg.org/#find-slotables",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"find-slotables\">find slottables</dfn> for a given <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①③\">slot</a>\n<var>slot</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"find-slotables\">find slottables</dfn> for <var>slot</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①③\">slot</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1319,7 +1319,7 @@
     {
       "name": "find flattened slottables",
       "href": "https://dom.spec.whatwg.org/#find-flattened-slotables",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"find-flattened-slotables\">find flattened slottables</dfn> for a given\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①④\">slot</a> <var>slot</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"find-flattened-slotables\">find flattened slottables</dfn> for <var>slot</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①④\">slot</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1363,7 +1363,7 @@
     {
       "name": "assign slottables",
       "href": "https://dom.spec.whatwg.org/#assign-slotables",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"assign-slotables\">assign slottables</dfn> for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①⑥\">slot</a> <var>slot</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"assign-slotables\">assign slottables</dfn> for <var>slot</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①⑥\">slot</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1383,7 +1383,7 @@
     {
       "name": "assign a slot",
       "href": "https://dom.spec.whatwg.org/#assign-a-slot",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"assign-a-slot\">assign a slot</dfn>, given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slotable\" id=\"ref-for-concept-slotable①⑤\">slottable</a> <var>slottable</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"assign-a-slot\">assign a slot</dfn>, given <var>slottable</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slotable\" id=\"ref-for-concept-slotable①⑤\">slottable</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1397,7 +1397,7 @@
     {
       "name": "signal a slot change",
       "href": "https://dom.spec.whatwg.org/#signal-a-slot-change",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"signal-a-slot-change\">signal a slot change</dfn>, for a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①⑨\">slot</a> <var>slot</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"signal-a-slot-change\">signal a slot change</dfn>, for <var>slot</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-slot\" id=\"ref-for-concept-slot①⑨\">slot</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1411,7 +1411,7 @@
     {
       "name": "ensure pre-insert validity",
       "href": "https://dom.spec.whatwg.org/#concept-node-ensure-pre-insertion-validity",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-node-ensure-pre-insertion-validity\">ensure pre-insert validity</dfn> given a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③④\">node</a> <var>node</var>, a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑤\">node</a> <var>parent</var>, null or a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑥\">node</a> <var>child</var>, and a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑦\">nodes</a>\n<var>childrenToExclude</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-node-ensure-pre-insertion-validity\">ensure pre-insert validity</dfn> given\n<var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③④\">node</a>), <var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑤\">node</a>), <var>child</var>\n(null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑥\">node</a>), and <var>childrenToExclude</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a> of\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node③⑦\">nodes</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1479,7 +1479,7 @@
     {
       "name": "pre-insert",
       "href": "https://dom.spec.whatwg.org/#concept-node-pre-insert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-pre-insert\">pre-insert</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑤\">node</a> <var>node</var>\ninto a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑥\">node</a> <var>parent</var> before null or <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑦\">node</a> <var>child</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-pre-insert\">pre-insert</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑤\">node</a>)\ninto <var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑥\">node</a>) before <var>child</var> (null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node④⑦\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1502,7 +1502,7 @@
     {
       "name": "insert",
       "href": "https://dom.spec.whatwg.org/#concept-node-insert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-insert\">insert</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤③\">node</a> <var>node</var> into a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤④\">node</a> <var>parent</var> before null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤⑤\">node</a> <var>child</var>, with an\noptional boolean <dfn class=\"dfn-paneled\" data-dfn-for=\"insert\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"insert-suppressobservers\"><var>suppressObservers</var></dfn> (default false):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-insert\">insert</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤③\">node</a>) into\n<var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤④\">node</a>) before <var>child</var> (null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑤⑤\">node</a>), given\n<dfn class=\"dfn-paneled\" data-dfn-for=\"insert\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"insert-suppressobservers\"><var>suppressObservers</var></dfn> (a boolean) with default false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1618,13 +1618,13 @@
     {
       "name": "append",
       "href": "https://dom.spec.whatwg.org/#concept-node-append",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-append\">append</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥①\">node</a> <var>node</var> to a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥②\">node</a> <var>parent</var>: <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-pre-insert\" id=\"ref-for-concept-node-pre-insert\">pre-insert</a> <var>node</var> into <var>parent</var> before\nnull.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-append\">append</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥①\">node</a>) to\n<var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥②\">node</a>): <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-pre-insert\" id=\"ref-for-concept-node-pre-insert\">pre-insert</a> <var>node</var> into <var>parent</var>\nbefore null.",
       "rationale": "To <dfn>"
     },
     {
       "name": "move",
       "href": "https://dom.spec.whatwg.org/#move",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"move\">move</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑥\">node</a> <var>node</var> into a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑦\">node</a>\n<var>newParent</var> before null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑧\">node</a> <var>child</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"move\">move</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑥\">node</a>) into <var>newParent</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑦\">node</a>) before <var>child</var> (null or a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑥⑧\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1743,7 +1743,7 @@
     {
       "name": "replace",
       "href": "https://dom.spec.whatwg.org/#concept-node-replace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-replace\">replace</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦②\">node</a> <var>child</var> with\na <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦③\">node</a> <var>node</var> within a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦④\">node</a> <var>parent</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-replace\">replace</dfn> <var>child</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦②\">node</a>) with\n<var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦③\">node</a>) within <var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦④\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1793,7 +1793,7 @@
     {
       "name": "Node/replace all",
       "href": "https://dom.spec.whatwg.org/#concept-node-replace-all",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-replace-all\">replace all</dfn> with a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑥\">node</a> or\nnull <var>node</var> within a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑦\">node</a> <var>parent</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"Node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-replace-all\">replace all</dfn> with <var>node</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑥\">node</a> or null) within <var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑦\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1822,7 +1822,7 @@
     {
       "name": "pre-remove",
       "href": "https://dom.spec.whatwg.org/#concept-node-pre-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-pre-remove\">pre-remove</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑨\">node</a> <var>child</var>\nfrom a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⓪\">node</a> <var>parent</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-pre-remove\">pre-remove</dfn> <var>child</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑦⑨\">node</a>)\nfrom <var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⓪\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1839,7 +1839,7 @@
     {
       "name": "remove",
       "href": "https://dom.spec.whatwg.org/#concept-node-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-remove\">remove</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧④\">node</a> <var>node</var>, with an\noptional boolean <dfn class=\"dfn-paneled\" data-dfn-for=\"remove\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"remove-suppressobservers\"><var>suppressObservers</var></dfn> (default false):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-remove\">remove</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧④\">node</a>), given\n<dfn class=\"dfn-paneled\" data-dfn-for=\"remove\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"remove-suppressobservers\"><var>suppressObservers</var></dfn> (a boolean) with default false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1916,7 +1916,7 @@
     {
       "name": "get an element by ID",
       "href": "https://dom.spec.whatwg.org/#get-an-element-by-id",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-an-element-by-id\">get an element by ID</dfn>, given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⑤\">node</a> <var>node</var> and a\nstring <var>elementId</var>, return the first <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⑧\">element</a>, in <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" id=\"ref-for-concept-tree-order①④\">tree order</a>, within\n<var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"ref-for-concept-tree-descendant⑥\">descendants</a>, whose <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-id\" id=\"ref-for-concept-id①\">ID</a> is <var>elementId</var>;\notherwise, if there is no such <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⑨\">element</a>, null.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-an-element-by-id\">get an element by ID</dfn>, given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⑤\">node</a>) and\n<var>elementId</var> (a string), return the first <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⑧\">element</a>, in <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-order\" id=\"ref-for-concept-tree-order①④\">tree order</a>, within\n<var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"ref-for-concept-tree-descendant⑥\">descendants</a>, whose <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-id\" id=\"ref-for-concept-id①\">ID</a> is <var>elementId</var>;\notherwise, if there is no such <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⑨\">element</a>, null.",
       "rationale": "To <dfn>"
     },
     {
@@ -1939,7 +1939,7 @@
     {
       "name": "convert nodes into a node",
       "href": "https://dom.spec.whatwg.org/#convert-nodes-into-a-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-nodes-into-a-node\">convert nodes into a node</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①③\">list</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⑦\">nodes</a> and\nstrings <var>nodes</var>, and <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①③\">document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-nodes-into-a-node\">convert nodes into a node</dfn>, given <var>nodes</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①③\">list</a> of\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node⑧⑦\">nodes</a> and strings) and <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①③\">document</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2212,7 +2212,7 @@
     {
       "name": "add transient registered observers",
       "href": "https://dom.spec.whatwg.org/#add-transient-registered-observers",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"add-transient-registered-observers\">add transient registered observers</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⓪⑤\">node</a> <var>node</var> and a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⓪⑥\">node</a> <var>parent</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"add-transient-registered-observers\">add transient registered observers</dfn> given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⓪⑤\">node</a>) and\n<var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⓪⑥\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2250,7 +2250,7 @@
     {
       "name": "remove transient registered observers",
       "href": "https://dom.spec.whatwg.org/#remove-transient-registered-observers",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"remove-transient-registered-observers\">remove transient registered observers</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#mutationobserver\" id=\"ref-for-mutationobserver②\">MutationObserver</a></code> object\n<var>observer</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"remove-transient-registered-observers\">remove transient registered observers</dfn> for <var>observer</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#mutationobserver\" id=\"ref-for-mutationobserver②\">MutationObserver</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2371,7 +2371,7 @@
     {
       "name": "queue a mutation record",
       "href": "https://dom.spec.whatwg.org/#queue-a-mutation-record",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"queue-a-mutation-record\">queue a mutation record</dfn> of <var>type</var> for <var>target</var> with\n<var>name</var>, <var>namespace</var>, <var>oldValue</var>, <var>addedNodes</var>,\n<var>removedNodes</var>, <var>previousSibling</var>, and <var>nextSibling</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"queue-a-mutation-record\">queue a mutation record</dfn> of <var>type</var> for <var>target</var> given\n<var>name</var>, <var>namespace</var>, <var>oldValue</var>, <var>addedNodes</var>,\n<var>removedNodes</var>, <var>previousSibling</var>, and <var>nextSibling</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2430,7 +2430,7 @@
     {
       "name": "queue a tree mutation record",
       "href": "https://dom.spec.whatwg.org/#queue-a-tree-mutation-record",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"queue-a-tree-mutation-record\">queue a tree mutation record</dfn> for <var>target</var> with <var>addedNodes</var>,\n<var>removedNodes</var>, <var>previousSibling</var>, and <var>nextSibling</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"queue-a-tree-mutation-record\">queue a tree mutation record</dfn> for <var>target</var> given <var>addedNodes</var>,\n<var>removedNodes</var>, <var>previousSibling</var>, and <var>nextSibling</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2444,7 +2444,7 @@
     {
       "name": "create a node",
       "href": "https://dom.spec.whatwg.org/#create-a-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-node\">create a node</dfn> that implements an interface <var>interface</var>, given a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①⑤\">document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-node\">create a node</dfn> that implements <var>interface</var> (an interface), given\n<var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document①⑤\">document</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2621,7 +2621,7 @@
     {
       "name": "get text content",
       "href": "https://dom.spec.whatwg.org/#get-text-content",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-text-content\">get text content</dfn> with a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⓪\">node</a> <var>node</var>,\nreturn the following, switching on the interface <var>node</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements⑧\">implements</a>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-text-content\">get text content</dfn> given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⓪\">node</a>), return the\nfollowing, switching on the interface <var>node</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements⑧\">implements</a>:",
       "rationale": ".switch",
       "steps": [
         {
@@ -2654,7 +2654,7 @@
     {
       "name": "string replace all",
       "href": "https://dom.spec.whatwg.org/#string-replace-all",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-replace-all\">string replace all</dfn> with a string <var>string</var> within a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③①\">node</a> <var>parent</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-replace-all\">string replace all</dfn> with <var>string</var> (a string) within\n<var>parent</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③①\">node</a>):",
       "rationale": "let",
       "steps": [
         {
@@ -2671,7 +2671,7 @@
     {
       "name": "set text content",
       "href": "https://dom.spec.whatwg.org/#set-text-content",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-text-content\">set text content</dfn> with a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③②\">node</a> <var>node</var> and a string <var>value</var>,\ndo as defined below, switching on the interface <var>node</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements⑨\">implements</a>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-text-content\">set text content</dfn> given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③②\">node</a>) and\n<var>value</var> (a string), do as defined below, switching on the interface <var>node</var>\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements⑨\">implements</a>:",
       "rationale": ".switch",
       "steps": [
         {
@@ -2754,7 +2754,7 @@
     {
       "name": "clone a node",
       "href": "https://dom.spec.whatwg.org/#concept-node-clone",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-clone\">clone a node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑤\">node</a> <var>node</var>\nand an optional <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②①\">document</a> <dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-document\"><var>document</var></dfn>\n(default <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document②⑧\">node document</a>), boolean\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-subtree\"><var>subtree</var></dfn> (default false), <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑥\">node</a>-or-null\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-parent\"><var>parent</var></dfn> (default null), null or a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry②\">CustomElementRegistry</a></code> object <dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-fallbackregistry\"><var>fallbackRegistry</var></dfn>\n(default null), and null or an algorithm\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-excludedescendant\"><var>excludeDescendant</var></dfn> that takes a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑦\">node</a> and\nreturns a boolean (default null):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-clone\">clone a node</dfn> given <var>node</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑤\">node</a>), <dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-document\"><var>document</var></dfn> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②①\">document</a>) with default <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document②⑧\">node document</a>,\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-subtree\"><var>subtree</var></dfn> (a boolean) with default false,\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-parent\"><var>parent</var></dfn> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑥\">node</a> or null) with default\nnull, <dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-fallbackregistry\"><var>fallbackRegistry</var></dfn> (null or a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry②\">CustomElementRegistry</a></code> object) with default null, and\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone a node\" data-dfn-type=\"dfn\" data-export=\"\" id=\"clone-a-node-excludedescendant\"><var>excludeDescendant</var></dfn> (null or an algorithm that takes a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑦\">node</a> and returns a boolean) with default null:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2819,7 +2819,7 @@
     {
       "name": "clone the children",
       "href": "https://dom.spec.whatwg.org/#clone-the-children",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children\">clone the children</dfn> of a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑧\">node</a> <var>node</var> into a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑨\">node</a> <var>parent</var>, given an optional <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②③\">document</a>\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-document\"><var>document</var></dfn> (default <var>node</var>’s\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document②⑨\">node document</a>), null or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry③\">CustomElementRegistry</a></code> object\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-fallbackregistry\"><var>fallbackRegistry</var></dfn> (default null), and null or\nan algorithm <dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-excludedescendant\"><var>excludeDescendant</var></dfn> that takes a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⓪\">node</a> and returns a boolean (default null):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children\">clone the children</dfn> of <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑧\">node</a>) into <var>parent</var>\n(a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①③⑨\">node</a>), given <dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-document\"><var>document</var></dfn> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②③\">document</a>) with default <var>node</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" id=\"ref-for-concept-node-document②⑨\">node document</a>,\n<dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-fallbackregistry\"><var>fallbackRegistry</var></dfn> (null or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry③\">CustomElementRegistry</a></code>\nobject) with default null, and <dfn class=\"dfn-paneled\" data-dfn-for=\"clone the children\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-the-children-excludedescendant\"><var>excludeDescendant</var></dfn>\n(null or an algorithm that takes a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⓪\">node</a> and returns a boolean) with default null:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2839,7 +2839,7 @@
     {
       "name": "clone a single node",
       "href": "https://dom.spec.whatwg.org/#clone-a-single-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-a-single-node\">clone a single node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④①\">node</a> <var>node</var>,\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②④\">document</a> <var>document</var>, and null or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry④\">CustomElementRegistry</a></code> object\n<var>fallbackRegistry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-a-single-node\">clone a single node</dfn> given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④①\">node</a>),\n<var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document②④\">document</a>), and <var>fallbackRegistry</var> (null or a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry④\">CustomElementRegistry</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3078,7 +3078,7 @@
     {
       "name": "locate a namespace prefix",
       "href": "https://dom.spec.whatwg.org/#locate-a-namespace-prefix",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"locate a namespace prefix|locating a namespace prefix\" id=\"locate-a-namespace-prefix\">locate a namespace prefix</dfn>\nfor an <var>element</var> using <var>namespace</var>, run these steps:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"locate a namespace prefix|locating a namespace prefix\" id=\"locate-a-namespace-prefix\">locate a namespace prefix</dfn>\nfor <var>element</var> given <var>namespace</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -3098,7 +3098,7 @@
     {
       "name": "locate a namespace",
       "href": "https://dom.spec.whatwg.org/#locate-a-namespace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"locate-a-namespace\">locate a namespace</dfn> for a <var>node</var> using <var>prefix</var>, switch on\nthe interface <var>node</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements①④\">implements</a>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"locate-a-namespace\">locate a namespace</dfn> for <var>node</var> given <var>prefix</var>, switch on\nthe interface <var>node</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements①④\">implements</a>:",
       "rationale": ".switch",
       "steps": [
         {
@@ -3287,7 +3287,7 @@
     {
       "name": "list of elements with qualified name qualifiedName",
       "href": "https://dom.spec.whatwg.org/#concept-getelementsbytagname",
-      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbytagname\">list of elements with qualified name <var>qualifiedName</var></dfn>\nfor a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑦\">node</a> <var>root</var> is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection⑥\">HTMLCollection</a></code> returned by the following\nalgorithm:",
+      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbytagname\">list of elements with qualified name <var>qualifiedName</var></dfn>\nfor <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑦\">node</a>) is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection⑥\">HTMLCollection</a></code> returned by the following\nalgorithm:",
       "rationale": "if",
       "steps": [
         {
@@ -3304,7 +3304,7 @@
     {
       "name": "list of elements with namespace namespace and local name localName",
       "href": "https://dom.spec.whatwg.org/#concept-getelementsbytagnamens",
-      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbytagnamens\">list of elements with namespace <var>namespace</var> and local name <var>localName</var></dfn>\nfor a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑧\">node</a> <var>root</var> is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection①①\">HTMLCollection</a></code> returned by the following\nalgorithm:",
+      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbytagnamens\">list of elements with namespace <var>namespace</var> and local name <var>localName</var></dfn>\nfor <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑧\">node</a>) is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection①①\">HTMLCollection</a></code> returned by the following\nalgorithm:",
       "rationale": "if",
       "steps": [
         {
@@ -3327,7 +3327,7 @@
     {
       "name": "list of elements with class names classNames",
       "href": "https://dom.spec.whatwg.org/#concept-getelementsbyclassname",
-      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbyclassname\">list of elements with class names <var>classNames</var></dfn>\nfor a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑨\">node</a> <var>root</var> is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection①⑦\">HTMLCollection</a></code> returned by the following\nalgorithm:",
+      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-getelementsbyclassname\">list of elements with class names <var>classNames</var></dfn>\nfor <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①④⑨\">node</a>) is the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#htmlcollection\" id=\"ref-for-htmlcollection①⑦\">HTMLCollection</a></code> returned by the following\nalgorithm:",
       "rationale": "let",
       "steps": [
         {
@@ -3344,7 +3344,7 @@
     {
       "name": "create a document",
       "href": "https://dom.spec.whatwg.org/#create-a-document",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-document\">create a document</dfn> that implements an interface <var>interface</var>,\ngiven a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm①\">realm</a> <var>realm</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-document\">create a document</dfn> that implements <var>interface</var> (an interface), given\n<var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm①\">realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3398,7 +3398,7 @@
     {
       "name": "flatten element creation options",
       "href": "https://dom.spec.whatwg.org/#flatten-element-creation-options",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"flatten-element-creation-options\">flatten element creation options</dfn>, given a string or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dictdef-elementcreationoptions\" id=\"ref-for-dictdef-elementcreationoptions②\">ElementCreationOptions</a></code>\ndictionary <var>options</var> and a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④④\">document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"flatten-element-creation-options\">flatten element creation options</dfn>, given <var>options</var> (a string or an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dictdef-elementcreationoptions\" id=\"ref-for-dictdef-elementcreationoptions②\">ElementCreationOptions</a></code> dictionary) and <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④④\">document</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3497,7 +3497,7 @@
     {
       "name": "adopt",
       "href": "https://dom.spec.whatwg.org/#concept-node-adopt",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-adopt\">adopt</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑤⑧\">node</a> <var>node</var> into a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④⑨\">document</a> <var>document</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-node-adopt\">adopt</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑤⑧\">node</a>) into\n<var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document④⑨\">document</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3824,7 +3824,7 @@
     {
       "name": "create a doctype",
       "href": "https://dom.spec.whatwg.org/#create-a-doctype",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-doctype\">create a doctype</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑦\">document</a> <var>document</var>, a string\n<var>name</var>, and optionally a string <var>publicId</var> (default the empty string) and a string\n<var>systemId</var> (default the empty string):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-doctype\">create a doctype</dfn> given <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑦\">document</a>),\n<var>name</var> (a string), <var>publicId</var> (a string) with default the empty string, and\n<var>systemId</var> (a string) with default the empty string:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3841,13 +3841,13 @@
     {
       "name": "create a document fragment",
       "href": "https://dom.spec.whatwg.org/#create-a-document-fragment",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-document-fragment\">create a document fragment</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑧\">document</a>\n<var>document</var>: return the result of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#create-a-node\" id=\"ref-for-create-a-node②\">creating a node</a> that implements\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#documentfragment\" id=\"ref-for-documentfragment③⓪\">DocumentFragment</a></code>, given <var>document</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-document-fragment\">create a document fragment</dfn> given <var>document</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑧\">document</a>): return the result of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#create-a-node\" id=\"ref-for-create-a-node②\">creating a node</a> that implements\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#documentfragment\" id=\"ref-for-documentfragment③⓪\">DocumentFragment</a></code>, given <var>document</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "retarget",
       "href": "https://dom.spec.whatwg.org/#retarget",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"retarget|retargeting\" id=\"retarget\">retarget</dfn> an object <var>A</var> against an object\n<var>B</var>, repeat these steps until they return an object:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"retarget|retargeting\" id=\"retarget\">retarget</dfn> <var>A</var> (an object) against\n<var>B</var> (an object), repeat these steps until they return an object:",
       "rationale": "if",
       "steps": [
         {
@@ -3878,7 +3878,7 @@
     {
       "name": "create an element",
       "href": "https://dom.spec.whatwg.org/#concept-create-element",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-create-element\">create an element</dfn>, given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑨\">document</a>\n<var>document</var>, string <var>localName</var>, string-or-null <var>namespace</var>, and\noptionally a string-or-null <var>prefix</var> (default null), string-or-null <var>is</var> (default\nnull), boolean <var>synchronousCustomElements</var> (default false), and \"<code>default</code>\",\nnull, or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑦\">CustomElementRegistry</a></code> object <var>registry</var> (default \"<code>default</code>\"):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-create-element\">create an element</dfn>, given <var>document</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑤⑨\">document</a>), <var>localName</var> (a string), <var>namespace</var> (a string or null),\n<var>prefix</var> (a string or null) with default null, <var>is</var> (a string or null) with\ndefault null, <var>synchronousCustomElements</var> (a boolean) with default false, and\n<var>registry</var> (\"<code>default</code>\", null, or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑦\">CustomElementRegistry</a></code> object) with\ndefault \"<code>default</code>\":",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4043,7 +4043,7 @@
     {
       "name": "create an element internal",
       "href": "https://dom.spec.whatwg.org/#create-an-element-internal",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-element-internal\">create an element internal</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥⓪\">document</a> <var>document</var>, an\ninterface <var>interface</var> a string <var>localName</var>, a string-or-null <var>namespace</var>,\na string-or-null <var>prefix</var>, a string <var>state</var>, a string-or-null <var>is</var>, and\nnull or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑧\">CustomElementRegistry</a></code> object <var>registry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-element-internal\">create an element internal</dfn> given <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥⓪\">document</a>),\n<var>interface</var> (an interface), <var>localName</var> (a string), <var>namespace</var> (a string\nor null), <var>prefix</var> (a string or null), <var>state</var> (a string), <var>is</var> (a string\nor null), and <var>registry</var> (null or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑧\">CustomElementRegistry</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4063,7 +4063,7 @@
     {
       "name": "handle attribute changes",
       "href": "https://dom.spec.whatwg.org/#handle-attribute-changes",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-attribute-changes\">handle attribute changes</dfn> for an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②②\">attribute</a> <var>attribute</var> with\n<var>element</var>, <var>oldValue</var>, and <var>newValue</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-attribute-changes\">handle attribute changes</dfn> for <var>attribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②②\">attribute</a>)\ngiven <var>element</var>, <var>oldValue</var>, and <var>newValue</var>:",
       "rationale": "queue",
       "steps": [
         {
@@ -4080,7 +4080,7 @@
     {
       "name": "change an attribute",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-change",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"change an attribute\" id=\"concept-element-attributes-change\">change</dfn> an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②③\">attribute</a> <var>attribute</var> to <var>value</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"change an attribute\" id=\"concept-element-attributes-change\">change</dfn>\n<var>attribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②③\">attribute</a>) to <var>value</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4097,7 +4097,7 @@
     {
       "name": "append an attribute",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-append",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"append an attribute\" id=\"concept-element-attributes-append\">append</dfn> an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②④\">attribute</a> <var>attribute</var> to an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑤\">element</a> <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"append an attribute\" id=\"concept-element-attributes-append\">append</dfn>\n<var>attribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②④\">attribute</a>) to <var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑤\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4117,7 +4117,7 @@
     {
       "name": "remove an attribute",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-remove",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"remove an attribute\" id=\"concept-element-attributes-remove\">remove</dfn> an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑤\">attribute</a> <var>attribute</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"remove an attribute\" id=\"concept-element-attributes-remove\">remove</dfn>\n<var>attribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑤\">attribute</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4137,7 +4137,7 @@
     {
       "name": "replace an attribute",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-replace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"replace an attribute\" id=\"concept-element-attributes-replace\">replace</dfn> an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑥\">attribute</a> <var>oldAttribute</var> with an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑦\">attribute</a> <var>newAttribute</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"replace an attribute\" id=\"concept-element-attributes-replace\">replace</dfn>\n<var>oldAttribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑥\">attribute</a>) with <var>newAttribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute②⑦\">attribute</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4163,7 +4163,7 @@
     {
       "name": "get an attribute by name",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-get-by-name",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-by-name\">get an attribute by name</dfn> given a\nstring <var>qualifiedName</var> and an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑥\">element</a> <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-by-name\">get an attribute by name</dfn> given\n<var>qualifiedName</var> (a string) and <var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑥\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4177,7 +4177,7 @@
     {
       "name": "get an attribute by namespace and local name",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-get-by-namespace",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-by-namespace\">get an attribute by namespace and local name</dfn>\ngiven null or a string <var>namespace</var>, a string <var>localName</var>, and an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑦\">element</a> <var>element</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-by-namespace\">get an attribute by namespace and local name</dfn>\ngiven <var>namespace</var> (null or a string), <var>localName</var> (a string), and\n<var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑦\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4191,7 +4191,7 @@
     {
       "name": "get an attribute value",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-get-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-value\">get an attribute value</dfn> given an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑧\">element</a> <var>element</var>, a string <var>localName</var>, and an optional null or\nstring <var>namespace</var> (default null):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-get-value\">get an attribute value</dfn> given\n<var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑧\">element</a>), <var>localName</var> (a string), and\n<var>namespace</var> (null or a string) with default null:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4208,7 +4208,7 @@
     {
       "name": "set an attribute",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-set",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-set\">set an attribute</dfn> given an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute③⓪\">attribute</a> <var>attr</var> and an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑨\">element</a> <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-set\">set an attribute</dfn> given <var>attr</var> (an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute③⓪\">attribute</a>) and <var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑧⑨\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4240,7 +4240,7 @@
     {
       "name": "set an attribute value",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-set-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-set-value\">set an attribute value</dfn> given an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨⓪\">element</a> <var>element</var>, a string <var>localName</var>, a string <var>value</var>,\nan optional null or string <var>prefix</var> (default null), and an optional null or string\n<var>namespace</var> (default null):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-set-value\">set an attribute value</dfn> given\n<var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨⓪\">element</a>), <var>localName</var> (a string), <var>value</var> (a\nstring), <var>prefix</var> (null or a string) with default null, and <var>namespace</var> (null or a\nstring) with default null:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4257,7 +4257,7 @@
     {
       "name": "remove an attribute by name",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-remove-by-name",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-remove-by-name\">remove an attribute by name</dfn>\ngiven a string <var>qualifiedName</var> and an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨①\">element</a> <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-remove-by-name\">remove an attribute by name</dfn>\ngiven <var>qualifiedName</var> (a string) and <var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨①\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4274,7 +4274,7 @@
     {
       "name": "remove an attribute by namespace and local name",
       "href": "https://dom.spec.whatwg.org/#concept-element-attributes-remove-by-namespace",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-remove-by-namespace\">remove an attribute by namespace and local name</dfn>\ngiven null or a string <var>namespace</var>, a string <var>localName</var>, and an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨②\">element</a> <var>element</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-element-attributes-remove-by-namespace\">remove an attribute by namespace and local name</dfn>\ngiven <var>namespace</var> (null or a string), <var>localName</var> (a string), and\n<var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element⑨②\">element</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4474,7 +4474,7 @@
     {
       "name": "attach a shadow root",
       "href": "https://dom.spec.whatwg.org/#concept-attach-a-shadow-root",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-attach-a-shadow-root\">attach a shadow root</dfn>, given an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⓪⓪\">element</a>\n<var>element</var>, a string <var>mode</var>, a boolean <var>delegatesFocus</var>, a boolean\n<var>serializable</var>, a string <var>slotAssignment</var>, a boolean <var>clonable</var>, and null\nor a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑨\">CustomElementRegistry</a></code> object <var>registry</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-attach-a-shadow-root\">attach a shadow root</dfn>, given <var>element</var> (an\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⓪⓪\">element</a>), <var>mode</var> (a string), <var>delegatesFocus</var> (a boolean),\n<var>serializable</var> (a boolean), <var>slotAssignment</var> (a string), <var>clonable</var> (a\nboolean), and <var>registry</var> (null or a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#customelementregistry\" id=\"ref-for-customelementregistry①⑨\">CustomElementRegistry</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4611,7 +4611,7 @@
     {
       "name": "insert adjacent",
       "href": "https://dom.spec.whatwg.org/#insert-adjacent",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"insert-adjacent\">insert adjacent</dfn>, given an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⓪②\">element</a> <var>element</var>, string\n<var>where</var>, and a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦③\">node</a> <var>node</var>, run the steps associated with the first\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" id=\"ref-for-ascii-case-insensitive②\">ASCII case-insensitive</a> match for <var>where</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"insert-adjacent\">insert adjacent</dfn>, given <var>element</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①⓪②\">element</a>),\n<var>where</var> (a string), and <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦③\">node</a>), run the steps associated\nwith the first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" id=\"ref-for-ascii-case-insensitive②\">ASCII case-insensitive</a> match for <var>where</var>:",
       "rationale": ".switch",
       "steps": [
         {
@@ -4730,7 +4730,7 @@
     {
       "name": "create an attribute",
       "href": "https://dom.spec.whatwg.org/#create-an-attribute",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-an-attribute\">create an attribute</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥①\">document</a> <var>document</var>, a\nstring <var>localName</var>, and optionally a string-or-null <var>namespace</var> (default null), a\nstring-or-null <var>prefix</var> (default null), and a string <var>value</var> (default the empty\nstring):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-an-attribute\">create an attribute</dfn> given <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥①\">document</a>),\n<var>localName</var> (a string), <var>namespace</var> (a string or null) with default null,\n<var>prefix</var> (a string or null) with default null, and <var>value</var> (a string) with default\nthe empty string:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4747,7 +4747,7 @@
     {
       "name": "set an existing attribute value",
       "href": "https://dom.spec.whatwg.org/#set-an-existing-attribute-value",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-an-existing-attribute-value\">set an existing attribute value</dfn>, given an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute⑤⑤\">attribute</a> <var>attribute</var> and\nstring <var>value</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-an-existing-attribute-value\">set an existing attribute value</dfn>, given <var>attribute</var> (an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-attribute\" id=\"ref-for-concept-attribute⑤⑤\">attribute</a>)\nand <var>value</var> (a string):",
       "rationale": "if",
       "steps": [
         {
@@ -4770,7 +4770,7 @@
     {
       "name": "replace data",
       "href": "https://dom.spec.whatwg.org/#concept-cd-replace",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-cd-replace\">replace data</dfn> of a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦⑦\">node</a> <var>node</var>\nwith an integer <var>offset</var>, integer <var>count</var>, string <var>data</var>, and an optional\nboolean <var>piAttributesAlreadyUpdated</var> (default false):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-cd-replace\">replace data</dfn> of <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦⑦\">node</a>)\ngiven <var>offset</var> (an integer), <var>count</var> (an integer), <var>data</var> (a string), and\n<var>piAttributesAlreadyUpdated</var> (a boolean) with default false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4817,7 +4817,7 @@
     {
       "name": "CharacterData, Text, Comment, ProcessingInstruction/substring data",
       "href": "https://dom.spec.whatwg.org/#concept-cd-substring",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"CharacterData, Text, Comment, ProcessingInstruction\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-cd-substring\">substring data</dfn>\nof a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦⑨\">node</a> <var>node</var> with an integer <var>offset</var> and integer\n<var>count</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"CharacterData, Text, Comment, ProcessingInstruction\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-cd-substring\">substring data</dfn>\nof <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑦⑨\">node</a>) given <var>offset</var> (an integer) and <var>count</var>\n(an integer):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4837,7 +4837,7 @@
     {
       "name": "create a text node",
       "href": "https://dom.spec.whatwg.org/#create-a-text-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-text-node\">create a text node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥②\">document</a> <var>document</var> and a\nstring <var>data</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-text-node\">create a text node</dfn> given <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥②\">document</a>) and\n<var>data</var> (a string):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4854,7 +4854,7 @@
     {
       "name": "split a Text node",
       "href": "https://dom.spec.whatwg.org/#concept-text-split",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split a Text node\" id=\"concept-text-split\">split</dfn> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#text\" id=\"ref-for-text③⑦\">Text</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨③\">node</a> <var>node</var> with integer <var>offset</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"split a Text node\" id=\"concept-text-split\">split</dfn> <var>node</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#text\" id=\"ref-for-text③⑦\">Text</a></code> <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨③\">node</a>) given <var>offset</var> (an integer):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4907,7 +4907,7 @@
     {
       "name": "create a CDATA section node",
       "href": "https://dom.spec.whatwg.org/#create-a-cdata-section-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-cdata-section-node\">create a CDATA section node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥③\">document</a>\n<var>document</var> and a string <var>data</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-cdata-section-node\">create a CDATA section node</dfn> given <var>document</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥③\">document</a>) and <var>data</var> (a string):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4924,7 +4924,7 @@
     {
       "name": "create a processing instruction node",
       "href": "https://dom.spec.whatwg.org/#create-a-processing-instruction-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-processing-instruction-node\">create a processing instruction node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥④\">document</a>\n<var>document</var>, a string <var>target</var>, and a string <var>data</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-processing-instruction-node\">create a processing instruction node</dfn> given <var>document</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥④\">document</a>), <var>target</var> (a string), and <var>data</var> (a string):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4941,7 +4941,7 @@
     {
       "name": "ProcessingInstruction/initialize",
       "href": "https://dom.spec.whatwg.org/#processinginstruction-initialize",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"ProcessingInstruction\" data-dfn-type=\"dfn\" data-export=\"\" id=\"processinginstruction-initialize\">initialize</dfn> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②⓪\">ProcessingInstruction</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑦\">node</a> <var>pi</var>, with <var>target</var> and <var>data</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"ProcessingInstruction\" data-dfn-type=\"dfn\" data-export=\"\" id=\"processinginstruction-initialize\">initialize</dfn> <var>pi</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②⓪\">ProcessingInstruction</a></code> <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑦\">node</a>), given <var>target</var> and <var>data</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4964,7 +4964,7 @@
     {
       "name": "update attributes from data",
       "href": "https://dom.spec.whatwg.org/#update-attributes-from-data",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-attributes-from-data\">update attributes from data</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②①\">ProcessingInstruction</a></code> <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑧\">node</a>\n<var>pi</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-attributes-from-data\">update attributes from data</dfn>, given <var>pi</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②①\">ProcessingInstruction</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑧\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -4984,7 +4984,7 @@
     {
       "name": "update data from attributes",
       "href": "https://dom.spec.whatwg.org/#update-data-from-attributes",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-data-from-attributes\">update data from attributes</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②②\">ProcessingInstruction</a></code> <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑨\">node</a>\n<var>pi</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-data-from-attributes\">update data from attributes</dfn>, given <var>pi</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②②\">ProcessingInstruction</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node①⑨⑨\">node</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5034,7 +5034,7 @@
     {
       "name": "get a processing instruction attribute",
       "href": "https://dom.spec.whatwg.org/#get-a-processing-instruction-attribute",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-a-processing-instruction-attribute\">get a processing instruction attribute</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②③\">ProcessingInstruction</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⓪⓪\">node</a> <var>pi</var> and a string <var>name</var>: return <var>pi</var>’s\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-pi-attribute-map\" id=\"ref-for-concept-pi-attribute-map③\">attribute map</a>[<var>name</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default①\">with default</a> null.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-a-processing-instruction-attribute\">get a processing instruction attribute</dfn>, given <var>pi</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#processinginstruction\" id=\"ref-for-processinginstruction②③\">ProcessingInstruction</a></code> <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⓪⓪\">node</a>) and <var>name</var> (a string): return <var>pi</var>’s\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-pi-attribute-map\" id=\"ref-for-concept-pi-attribute-map③\">attribute map</a>[<var>name</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default①\">with default</a> null.",
       "rationale": "To <dfn>"
     },
     {
@@ -5120,7 +5120,7 @@
     {
       "name": "create a comment node",
       "href": "https://dom.spec.whatwg.org/#create-a-comment-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-comment-node\">create a comment node</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥⑤\">document</a> <var>document</var> and\na string <var>data</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"create-a-comment-node\">create a comment node</dfn> given <var>document</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑥⑤\">document</a>)\nand <var>data</var> (a string):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5186,7 +5186,7 @@
     {
       "name": "live range pre-remove steps",
       "href": "https://dom.spec.whatwg.org/#live-range-pre-remove-steps",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"live-range-pre-remove-steps\">live range pre-remove steps</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②①⑤\">node</a> <var>node</var>, are:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"live-range-pre-remove-steps\">live range pre-remove steps</dfn> given <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②①⑤\">node</a>), are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5215,7 +5215,7 @@
     {
       "name": "get the common ancestor",
       "href": "https://dom.spec.whatwg.org/#get-the-common-ancestor",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-common-ancestor\">get the common ancestor</dfn> of a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑤\">live range</a> <var>range</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-common-ancestor\">get the common ancestor</dfn> of <var>range</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑤\">live range</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5232,7 +5232,7 @@
     {
       "name": "Range/set the start",
       "href": "https://dom.spec.whatwg.org/#concept-range-bp-set",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"Range\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"set the start|set the end\" id=\"concept-range-bp-set\">set the start or end</dfn>\nof a <var>range</var> to a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-range-bp\" id=\"ref-for-concept-range-bp⑧\">boundary point</a> (<var>node</var>, <var>offset</var>):",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"Range\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"set the start|set the end\" id=\"concept-range-bp-set\">set the start or end</dfn>\nof <var>range</var> to a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-range-bp\" id=\"ref-for-concept-range-bp⑧\">boundary point</a> (<var>node</var>, <var>offset</var>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5354,7 +5354,7 @@
     {
       "name": "range/select",
       "href": "https://dom.spec.whatwg.org/#concept-range-select",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-select\">select</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②①⑦\">node</a> <var>node</var>\nwithin a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-range\" id=\"ref-for-concept-range①③\">range</a> <var>range</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-select\">select</dfn> <var>node</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②①⑦\">node</a>) within <var>range</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-range\" id=\"ref-for-concept-range①③\">range</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5526,7 +5526,7 @@
     {
       "name": "clone part of a CharacterData node",
       "href": "https://dom.spec.whatwg.org/#clone-part-of-a-characterdata-node",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-part-of-a-characterdata-node\">clone part of a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#characterdata\" id=\"ref-for-characterdata②⑥\">CharacterData</a></code> node</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#characterdata\" id=\"ref-for-characterdata②⑦\">CharacterData</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②②③\">node</a> <var>node</var>, an integer <var>offset</var>, and an integer <var>count</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"clone-part-of-a-characterdata-node\">clone part of a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#characterdata\" id=\"ref-for-characterdata②⑥\">CharacterData</a></code> node</dfn> given <var>node</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#characterdata\" id=\"ref-for-characterdata②⑦\">CharacterData</a></code>\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②②③\">node</a>), <var>offset</var> (an integer), and <var>count</var> (an integer):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5546,7 +5546,7 @@
     {
       "name": "live range/extract",
       "href": "https://dom.spec.whatwg.org/#concept-range-extract",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-extract\">extract</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑥\">live range</a>\n<var>range</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-extract\">extract</dfn> <var>range</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑥\">live range</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5704,7 +5704,7 @@
     {
       "name": "live range/clone the contents",
       "href": "https://dom.spec.whatwg.org/#concept-range-clone",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"clone the contents|cloning the contents\" id=\"concept-range-clone\">clone the contents</dfn>\nof a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑦\">live range</a> <var>range</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"clone the contents|cloning the contents\" id=\"concept-range-clone\">clone the contents</dfn>\nof <var>range</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑦\">live range</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5838,7 +5838,7 @@
     {
       "name": "live range/insert",
       "href": "https://dom.spec.whatwg.org/#concept-range-insert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-insert\">insert</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②③①\">node</a>\n<var>node</var> into a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑧\">live range</a> <var>range</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"live range\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-range-insert\">insert</dfn> <var>node</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②③①\">node</a>) into <var>range</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-live-range\" id=\"ref-for-concept-live-range③⑧\">live range</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6015,7 +6015,7 @@
     {
       "name": "filter",
       "href": "https://dom.spec.whatwg.org/#concept-node-filter",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-node-filter\">filter</dfn> a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤⓪\">node</a> <var>node</var> within\na <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator⑦\">NodeIterator</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker⑤\">TreeWalker</a></code> object <var>traverser</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-node-filter\">filter</dfn> <var>node</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤⓪\">node</a>) within\n<var>traverser</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator⑦\">NodeIterator</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker⑤\">TreeWalker</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6047,7 +6047,7 @@
     {
       "name": "NodeIterator pre-remove steps",
       "href": "https://dom.spec.whatwg.org/#nodeiterator-pre-removing-steps",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"nodeiterator-pre-removing-steps\"><code>NodeIterator</code> pre-remove steps</dfn>\ngiven a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①④\">NodeIterator</a></code> object <var>nodeIterator</var> and <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤③\">node</a>\n<var>toBeRemovedNode</var>, are:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"nodeiterator-pre-removing-steps\"><code>NodeIterator</code> pre-remove steps</dfn>\ngiven <var>nodeIterator</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①④\">NodeIterator</a></code> object) and <var>toBeRemovedNode</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤③\">node</a>), are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6061,7 +6061,7 @@
     {
       "name": "NodeIterator/adjust a node pointer",
       "href": "https://dom.spec.whatwg.org/#nodeiterator-adjust-a-node-pointer",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"NodeIterator\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"nodeiterator-adjust-a-node-pointer\">adjust a node pointer</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#node-pointer\" id=\"ref-for-node-pointer②\">node pointer</a>\n<var>nodePointer</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①⑤\">NodeIterator</a></code> object <var>nodeIterator</var>, and a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤④\">node</a>\n<var>toBeRemovedNode</var>, perform the following steps. They return a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#node-pointer\" id=\"ref-for-node-pointer③\">node pointer</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"NodeIterator\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"nodeiterator-adjust-a-node-pointer\">adjust a node pointer</dfn> given <var>nodePointer</var> (a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#node-pointer\" id=\"ref-for-node-pointer②\">node pointer</a>), <var>nodeIterator</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①⑤\">NodeIterator</a></code> object), and\n<var>toBeRemovedNode</var> (a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node\" id=\"ref-for-concept-node②⑤④\">node</a>), perform the following steps. They return a\n<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#node-pointer\" id=\"ref-for-node-pointer③\">node pointer</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6090,7 +6090,7 @@
     {
       "name": "NodeIterator/traverse",
       "href": "https://dom.spec.whatwg.org/#concept-nodeiterator-traverse",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"NodeIterator\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-nodeiterator-traverse\">traverse</dfn>, given a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①⑥\">NodeIterator</a></code> object <var>iterator</var> and \"<code>next</code>\" or \"<code>previous</code>\"\n<var>type</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"NodeIterator\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-nodeiterator-traverse\">traverse</dfn>, given\n<var>iterator</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#nodeiterator\" id=\"ref-for-nodeiterator①⑥\">NodeIterator</a></code> object) and <var>type</var> (\"<code>next</code>\" or\n\"<code>previous</code>\"):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6205,7 +6205,7 @@
     {
       "name": "TreeWalker/traverse children",
       "href": "https://dom.spec.whatwg.org/#concept-traverse-children",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"TreeWalker\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-traverse-children\">traverse children</dfn>, given a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker①⓪\">TreeWalker</a></code> object <var>walker</var> and \"<code>first</code>\" or \"<code>last</code>\"\n<var>type</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"TreeWalker\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-traverse-children\">traverse children</dfn>, given\n<var>walker</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker①⓪\">TreeWalker</a></code> object) and <var>type</var> (\"<code>first</code>\" or\n\"<code>last</code>\"):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -6267,7 +6267,7 @@
     {
       "name": "traverse siblings",
       "href": "https://dom.spec.whatwg.org/#concept-traverse-siblings",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-traverse-siblings\">traverse siblings</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker①①\">TreeWalker</a></code>\nobject <var>walker</var> and \"<code>next</code>\" or \"<code>previous</code>\" <var>type</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-traverse-siblings\">traverse siblings</dfn>, given <var>walker</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#treewalker\" id=\"ref-for-treewalker①①\">TreeWalker</a></code> object) and <var>type</var> (\"<code>next</code>\" or \"<code>previous</code>\"):",
       "rationale": ".algorithm",
       "steps": [
         {

@@ -2912,11 +2912,8 @@
         },
         {
           "html": "To <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#fetching-scripts-perform-fetch\" id=\"ref-for-fetching-scripts-perform-fetch①\">perform the fetch hook</a> given <var>request</var>, run the following steps:",
-          "rationale": "append",
+          "rationale": "set",
           "steps": [
-            {
-              "html": "<p>Append `<code>Service-Worker</code>`/`<code>script</code>` to <var>request</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request-header-list\" id=\"ref-for-concept-request-header-list\">header list</a>.</p>"
-            },
             {
               "html": "<p>Set <var>request</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request-cache-mode\" id=\"ref-for-concept-request-cache-mode①\">cache mode</a> to \"<code>no-cache</code>\" if any of the following are true:</p>\n         <ul>\n          <li data-md=\"\">\n           <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-update-via-cache\" id=\"ref-for-dfn-update-via-cache④\">update via cache mode</a> is not \"<code>all</code>\".</p>\n          </li><li data-md=\"\">\n           <p><var>job</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-job-force-bypass-cache-flag\" id=\"ref-for-dfn-job-force-bypass-cache-flag\">force bypass cache flag</a> is set.</p>\n          </li><li data-md=\"\">\n           <p><var>newestWorker</var> is not null and <var>registration</var> is <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-registration-stale\" id=\"ref-for-service-worker-registration-stale①\">stale</a>.</p>\n         </li></ul>"
             },
@@ -2925,6 +2922,9 @@
             },
             {
               "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#fetching-scripts-is-top-level\" id=\"ref-for-fetching-scripts-is-top-level\">isTopLevel</a> flag is unset, then return the result of <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-fetch\" id=\"ref-for-concept-fetch①⓪\">fetching</a> <var>request</var>.</p>"
+            },
+            {
+              "html": "<p>Append `<code>Service-Worker</code>`/`<code>script</code>` to <var>request</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request-header-list\" id=\"ref-for-concept-request-header-list\">header list</a>.</p>"
             },
             {
               "html": "<p>Set <var>request</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request-redirect-mode\" id=\"ref-for-concept-request-redirect-mode\">redirect mode</a> to \"<code>error</code>\".</p>"
