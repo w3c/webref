@@ -18,6 +18,7 @@
       },
       "https://dom.spec.whatwg.org/": {
         "anchors": [
+          "concept-event-constructor-ext",
           "abortsignal-abort-algorithms"
         ],
         "specShortname": "dom"
@@ -45,7 +46,11 @@
       "https://github.com/w3c/nfc": {},
       "https://github.com/w3c/web-nfc/blob/gh-pages/blocklist.txt": {},
       "https://github.com/w3c/web-nfc/issues/620": {},
-      "https://html.spec.whatwg.org/multipage/": {},
+      "https://html.spec.whatwg.org/multipage/": {
+        "anchors": [
+          "attr-lang"
+        ]
+      },
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
       },
@@ -103,13 +108,13 @@
       "https://dom.spec.whatwg.org/": {
         "anchors": [
           "document",
+          "document-element",
           "eventtarget",
           "event",
           "dictdef-eventinit",
           "abortsignal",
           "abortsignal-aborted",
           "abortsignal-abort-reason",
-          "document-element",
           "concept-event-fire",
           "concept-node-append"
         ],
@@ -163,18 +168,20 @@
       "https://infra.spec.whatwg.org/": {
         "anchors": [
           "list",
+          "list-iterate",
+          "list-get-the-indices",
+          "list-append",
           "string",
+          "map-exists",
+          "ascii-decode",
+          "byte-sequence",
           "ordered-set",
           "list-is-empty",
-          "list-iterate",
           "code-point",
           "ascii-alphanumeric",
-          "map-exists",
           "byte",
-          "byte-sequence",
           "byte-sequence-length",
-          "ascii-hex-digit",
-          "ascii-decode"
+          "ascii-hex-digit"
         ],
         "specShortname": "infra"
       },
@@ -201,13 +208,16 @@
           "Exposed",
           "idl-frozen-array",
           "idl-sequence",
+          "this",
+          "new",
           "idl-USVString",
           "idl-DataView",
           "idl-any",
+          "idl-DOMString",
+          "BufferSource",
+          "idl-ArrayBuffer",
           "dfn-throw",
           "notsupportederror",
-          "BufferSource",
-          "idl-DOMString",
           "idl-promise",
           "idl-undefined",
           "SameObject",
