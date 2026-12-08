@@ -21490,10 +21490,10 @@
               "rationale": "let",
               "steps": [
                 {
-                  "html": "<p>Let <var>focusedElement</var> be the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-traversable\" id=\"focus-processing-model:currently-focused-area-of-a-top-level-traversable\">currently focused area of a top-level\n     traversable</a>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#dom-anchor\" id=\"focus-processing-model:dom-anchor\">DOM anchor</a>.</p>"
+                  "html": "<p>Let <var>focusedArea</var> be the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-traversable\" id=\"focus-processing-model:currently-focused-area-of-a-top-level-traversable\">currently focused area of a top-level\n     traversable</a>.</p>"
                 },
                 {
-                  "html": "<p>If <var>focus target</var> is a <a id=\"focus-processing-model:shadow-including-inclusive-ancestor\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-inclusive-ancestor\" data-x-internal=\"shadow-including-inclusive-ancestor\">shadow-including inclusive ancestor</a> of\n     <var>focusedElement</var>, then return <var>focusedElement</var>.</p>"
+                  "html": "<p>If <var>focus target</var> is a <a id=\"focus-processing-model:shadow-including-inclusive-ancestor\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-inclusive-ancestor\" data-x-internal=\"shadow-including-inclusive-ancestor\">shadow-including inclusive ancestor</a> of\n     <var>focusedArea</var>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#dom-anchor\" id=\"focus-processing-model:dom-anchor\">DOM anchor</a>, then return <var>focusedArea</var>.</p>"
                 },
                 {
                   "html": "<p>Return the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-delegate\" id=\"focus-processing-model:focus-delegate\">focus delegate</a> for <var>focus target</var> given <var>focus\n     trigger</var>.</p>"
@@ -21590,7 +21590,7 @@
     {
       "name": "focusing steps",
       "href": "https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps",
-      "html": "The <dfn id=\"focusing-steps\" data-export=\"\">focusing steps</dfn> for an object <var>new focus target</var> that is either a\n  <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-7\">focusable area</a>, or an element that is not a <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-8\">focusable area</a>, or a\n  <a id=\"focus-processing-model:navigable-4\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable\">navigable</a>, are as follows. They can optionally be run with a <var>fallback\n  target</var> and a string <var>focus trigger</var>.",
+      "html": "The <dfn id=\"focusing-steps\" data-export=\"\">focusing steps</dfn> for an object <var>new focus target</var> that is either a\n  <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-7\">focusable area</a>, or an element that is not a <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-8\">focusable area</a>, or a\n  <a id=\"focus-processing-model:navigable-4\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable\">navigable</a>, are as follows. They can optionally be run with a <var>fallback\n  target</var> and a string <var>focus trigger</var>. They return a boolean indicating whether they\n  ran the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-update-steps\" id=\"focus-processing-model:focus-update-steps\">focus update steps</a>.",
       "rationale": "if",
       "steps": [
         {
@@ -21601,7 +21601,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If no <var>fallback target</var> was specified, then return.</p>"
+              "html": "<p>If no <var>fallback target</var> was specified, then return false.</p>"
             },
             {
               "html": "<p>Otherwise, set <var>new focus target</var> to the <var>fallback\n     target</var>.</p>"
@@ -21612,10 +21612,10 @@
           "html": "<p>If <var>new focus target</var> is a <a id=\"focus-processing-model:navigable-container-3\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable-container\">navigable container</a> with non-null\n   <a id=\"focus-processing-model:content-navigable-3\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#content-navigable\">content navigable</a>, then set <var>new focus target</var> to the <a id=\"focus-processing-model:content-navigable-4\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#content-navigable\">content\n   navigable</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"focus-processing-model:nav-document-3\">active document</a>.</p>"
         },
         {
-          "html": "<p>If <var>new focus target</var> is a <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-10\">focusable area</a> and its <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#dom-anchor\" id=\"focus-processing-model:dom-anchor-3\">DOM\n   anchor</a> is <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#inert\" id=\"focus-processing-model:inert\">inert</a>, then return.</p>"
+          "html": "<p>If <var>new focus target</var> is a <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusable-area\" id=\"focus-processing-model:focusable-area-10\">focusable area</a> and its <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#dom-anchor\" id=\"focus-processing-model:dom-anchor-3\">DOM\n   anchor</a> is <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#inert\" id=\"focus-processing-model:inert\">inert</a>, then return false.</p>"
         },
         {
-          "html": "<p>If <var>new focus target</var> is the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-traversable\" id=\"focus-processing-model:currently-focused-area-of-a-top-level-traversable-2\">currently focused area of a top-level\n   traversable</a>, then return.</p>"
+          "html": "<p>If <var>new focus target</var> is the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#currently-focused-area-of-a-top-level-traversable\" id=\"focus-processing-model:currently-focused-area-of-a-top-level-traversable-2\">currently focused area of a top-level\n   traversable</a>, then return false.</p>"
         },
         {
           "html": "<p>Let <var>old chain</var> be the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#current-focus-chain-of-a-top-level-traversable\" id=\"focus-processing-model:current-focus-chain-of-a-top-level-traversable\">current focus chain of the top-level traversable</a> in which <var>new focus\n   target</var> finds itself.</p>"
@@ -21624,7 +21624,10 @@
           "html": "<p>Let <var>new chain</var> be the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-chain\" id=\"focus-processing-model:focus-chain\">focus chain</a> of <var>new\n   focus target</var>.</p>"
         },
         {
-          "html": "<p>Run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-update-steps\" id=\"focus-processing-model:focus-update-steps\">focus update steps</a> with <var>old chain</var>, <var>new chain</var>,\n   and <var>new focus target</var> respectively.</p>"
+          "html": "<p>Run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-update-steps\" id=\"focus-processing-model:focus-update-steps-2\">focus update steps</a> with <var>old chain</var>, <var>new chain</var>,\n   and <var>new focus target</var> respectively.</p>"
+        },
+        {
+          "html": "<p>Return true.</p>"
         }
       ]
     },
@@ -21653,7 +21656,7 @@
           "html": "<p>Let <var>topDocument</var> be <var>old chain</var>'s last entry.</p>"
         },
         {
-          "html": "<p>If <var>topDocument</var>'s <a id=\"focus-processing-model:node-navigable\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\">node navigable</a> has <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#system-focus\" id=\"focus-processing-model:system-focus\">system focus</a>, then\n    run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps\" id=\"focus-processing-model:focusing-steps-3\">focusing steps</a> for <var>topDocument</var>'s <a id=\"focus-processing-model:viewport-2\" href=\"https://drafts.csswg.org/css2/#viewport\" data-x-internal=\"viewport\">viewport</a>.</p>\n\n    <p>Otherwise, apply any relevant platform-specific conventions for removing <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#system-focus\" id=\"focus-processing-model:system-focus-2\">system\n    focus</a> from <var>topDocument</var>'s <a id=\"focus-processing-model:node-navigable-2\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\">node navigable</a>, and run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-update-steps\" id=\"focus-processing-model:focus-update-steps-2\">focus\n    update steps</a> given <var>old chain</var>, an empty list, and null.</p>"
+          "html": "<p>If <var>topDocument</var>'s <a id=\"focus-processing-model:node-navigable\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\">node navigable</a> has <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#system-focus\" id=\"focus-processing-model:system-focus\">system focus</a>, then\n    run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps\" id=\"focus-processing-model:focusing-steps-3\">focusing steps</a> for <var>topDocument</var>'s <a id=\"focus-processing-model:viewport-2\" href=\"https://drafts.csswg.org/css2/#viewport\" data-x-internal=\"viewport\">viewport</a>.</p>\n\n    <p>Otherwise, apply any relevant platform-specific conventions for removing <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#system-focus\" id=\"focus-processing-model:system-focus-2\">system\n    focus</a> from <var>topDocument</var>'s <a id=\"focus-processing-model:node-navigable-2\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\">node navigable</a>, and run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focus-update-steps\" id=\"focus-processing-model:focus-update-steps-3\">focus\n    update steps</a> given <var>old chain</var>, an empty list, and null.</p>"
         }
       ]
     },
@@ -21925,13 +21928,13 @@
           "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#allow-focus-steps\" id=\"focus-management-apis:allow-focus-steps-2\">allow focus steps</a> given <a id=\"focus-management-apis:this-6\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a id=\"focus-management-apis:node-document-3\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>\n   return false, then return.</p>"
         },
         {
-          "html": "<p>Run the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps\" id=\"focus-management-apis:focusing-steps-2\">focusing steps</a> for <a id=\"focus-management-apis:this-7\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
+          "html": "<p>Let <var>focusUpdated</var> be the result of running the <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#focusing-steps\" id=\"focus-management-apis:focusing-steps-2\">focusing steps</a> for\n   <a id=\"focus-management-apis:this-7\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
         },
         {
-          "html": "<p>If <var>options</var>[\"<dfn data-dfn-for=\"FocusOptions\" id=\"dom-focusoptions-focusvisible\" data-dfn-type=\"dict-member\"><code>focusVisible</code></dfn>\"] is true, or does not <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"focus-management-apis:map-exists\" data-x-internal=\"map-exists\">exist</a> but in an <a id=\"focus-management-apis:implementation-defined-2\" href=\"https://infra.spec.whatwg.org/#implementation-defined\" data-x-internal=\"implementation-defined\">implementation-defined</a> way the user agent\n   determines it would be best to do so, then <a id=\"focus-management-apis:indicate-focus-2\" href=\"https://drafts.csswg.org/selectors/#indicate-focus\" data-x-internal=\"indicate-focus\">indicate focus</a>.</p>"
+          "html": "<p>If <var>focusUpdated</var> is true, and <var>options</var>[\"<dfn data-dfn-for=\"FocusOptions\" id=\"dom-focusoptions-focusvisible\" data-dfn-type=\"dict-member\"><code>focusVisible</code></dfn>\"] is\n   true or does not <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"focus-management-apis:map-exists\" data-x-internal=\"map-exists\">exist</a> but in an\n   <a id=\"focus-management-apis:implementation-defined-2\" href=\"https://infra.spec.whatwg.org/#implementation-defined\" data-x-internal=\"implementation-defined\">implementation-defined</a> way the user agent determines it would be best to do so,\n   then <a id=\"focus-management-apis:indicate-focus-2\" href=\"https://drafts.csswg.org/selectors/#indicate-focus\" data-x-internal=\"indicate-focus\">indicate focus</a>.</p>"
         },
         {
-          "html": "<p>If <var>options</var>[\"<dfn data-dfn-for=\"FocusOptions\" id=\"dom-focusoptions-preventscroll\" data-dfn-type=\"dict-member\"><code>preventScroll</code></dfn>\"] is false, then <a id=\"focus-management-apis:scroll-a-target-into-view\" href=\"https://drafts.csswg.org/cssom-view/#scroll-a-target-into-view\" data-x-internal=\"scroll-a-target-into-view\">scroll\n   a target into view</a> given <a id=\"focus-management-apis:this-8\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>, \"<code>auto</code>\", \"<code>center</code>\", and \"<code>center</code>\".</p>"
+          "html": "<p>If <var>focusUpdated</var> is true and <var>options</var>[\"<dfn data-dfn-for=\"FocusOptions\" id=\"dom-focusoptions-preventscroll\" data-dfn-type=\"dict-member\"><code>preventScroll</code></dfn>\"] is\n   false, then <a id=\"focus-management-apis:scroll-a-target-into-view\" href=\"https://drafts.csswg.org/cssom-view/#scroll-a-target-into-view\" data-x-internal=\"scroll-a-target-into-view\">scroll a target into view</a> given <a id=\"focus-management-apis:this-8\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>, \"<code>auto</code>\", \"<code>center</code>\", and \"<code>center</code>\".</p>"
         }
       ]
     },
