@@ -7,7 +7,7 @@
     {
       "name": "byte sequence/percent-decode",
       "href": "https://url.spec.whatwg.org/#percent-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"byte sequence\" data-dfn-type=\"dfn\" data-export=\"\" id=\"percent-decode\">percent-decode</dfn> a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence\">byte sequence</a> <var>input</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"byte sequence\" data-dfn-type=\"dfn\" data-export=\"\" id=\"percent-decode\">percent-decode</dfn> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence\">byte sequence</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -48,7 +48,7 @@
     {
       "name": "string/percent-decode",
       "href": "https://url.spec.whatwg.org/#string-percent-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-percent-decode\">percent-decode</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string\">scalar value string</a>\n<var>input</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-percent-decode\">percent-decode</dfn> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string\">scalar value string</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -62,7 +62,7 @@
     {
       "name": "string/percent-encode after encoding",
       "href": "https://url.spec.whatwg.org/#string-percent-encode-after-encoding",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"string-percent-encode-after-encoding\">percent-encode after encoding</dfn>, given an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding\">encoding</a>\n<var>encoding</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①\">scalar value string</a> <var>input</var>, and a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#percent-encode-set\" id=\"ref-for-percent-encode-set⑧\">percent-encode set</a> <var>percentEncodeSet</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"string-percent-encode-after-encoding\">percent-encode after encoding</dfn>, given <var>encoding</var> (an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding\">encoding</a>), <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①\">scalar value string</a>), and\n<var>percentEncodeSet</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#percent-encode-set\" id=\"ref-for-percent-encode-set⑧\">percent-encode set</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -127,13 +127,13 @@
     {
       "name": "string/UTF-8 percent-encode",
       "href": "https://url.spec.whatwg.org/#string-utf-8-percent-encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-utf-8-percent-encode\">UTF-8 percent-encode</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string②\">scalar value string</a>\n<var>input</var> using a <var>percentEncodeSet</var>, return the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-percent-encode-after-encoding\" id=\"ref-for-string-percent-encode-after-encoding①\">percent-encode after encoding</a> with <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8③\">UTF-8</a>, <var>input</var>, and\n<var>percentEncodeSet</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"string\" data-dfn-type=\"dfn\" data-export=\"\" id=\"string-utf-8-percent-encode\">UTF-8 percent-encode</dfn> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string②\">scalar value string</a>) given <var>percentEncodeSet</var>, return the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-percent-encode-after-encoding\" id=\"ref-for-string-percent-encode-after-encoding①\">percent-encode after encoding</a> with <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8③\">UTF-8</a>, <var>input</var>, and\n<var>percentEncodeSet</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "host/public suffix",
       "href": "https://url.spec.whatwg.org/#host-public-suffix",
-      "html": "To obtain the <dfn class=\"dfn-paneled\" data-dfn-for=\"host\" data-dfn-type=\"dfn\" data-export=\"\" id=\"host-public-suffix\">public suffix</dfn> of a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①⓪\">host</a> <var>host</var>,\nrun these steps. They return null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑤\">domain</a> representing a portion of <var>host</var>\nthat is included on the <cite>Public Suffix List</cite>. <a data-link-type=\"biblio\" href=\"https://url.spec.whatwg.org/#biblio-psl\" title=\"Public Suffix List\">[PSL]</a>",
+      "html": "To obtain the <dfn class=\"dfn-paneled\" data-dfn-for=\"host\" data-dfn-type=\"dfn\" data-export=\"\" id=\"host-public-suffix\">public suffix</dfn> of <var>host</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①⓪\">host</a>),\nrun these steps. They return null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑤\">domain</a> representing a portion of <var>host</var>\nthat is included on the <cite>Public Suffix List</cite>. <a data-link-type=\"biblio\" href=\"https://url.spec.whatwg.org/#biblio-psl\" title=\"Public Suffix List\">[PSL]</a>",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -156,7 +156,7 @@
     {
       "name": "host/registrable domain",
       "href": "https://url.spec.whatwg.org/#host-registrable-domain",
-      "html": "To obtain the <dfn class=\"dfn-paneled\" data-dfn-for=\"host\" data-dfn-type=\"dfn\" data-export=\"\" id=\"host-registrable-domain\">registrable domain</dfn> of a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①①\">host</a>\n<var>host</var>, run these steps. They return null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑦\">domain</a> formed by\n<var>host</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#host-public-suffix\" id=\"ref-for-host-public-suffix\">public suffix</a> and the <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#domain-label\" id=\"ref-for-domain-label\">domain label</a> preceding it, if\nany.",
+      "html": "To obtain the <dfn class=\"dfn-paneled\" data-dfn-for=\"host\" data-dfn-type=\"dfn\" data-export=\"\" id=\"host-registrable-domain\">registrable domain</dfn> of <var>host</var> (a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①①\">host</a>), run these steps. They return null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑦\">domain</a> formed by\n<var>host</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#host-public-suffix\" id=\"ref-for-host-public-suffix\">public suffix</a> and the <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#domain-label\" id=\"ref-for-domain-label\">domain label</a> preceding it, if\nany.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -179,7 +179,7 @@
     {
       "name": "domain parser",
       "href": "https://url.spec.whatwg.org/#concept-domain-to-ascii",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-domain-to-ascii\">domain parser</dfn> algorithm, given a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string④\">scalar value string</a> <var>domain</var> and a boolean <var>beStrict</var>, runs these\nsteps. They return failure or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑧\">domain</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-domain-to-ascii\">domain parser</dfn> algorithm, given <var>domain</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string④\">scalar value string</a>) and <var>beStrict</var> (a boolean), runs these steps. They\nreturn failure or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑧\">domain</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -232,7 +232,7 @@
     {
       "name": "domain to Unicode",
       "href": "https://url.spec.whatwg.org/#concept-domain-to-unicode",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-domain-to-unicode\">domain to Unicode</dfn> algorithm, given a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑨\">domain</a>\n<var>domain</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-domain-to-unicode\">domain to Unicode</dfn> algorithm, given <var>domain</var>\n(a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-domain\" id=\"ref-for-concept-domain⑨\">domain</a>), runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -269,7 +269,7 @@
     {
       "name": "host parser",
       "href": "https://url.spec.whatwg.org/#concept-host-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"host parser|host parsing\" id=\"concept-host-parser\">host parser</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑥\">scalar value string</a> <var>input</var> with an optional boolean <var>isOpaque</var> (default\nfalse), and then runs these steps. They return failure or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①②\">host</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"host parser|host parsing\" id=\"concept-host-parser\">host parser</dfn>, given\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑥\">scalar value string</a>) and <var>isOpaque</var> (a boolean) with default\nfalse, runs these steps. They return failure or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①②\">host</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -322,7 +322,7 @@
     {
       "name": "ends in a number checker",
       "href": "https://url.spec.whatwg.org/#ends-in-a-number-checker",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"ends-in-a-number-checker\">ends in a number checker</dfn> takes an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①⓪\">ASCII string</a> <var>input</var> and then\nruns these steps. They return a boolean.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"ends-in-a-number-checker\">ends in a number checker</dfn>, given <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①⓪\">ASCII string</a>), runs\nthese steps. They return a boolean.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -351,7 +351,7 @@
     {
       "name": "IPv4 parser",
       "href": "https://url.spec.whatwg.org/#concept-ipv4-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv4-parser\">IPv4 parser</dfn> takes an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①①\">ASCII string</a> <var>input</var>\nand then runs these steps. They return failure or an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv4\" id=\"ref-for-concept-ipv4①④\">IPv4 address</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv4-parser\">IPv4 parser</dfn>, given <var>input</var> (an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①①\">ASCII string</a>), runs these steps. They return failure or an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv4\" id=\"ref-for-concept-ipv4①④\">IPv4 address</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -434,7 +434,7 @@
     {
       "name": "IPv4 number parser",
       "href": "https://url.spec.whatwg.org/#ipv4-number-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"ipv4-number-parser\">IPv4 number parser</dfn> takes an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①②\">ASCII string</a> <var>input</var> and then runs\nthese steps. They return failure or a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#tuple\" id=\"ref-for-tuple\">tuple</a> of a number and a boolean.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"ipv4-number-parser\">IPv4 number parser</dfn>, given <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①②\">ASCII string</a>), runs these\nsteps. They return failure or a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#tuple\" id=\"ref-for-tuple\">tuple</a> of a number and a boolean.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -493,7 +493,7 @@
     {
       "name": "IPv6 parser",
       "href": "https://url.spec.whatwg.org/#concept-ipv6-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv6-parser\">IPv6 parser</dfn> takes a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑦\">scalar value string</a>\n<var>input</var> and then runs these steps. They return failure or an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①④\">IPv6 address</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv6-parser\">IPv6 parser</dfn>, given <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑦\">scalar value string</a>), runs these steps. They return failure or an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①④\">IPv6 address</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -681,7 +681,7 @@
     {
       "name": "opaque-host parser",
       "href": "https://url.spec.whatwg.org/#concept-opaque-host-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-opaque-host-parser\">opaque-host parser</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑧\">scalar value string</a> <var>input</var>, and then runs these steps. They return failure or an\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#opaque-host\" id=\"ref-for-opaque-host①③\">opaque host</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-opaque-host-parser\">opaque-host parser</dfn>, given <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string⑧\">scalar value string</a>), runs these steps. They return failure or an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#opaque-host\" id=\"ref-for-opaque-host①③\">opaque host</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -701,7 +701,7 @@
     {
       "name": "host serializer",
       "href": "https://url.spec.whatwg.org/#concept-host-serializer",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-host-serializer\">host serializer</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①③\">host</a> <var>host</var> and then runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①③\">ASCII string</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-host-serializer\">host serializer</dfn>, given\n<var>host</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-host\" id=\"ref-for-concept-host①③\">host</a>), runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①③\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -718,7 +718,7 @@
     {
       "name": "IPv4 serializer",
       "href": "https://url.spec.whatwg.org/#concept-ipv4-serializer",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv4-serializer\">IPv4 serializer</dfn> takes an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv4\" id=\"ref-for-concept-ipv4①⑦\">IPv4 address</a>\n<var>address</var> and then runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①④\">ASCII string</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv4-serializer\">IPv4 serializer</dfn>, given <var>address</var> (an\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv4\" id=\"ref-for-concept-ipv4①⑦\">IPv4 address</a>), runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①④\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -750,7 +750,7 @@
     {
       "name": "IPv6 serializer",
       "href": "https://url.spec.whatwg.org/#concept-ipv6-serializer",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv6-serializer\">IPv6 serializer</dfn> takes an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①⑦\">IPv6 address</a>\n<var>address</var> and then runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①⑤\">ASCII string</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-ipv6-serializer\">IPv6 serializer</dfn>, given <var>address</var> (an\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①⑦\">IPv6 address</a>), runs these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string①⑤\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -803,7 +803,7 @@
     {
       "name": "find the IPv6 address compressed piece index",
       "href": "https://url.spec.whatwg.org/#find-the-ipv6-address-compressed-piece-index",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-ipv6-address-compressed-piece-index\">find the IPv6 address compressed piece index</dfn> given an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①⑧\">IPv6 address</a>\n<var>address</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-ipv6-address-compressed-piece-index\">find the IPv6 address compressed piece index</dfn> given <var>address</var> (an\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-ipv6\" id=\"ref-for-concept-ipv6①⑧\">IPv6 address</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -905,7 +905,7 @@
     {
       "name": "URL parser",
       "href": "https://url.spec.whatwg.org/#concept-url-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-parser\">URL parser</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①⓪\">scalar value string</a> <var>input</var>, with an optional null or <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-base-url\" id=\"ref-for-concept-base-url①⓪\">base URL</a>\n<var>base</var> (default null) and an optional <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding①\">encoding</a> <var>encoding</var> (default\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8⑤\">UTF-8</a>), and then runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-parser\">URL parser</dfn>, given <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①⓪\">scalar value string</a>), <var>base</var> (null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-base-url\" id=\"ref-for-concept-base-url①⓪\">base URL</a>) with default null, and\n<var>encoding</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding①\">encoding</a>) with default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8⑤\">UTF-8</a>, runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -928,7 +928,7 @@
     {
       "name": "basic URL parser",
       "href": "https://url.spec.whatwg.org/#concept-basic-url-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-basic-url-parser\">basic URL parser</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①①\">scalar value string</a> <var>input</var>, with an optional null or <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-base-url\" id=\"ref-for-concept-base-url①①\">base URL</a>\n<var>base</var> (default null), an optional <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②\">encoding</a> <var>encoding</var> (default\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8⑥\">UTF-8</a>), an optional <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④③\">URL</a> <dfn class=\"dfn-paneled\" data-dfn-for=\"basic URL parser\" data-dfn-type=\"dfn\" data-export=\"\" id=\"basic-url-parser-url\"><var>url</var></dfn>,\nand an optional state override <dfn class=\"dfn-paneled\" data-dfn-for=\"basic URL parser\" data-dfn-type=\"dfn\" data-export=\"\" id=\"basic-url-parser-state-override\"><var>state override</var></dfn>,\nand then runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-basic-url-parser\">basic URL parser</dfn>, given\n<var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①①\">scalar value string</a>), <var>base</var> (null or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-base-url\" id=\"ref-for-concept-base-url①①\">base URL</a>) with\ndefault null, <var>encoding</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②\">encoding</a>) with default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8⑥\">UTF-8</a>, an optional\n<dfn class=\"dfn-paneled\" data-dfn-for=\"basic URL parser\" data-dfn-type=\"dfn\" data-export=\"\" id=\"basic-url-parser-url\"><var>url</var></dfn> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④④\">URL</a>), and an optional\n<dfn class=\"dfn-paneled\" data-dfn-for=\"basic URL parser\" data-dfn-type=\"dfn\" data-export=\"\" id=\"basic-url-parser-state-override\"><var>state override</var></dfn>, runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -936,7 +936,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>url</var> to a new <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④⑤\">URL</a>.\n\n   </p>"
+              "html": "<p>Set <var>url</var> to a new <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④⑥\">URL</a>.\n\n   </p>"
             },
             {
               "html": "<p>If <var>input</var> contains any leading or trailing <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#c0-control-or-space\" id=\"ref-for-c0-control-or-space\">C0 control or space</a>,\n   <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#invalid-url-unit\" id=\"ref-for-invalid-url-unit②\">invalid-URL-unit</a> <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#validation-error\" id=\"ref-for-validation-error③③\">validation error</a>.\n\n   </p>"
@@ -1868,19 +1868,19 @@
     {
       "name": "url/set the username",
       "href": "https://url.spec.whatwg.org/#set-the-username",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-the-username\">set the username</dfn> given a <var>url</var> and\n<var>username</var>, set <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-username\" id=\"ref-for-concept-url-username⑧\">username</a> to the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-utf-8-percent-encode\" id=\"ref-for-string-utf-8-percent-encode③\">UTF-8 percent-encode</a> on <var>username</var> using the\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#userinfo-percent-encode-set\" id=\"ref-for-userinfo-percent-encode-set④\">userinfo percent-encode set</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-the-username\">set the username</dfn> given <var>url</var> and\n<var>username</var>, set <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-username\" id=\"ref-for-concept-url-username⑧\">username</a> to the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-utf-8-percent-encode\" id=\"ref-for-string-utf-8-percent-encode③\">UTF-8 percent-encode</a> on <var>username</var> using the\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#userinfo-percent-encode-set\" id=\"ref-for-userinfo-percent-encode-set④\">userinfo percent-encode set</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "url/set the password",
       "href": "https://url.spec.whatwg.org/#set-the-password",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-the-password\">set the password</dfn> given a <var>url</var> and\n<var>password</var>, set <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-password\" id=\"ref-for-concept-url-password⑧\">password</a> to the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-utf-8-percent-encode\" id=\"ref-for-string-utf-8-percent-encode④\">UTF-8 percent-encode</a> on <var>password</var> using the\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#userinfo-percent-encode-set\" id=\"ref-for-userinfo-percent-encode-set⑤\">userinfo percent-encode set</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-the-password\">set the password</dfn> given <var>url</var> and\n<var>password</var>, set <var>url</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-password\" id=\"ref-for-concept-url-password⑧\">password</a> to the result of running\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#string-utf-8-percent-encode\" id=\"ref-for-string-utf-8-percent-encode④\">UTF-8 percent-encode</a> on <var>password</var> using the\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#userinfo-percent-encode-set\" id=\"ref-for-userinfo-percent-encode-set⑤\">userinfo percent-encode set</a>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "URL serializer",
       "href": "https://url.spec.whatwg.org/#concept-url-serializer",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-serializer\">URL serializer</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④⑥\">URL</a> <var>url</var>, with an optional boolean\n<dfn class=\"dfn-paneled\" data-dfn-for=\"URL serializer\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-serializer-exclude-scheme\"><var>exclude scheme</var></dfn> (default false) and an optional\nboolean <dfn class=\"dfn-paneled\" data-dfn-for=\"URL serializer\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-serializer-exclude-fragment\"><var>exclude fragment</var></dfn> (default false), and then\nruns these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑤\">ASCII string</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-serializer\">URL serializer</dfn>, given\n<var>url</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④⑦\">URL</a>),\n<dfn class=\"dfn-paneled\" data-dfn-for=\"URL serializer\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-serializer-exclude-scheme\"><var>exclude scheme</var></dfn> (a boolean) with default false, and\n<dfn class=\"dfn-paneled\" data-dfn-for=\"URL serializer\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-serializer-exclude-fragment\"><var>exclude fragment</var></dfn> (a boolean) with default false,\nruns these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑤\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1939,11 +1939,11 @@
     {
       "name": "URL path serializer",
       "href": "https://url.spec.whatwg.org/#url-path-serializer",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"URL path serializer|URL path serializing\" id=\"url-path-serializer\">URL path serializer</dfn> takes a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url④⑨\">URL</a> or <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path②\">URL path</a> <var>urlOrPath</var> and then runs these steps. They\nreturn an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑥\">ASCII string</a>.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"URL path serializer|URL path serializing\" id=\"url-path-serializer\">URL path serializer</dfn>, given\n<var>urlOrPath</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⓪\">URL</a> or a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path②\">URL path</a>), runs these steps. They return\nan <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑥\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>path</var> be <var>urlOrPath</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-path\" id=\"ref-for-concept-url-path②⑨\">path</a> if <var>urlOrPath</var> is\n a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⓪\">URL</a>; otherwise <var>urlOrPath</var>.\n\n </p>"
+          "html": "<p>Let <var>path</var> be <var>urlOrPath</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-path\" id=\"ref-for-concept-url-path②⑨\">path</a> if <var>urlOrPath</var> is\n a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤①\">URL</a>; otherwise <var>urlOrPath</var>.\n\n </p>"
         },
         {
           "html": "<p>If <var>path</var> is a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path-segment\" id=\"ref-for-url-path-segment⑦\">URL path segment</a>, then return <var>path</var>.\n\n </p>"
@@ -1962,7 +1962,7 @@
     {
       "name": "equal",
       "href": "https://url.spec.whatwg.org/#concept-url-equals",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤①\">URL</a> <var>A</var>\n<dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"equal\" id=\"concept-url-equals\">equals</dfn> <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤②\">URL</a> <var>B</var>, with\nan optional boolean <dfn class=\"dfn-paneled\" data-dfn-for=\"url/equals\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-equals-exclude-fragments\"><var>exclude fragments</var></dfn> (default false),\nrun these steps:",
+      "html": "To determine whether <var>A</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤②\">URL</a>)\n<dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"equal\" id=\"concept-url-equals\">equals</dfn> <var>B</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤③\">URL</a>),\ngiven <dfn class=\"dfn-paneled\" data-dfn-for=\"url/equals\" data-dfn-type=\"dfn\" data-export=\"\" id=\"url-equals-exclude-fragments\"><var>exclude fragments</var></dfn> (a boolean) with default\nfalse:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1979,7 +1979,7 @@
     {
       "name": "path starts with",
       "href": "https://url.spec.whatwg.org/#url-path-start-with",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path⑥\">URL path</a> <var>A</var>\n<dfn class=\"dfn-paneled\" data-dfn-for=\"URL path\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"start with|starts with\" id=\"url-path-start-with\">starts with</dfn> <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path⑦\">URL path</a>\n<var>B</var>, run these steps. They return a boolean.",
+      "html": "To determine whether <var>A</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path⑥\">URL path</a>)\n<dfn class=\"dfn-paneled\" data-dfn-for=\"URL path\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"start with|starts with\" id=\"url-path-start-with\">starts with</dfn> <var>B</var> (a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path\" id=\"ref-for-url-path⑦\">URL path</a>), run these steps. They return a boolean.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1999,7 +1999,7 @@
     {
       "name": "url/origin",
       "href": "https://url.spec.whatwg.org/#concept-url-origin",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-origin\">origin</dfn> of a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⑤\">URL</a> <var>url</var>\nis the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③\">origin</a> returned by running these steps, switching on <var>url</var>’s\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-scheme\" id=\"ref-for-concept-url-scheme③⑥\">scheme</a>:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-origin\">origin</dfn> of <var>url</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⑥\">URL</a>)\nis the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③\">origin</a> returned by running these steps, switching on <var>url</var>’s\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-scheme\" id=\"ref-for-concept-url-scheme③⑥\">scheme</a>:",
       "rationale": ".switch",
       "steps": [
         {
@@ -2007,7 +2007,7 @@
           "steps": [
             {
               "case": "\"blob\"",
-              "html": "The <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-origin\">origin</dfn> of a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⑤\">URL</a> <var>url</var>\nis the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③\">origin</a> returned by running these steps, switching on <var>url</var>’s\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-scheme\" id=\"ref-for-concept-url-scheme③⑥\">scheme</a>:",
+              "html": "The <dfn class=\"dfn-paneled\" data-dfn-for=\"url\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-url-origin\">origin</dfn> of <var>url</var> (a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑤⑥\">URL</a>)\nis the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin③\">origin</a> returned by running these steps, switching on <var>url</var>’s\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-scheme\" id=\"ref-for-concept-url-scheme③⑥\">scheme</a>:",
               "rationale": "if",
               "steps": [
                 {
@@ -2062,7 +2062,7 @@
     {
       "name": "urlencoded parser",
       "href": "https://url.spec.whatwg.org/#concept-urlencoded-parser",
-      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"urlencoded parser\" id=\"concept-urlencoded-parser\"><code>application/x-www-form-urlencoded</code> parser</dfn>\ntakes a byte sequence <var>input</var>, and then runs these steps:",
+      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"urlencoded parser\" id=\"concept-urlencoded-parser\"><code>application/x-www-form-urlencoded</code> parser</dfn>,\ngiven <var>input</var> (a byte sequence), runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2103,7 +2103,7 @@
     {
       "name": "urlencoded serializer",
       "href": "https://url.spec.whatwg.org/#concept-urlencoded-serializer",
-      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"urlencoded serializer\" id=\"concept-urlencoded-serializer\"><code>application/x-www-form-urlencoded</code> serializer</dfn>\ntakes a list of name-value tuples <var>tuples</var>, with an optional <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding④\">encoding</a>\n<var>encoding</var> (default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①①\">UTF-8</a>), and then runs these steps. They return an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑦\">ASCII string</a>.",
+      "html": "The\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"urlencoded serializer\" id=\"concept-urlencoded-serializer\"><code>application/x-www-form-urlencoded</code> serializer</dfn>,\ngiven <var>tuples</var> (a list of name-value tuples) and <var>encoding</var> (an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding④\">encoding</a>) with default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①①\">UTF-8</a>, runs these steps. They return an\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string②⑦\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2141,7 +2141,7 @@
     {
       "name": "API URL parser",
       "href": "https://url.spec.whatwg.org/#api-url-parser",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"api-url-parser\">API URL parser</dfn> takes a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①④\">scalar value string</a> <var>url</var> and an optional\nnull-or-<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①⑤\">scalar value string</a> <var>base</var> (default null), and then runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"api-url-parser\">API URL parser</dfn>, given <var>url</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①④\">scalar value string</a>) and\n<var>base</var> (null or a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#scalar-value-string\" id=\"ref-for-scalar-value-string①⑤\">scalar value string</a>) with default null, runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2167,7 +2167,7 @@
     {
       "name": "URL/initialize",
       "href": "https://url.spec.whatwg.org/#url-initialize",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URL\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"url-initialize\">initialize</dfn> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#url\" id=\"ref-for-url③\">URL</a></code> object <var>url</var> with a <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑥⑦\">URL</a>\n<var>urlRecord</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URL\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"url-initialize\">initialize</dfn> <var>url</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#url\" id=\"ref-for-url③\">URL</a></code> object) given <var>urlRecord</var> (a\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url\" id=\"ref-for-concept-url⑥⑧\">URL</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2476,7 +2476,7 @@
     {
       "name": "URLSearchParams/initialize",
       "href": "https://url.spec.whatwg.org/#urlsearchparams-initialize",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URLSearchParams\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"urlsearchparams-initialize\"><span class=\"bs-old-id\" id=\"concept-urlsearchparams-new\"></span>initialize</dfn> a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#urlsearchparams\" id=\"ref-for-urlsearchparams⑦\">URLSearchParams</a></code> object <var>query</var> with <var>init</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URLSearchParams\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"urlsearchparams-initialize\"><span class=\"bs-old-id\" id=\"concept-urlsearchparams-new\"></span>initialize</dfn> <var>query</var>\n(a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#urlsearchparams\" id=\"ref-for-urlsearchparams⑦\">URLSearchParams</a></code> object) given <var>init</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2511,7 +2511,7 @@
     {
       "name": "URLSearchParams/update",
       "href": "https://url.spec.whatwg.org/#concept-urlsearchparams-update",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URLSearchParams\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-urlsearchparams-update\">update</dfn> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#urlsearchparams\" id=\"ref-for-urlsearchparams⑧\">URLSearchParams</a></code>\nobject <var>query</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"URLSearchParams\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-urlsearchparams-update\">update</dfn> <var>query</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#urlsearchparams\" id=\"ref-for-urlsearchparams⑧\">URLSearchParams</a></code> object):",
       "rationale": ".algorithm",
       "steps": [
         {
