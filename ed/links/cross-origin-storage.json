@@ -31,6 +31,11 @@
       "https://github.com/whatwg/html/issues/12770": {},
       "https://github.com/whatwg/html/issues/12771": {},
       "https://html.spec.whatwg.org/multipage/": {},
+      "https://html.spec.whatwg.org/multipage/browsing-the-web.html": {
+        "anchors": [
+          "user-navigation-involvement"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/interaction.html": {
         "anchors": [
           "activation-notification"
@@ -63,6 +68,9 @@
       },
       "https://w3c.github.io/webappsec-csp/": {
         "specShortname": "CSP3"
+      },
+      "https://w3c.github.io/webappsec-fetch-metadata/": {
+        "specShortname": "fetch-metadata"
       },
       "https://w3c.github.io/webappsec-permissions-policy/": {
         "specShortname": "permissions-policy-1"
@@ -155,6 +163,19 @@
           "same-origin"
         ]
       },
+      "https://html.spec.whatwg.org/multipage/browsing-the-web.html": {
+        "anchors": [
+          "navigate"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/document-sequences.html": {
+        "anchors": [
+          "node-navigable",
+          "top-level-traversable",
+          "nav-document",
+          "nav-top"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/iframe-embed-object.html": {
         "anchors": [
           "allowed-to-use"
@@ -174,6 +195,7 @@
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
           "window",
+          "window-navigable",
           "concept-document-window"
         ]
       },
@@ -248,13 +270,13 @@
           "map-exists",
           "list-size",
           "list-contain",
+          "list-item",
           "list-append",
           "list-clone",
           "byte-sequence-length",
           "map-set",
           "iteration-continue",
           "list-empty",
-          "list-item",
           "list-is-empty",
           "set-intersection",
           "strip-leading-and-trailing-ascii-whitespace",
