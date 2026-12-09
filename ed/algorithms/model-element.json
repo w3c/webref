@@ -282,7 +282,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>With the model scene loaded and normalized to <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space③\">model space</a>, set the animation to\nthe first frame if present.</p>"
+          "html": "<p>With the model scene loaded and normalized to <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space④\">model space</a>, set the animation to\nthe first frame if present.</p>"
         },
         {
           "html": "<p>let <var>max</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dompoint\" id=\"ref-for-dompoint\">DOMPoint</a></code> with values of <code>-Infinity</code>.</p>"
@@ -331,11 +331,11 @@
     {
       "name": "model-fit",
       "href": "https://immersive-web.github.io/model-element/#model-fit-algorithm",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"model-fit-algorithm\">model fit algorithm</dfn> takes a <var>rotation</var> argument and consists of the\nfollowing steps.",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"model-fit-algorithm\">model fit algorithm</dfn> takes a <var>rotation</var> argument and consists of the\nfollowing steps. The <var>rotation</var> uses the CSS axis directions of <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑨\">element space</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>bounds</var> be the resource’s stored bounds, previously calculated using the\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#bounding-box-calculation-algorithm\" id=\"ref-for-bounding-box-calculation-algorithm②\">bounding box calculation algorithm</a>.</p>"
+          "html": "<p>Let <var>bounds</var> be the resource’s stored bounds in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space⑥\">model space</a>, calculated using the\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#bounding-box-calculation-algorithm\" id=\"ref-for-bounding-box-calculation-algorithm②\">bounding box calculation algorithm</a>.</p>"
         },
         {
           "html": "<p>Let <var>extents</var> be the extents of <var>bounds</var>.</p>"
@@ -344,7 +344,7 @@
           "html": "<p>Let <var>center</var> be the center of <var>bounds</var>.</p>"
         },
         {
-          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter③\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑥\">element space</a>.</p>"
+          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter④\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space①⓪\">element space</a>.</p>"
         },
         {
           "html": "<p>Let <var>xScale</var> be <var>width</var> divided by <var>extents</var>.x, or positive infinity if <var>extents</var>.x is zero.</p>"
@@ -372,7 +372,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#automatic-fitting-enabled\" id=\"ref-for-automatic-fitting-enabled⑤\">automatic fitting enabled</a> is false, preserve\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform①⑤\">entityTransform</a></code> and return.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#automatic-fitting-enabled\" id=\"ref-for-automatic-fitting-enabled⑤\">automatic fitting enabled</a> is false, preserve\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-entitytransform\" id=\"ref-for-dom-htmlmodelelement-entitytransform①⑥\">entityTransform</a></code> and return.</p>"
         },
         {
           "html": "<p>If the element is in <code>orbit</code> mode, apply the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#orbit-fit-algorithm\" id=\"ref-for-orbit-fit-algorithm②\">orbit fit algorithm</a>, preserving the\ncurrent rotation.</p>"
@@ -389,7 +389,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>bounds</var> be the resource’s stored bounds, previously calculated using the\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#bounding-box-calculation-algorithm\" id=\"ref-for-bounding-box-calculation-algorithm③\">bounding box calculation algorithm</a>.</p>"
+          "html": "<p>Let <var>bounds</var> be the resource’s stored bounds in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space⑦\">model space</a>, calculated using the\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#bounding-box-calculation-algorithm\" id=\"ref-for-bounding-box-calculation-algorithm③\">bounding box calculation algorithm</a>.</p>"
         },
         {
           "html": "<p>Let <var>extents</var> be the extents of <var>bounds</var>.</p>"
@@ -401,7 +401,7 @@
           "html": "<p>Let <var>diameter</var> be the Euclidean length of <var>extents</var>:\nsqrt(<var>extents</var>.x² + <var>extents</var>.y² + <var>extents</var>.z²). This is the diameter of a sphere\ncentered on <var>center</var> that encloses the bounding box.</p>"
         },
         {
-          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter④\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space⑦\">element space</a>.</p>"
+          "html": "<p>Let <var>width</var> and <var>height</var> be the laid-out content-box dimensions in CSS pixels, each\nmultiplied by <code>0.0254 / 96</code> to obtain <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#css-derived-meter\" id=\"ref-for-css-derived-meter⑤\">CSS-derived meters</a> in <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#element-space\" id=\"ref-for-element-space①①\">element space</a>.</p>"
         },
         {
           "html": "<p>Let <var>scale</var> be the minimum of <var>width</var> and <var>height</var>, divided by <var>diameter</var>. If <var>diameter</var>\nis zero, set <var>scale</var> to 1. If either viewport dimension is zero, set <var>scale</var> to 0.</p>"
