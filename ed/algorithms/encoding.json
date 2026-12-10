@@ -1092,7 +1092,7 @@
           "html": "<p>If <var>codePoint</var> is an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-code-point\" id=\"ref-for-ascii-code-point①\">ASCII code point</a>, then return a byte whose value is\n <var>codePoint</var>.\n\n </p>"
         },
         {
-          "html": "Set <var>count</var> and <var>offset</var> based on the\n  range <var>codePoint</var> is in:",
+          "html": "Let <var>count</var> and <var>offset</var> be based on the\n  range <var>codePoint</var> is in:",
           "rationale": ".switch",
           "steps": [
             {
@@ -1119,10 +1119,10 @@
         },
         {
           "html": "While <var>count</var> is greater than 0:",
-          "rationale": "set",
+          "rationale": "let",
           "steps": [
             {
-              "html": "<p>Set <var>temp</var> to\n   <var>codePoint</var> &gt;&gt; (6 × (<var>count</var> − 1)).\n\n   </p>"
+              "html": "<p>Let <var>temp</var> be\n   <var>codePoint</var> &gt;&gt; (6 × (<var>count</var> − 1)).\n\n   </p>"
             },
             {
               "html": "<p>Append to <var>bytes</var> 0x80 | (<var>temp</var> &amp; 0x3F).\n\n   </p>"
