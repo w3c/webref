@@ -76,7 +76,7 @@
               "html": "<p>Let <var>keyPair</var> be <var>evtResult</var>[1].</p>"
             },
             {
-              "html": "<p>Let <var>kbEvt</var> be the result of performing the <a href=\"https://www.ietf.org/archive/id/draft-hardt-email-verification-00.html#name-kb-creation\">key-binding creation</a> steps defined in <a data-link-type=\"biblio\" href=\"https://wicg.github.io/email-verification/#biblio-evp-protocol\" title=\"Email Verification Protocol (EVP) Backend\">[EVP-Protocol]</a> on <var>evt</var> using the private key component of <var>keyPair</var>, with <var>nonce</var> and the origin of the document.</p>"
+              "html": "<p>Let <var>kbEvt</var> be the result of performing the <a href=\"https://www.ietf.org/archive/id/draft-hardt-email-verification-00.html#name-kb-creation\">key-binding creation</a> steps defined in <a data-link-type=\"biblio\" href=\"https://wicg.github.io/email-verification/#biblio-evp-protocol\" title=\"Email Verification Protocol (EVP) Backend\">[EVP-Protocol]</a> on <var>evt</var> using the private key component of <var>keyPair</var>, with <var>nonce</var> and the origin of the document. For an ML-DSA signature, apply <a href=\"https://wicg.github.io/email-verification/#mldsa-signature-algorithms\">§ 3.5 ML-DSA Signature Algorithms</a>.</p>"
             },
             {
               "html": "<p>Let <var>state</var> be <var>form</var>’s EVP state.</p>"
@@ -252,7 +252,7 @@
       "rationale": "perform",
       "steps": [
         {
-          "html": "<p>Perform the <a href=\"https://www.ietf.org/archive/id/draft-hardt-email-verification-00.html#name-token-verification\">token verification</a> steps defined in <a data-link-type=\"biblio\" href=\"https://wicg.github.io/email-verification/#biblio-evp-protocol\" title=\"Email Verification Protocol (EVP) Backend\">[EVP-Protocol]</a> on <var>boundToken</var> for the verifier’s origin and the expected nonce.</p>"
+          "html": "<p>Perform the <a href=\"https://www.ietf.org/archive/id/draft-hardt-email-verification-00.html#name-token-verification\">token verification</a> steps defined in <a data-link-type=\"biblio\" href=\"https://wicg.github.io/email-verification/#biblio-evp-protocol\" title=\"Email Verification Protocol (EVP) Backend\">[EVP-Protocol]</a> on <var>boundToken</var> for the verifier’s origin and the expected nonce. For ML-DSA signatures, apply <a href=\"https://wicg.github.io/email-verification/#mldsa-signature-algorithms\">§ 3.5 ML-DSA Signature Algorithms</a>.</p>"
         },
         {
           "html": "<p>If the verification fails, fail verification.</p>"
