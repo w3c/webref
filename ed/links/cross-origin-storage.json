@@ -132,6 +132,7 @@
           "filesystemfilehandle",
           "filesystemwritablefilestream",
           "dom-filesystemfilehandle-createwritable",
+          "dom-storagemanager-getdirectory",
           "creating-a-new-filesystemfilehandle",
           "filesystemhandle-locator",
           "dom-filesystemfilehandle-getfile",
@@ -147,7 +148,6 @@
           "locator-path",
           "locator-root",
           "dom-filesystemhandle-issameentry",
-          "dom-storagemanager-getdirectory",
           "dom-filesystemdirectoryhandle-removeentry",
           "dom-filesystemfilehandle-createsyncaccesshandle",
           "filesystemsyncaccesshandle"
@@ -159,6 +159,8 @@
           "obtain-a-site",
           "same-site",
           "concept-origin",
+          "concept-origin-tuple",
+          "concept-origin-scheme",
           "site",
           "concept-origin-opaque",
           "same-origin"
@@ -213,9 +215,9 @@
       },
       "https://html.spec.whatwg.org/multipage/structured-data.html": {
         "anchors": [
+          "deserialization-steps",
           "serializable-objects",
-          "serialization-steps",
-          "deserialization-steps"
+          "serialization-steps"
         ]
       },
       "https://html.spec.whatwg.org/multipage/system-state.html": {
@@ -234,12 +236,12 @@
           "environment-settings-object",
           "concept-environment-top-level-origin",
           "concept-settings-object-origin",
+          "secure-context",
           "relevant-settings-object",
           "concept-relevant-realm",
           "concept-relevant-global",
           "queue-a-global-task",
           "dom-manipulation-task-source",
-          "secure-context",
           "concept-settings-object-global",
           "global-object"
         ]
@@ -262,18 +264,18 @@
           "string",
           "ascii-case-insensitive",
           "boolean",
+          "list",
+          "list-contain",
+          "list-size",
+          "list-append",
           "ordered-map",
           "byte-sequence",
-          "list",
           "ordered-set",
           "set-append",
           "list-iterate",
           "implementation-defined",
           "map-exists",
-          "list-size",
-          "list-contain",
           "list-item",
-          "list-append",
           "list-clone",
           "byte-sequence-length",
           "map-set",
@@ -348,15 +350,16 @@
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
+          "SecureContext",
           "notfounderror",
           "Exposed",
-          "SecureContext",
           "idl-promise",
           "idl-DOMString",
           "idl-boolean",
           "idl-sequence",
           "SameObject",
           "this",
+          "securityerror",
           "idl-DOMException",
           "dataerror",
           "a-new-promise",
