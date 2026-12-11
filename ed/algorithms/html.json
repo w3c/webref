@@ -17207,7 +17207,7 @@
       ]
     },
     {
-      "html": "The <a href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"the-template-element:concept-node-adopt-ext\" data-x-internal=\"concept-node-adopt-ext\">adopting steps</a>\n  (with <var>node</var> and <var>oldDocument</var> as parameters) for <code id=\"the-template-element:the-template-element-22\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> elements\n  are the following:",
+      "html": "The <a href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"the-template-element:concept-node-adopt-ext\" data-x-internal=\"concept-node-adopt-ext\">adopting steps</a>\n  (with <var>node</var> and <var>oldDocument</var> as parameters) for <code id=\"the-template-element:the-template-element-23\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> elements\n  are the following:",
       "rationale": "let",
       "steps": [
         {
@@ -17233,7 +17233,7 @@
       ]
     },
     {
-      "html": "The <a href=\"https://dom.spec.whatwg.org/#concept-node-clone-ext\" id=\"the-template-element:concept-node-clone-ext\" data-x-internal=\"concept-node-clone-ext\">cloning steps</a> for <code id=\"the-template-element:the-template-element-23\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code>\n  elements given <var>node</var>, <var>copy</var>, and <var>subtree</var> are:",
+      "html": "The <a href=\"https://dom.spec.whatwg.org/#concept-node-clone-ext\" id=\"the-template-element:concept-node-clone-ext\" data-x-internal=\"concept-node-clone-ext\">cloning steps</a> for <code id=\"the-template-element:the-template-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code>\n  elements given <var>node</var>, <var>copy</var>, and <var>subtree</var> are:",
       "rationale": "if",
       "steps": [
         {
@@ -17247,11 +17247,14 @@
     {
       "name": "prepare content patching",
       "href": "https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching",
-      "html": "To <dfn id=\"prepare-content-patching\">prepare content patching</dfn> given an <code id=\"the-template-element:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> or\n  <code id=\"the-template-element:documentfragment-9\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> <var>scope</var>, a <code id=\"the-template-element:the-template-element-24\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element\n  <var>template</var>, and a <code id=\"the-template-element:document-11\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>parserDocument</var>:",
+      "html": "To <dfn id=\"prepare-content-patching\">prepare content patching</dfn> given an <code id=\"the-template-element:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> or\n  <code id=\"the-template-element:documentfragment-9\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> <var>scope</var>, a <code id=\"the-template-element:the-template-element-25\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element\n  <var>template</var>, and an <a id=\"the-template-element:html-parser\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\">HTML parser</a> <var>parser</var>:",
       "rationale": "assert",
       "steps": [
         {
           "html": "<p><a id=\"the-template-element:assert-2\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: <var>template</var>'s <code id=\"the-template-element:attr-template-for-3\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#attr-template-for\">for</a></code>\n   attribute is specified.</p>"
+        },
+        {
+          "html": "<p>If the result of <a href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#look-up-a-custom-element-definition\" id=\"the-template-element:look-up-a-custom-element-definition\">looking up a custom\n   element definition</a> given <var>template</var>'s <a href=\"https://dom.spec.whatwg.org/#element-custom-element-registry\" id=\"the-template-element:element-custom-element-registry\" data-x-internal=\"element-custom-element-registry\">custom element registry</a>, the <a id=\"the-template-element:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML\n   namespace</a>, \"<code>template</code>\", and <var>template</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-is-value\" id=\"the-template-element:concept-element-is-value\" data-x-internal=\"concept-element-is-value\"><code>is</code> value</a> is non-null, then return\n   false.</p>"
         },
         {
           "html": "<p>Let <var>markerName</var> be <var>template</var>'s <code id=\"the-template-element:attr-template-for-4\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#attr-template-for\">for</a></code> attribute's value.</p>"
@@ -17266,13 +17269,28 @@
           "html": "<p>If <var>start</var> is null, then return false.</p>"
         },
         {
-          "html": "<p>Set <var>template</var>'s <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#insertion-target\" id=\"the-template-element:insertion-target\">insertion target</a> to\n   <var>start</var>'s <a id=\"the-template-element:parent\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a>.</p>"
+          "html": "<p>Let <var>patchTarget</var> be <var>start</var>'s <a id=\"the-template-element:parent\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>patchTarget</var> is a <code id=\"the-template-element:documentfragment-10\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> node whose <a href=\"https://dom.spec.whatwg.org/#concept-documentfragment-host\" id=\"the-template-element:concept-documentfragment-host-2\" data-x-internal=\"concept-documentfragment-host\">host</a> is null, then set <var>patchTarget</var> to\n   <var>parser</var>'s <a id=\"the-template-element:fragment-context-element\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-element\">fragment context element</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>patchTarget</var> is a <a id=\"the-template-element:mathml-annotation-xml\" href=\"https://w3c.github.io/mathml-core/#dfn-annotation-xml\" data-x-internal=\"mathml-annotation-xml\">MathML <code>annotation-xml</code></a> element or\n   a <a id=\"the-template-element:mathml-text-integration-point\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\">MathML text integration point</a>, then return false.</p>"
+        },
+        {
+          "html": "<p>Let <var>targetNamespace</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#resolve-a-parser-context-namespace\" id=\"the-template-element:resolve-a-parser-context-namespace\">resolving a parser context namespace</a> given <var>patchTarget</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>template</var>'s <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#insertion-target\" id=\"the-template-element:insertion-target\">insertion target</a> to\n   <var>start</var>'s <a id=\"the-template-element:parent-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a>.</p>"
         },
         {
           "html": "<p>Set <var>template</var>'s <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#insertion-start-marker\" id=\"the-template-element:insertion-start-marker\">insertion start marker</a> to\n   <var>start</var>.</p>"
         },
         {
           "html": "<p>Set <var>template</var>'s <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#insertion-end-marker\" id=\"the-template-element:insertion-end-marker\">insertion end marker</a> to <var>end</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>template</var>'s <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\" id=\"the-template-element:template-content-namespace\">template content namespace</a> to\n   <var>targetNamespace</var>.</p>"
         },
         {
           "html": "<p>If <var>start</var> is <var>end</var>, then return true.</p>"
@@ -17302,6 +17320,9 @@
           "html": "<p>Let <var>scopeDocument</var> be <var>scope</var>'s <a id=\"the-template-element:node-document-6\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
         },
         {
+          "html": "<p>Let <var>parserDocument</var> be <var>parser</var>'s <code id=\"the-template-element:document-11\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>.</p>"
+        },
+        {
           "html": "<p>Increment <var>scopeDocument</var>'s <a id=\"the-template-element:throw-on-dynamic-markup-insertion-counter\" href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#throw-on-dynamic-markup-insertion-counter\">throw-on-dynamic-markup-insertion\n   counter</a>.</p>"
         },
         {
@@ -17312,7 +17333,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>node</var>'s <a id=\"the-template-element:parent-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is not null, then <a href=\"https://dom.spec.whatwg.org/#concept-node-remove\" id=\"the-template-element:concept-node-remove\" data-x-internal=\"concept-node-remove\">remove</a> <var>node</var>.</p>"
+              "html": "<p>If <var>node</var>'s <a id=\"the-template-element:parent-3\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is not null, then <a href=\"https://dom.spec.whatwg.org/#concept-node-remove\" id=\"the-template-element:concept-node-remove\" data-x-internal=\"concept-node-remove\">remove</a> <var>node</var>.</p>"
             }
           ]
         },
@@ -45240,6 +45261,63 @@
       ]
     },
     {
+      "name": "push a template insertion mode",
+      "href": "https://html.spec.whatwg.org/multipage/parsing.html#push-a-template-insertion-mode",
+      "html": "To <dfn id=\"push-a-template-insertion-mode\">push a template insertion mode</dfn> given an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\" id=\"the-insertion-mode:html-parser\">HTML parser</a> <var>parser</var>\n  and a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#content-namespace\" id=\"the-insertion-mode:content-namespace\">content namespace</a> <var>namespace</var>:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>mode</var> be \"<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-intemplate\" id=\"the-insertion-mode:parsing-main-intemplate-2\">in template</a>\" if\n   <var>namespace</var> is the <a id=\"the-insertion-mode:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>; otherwise \"<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inbody\" id=\"the-insertion-mode:parsing-main-inbody-5\">in body</a>\".</p>"
+        },
+        {
+          "html": "<p>Push <var>mode</var> onto <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-template-insertion-modes\" id=\"the-insertion-mode:stack-of-template-insertion-modes-2\">stack of template insertion\n   modes</a> so that it is the new <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-template-insertion-mode\" id=\"the-insertion-mode:current-template-insertion-mode-2\">current template insertion mode</a>.</p>"
+        },
+        {
+          "html": "<p>Switch <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"the-insertion-mode:insertion-mode-20\">insertion mode</a> to <var>mode</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "parser namespace",
+      "href": "https://html.spec.whatwg.org/multipage/parsing.html#parser-namespace",
+      "html": "An <code id=\"the-stack-of-open-elements:element\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> <var>element</var>'s <dfn id=\"parser-namespace\">parser namespace</dfn> is the string or null\n  returned by the following steps:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <var>element</var> is a <code id=\"the-stack-of-open-elements:the-template-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element, then return\n   <var>element</var>'s <a id=\"the-stack-of-open-elements:template-content-namespace\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content namespace</a>.</p>"
+        },
+        {
+          "html": "<p>Return <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"the-stack-of-open-elements:concept-element-namespace\" data-x-internal=\"concept-element-namespace\">namespace</a>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "resolve a parser context namespace",
+      "href": "https://html.spec.whatwg.org/multipage/parsing.html#resolve-a-parser-context-namespace",
+      "html": "To <dfn id=\"resolve-a-parser-context-namespace\">resolve a parser context namespace</dfn> given a <code id=\"the-stack-of-open-elements:node\"><a data-x-internal=\"node\" href=\"https://dom.spec.whatwg.org/#interface-node\">Node</a></code>-or-null\n  <var>node</var>:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <var>node</var> is a <code id=\"the-stack-of-open-elements:documentfragment\"><a data-x-internal=\"documentfragment\" href=\"https://dom.spec.whatwg.org/#interface-documentfragment\">DocumentFragment</a></code> node, then set <var>node</var> to\n   <var>node</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-documentfragment-host\" id=\"the-stack-of-open-elements:concept-documentfragment-host\" data-x-internal=\"concept-documentfragment-host\">host</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>node</var> is not an <code id=\"the-stack-of-open-elements:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> node, then return the <a id=\"the-stack-of-open-elements:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML\n   namespace</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>node</var> is a <code id=\"the-stack-of-open-elements:the-template-element-2\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element, then return <var>node</var>'s\n   <a id=\"the-stack-of-open-elements:template-content-namespace-2\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content namespace</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>node</var> is an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"the-stack-of-open-elements:html-integration-point\">HTML integration point</a>, then return the <a id=\"the-stack-of-open-elements:html-namespace-2-3\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML\n   namespace</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>node</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"the-stack-of-open-elements:concept-element-namespace-2\" data-x-internal=\"concept-element-namespace\">namespace</a> is the\n   <a id=\"the-stack-of-open-elements:svg-namespace-2\" href=\"https://infra.spec.whatwg.org/#svg-namespace\" data-x-internal=\"svg-namespace\">SVG namespace</a> or the <a id=\"the-stack-of-open-elements:mathml-namespace-2\" href=\"https://infra.spec.whatwg.org/#mathml-namespace\" data-x-internal=\"mathml-namespace\">MathML namespace</a>, then return <var>node</var>'s\n   <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"the-stack-of-open-elements:concept-element-namespace-3\" data-x-internal=\"concept-element-namespace\">namespace</a>.</p>"
+        },
+        {
+          "html": "<p>Return the <a id=\"the-stack-of-open-elements:html-namespace-2-4\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>.</p>"
+        }
+      ]
+    },
+    {
       "name": "finish parsing the children",
       "href": "https://html.spec.whatwg.org/multipage/parsing.html#finish-parsing-the-children",
       "html": "To <dfn id=\"finish-parsing-the-children\">finish parsing the children</dfn> of an element <var>element</var>:",
@@ -46747,7 +46825,7 @@
             },
             {
               "case": "\"[CDATA[\"",
-              "html": "Consume those characters. If there is an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#adjusted-current-node\" id=\"markup-declaration-open-state:adjusted-current-node\">adjusted current node</a> and it is not\n   an element in the <a id=\"markup-declaration-open-state:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, then switch to the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#cdata-section-state\" id=\"markup-declaration-open-state:cdata-section-state\">CDATA section\n   state</a>. Otherwise, this is a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-error-cdata-in-html-content\" id=\"markup-declaration-open-state:parse-error-cdata-in-html-content\">cdata-in-html-content</a> <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"markup-declaration-open-state:parse-errors\">parse\n   error</a>. Create a comment token whose data is \"<code>[CDATA[</code>\". Switch to\n   the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#bogus-comment-state\" id=\"markup-declaration-open-state:bogus-comment-state\">bogus comment state</a>."
+              "html": "Consume those characters. If there is an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#adjusted-current-node\" id=\"markup-declaration-open-state:adjusted-current-node\">adjusted current node</a> and its\n   <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-namespace\" id=\"markup-declaration-open-state:parser-namespace\">parser namespace</a> is not the <a id=\"markup-declaration-open-state:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, then switch to the\n   <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#cdata-section-state\" id=\"markup-declaration-open-state:cdata-section-state\">CDATA section state</a>. Otherwise, this is a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-error-cdata-in-html-content\" id=\"markup-declaration-open-state:parse-error-cdata-in-html-content\">cdata-in-html-content</a> <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"markup-declaration-open-state:parse-errors\">parse\n   error</a>. Create a comment token whose data is \"<code>[CDATA[</code>\". Switch to\n   the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#bogus-comment-state\" id=\"markup-declaration-open-state:bogus-comment-state\">bogus comment state</a>."
             },
             {
               "case": "Anything else",
@@ -48222,7 +48300,7 @@
               "html": "Process the token according to the rules given in the section corresponding to the current\n   <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"tree-construction:insertion-mode\">insertion mode</a> in HTML content."
             },
             {
-              "case": "If the adjusted current node is an element in the HTML namespace",
+              "case": "If the adjusted current node's parser namespace is the HTML namespace",
               "html": "Process the token according to the rules given in the section corresponding to the current\n   <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"tree-construction:insertion-mode\">insertion mode</a> in HTML content."
             },
             {
@@ -49093,10 +49171,22 @@
                                   "html": "<p>If <var>scope</var> is <a id=\"parsing-main-inhead:the-body-element-2\" href=\"https://html.spec.whatwg.org/multipage/dom.html#the-body-element-2\">the body element</a> of its <a id=\"parsing-main-inhead:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node\n            document</a> and <var>scope</var> is in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inhead:stack-of-open-elements-9\">stack of open elements</a>, then\n            set <var>scope</var> to its <a id=\"parsing-main-inhead:parent-2\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a>.</p>"
                                 },
                                 {
-                                  "html": "<p>Let <var>success</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching\" id=\"parsing-main-inhead:prepare-content-patching-2\">preparing content patching</a> given <var>scope</var>, <var>template</var>,\n           and the parser's <code id=\"parsing-main-inhead:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>.</p>"
+                                  "html": "<p>Let <var>success</var> be the result of <a href=\"https://html.spec.whatwg.org/multipage/scripting.html#prepare-content-patching\" id=\"parsing-main-inhead:prepare-content-patching-2\">preparing content patching</a> given <var>scope</var>, <var>template</var>,\n           and the parser.</p>"
                                 },
                                 {
                                   "html": "<p>If <var>success</var> is false, then <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insert-an-element-at-the-adjusted-insertion-location\" id=\"parsing-main-inhead:insert-an-element-at-the-adjusted-insertion-location-5\">insert an element at the\n           adjusted insertion location</a> with <var>template</var>,\n           <var>insertionLocation</var>, and true.</p>"
+                                },
+                                {
+                                  "html": "Otherwise, if the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inhead:current-node-4\">current node</a> is <var>template</var>:",
+                                  "rationale": "pop",
+                                  "steps": [
+                                    {
+                                      "html": "<p>Pop the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-template-insertion-mode\" id=\"parsing-main-inhead:current-template-insertion-mode-2\">current template insertion mode</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-template-insertion-modes\" id=\"parsing-main-inhead:stack-of-template-insertion-modes-2\">stack of\n             template insertion modes</a>.</p>"
+                                    },
+                                    {
+                                      "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#push-a-template-insertion-mode\" id=\"parsing-main-inhead:push-a-template-insertion-mode\">Push a template insertion mode</a> given the parser and\n             <var>template</var>'s <a id=\"parsing-main-inhead:template-content-namespace\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content namespace</a>.</p>"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -49120,7 +49210,7 @@
                   "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#generate-all-implied-end-tags-thoroughly\" id=\"parsing-main-inhead:generate-all-implied-end-tags-thoroughly\">Generate all implied end tags thoroughly</a>.</p>"
                 },
                 {
-                  "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inhead:current-node-4\">current node</a> is not a <code id=\"parsing-main-inhead:the-template-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element, then this is a\n     <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inhead:parse-errors-3\">parse error</a>.</p>"
+                  "html": "<p>If the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inhead:current-node-5\">current node</a> is not a <code id=\"parsing-main-inhead:the-template-element-9\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element, then this is a\n     <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inhead:parse-errors-3\">parse error</a>.</p>"
                 },
                 {
                   "html": "<p>Let <var>template</var> be the last <code id=\"parsing-main-inhead:the-template-element-10\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inhead:stack-of-open-elements-11\">stack of\n      open elements</a>.</p>"
@@ -49162,7 +49252,7 @@
                   "html": "<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#clear-the-list-of-active-formatting-elements-up-to-the-last-marker\" id=\"parsing-main-inhead:clear-the-list-of-active-formatting-elements-up-to-the-last-marker\">Clear the list of active formatting elements up to the last marker</a>."
                 },
                 {
-                  "html": "<p>Pop the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-template-insertion-mode\" id=\"parsing-main-inhead:current-template-insertion-mode-2\">current template insertion mode</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-template-insertion-modes\" id=\"parsing-main-inhead:stack-of-template-insertion-modes-2\">stack of template\n     insertion modes</a>.</p>"
+                  "html": "<p>Pop the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-template-insertion-mode\" id=\"parsing-main-inhead:current-template-insertion-mode-3\">current template insertion mode</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-template-insertion-modes\" id=\"parsing-main-inhead:stack-of-template-insertion-modes-3\">stack of template\n     insertion modes</a>.</p>"
                 },
                 {
                   "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#reset-the-insertion-mode-appropriately\" id=\"parsing-main-inhead:reset-the-insertion-mode-appropriately\">Reset the insertion mode appropriately</a>.</p>"
@@ -51195,15 +51285,15 @@
             },
             {
               "case": "A start tag whose tag name is one of: \"b\", \"big\", \"blockquote\", \"body\", \"br\", \"center\", \"code\", \"dd\", \"div\", \"dl\", \"dt\", \"em\", \"embed\", \"h1\", \"h2\", \"h3\", \"h4\", \"h5\", \"h6\", \"head\", \"hr\", \"i\", \"img\", \"li\", \"listing\", \"menu\", \"meta\", \"nobr\", \"ol\", \"p\", \"pre\", \"ruby\", \"s\", \"small\", \"span\", \"strong\", \"strike\", \"sub\", \"sup\", \"table\", \"tt\", \"u\", \"ul\", \"var\"",
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop\n    the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>Let <var>target</var> be the last element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a> that is\n    a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an\n    element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>.</p>\n\n    <p>If <var>target</var> is a <code id=\"parsing-main-inforeign:the-template-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element whose <a id=\"parsing-main-inforeign:template-content-namespace\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content\n    namespace</a> is not the <a id=\"parsing-main-inforeign:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, then ignore the token and return.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not <var>target</var>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop the current\n    node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-2\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
             },
             {
               "case": "A start tag whose tag name is \"font\", if the token has any attributes named \"color\", \"face\", or \"size\"",
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop\n    the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>Let <var>target</var> be the last element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a> that is\n    a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an\n    element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>.</p>\n\n    <p>If <var>target</var> is a <code id=\"parsing-main-inforeign:the-template-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element whose <a id=\"parsing-main-inforeign:template-content-namespace\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content\n    namespace</a> is not the <a id=\"parsing-main-inforeign:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, then ignore the token and return.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not <var>target</var>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop the current\n    node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-2\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
             },
             {
               "case": "An end tag whose tag name is \"br\", \"p\"",
-              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop\n    the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
+              "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-3\">Parse error</a>.</p>\n\n    <p>Let <var>target</var> be the last element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements\">stack of open elements</a> that is\n    a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#mathml-text-integration-point\" id=\"parsing-main-inforeign:mathml-text-integration-point\">MathML text integration point</a>, an <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-integration-point\" id=\"parsing-main-inforeign:html-integration-point\">HTML integration point</a>, or an\n    element in the <a id=\"parsing-main-inforeign:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>.</p>\n\n    <p>If <var>target</var> is a <code id=\"parsing-main-inforeign:the-template-element\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element whose <a id=\"parsing-main-inforeign:template-content-namespace\" href=\"https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace\">template content\n    namespace</a> is not the <a id=\"parsing-main-inforeign:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, then ignore the token and return.</p>\n\n    <p>While the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node\">current node</a> is not <var>target</var>, <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node\">pop the current\n    node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-2\">stack of open elements</a>.</p>\n\n    <p>Reprocess the token according to the rules given in the section corresponding to the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode\">insertion mode</a> in HTML content.</p>"
             },
             {
               "case": "Any other start tag",
@@ -51219,7 +51309,7 @@
                     },
                     {
                       "case": "Otherwise",
-                      "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-2\">Pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-2\">stack of open elements</a> and <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#acknowledge-self-closing-flag\" id=\"parsing-main-inforeign:acknowledge-self-closing-flag-2\">acknowledge the token's <i>self-closing flag</i></a>.</p>"
+                      "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-2\">Pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-3\">stack of open elements</a> and <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#acknowledge-self-closing-flag\" id=\"parsing-main-inforeign:acknowledge-self-closing-flag-2\">acknowledge the token's <i>self-closing flag</i></a>.</p>"
                     }
                   ]
                 }
@@ -51227,7 +51317,7 @@
             },
             {
               "case": "An end tag whose tag name is \"script\", if the current node is an SVG script element",
-              "html": "<p>Let <var>script</var> be the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node-4\">current node</a>.</p>\n\n    <p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-3\">Pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-3\">stack of open elements</a>.</p>\n\n    <p>Let the <var>old insertion point</var> have the same value as the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point\">insertion point</a>. Let the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-2\">insertion point</a> be just before the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#next-input-character\" id=\"parsing-main-inforeign:next-input-character\">next\n    input character</a>.</p>\n\n    <p>Increment the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level\">script nesting level</a> by one. Set the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-pause-flag\" id=\"parsing-main-inforeign:parser-pause-flag\">parser pause\n    flag</a> to true.</p>\n\n    <p>If all of the following are true:</p>\n\n    <ul><li><p>the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#active-speculative-html-parser\" id=\"parsing-main-inforeign:active-speculative-html-parser\">active speculative HTML parser</a> is null;</p></li><li><p>the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-target-document\" id=\"parsing-main-inforeign:script-target-document\">script target document</a> is not the parser's\n     <code id=\"parsing-main-inforeign:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>;</p></li><li><p><var>script</var>'s <a id=\"parsing-main-inforeign:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a> is the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-target-document\" id=\"parsing-main-inforeign:script-target-document-2\">script target\n     document</a> if that is non-null; otherwise the parser's <code id=\"parsing-main-inforeign:document-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>;</p></li><li><p><var>script</var> is <a id=\"parsing-main-inforeign:connected\" href=\"https://dom.spec.whatwg.org/#connected\" data-x-internal=\"connected\">connected</a>; and</p></li><li><p>the user agent supports SVG,</p></li></ul>\n\n    <p>then <a href=\"https://www.w3.org/TR/SVGMobile12/script.html#ScriptContentProcessing\">process\n    the SVG <code>script</code> element</a> <var>script</var> according to the SVG rules.\n    <a href=\"https://html.spec.whatwg.org/multipage/references.html#refsSVG\">[SVG]</a></p>\n\n    \n\n    \n\n    <p>Decrement the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level-2\">script nesting level</a> by one. If the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level-3\">script\n    nesting level</a> is zero, then set the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-pause-flag\" id=\"parsing-main-inforeign:parser-pause-flag-3\">parser pause flag</a> to false.</p>\n\n    <p>Let the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-3\">insertion point</a> have the value of the <var>old insertion\n    point</var>. (In other words, restore the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-4\">insertion point</a> to its previous value.\n    This value might be the \"undefined\" value.)</p>"
+              "html": "<p>Let <var>script</var> be the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#current-node\" id=\"parsing-main-inforeign:current-node-4\">current node</a>.</p>\n\n    <p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-3\">Pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-4\">stack of open elements</a>.</p>\n\n    <p>Let the <var>old insertion point</var> have the same value as the current\n    <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point\">insertion point</a>. Let the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-2\">insertion point</a> be just before the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#next-input-character\" id=\"parsing-main-inforeign:next-input-character\">next\n    input character</a>.</p>\n\n    <p>Increment the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level\">script nesting level</a> by one. Set the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-pause-flag\" id=\"parsing-main-inforeign:parser-pause-flag\">parser pause\n    flag</a> to true.</p>\n\n    <p>If all of the following are true:</p>\n\n    <ul><li><p>the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#active-speculative-html-parser\" id=\"parsing-main-inforeign:active-speculative-html-parser\">active speculative HTML parser</a> is null;</p></li><li><p>the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-target-document\" id=\"parsing-main-inforeign:script-target-document\">script target document</a> is not the parser's\n     <code id=\"parsing-main-inforeign:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>;</p></li><li><p><var>script</var>'s <a id=\"parsing-main-inforeign:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a> is the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-target-document\" id=\"parsing-main-inforeign:script-target-document-2\">script target\n     document</a> if that is non-null; otherwise the parser's <code id=\"parsing-main-inforeign:document-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>;</p></li><li><p><var>script</var> is <a id=\"parsing-main-inforeign:connected\" href=\"https://dom.spec.whatwg.org/#connected\" data-x-internal=\"connected\">connected</a>; and</p></li><li><p>the user agent supports SVG,</p></li></ul>\n\n    <p>then <a href=\"https://www.w3.org/TR/SVGMobile12/script.html#ScriptContentProcessing\">process\n    the SVG <code>script</code> element</a> <var>script</var> according to the SVG rules.\n    <a href=\"https://html.spec.whatwg.org/multipage/references.html#refsSVG\">[SVG]</a></p>\n\n    \n\n    \n\n    <p>Decrement the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level-2\">script nesting level</a> by one. If the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#script-nesting-level\" id=\"parsing-main-inforeign:script-nesting-level-3\">script\n    nesting level</a> is zero, then set the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-pause-flag\" id=\"parsing-main-inforeign:parser-pause-flag-3\">parser pause flag</a> to false.</p>\n\n    <p>Let the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-3\">insertion point</a> have the value of the <var>old insertion\n    point</var>. (In other words, restore the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-point\" id=\"parsing-main-inforeign:insertion-point-4\">insertion point</a> to its previous value.\n    This value might be the \"undefined\" value.)</p>"
             },
             {
               "case": "Any other end tag",
@@ -51241,19 +51331,43 @@
                   "html": "<p>If <var>node</var>'s tag name, <a id=\"parsing-main-inforeign:converted-to-ascii-lowercase\" href=\"https://infra.spec.whatwg.org/#ascii-lowercase\" data-x-internal=\"converted-to-ascii-lowercase\">converted to ASCII lowercase</a>, is\n     not the same as the tag name of the token, then this is a <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parse-errors\" id=\"parsing-main-inforeign:parse-errors-4\">parse error</a>.</p>"
                 },
                 {
-                  "html": "<p><i>Loop</i>: If <var>node</var> is the topmost element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-4\">stack of\n     open elements</a>, then return. (<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-case\" id=\"parsing-main-inforeign:fragment-case\">fragment case</a>)</p>"
+                  "html": "If <var>node</var> is a <code id=\"parsing-main-inforeign:the-template-element-2\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element:",
+                  "rationale": "if",
+                  "steps": [
+                    {
+                      "html": "<p>If the token's tag name is \"<code>template</code>\", then process the token\n       <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#using-the-rules-for\" id=\"parsing-main-inforeign:using-the-rules-for\">using the rules for</a> the \"<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inhead\" id=\"parsing-main-inforeign:parsing-main-inhead\">in head</a>\"\n       <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode-2\">insertion mode</a>.</p>"
+                    },
+                    {
+                      "html": "<p>Return.</p>"
+                    }
+                  ]
                 },
                 {
-                  "html": "<p>If <var>node</var>'s tag name, <a id=\"parsing-main-inforeign:converted-to-ascii-lowercase-2\" href=\"https://infra.spec.whatwg.org/#ascii-lowercase\" data-x-internal=\"converted-to-ascii-lowercase\">converted to ASCII lowercase</a>, is the same as\n     the tag name of the token, repeatedly <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-4\">pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-5\">stack of\n     open elements</a> until <var>node</var> has been popped, and then return.</p>"
+                  "html": "<p><i>Loop</i>: If <var>node</var> is the topmost element in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-5\">stack of\n     open elements</a>, then return. (<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-case\" id=\"parsing-main-inforeign:fragment-case\">fragment case</a>)</p>"
                 },
                 {
-                  "html": "<p>Set <var>node</var> to the previous entry in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-6\">stack of open\n     elements</a>.</p>"
+                  "html": "<p>If <var>node</var>'s tag name, <a id=\"parsing-main-inforeign:converted-to-ascii-lowercase-2\" href=\"https://infra.spec.whatwg.org/#ascii-lowercase\" data-x-internal=\"converted-to-ascii-lowercase\">converted to ASCII lowercase</a>, is the same as\n     the tag name of the token, repeatedly <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#pop-the-current-node\" id=\"parsing-main-inforeign:pop-the-current-node-4\">pop the current node</a> off the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-6\">stack of\n     open elements</a> until <var>node</var> has been popped, and then return.</p>"
                 },
                 {
-                  "html": "<p>If <var>node</var> is not an element in the <a id=\"parsing-main-inforeign:html-namespace-2-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, return\n     to the step labeled <i>loop</i>.</p>"
+                  "html": "<p>Set <var>node</var> to the previous entry in the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\" id=\"parsing-main-inforeign:stack-of-open-elements-7\">stack of open\n     elements</a>.</p>"
                 },
                 {
-                  "html": "<p>Otherwise, process the token according to the rules given in the section corresponding\n     to the current <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode-2\">insertion mode</a> in HTML content.</p>"
+                  "html": "<p>If <var>node</var> is not an element in the <a id=\"parsing-main-inforeign:html-namespace-2-3\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, return\n     to the step labeled <i>loop</i>.</p>"
+                },
+                {
+                  "html": "If <var>node</var> is a <code id=\"parsing-main-inforeign:the-template-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-template-element\">template</a></code> element:",
+                  "rationale": "if",
+                  "steps": [
+                    {
+                      "html": "<p>If the token's tag name is \"<code>template</code>\", then process the token\n       <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#using-the-rules-for\" id=\"parsing-main-inforeign:using-the-rules-for-2\">using the rules for</a> the \"<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parsing-main-inhead\" id=\"parsing-main-inforeign:parsing-main-inhead-2\">in head</a>\"\n       <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode-3\">insertion mode</a>.</p>"
+                    },
+                    {
+                      "html": "<p>Return.</p>"
+                    }
+                  ]
+                },
+                {
+                  "html": "<p>Process the token according to the rules given in the section corresponding to the\n     current <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#insertion-mode\" id=\"parsing-main-inforeign:insertion-mode-4\">insertion mode</a> in HTML content.</p>"
                 }
               ]
             }

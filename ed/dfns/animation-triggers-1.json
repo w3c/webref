@@ -1377,10 +1377,10 @@
       "links": []
     },
     {
-      "id": "animationtrigger",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#animationtrigger",
+      "id": "timelinetrigger",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#timelinetrigger",
       "linkingText": [
-        "AnimationTrigger"
+        "TimelineTrigger"
       ],
       "localLinkingText": [],
       "type": "interface",
@@ -1388,198 +1388,265 @@
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
+        "id": "the-timelinetrigger-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetrigger-interface",
+        "title": "The TimelineTrigger interface",
         "number": "6.1"
       },
       "definedIn": "pre",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-behavior",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-behavior",
+      "id": "dom-timelinetrigger-timelinetrigger",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetrigger-timelinetrigger",
       "linkingText": [
-        "behavior"
-      ],
-      "localLinkingText": [],
-      "type": "attribute",
-      "for": [
-        "AnimationTrigger"
-      ],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
-      },
-      "definedIn": "pre",
-      "links": []
-    },
-    {
-      "id": "dom-animationtrigger-animationtrigger",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-animationtrigger",
-      "linkingText": [
-        "AnimationTrigger(options)",
-        "constructor(options)",
-        "AnimationTrigger()",
+        "TimelineTrigger(ranges)",
+        "constructor(ranges)",
+        "TimelineTrigger()",
         "constructor()"
       ],
       "localLinkingText": [],
       "type": "constructor",
       "for": [
-        "AnimationTrigger"
+        "TimelineTrigger"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
+        "id": "the-timelinetrigger-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetrigger-interface",
+        "title": "The TimelineTrigger interface",
         "number": "6.1"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-animationtrigger-options-options",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-animationtrigger-options-options",
+      "id": "dom-timelinetrigger-timelinetrigger-ranges-ranges",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetrigger-timelinetrigger-ranges-ranges",
+      "linkingText": [
+        "ranges"
+      ],
+      "localLinkingText": [],
+      "type": "argument",
+      "for": [
+        "TimelineTrigger/TimelineTrigger(ranges)"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "the-timelinetrigger-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetrigger-interface",
+        "title": "The TimelineTrigger interface",
+        "number": "6.1"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "dom-timelinetrigger-ranges",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetrigger-ranges",
+      "linkingText": [
+        "ranges"
+      ],
+      "localLinkingText": [],
+      "type": "attribute",
+      "for": [
+        "TimelineTrigger"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "the-timelinetrigger-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetrigger-interface",
+        "title": "The TimelineTrigger interface",
+        "number": "6.1"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "timelinetriggerrange",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#timelinetriggerrange",
+      "linkingText": [
+        "TimelineTriggerRange"
+      ],
+      "localLinkingText": [],
+      "type": "interface",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
+      },
+      "definedIn": "pre",
+      "links": []
+    },
+    {
+      "id": "dom-timelinetriggerrange-timelinetriggerrange",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-timelinetriggerrange",
+      "linkingText": [
+        "TimelineTriggerRange(options)",
+        "constructor(options)",
+        "TimelineTriggerRange()",
+        "constructor()"
+      ],
+      "localLinkingText": [],
+      "type": "constructor",
+      "for": [
+        "TimelineTriggerRange"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "dom-timelinetriggerrange-timelinetriggerrange-options-options",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-timelinetriggerrange-options-options",
       "linkingText": [
         "options"
       ],
       "localLinkingText": [],
       "type": "argument",
       "for": [
-        "AnimationTrigger/AnimationTrigger(options)"
+        "TimelineTriggerRange/TimelineTriggerRange(options)"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-timeline",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-timeline",
+      "id": "dom-timelinetriggerrange-timeline",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-timeline",
       "linkingText": [
         "timeline"
       ],
       "localLinkingText": [],
       "type": "attribute",
       "for": [
-        "AnimationTrigger"
+        "TimelineTriggerRange"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-activationrangestart",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-activationrangestart",
+      "id": "dom-timelinetriggerrange-activationrangestart",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-activationrangestart",
       "linkingText": [
         "activationRangeStart"
       ],
       "localLinkingText": [],
       "type": "attribute",
       "for": [
-        "AnimationTrigger"
+        "TimelineTriggerRange"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-activationrangeend",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-activationrangeend",
+      "id": "dom-timelinetriggerrange-activationrangeend",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-activationrangeend",
       "linkingText": [
         "activationRangeEnd"
       ],
       "localLinkingText": [],
       "type": "attribute",
       "for": [
-        "AnimationTrigger"
+        "TimelineTriggerRange"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-activerangestart",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-activerangestart",
+      "id": "dom-timelinetriggerrange-activerangestart",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-activerangestart",
       "linkingText": [
         "activeRangeStart"
       ],
       "localLinkingText": [],
       "type": "attribute",
       "for": [
-        "AnimationTrigger"
+        "TimelineTriggerRange"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtrigger-activerangeend",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtrigger-activerangeend",
+      "id": "dom-timelinetriggerrange-activerangeend",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrange-activerangeend",
       "linkingText": [
         "activeRangeEnd"
       ],
       "localLinkingText": [],
       "type": "attribute",
       "for": [
-        "AnimationTrigger"
+        "TimelineTriggerRange"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtrigger-interface",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtrigger-interface",
-        "title": "The AnimationTrigger interface<",
-        "number": "6.1"
+        "id": "the-timelinetriggerrange-interface",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrange-interface",
+        "title": "The TimelineTriggerRange interface",
+        "number": "6.2"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dictdef-animationtriggeroptions",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dictdef-animationtriggeroptions",
+      "id": "dictdef-timelinetriggerrangeoptions",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dictdef-timelinetriggerrangeoptions",
       "linkingText": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "localLinkingText": [],
       "type": "dictionary",
@@ -1587,142 +1654,120 @@
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "pre",
       "links": []
     },
     {
-      "id": "dom-animationtriggeroptions-behavior",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-behavior",
-      "linkingText": [
-        "behavior"
-      ],
-      "localLinkingText": [],
-      "type": "dict-member",
-      "for": [
-        "AnimationTriggerOptions"
-      ],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
-      },
-      "definedIn": "pre",
-      "links": []
-    },
-    {
-      "id": "dom-animationtriggeroptions-timeline",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-timeline",
+      "id": "dom-timelinetriggerrangeoptions-timeline",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrangeoptions-timeline",
       "linkingText": [
         "timeline"
       ],
       "localLinkingText": [],
       "type": "dict-member",
       "for": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtriggeroptions-activationrangestart",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-activationrangestart",
+      "id": "dom-timelinetriggerrangeoptions-activationrangestart",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrangeoptions-activationrangestart",
       "linkingText": [
         "activationRangeStart"
       ],
       "localLinkingText": [],
       "type": "dict-member",
       "for": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtriggeroptions-activationrangeend",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-activationrangeend",
+      "id": "dom-timelinetriggerrangeoptions-activationrangeend",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrangeoptions-activationrangeend",
       "linkingText": [
         "activationRangeEnd"
       ],
       "localLinkingText": [],
       "type": "dict-member",
       "for": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtriggeroptions-activerangestart",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-activerangestart",
+      "id": "dom-timelinetriggerrangeoptions-activerangestart",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrangeoptions-activerangestart",
       "linkingText": [
         "activeRangeStart"
       ],
       "localLinkingText": [],
       "type": "dict-member",
       "for": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "dt",
       "links": []
     },
     {
-      "id": "dom-animationtriggeroptions-activerangeend",
-      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-animationtriggeroptions-activerangeend",
+      "id": "dom-timelinetriggerrangeoptions-activerangeend",
+      "href": "https://drafts.csswg.org/animation-triggers-1/#dom-timelinetriggerrangeoptions-activerangeend",
       "linkingText": [
         "activeRangeEnd"
       ],
       "localLinkingText": [],
       "type": "dict-member",
       "for": [
-        "AnimationTriggerOptions"
+        "TimelineTriggerRangeOptions"
       ],
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "the-animationtriggeroptions-dictionary",
-        "href": "https://drafts.csswg.org/animation-triggers-1/#the-animationtriggeroptions-dictionary",
-        "title": "The AnimationTriggerOptions dictionary",
-        "number": "6.2"
+        "id": "the-timelinetriggerrangeoptions-dictionary",
+        "href": "https://drafts.csswg.org/animation-triggers-1/#the-timelinetriggerrangeoptions-dictionary",
+        "title": "The TimelineTriggerRangeOptions dictionary",
+        "number": "6.3"
       },
       "definedIn": "dt",
       "links": []

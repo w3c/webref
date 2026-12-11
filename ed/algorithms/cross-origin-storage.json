@@ -135,14 +135,17 @@
           "html": "<p>If <var>hash</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-algorithm\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-algorithm①\">algorithm</a></code>\"] is not a hash algorithm\n name recognized by <a data-link-type=\"biblio\" href=\"https://wicg.github.io/cross-origin-storage/#biblio-webcrypto\" title=\"Web Cryptography Level 2\">[WEBCRYPTO]</a>, or is an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" id=\"ref-for-ascii-case-insensitive②\">ASCII case-insensitive</a> match for \"<code>SHA-1</code>\",\n return a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror①\">TypeError</a></code>.</p>"
         },
         {
-          "html": "<p>If <var>hash</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-value\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-value\">value</a></code>\"] does not match the regular\n expression <code>/^[0-9a-f]{64}$/</code> when\n <var>hash</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-algorithm\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-algorithm②\">algorithm</a></code>\"] is an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" id=\"ref-for-ascii-case-insensitive③\">ASCII case-insensitive</a>\n match for \"<code>SHA-256</code>\", return a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code>.</p>"
+          "html": "<p>Let <var>length</var> be twice the length, in bytes, of the digest that the algorithm named by\n <var>hash</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-algorithm\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-algorithm②\">algorithm</a></code>\"] produces.</p>"
+        },
+        {
+          "html": "<p>If <var>hash</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-value\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-value\">value</a></code>\"] is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string②\">string</a> of exactly\n <var>length</var> characters, each in the range U+0030 (0) to U+0039 (9) or U+0061 (a) to U+0066 (f),\n return a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code>.</p>"
         },
         {
           "html": "If <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandleoptions-origins\" id=\"ref-for-dom-crossoriginstoragegetfilehandleoptions-origins④\">origins</a></code>\"] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists\">exists</a> and is\n not \"<code>*</code>\":",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>candidates</var> be <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandleoptions-origins\" id=\"ref-for-dom-crossoriginstoragegetfilehandleoptions-origins⑤\">origins</a></code>\"],\n  with a single <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string②\">string</a> treated as a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a> of one.</p>"
+              "html": "<p>Let <var>candidates</var> be <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandleoptions-origins\" id=\"ref-for-dom-crossoriginstoragegetfilehandleoptions-origins⑤\">origins</a></code>\"],\n  with a single <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③\">string</a> treated as a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a> of one.</p>"
             },
             {
               "html": "<p>If <var>candidates</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size①\">size</a> is greater than the user agent’s\n  <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#maximum-origins-list-length\" id=\"ref-for-maximum-origins-list-length\">maximum origins list length</a>, return a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror③\">TypeError</a></code>.</p>"
@@ -366,7 +369,7 @@
           "html": "<p>If <var>global</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①\">Window</a></code> object, return the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#document-cos-budget-site\" id=\"ref-for-document-cos-budget-site④\">COS budget site</a> of the\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"ref-for-nav-document①\">active document</a> of <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window-navigable\" id=\"ref-for-window-navigable①\">navigable</a>’s\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-top\" id=\"ref-for-nav-top①\">top-level traversable</a>.</p>"
         },
         {
-          "html": "<p>If <var>global</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/workers.html#dedicatedworkerglobalscope\" id=\"ref-for-dedicatedworkerglobalscope\">DedicatedWorkerGlobalScope</a></code> object, return the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-budget-site\" id=\"ref-for-cos-budget-site③\">COS budget site</a> of the\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-settings-object\" id=\"ref-for-relevant-settings-object⑧\">relevant settings object</a> of the first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item\">item</a> of <var>global</var>’s\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-WorkerGlobalScope-owner-set\" id=\"ref-for-concept-WorkerGlobalScope-owner-set\">owner set</a>.</p>"
+          "html": "<p>If <var>global</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/workers.html#dedicatedworkerglobalscope\" id=\"ref-for-dedicatedworkerglobalscope\">DedicatedWorkerGlobalScope</a></code> object, return the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-budget-site\" id=\"ref-for-cos-budget-site③\">COS budget site</a> of the\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-settings-object\" id=\"ref-for-relevant-settings-object⑧\">relevant settings object</a> of the first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①\">item</a> of <var>global</var>’s\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-WorkerGlobalScope-owner-set\" id=\"ref-for-concept-WorkerGlobalScope-owner-set\">owner set</a>.</p>"
         },
         {
           "html": "<p>Let <var>partition</var> be the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-partition\" id=\"ref-for-cos-partition⑧\">COS partition</a> of <var>settings</var>.</p>"
@@ -427,7 +430,7 @@
           "html": "<p>Let <var>list</var> be « ».</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>candidate</var> of <var>origins</var> (a single <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string③\">string</a> is treated as a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑦\">list</a> of\n one):",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>candidate</var> of <var>origins</var> (a single <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④\">string</a> is treated as a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑦\">list</a> of\n one):",
           "rationale": "let",
           "steps": [
             {
@@ -553,7 +556,7 @@
     {
       "name": "store a fetched resource in Cross-Origin Storage",
       "href": "https://wicg.github.io/cross-origin-storage/#store-a-fetched-resource-in-cross-origin-storage",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"store-a-fetched-resource-in-cross-origin-storage\">store a fetched resource in Cross-Origin Storage</dfn> given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-response\" id=\"ref-for-concept-response\">response</a>\n<var>response</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②\">byte sequence</a> <var>bytes</var>, a <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash\" id=\"ref-for-cos-hash①②\">COS hash</a> <var>hash</var>, \"<code>*</code>\", a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⓪\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string④\">strings</a>,\nor null <var>origins</var>, and an <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\" id=\"ref-for-environment-settings-object③\">environment settings object</a> <var>settings</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"store-a-fetched-resource-in-cross-origin-storage\">store a fetched resource in Cross-Origin Storage</dfn> given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-response\" id=\"ref-for-concept-response\">response</a>\n<var>response</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②\">byte sequence</a> <var>bytes</var>, a <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash\" id=\"ref-for-cos-hash①②\">COS hash</a> <var>hash</var>, \"<code>*</code>\", a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⓪\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑤\">strings</a>,\nor null <var>origins</var>, and an <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\" id=\"ref-for-environment-settings-object③\">environment settings object</a> <var>settings</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -732,7 +735,7 @@
           "html": "<p>Let <var>held</var> be the sum of the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence-length\" id=\"ref-for-byte-sequence-length④\">length</a>s of the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-entry-bytes\" id=\"ref-for-cos-entry-bytes④\">bytes</a> of every\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-entry\" id=\"ref-for-cos-entry②②\">COS entry</a> in the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-registry\" id=\"ref-for-cos-registry①⑧\">COS registry</a> whose <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-entry-storing-origins\" id=\"ref-for-cos-entry-storing-origins①⑥\">storing origins</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑦\">contains</a> a\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-sharing-record\" id=\"ref-for-cos-sharing-record⑨\">COS sharing record</a> whose <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-sharing-record-origin\" id=\"ref-for-cos-sharing-record-origin①①\">origin</a> is <var>origin</var>.</p>"
         },
         {
-          "html": "<p>If <var>held</var> plus <var>length</var> exceeds <var>origin</var>’s storage limit, log a warning to the console and\n return false.</p>"
+          "html": "<p>If <var>held</var> plus <var>length</var> exceeds the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-storage-limit\" id=\"ref-for-cos-storage-limit\">COS storage limit</a>, log a warning to the console and\n return false.</p>"
         },
         {
           "html": "<p>Return true.</p>"
@@ -769,7 +772,7 @@
           "html": "<p>If <var>artifact</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-producers\" id=\"ref-for-derived-artifact-producers③\">producers</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain⑨\">contains</a> a <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#site\" id=\"ref-for-site②①\">site</a> that is\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#same-site\" id=\"ref-for-same-site①⑧\">same site</a> with <var>partition</var>, return true.</p>"
         },
         {
-          "html": "<p>If <var>obtained</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain①⓪\">contain</a> every <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①\">item</a> of <var>artifact</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-sources\" id=\"ref-for-derived-artifact-sources②\">sources</a>, return false.</p>"
+          "html": "<p>If <var>obtained</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain①⓪\">contain</a> every <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item②\">item</a> of <var>artifact</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-sources\" id=\"ref-for-derived-artifact-sources②\">sources</a>, return false.</p>"
         },
         {
           "html": "<p>If <var>artifact</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact-page-chosen-inputs\" id=\"ref-for-derived-artifact-page-chosen-inputs①\">page-chosen inputs</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty\">is empty</a>, return true.</p>"
@@ -934,6 +937,301 @@
         },
         {
           "html": "<p>Return <var>requestedOrigins</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "reset Cross-Origin Storage",
+      "href": "https://wicg.github.io/cross-origin-storage/#reset-cross-origin-storage",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reset-cross-origin-storage\">reset Cross-Origin Storage</dfn> given <var>userContexts</var>, for each <var>userContext</var> of\n<var>userContexts</var>, in the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#storage-partition\" id=\"ref-for-storage-partition③\">storage partition</a> of <var>userContext</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-clear\" id=\"ref-for-map-clear\">Clear</a> the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-registry\" id=\"ref-for-cos-registry②⑨\">COS registry</a>.</p>"
+        },
+        {
+          "html": "<p>Remove every <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#derived-artifact\" id=\"ref-for-derived-artifact⑨\">derived artifact</a>.</p>"
+        },
+        {
+          "html": "<p>For each <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#site\" id=\"ref-for-site②④\">site</a>, reset its <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cross-site-lookup-budget\" id=\"ref-for-cross-site-lookup-budget②①\">cross-site lookup budget</a> and its <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-write-limit\" id=\"ref-for-cos-write-limit⑧\">COS write limit</a> to their\n initial state, and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty①\">empty</a> its <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#pending-global-entries\" id=\"ref-for-pending-global-entries⑤\">pending global entries</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty②\">Empty</a> <var>userContext</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#automation-phl-additions\" id=\"ref-for-automation-phl-additions①\">automation PHL additions</a>, unset its\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#greaseing-disabled-for-automation\" id=\"ref-for-greaseing-disabled-for-automation①\">GREASE’ing disabled for automation</a> flag, and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-clear\" id=\"ref-for-map-clear①\">clear</a> its <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-limit-overrides\" id=\"ref-for-cos-limit-overrides\">COS limit overrides</a>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "set Cross-Origin Storage limits",
+      "href": "https://wicg.github.io/cross-origin-storage/#set-cross-origin-storage-limits",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-cross-origin-storage-limits\">set Cross-Origin Storage limits</dfn> given <var>userContexts</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map②\">map</a> <var>limits</var> from names\nin the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-limit-overrides\" id=\"ref-for-cos-limit-overrides①\">COS limit overrides</a> table to non-negative integers, and a boolean or null <var>grease</var>, for\neach <var>userContext</var> of <var>userContexts</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate\">For each</a> <var>name</var> → <var>value</var> of <var>limits</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set②\">set</a> <var>userContext</var>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-limit-overrides\" id=\"ref-for-cos-limit-overrides②\">COS limit overrides</a>[<var>name</var>] to <var>value</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>grease</var> is false, set <var>userContext</var>’s <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#greaseing-disabled-for-automation\" id=\"ref-for-greaseing-disabled-for-automation②\">GREASE’ing disabled for automation</a> flag. If\n <var>grease</var> is true, unset it.</p>"
+        }
+      ]
+    },
+    {
+      "name": "end Cross-Origin Storage windows",
+      "href": "https://wicg.github.io/cross-origin-storage/#end-cross-origin-storage-windows",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"end-cross-origin-storage-windows\">end Cross-Origin Storage windows</dfn> given <var>userContexts</var>, for each <var>userContext</var> of\n<var>userContexts</var>, in the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#storage-partition\" id=\"ref-for-storage-partition④\">storage partition</a> of <var>userContext</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>now</var> be the current time on the clock that <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#charge-a-cross-site-lookup\" id=\"ref-for-charge-a-cross-site-lookup②\">charge a cross-site lookup</a> uses.</p>"
+        },
+        {
+          "html": "<p>For each <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#site\" id=\"ref-for-site②⑤\">site</a> whose <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cross-site-lookup-budget\" id=\"ref-for-cross-site-lookup-budget②②\">cross-site lookup budget</a>’s\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cross-site-lookup-budget-window-start\" id=\"ref-for-cross-site-lookup-budget-window-start③\">window start</a> is not null, set that\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cross-site-lookup-budget-window-start\" id=\"ref-for-cross-site-lookup-budget-window-start④\">window start</a> to <var>now</var> minus the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#lookup-window\" id=\"ref-for-lookup-window②\">lookup window</a>.</p>"
+        },
+        {
+          "html": "<p>For each <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#site\" id=\"ref-for-site②⑥\">site</a>, end the current window of its <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-write-limit\" id=\"ref-for-cos-write-limit⑨\">COS write limit</a>, so that the writes and\n bytes charged in it no longer count against the limit.</p>"
+        }
+      ]
+    },
+    {
+      "name": "parse an automation hash",
+      "href": "https://wicg.github.io/cross-origin-storage/#parse-an-automation-hash",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parse-an-automation-hash\">parse an automation hash</dfn> given strings <var>algorithm</var> and <var>value</var>, return a\n<a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash\" id=\"ref-for-cos-hash②④\">COS hash</a> or failure:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#validate-a-cos-request\" id=\"ref-for-validate-a-cos-request⑤\">validate a COS request</a> given\n «[ \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-algorithm\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-algorithm③\">algorithm</a></code>\" → <var>algorithm</var>,\n \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dom-crossoriginstoragegetfilehandlehash-value\" id=\"ref-for-dom-crossoriginstoragegetfilehandlehash-value①\">value</a></code>\" → <var>value</var> ]» and an empty\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/cross-origin-storage/#dictdef-crossoriginstoragegetfilehandleoptions\" id=\"ref-for-dictdef-crossoriginstoragegetfilehandleoptions③\">CrossOriginStorageGetFileHandleOptions</a></code> is not null, return failure.</p>"
+        },
+        {
+          "html": "<p>Return a new <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash\" id=\"ref-for-cos-hash②⑤\">COS hash</a> whose <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash-algorithm\" id=\"ref-for-cos-hash-algorithm⑦\">algorithm</a> is <var>algorithm</var> and whose\n <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-hash-value\" id=\"ref-for-cos-hash-value⑦\">value</a> is <var>value</var>.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps\">remote end steps</a> given <var>session</var>, <var>URL variables</var>, and <var>parameters</var> are:",
+      "rationale": "run",
+      "steps": [
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#reset-cross-origin-storage\" id=\"ref-for-reset-cross-origin-storage\">reset Cross-Origin Storage</a> given every <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context\" id=\"ref-for-user-context⑧\">user context</a>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps①\">remote end steps</a> given <var>session</var>, <var>URL variables</var>, and <var>parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>limits</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map③\">map</a>.</p>"
+        },
+        {
+          "html": "For each <var>name</var> in the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-limit-overrides\" id=\"ref-for-cos-limit-overrides③\">COS limit overrides</a> table:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>value</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" id=\"ref-for-dfn-getting-properties\">getting a property</a> named <var>name</var> from <var>parameters</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>value</var> is undefined, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue②\">continue</a>.</p>"
+            },
+            {
+              "html": "<p>Let <var>minimum</var> be 1 if <var>name</var> is \"<code>maxOriginsListLength</code>\", and 0 otherwise.</p>"
+            },
+            {
+              "html": "<p>If <var>value</var> is not an integer greater than or equal to <var>minimum</var>, return a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error\">WebDriver error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument\">invalid argument</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set③\">Set</a> <var>limits</var>[<var>name</var>] to <var>value</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Let <var>grease</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" id=\"ref-for-dfn-getting-properties①\">getting a property</a> named \"<code>grease</code>\" from <var>parameters</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>grease</var> is undefined, set it to null. Otherwise, if <var>grease</var> is not a boolean, return a\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error①\">WebDriver error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument①\">invalid argument</a>.</p>"
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#set-cross-origin-storage-limits\" id=\"ref-for-set-cross-origin-storage-limits\">set Cross-Origin Storage limits</a> given every <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context\" id=\"ref-for-user-context⑨\">user context</a>, <var>limits</var>, and <var>grease</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success①\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps②\">remote end steps</a> given <var>session</var>, <var>URL variables</var>, and <var>parameters</var> are:",
+      "rationale": "run",
+      "steps": [
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#end-cross-origin-storage-windows\" id=\"ref-for-end-cross-origin-storage-windows\">end Cross-Origin Storage windows</a> given every <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context\" id=\"ref-for-user-context①⓪\">user context</a>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success②\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps③\">remote end steps</a> given <var>session</var>, <var>URL variables</var>, and <var>parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>hashes</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" id=\"ref-for-dfn-getting-properties②\">getting a property</a> named \"<code>hashes</code>\" from <var>parameters</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>hashes</var> is not an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array-objects\" id=\"ref-for-sec-array-objects\">Array</a></code>, return a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error②\">WebDriver error</a> with\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code②\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument②\">invalid argument</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>additions</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤①\">list</a>.</p>"
+        },
+        {
+          "html": "For each <var>item</var> of <var>hashes</var>:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>algorithm</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" id=\"ref-for-dfn-getting-properties③\">getting a property</a> named \"<code>algorithm</code>\" from <var>item</var>.</p>"
+            },
+            {
+              "html": "<p>Let <var>value</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" id=\"ref-for-dfn-getting-properties④\">getting a property</a> named \"<code>value</code>\" from <var>item</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>algorithm</var> or <var>value</var> is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string⑦\">string</a>, return a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error③\">WebDriver error</a> with\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code③\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument③\">invalid argument</a>.</p>"
+            },
+            {
+              "html": "<p>Let <var>hash</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#parse-an-automation-hash\" id=\"ref-for-parse-an-automation-hash\">parse an automation hash</a> given <var>algorithm</var> and\n  <var>value</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>hash</var> is failure, return a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error④\">WebDriver error</a> with\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code④\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument④\">invalid argument</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②\">Append</a> <var>hash</var> to <var>additions</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#add-to-the-public-hash-list-for-automation\" id=\"ref-for-add-to-the-public-hash-list-for-automation\">add to the Public Hash List for automation</a> given every <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context\" id=\"ref-for-user-context①①\">user context</a> and\n <var>additions</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success③\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "name": "get the targeted user contexts",
+      "href": "https://wicg.github.io/cross-origin-storage/#get-the-targeted-user-contexts",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-targeted-user-contexts\">get the targeted user contexts</dfn> given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map④\">map</a> <var>command parameters</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>command parameters</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists②\">contain</a> \"<code>userContexts</code>\", return a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set①⑨\">set</a> holding\n every <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context\" id=\"ref-for-user-context①③\">user context</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>userContexts</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set②⓪\">set</a>.</p>"
+        },
+        {
+          "html": "For each <var>userContextId</var> of <var>command parameters</var>[\"<code>userContexts</code>\"]:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>userContext</var> be the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-user-context\" id=\"ref-for-get-user-context\">get user context</a> given <var>userContextId</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>userContext</var> is null, return a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error⑤\">WebDriver error</a> with\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code⑤\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#errors-no-such-user-context\" id=\"ref-for-errors-no-such-user-context\">no such user context</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append④\">Append</a> <var>userContext</var> to <var>userContexts</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Return <var>userContexts</var>.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps④\">remote end steps</a> given <var>session</var> and <var>command parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>userContexts</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#get-the-targeted-user-contexts\" id=\"ref-for-get-the-targeted-user-contexts\">get the targeted user contexts</a> given\n <var>command parameters</var>. If it is an error, return it.</p>"
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#reset-cross-origin-storage\" id=\"ref-for-reset-cross-origin-storage①\">reset Cross-Origin Storage</a> given <var>userContexts</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success④\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps⑤\">remote end steps</a> given <var>session</var> and <var>command parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>userContexts</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#get-the-targeted-user-contexts\" id=\"ref-for-get-the-targeted-user-contexts①\">get the targeted user contexts</a> given\n <var>command parameters</var>. If it is an error, return it.</p>"
+        },
+        {
+          "html": "<p>Let <var>limits</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑤\">map</a>.</p>"
+        },
+        {
+          "html": "<p>For each <var>name</var> in the <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#cos-limit-overrides\" id=\"ref-for-cos-limit-overrides④\">COS limit overrides</a> table, if <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists③\">contains</a>\n <var>name</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set④\">set</a> <var>limits</var>[<var>name</var>] to <var>command parameters</var>[<var>name</var>].</p>"
+        },
+        {
+          "html": "<p>Let <var>grease</var> be <var>command parameters</var>[\"<code>grease</code>\"] if it <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists④\">exists</a>, and null otherwise.</p>"
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#set-cross-origin-storage-limits\" id=\"ref-for-set-cross-origin-storage-limits①\">set Cross-Origin Storage limits</a> given <var>userContexts</var>, <var>limits</var>, and <var>grease</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success⑤\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps⑥\">remote end steps</a> given <var>session</var> and <var>command parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>userContexts</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#get-the-targeted-user-contexts\" id=\"ref-for-get-the-targeted-user-contexts②\">get the targeted user contexts</a> given\n <var>command parameters</var>. If it is an error, return it.</p>"
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#end-cross-origin-storage-windows\" id=\"ref-for-end-cross-origin-storage-windows①\">end Cross-Origin Storage windows</a> given <var>userContexts</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success⑥\">success</a> with data null.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-end-steps\" id=\"ref-for-dfn-remote-end-steps⑦\">remote end steps</a> given <var>session</var> and <var>command parameters</var> are:",
+      "rationale": "let",
+      "steps": [
+        {
+          "html": "<p>Let <var>userContexts</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#get-the-targeted-user-contexts\" id=\"ref-for-get-the-targeted-user-contexts③\">get the targeted user contexts</a> given\n <var>command parameters</var>. If it is an error, return it.</p>"
+        },
+        {
+          "html": "<p>Let <var>additions</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤②\">list</a>.</p>"
+        },
+        {
+          "html": "For each <var>item</var> of <var>command parameters</var>[\"<code>hashes</code>\"]:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>hash</var> be the result of running <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#parse-an-automation-hash\" id=\"ref-for-parse-an-automation-hash①\">parse an automation hash</a> given\n  <var>item</var>[\"<code>algorithm</code>\"] and <var>item</var>[\"<code>value</code>\"].</p>"
+            },
+            {
+              "html": "<p>If <var>hash</var> is failure, return a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error\" id=\"ref-for-dfn-error⑥\">WebDriver error</a> with\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code⑥\">WebDriver error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument⑤\">invalid argument</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append③\">Append</a> <var>hash</var> to <var>additions</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://wicg.github.io/cross-origin-storage/#add-to-the-public-hash-list-for-automation\" id=\"ref-for-add-to-the-public-hash-list-for-automation①\">add to the Public Hash List for automation</a> given <var>userContexts</var> and <var>additions</var>.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-success\" id=\"ref-for-dfn-success⑦\">success</a> with data null.</p>"
         }
       ]
     }
