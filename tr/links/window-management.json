@@ -46,6 +46,11 @@
           "security--privacy-considerations"
         ]
       },
+      "https://github.com/w3c/window-management/blob/main/EXPLAINER_always_on_top.md": {
+        "anchors": [
+          "5-security--privacy-considerations"
+        ]
+      },
       "https://github.com/w3c/window-management/blob/main/EXPLAINER_initiating_multi_screen_experiences.md": {
         "anchors": [
           "security-considerations"
@@ -53,6 +58,7 @@
       },
       "https://github.com/w3c/window-management/blob/main/security_and_privacy.md": {},
       "https://github.com/w3c/window-management/blob/main/security_and_privacy_additional_windowing_controls.md": {},
+      "https://github.com/w3c/window-management/blob/main/security_and_privacy_always_on_top.md": {},
       "https://github.com/w3c/window-management/blob/main/security_and_privacy_initiating_multi_screen_experiences.md": {},
       "https://github.com/w3c/window-management/issues": {},
       "https://github.com/w3c/window-management/issues/114": {},
@@ -150,7 +156,9 @@
       "https://fullscreen.spec.whatwg.org/": {
         "anchors": [
           "dictdef-fullscreenoptions",
-          "dom-element-requestfullscreen"
+          "dom-element-requestfullscreen",
+          "fullscreen-is-supported",
+          "dom-document-fullscreenenabled"
         ],
         "specShortname": "fullscreen"
       },
@@ -163,7 +171,12 @@
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
           "top-level-browsing-context",
+          "top-level-traversable",
+          "nav-bc",
+          "is-popup",
           "nav-document",
+          "node-navigable",
+          "nav-top",
           "browsing-context"
         ]
       },
@@ -187,7 +200,10 @@
         "anchors": [
           "window",
           "dom-open",
-          "concept-document-window"
+          "concept-document-window",
+          "window-navigable",
+          "window-open-steps",
+          "window-feature-is-set"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
@@ -196,7 +212,8 @@
           "concept-relevant-global",
           "event-handler-idl-attributes",
           "event-handler-event-type",
-          "queue-a-global-task"
+          "queue-a-global-task",
+          "relevant-settings-object"
         ]
       },
       "https://infra.spec.whatwg.org/": {
@@ -228,7 +245,8 @@
           "idl-frozen-array",
           "idl-long",
           "idl-float",
-          "idl-DOMString"
+          "idl-DOMString",
+          "exceptiondef-typeerror"
         ],
         "specShortname": "webidl"
       },
@@ -293,6 +311,8 @@
         "anchors": [
           "dfn-request-permission-to-use",
           "dom-permissionstate-denied",
+          "dfn-getting-the-current-permission-state",
+          "dom-permissionstate-granted",
           "dfn-default-powerful-feature",
           "dfn-name"
         ],
