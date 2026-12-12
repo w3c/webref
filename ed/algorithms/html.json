@@ -67,6 +67,9 @@
       "rationale": "if",
       "steps": [
         {
+          "html": "<p>If <var>insertedNode</var> is an element that <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"dom-trees:include\" data-x-internal=\"include\">includes</a>\n   <code id=\"dom-trees:htmlorsvgelement\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code> and is <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#browsing-context-connected\" id=\"dom-trees:browsing-context-connected\">browsing-context connected</a>, then\n   <a id=\"dom-trees:hide-an-element's-nonce\" href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#hide-an-element's-nonce\">hide an element's nonce</a> given <var>insertedNode</var>.</p>"
+        },
+        {
           "html": "<p>If <var>insertedNode</var> is an element whose <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"dom-trees:concept-element-namespace\" data-x-internal=\"concept-element-namespace\">namespace</a> is the <a id=\"dom-trees:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, and this\n   standard defines <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\" id=\"dom-trees:html-element-insertion-steps\">HTML element insertion steps</a>\n   for <var>insertedNode</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-local-name\" id=\"dom-trees:concept-element-local-name-2\" data-x-internal=\"concept-element-local-name\">local name</a>, then\n   run the corresponding <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-insertion-steps\" id=\"dom-trees:html-element-insertion-steps-2\">HTML element insertion steps</a> given\n   <var>insertedNode</var>.</p>"
         },
         {
@@ -148,7 +151,7 @@
           "html": "<p>If <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"dom-trees:concept-element-namespace-5\" data-x-internal=\"concept-element-namespace\">namespace</a> is the\n   <a id=\"dom-trees:html-namespace-2-5\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a>, and this standard defines <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\" id=\"dom-trees:html-element-attribute-change-steps\">HTML element attribute change\n   steps</a> for <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-local-name\" id=\"dom-trees:concept-element-local-name-6\" data-x-internal=\"concept-element-local-name\">local\n   name</a>, then run the corresponding <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-element-attribute-change-steps\" id=\"dom-trees:html-element-attribute-change-steps-2\">HTML element attribute change steps</a> given\n   <var>element</var>, <var>localName</var>, <var>oldValue</var>, and <var>value</var>.</p>"
         },
         {
-          "html": "If <var>localName</var> is <code id=\"dom-trees:attr-nonce\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code> and <var>element</var>\n    <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"dom-trees:include\" data-x-internal=\"include\">includes</a> <code id=\"dom-trees:htmlorsvgelement\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code>:",
+          "html": "If <var>localName</var> is <code id=\"dom-trees:attr-nonce\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code> and <var>element</var>\n    <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"dom-trees:include-2\" data-x-internal=\"include\">includes</a> <code id=\"dom-trees:htmlorsvgelement-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code>:",
           "rationale": "if",
           "steps": [
             {
@@ -1807,21 +1810,23 @@
       ]
     },
     {
-      "html": "Whenever an element <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"nonce-attributes:include\" data-x-internal=\"include\">including</a>\n  <code id=\"nonce-attributes:htmlorsvgelement-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code> <a id=\"nonce-attributes:becomes-browsing-context-connected-2\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#becomes-browsing-context-connected\">becomes browsing-context connected</a>, the user\n  agent must execute the following steps on the <var>element</var>:",
+      "name": "hide an element's nonce",
+      "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#hide-an-element's-nonce",
+      "html": "To <dfn id=\"hide-an-element's-nonce\">hide an element's nonce</dfn>, given an element <var>element</var> that <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"nonce-attributes:include\" data-x-internal=\"include\">includes</a> <code id=\"nonce-attributes:htmlorsvgelement-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code>:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>CSP list</var> be <var>element</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\" id=\"nonce-attributes:shadow-including-root\" data-x-internal=\"shadow-including-root\">shadow-including root</a>'s <a href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-policy-container\" id=\"nonce-attributes:concept-document-policy-container\">policy\n   container</a>'s <a href=\"https://html.spec.whatwg.org/multipage/browsers.html#policy-container-csp-list\" id=\"nonce-attributes:policy-container-csp-list\">CSP list</a>.</p>"
         },
         {
-          "html": "If <var>CSP list</var> <a id=\"nonce-attributes:contains-a-header-delivered-content-security-policy\" href=\"https://w3c.github.io/webappsec-csp/#contains-a-header-delivered-content-security-policy\" data-x-internal=\"contains-a-header-delivered-content-security-policy\">contains a header-delivered Content Security Policy</a>, and\n    <var>element</var> has a <code id=\"nonce-attributes:attr-nonce-4\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code> content attribute\n    whose value is not the empty string:",
+          "html": "If <var>CSP list</var> <a id=\"nonce-attributes:contains-a-header-delivered-content-security-policy\" href=\"https://w3c.github.io/webappsec-csp/#contains-a-header-delivered-content-security-policy\" data-x-internal=\"contains-a-header-delivered-content-security-policy\">contains a header-delivered Content Security Policy</a>, and\n    <var>element</var> has a <code id=\"nonce-attributes:attr-nonce-3\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code> content attribute\n    whose value is not the empty string:",
           "rationale": "let",
           "steps": [
             {
               "html": "<p>Let <var>nonce</var> be <var>element</var>'s\n     <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#cryptographicnonce\" id=\"nonce-attributes:cryptographicnonce-3\">[[CryptographicNonce]]</a>.</p>"
             },
             {
-              "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-element-attributes-set-value\" id=\"nonce-attributes:concept-element-attributes-set-value\" data-x-internal=\"concept-element-attributes-set-value\">Set an attribute value</a> for\n     <var>element</var> using \"<code id=\"nonce-attributes:attr-nonce-5\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code>\" and the empty\n     string.</p>"
+              "html": "<p><a href=\"https://dom.spec.whatwg.org/#concept-element-attributes-set-value\" id=\"nonce-attributes:concept-element-attributes-set-value\" data-x-internal=\"concept-element-attributes-set-value\">Set an attribute value</a> for\n     <var>element</var> using \"<code id=\"nonce-attributes:attr-nonce-4\"><a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#attr-nonce\">nonce</a></code>\" and the empty\n     string.</p>"
             },
             {
               "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#cryptographicnonce\" id=\"nonce-attributes:cryptographicnonce-4\">[[CryptographicNonce]]</a> to\n     <var>nonce</var>.</p>"
@@ -31196,12 +31201,9 @@
           "html": "<p>If <var>source</var> is an ancestor of <var>target</var>, then return true.</p>"
         },
         {
-          "html": "If <var>target</var> is an ancestor of <var>source</var>:",
+          "html": "If <var>target</var> is a <a id=\"preventing-navigation:top-level-traversable\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-traversable\">top-level traversable</a> and is an ancestor of\n    <var>source</var>:",
           "rationale": "if",
           "steps": [
-            {
-              "html": "<p>If <var>target</var> is not a <a id=\"preventing-navigation:top-level-traversable\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-traversable\">top-level traversable</a>, then return\n     true.</p>"
-            },
             {
               "html": "<p>If <var>sourceSnapshotParams</var>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#source-snapshot-params-activation\" id=\"preventing-navigation:source-snapshot-params-activation\">has transient activation</a> is true, and\n     <var>sourceSnapshotParams</var>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#source-snapshot-params-sandbox\" id=\"preventing-navigation:source-snapshot-params-sandbox\">sandboxing\n     flags</a>'s <a id=\"preventing-navigation:sandboxed-top-level-navigation-with-user-activation-browsing-context-flag\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#sandboxed-top-level-navigation-with-user-activation-browsing-context-flag\">sandboxed top-level navigation with user activation browsing context\n     flag</a> is set, then return false.</p>"
             },
@@ -31214,22 +31216,10 @@
           ]
         },
         {
-          "html": "If <var>target</var> is a <a id=\"preventing-navigation:top-level-traversable-2\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-traversable\">top-level traversable</a>:",
-          "rationale": "if",
-          "steps": [
-            {
-              "html": "<p>If <var>source</var> is the <a id=\"preventing-navigation:one-permitted-sandboxed-navigator\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#one-permitted-sandboxed-navigator\">one permitted sandboxed navigator</a> of\n     <var>target</var>, then return true.</p>"
-            },
-            {
-              "html": "<p>If <var>sourceSnapshotParams</var>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#source-snapshot-params-sandbox\" id=\"preventing-navigation:source-snapshot-params-sandbox-3\">sandboxing flags</a>'s <a id=\"preventing-navigation:sandboxed-navigation-browsing-context-flag\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#sandboxed-navigation-browsing-context-flag\">sandboxed navigation\n     browsing context flag</a> is set, then return false.</p>"
-            },
-            {
-              "html": "<p>Return true.</p>"
-            }
-          ]
+          "html": "<p>If <var>target</var> is a <a id=\"preventing-navigation:top-level-traversable-2\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-traversable\">top-level traversable</a> and <var>source</var> is\n   the <a id=\"preventing-navigation:one-permitted-sandboxed-navigator\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#one-permitted-sandboxed-navigator\">one permitted sandboxed navigator</a> of <var>target</var>, then return\n   true.</p>"
         },
         {
-          "html": "<p>If <var>sourceSnapshotParams</var>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#source-snapshot-params-sandbox\" id=\"preventing-navigation:source-snapshot-params-sandbox-4\">sandboxing flags</a>'s <a id=\"preventing-navigation:sandboxed-navigation-browsing-context-flag-2\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#sandboxed-navigation-browsing-context-flag\">sandboxed navigation\n   browsing context flag</a> is set, then return false.</p>"
+          "html": "<p>If <var>sourceSnapshotParams</var>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#source-snapshot-params-sandbox\" id=\"preventing-navigation:source-snapshot-params-sandbox-3\">sandboxing flags</a>'s <a id=\"preventing-navigation:sandboxed-navigation-browsing-context-flag\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#sandboxed-navigation-browsing-context-flag\">sandboxed navigation\n   browsing context flag</a> is set, then return false.</p>"
         },
         {
           "html": "<p>Return true.</p>"
