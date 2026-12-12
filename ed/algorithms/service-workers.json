@@ -5099,6 +5099,46 @@
       ]
     },
     {
+      "name": "Unregister Service Workers",
+      "href": "https://w3c.github.io/ServiceWorker/#unregister-service-workers",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>scopes</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②④\">list</a>.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⓪\">For each</a> (<var>entry storage key</var>, <var>serialized scope</var>) of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map⑨\">registration map</a>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-keys\" id=\"ref-for-map-getting-the-keys⑤\">keys</a>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>entry storage key</var> does not <a data-link-type=\"dfn\" href=\"https://storage.spec.whatwg.org/#storage-key-equal\" id=\"ref-for-storage-key-equal⑦\">equal</a> <var>storage key</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①①\">continue</a>.</p>"
+            },
+            {
+              "html": "<p>Let <var>scope URL</var> be the result of <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-parser\" id=\"ref-for-concept-url-parser⑧\">parsing</a> <var>serialized scope</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>scope URL</var> is failure, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①②\">continue</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑧\">Append</a> <var>scope URL</var> to <var>scopes</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②①\">For each</a> <var>scope</var> of <var>scopes</var>:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>job</var> be the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#create-job\" id=\"ref-for-create-job⑥\">Create Job</a> with <em>unregister</em>, <var>storage key</var>, <var>scope</var>, null, null, and null.</p>"
+            },
+            {
+              "html": "<p>Invoke <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#schedule-job\" id=\"ref-for-schedule-job⑤\">Schedule Job</a> with <var>job</var>.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Set Registration",
       "href": "https://w3c.github.io/ServiceWorker/#set-registration",
       "rationale": ".algorithm",
@@ -5113,7 +5153,7 @@
           "html": "<p>Let <var>registration</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-service-worker-registration\" id=\"ref-for-dfn-service-worker-registration⑥④\">service worker registration</a> whose <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-registration-storage-key\" id=\"ref-for-service-worker-registration-storage-key①⑤\">storage key</a> is set to <var>storage key</var>, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-url\" id=\"ref-for-dfn-scope-url①⑨\">scope url</a> is set to <var>scope</var>, and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-update-via-cache\" id=\"ref-for-dfn-update-via-cache①⓪\">update via cache mode</a> is set to <var>updateViaCache</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set④\">Set</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map⑨\">registration map</a>[(<var>storage key</var>, <var>scopeString</var>)] to <var>registration</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set④\">Set</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map①①\">registration map</a>[(<var>storage key</var>, <var>scopeString</var>)] to <var>registration</var>.</p>"
         },
         {
           "html": "<p>Return <var>registration</var>.</p>"
@@ -5181,7 +5221,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Invoke <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#clear-registration\" id=\"ref-for-clear-registration③\">Clear Registration</a> with <var>registration</var> if no <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-service-worker-client\" id=\"ref-for-dfn-service-worker-client⑤⓪\">service worker client</a> is <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-use\" id=\"ref-for-dfn-use⑧\">using</a> <var>registration</var> and all of the following conditions are true:</p>\n       <ul>\n        <li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-installing-worker\" id=\"ref-for-dfn-installing-worker①⑨\">installing worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events②\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-installing-worker\" id=\"ref-for-dfn-installing-worker②⓪\">installing worker</a> is true.</p>\n        </li><li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-waiting-worker\" id=\"ref-for-dfn-waiting-worker①⑧\">waiting worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events③\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-waiting-worker\" id=\"ref-for-dfn-waiting-worker①⑨\">waiting worker</a> is true.</p>\n        </li><li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-active-worker\" id=\"ref-for-dfn-active-worker⑤⓪\">active worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events④\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-active-worker\" id=\"ref-for-dfn-active-worker⑤①\">active worker</a> is true.</p>\n       </li></ul>"
+          "html": "<p>Invoke <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#clear-registration\" id=\"ref-for-clear-registration④\">Clear Registration</a> with <var>registration</var> if no <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-service-worker-client\" id=\"ref-for-dfn-service-worker-client⑤①\">service worker client</a> is <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-use\" id=\"ref-for-dfn-use⑨\">using</a> <var>registration</var> and all of the following conditions are true:</p>\n       <ul>\n        <li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-installing-worker\" id=\"ref-for-dfn-installing-worker①⑨\">installing worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events②\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-installing-worker\" id=\"ref-for-dfn-installing-worker②⓪\">installing worker</a> is true.</p>\n        </li><li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-waiting-worker\" id=\"ref-for-dfn-waiting-worker①⑧\">waiting worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events③\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-waiting-worker\" id=\"ref-for-dfn-waiting-worker①⑨\">waiting worker</a> is true.</p>\n        </li><li data-md=\"\">\n         <p><var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-active-worker\" id=\"ref-for-dfn-active-worker⑤⓪\">active worker</a> is null or the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#service-worker-has-no-pending-events\" id=\"ref-for-service-worker-has-no-pending-events④\">Service Worker Has No Pending Events</a> with <var>registration</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-active-worker\" id=\"ref-for-dfn-active-worker⑤①\">active worker</a> is true.</p>\n       </li></ul>"
         }
       ]
     },
@@ -5317,11 +5357,11 @@
           "html": "<p>Let <var>scopeStringSet</var> be an empty list.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⓪\">For each</a> (<var>entry storage key</var>, <var>entry scope</var>) of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map①⓪\">registration map</a>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-keys\" id=\"ref-for-map-getting-the-keys⑤\">keys</a>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②②\">For each</a> (<var>entry storage key</var>, <var>entry scope</var>) of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map①②\">registration map</a>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-keys\" id=\"ref-for-map-getting-the-keys⑥\">keys</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>storage key</var> <a data-link-type=\"dfn\" href=\"https://storage.spec.whatwg.org/#storage-key-equal\" id=\"ref-for-storage-key-equal⑦\">equals</a> <var>entry storage key</var>, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑧\">append</a> <var>entry scope</var> to the end of <var>scopeStringSet</var>.</p>"
+              "html": "<p>If <var>storage key</var> <a data-link-type=\"dfn\" href=\"https://storage.spec.whatwg.org/#storage-key-equal\" id=\"ref-for-storage-key-equal⑧\">equals</a> <var>entry storage key</var>, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑨\">append</a> <var>entry scope</var> to the end of <var>scopeStringSet</var>.</p>"
             }
           ]
         },
@@ -5336,7 +5376,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>matchingScope</var> to the result of <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-parser\" id=\"ref-for-concept-url-parser⑧\">parsing</a> <var>matchingScopeString</var>.</p>"
+              "html": "<p>Set <var>matchingScope</var> to the result of <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-parser\" id=\"ref-for-concept-url-parser⑨\">parsing</a> <var>matchingScopeString</var>.</p>"
             },
             {
               "html": "<p class=\"assertion\">Assert: <var>matchingScope</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①⑤\">origin</a> and <var>clientURL</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①⑥\">origin</a> are <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#same-origin\" id=\"ref-for-same-origin⑨\">same origin</a>.</p>"
@@ -5363,11 +5403,11 @@
           "html": "<p>If <var>scope</var> is not null, set <var>scopeString</var> to <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-serializer\" id=\"ref-for-concept-url-serializer①⑥\">serialized</a> <var>scope</var> with the <em>exclude fragment flag</em> set.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate⑦\">For each</a> (<var>entry storage key</var>, <var>entry scope</var>) → <var>registration</var> of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map①①\">registration map</a>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate⑦\">For each</a> (<var>entry storage key</var>, <var>entry scope</var>) → <var>registration</var> of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-scope-to-registration-map\" id=\"ref-for-dfn-scope-to-registration-map①③\">registration map</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>storage key</var> <a data-link-type=\"dfn\" href=\"https://storage.spec.whatwg.org/#storage-key-equal\" id=\"ref-for-storage-key-equal⑧\">equals</a> <var>entry storage key</var> and <var>scopeString</var> matches <var>entry scope</var>, then return <var>registration</var>.</p>"
+              "html": "<p>If <var>storage key</var> <a data-link-type=\"dfn\" href=\"https://storage.spec.whatwg.org/#storage-key-equal\" id=\"ref-for-storage-key-equal⑨\">equals</a> <var>entry storage key</var> and <var>scopeString</var> matches <var>entry scope</var>, then return <var>registration</var>.</p>"
             }
           ]
         },
@@ -5577,7 +5617,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>resultList</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②④\">list</a>.</p>"
+          "html": "<p>Let <var>resultList</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑤\">list</a>.</p>"
         },
         {
           "html": "<p>Let <var>storage</var> be null.</p>"
@@ -5589,7 +5629,7 @@
           "html": "<p>Else, set <var>storage</var> to <var>targetStorage</var>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②①\">For each</a> <var>requestResponse</var> of <var>storage</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②③\">For each</a> <var>requestResponse</var> of <var>storage</var>:",
           "rationale": "let",
           "steps": [
             {
@@ -5653,7 +5693,7 @@
           "html": "<p>If <var>response</var> is null, <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/ServiceWorker/#dom-cachequeryoptions-ignorevary\" id=\"ref-for-dom-cachequeryoptions-ignorevary\">ignoreVary</a></code>\"] is true, or <var>response</var>’s <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-response-header-list\" id=\"ref-for-concept-response-header-list⑤\">header list</a> does not <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#header-list-contains\" id=\"ref-for-header-list-contains\">contain</a> `<code>Vary</code>`, then return true.</p>"
         },
         {
-          "html": "<p>Let <var>fieldValues</var> be the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑤\">list</a> containing the elements corresponding to the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc7230#section-3.2\" id=\"ref-for-section-3.2②\">field-values</a> of the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc7231#section-7.1.4\" id=\"ref-for-section-7.1.4②\">Vary</a> header for the <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header-value\" id=\"ref-for-concept-header-value①\">value</a> of the <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header\" id=\"ref-for-concept-header③\">header</a> with <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header-name\" id=\"ref-for-concept-header-name③\">name</a> `<code>Vary</code>`.</p>"
+          "html": "<p>Let <var>fieldValues</var> be the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑥\">list</a> containing the elements corresponding to the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc7230#section-3.2\" id=\"ref-for-section-3.2②\">field-values</a> of the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc7231#section-7.1.4\" id=\"ref-for-section-7.1.4②\">Vary</a> header for the <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header-value\" id=\"ref-for-concept-header-value①\">value</a> of the <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header\" id=\"ref-for-concept-header③\">header</a> with <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header-name\" id=\"ref-for-concept-header-name③\">name</a> `<code>Vary</code>`.</p>"
         },
         {
           "html": "For each <var>fieldValue</var> in <var>fieldValues</var>:",
@@ -5681,17 +5721,17 @@
           "html": "<p>Let <var>backupCache</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-request-response-list\" id=\"ref-for-dfn-request-response-list⑨\">request response list</a> that is a copy of <var>cache</var>.</p>"
         },
         {
-          "html": "<p>Let <var>addedItems</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑦\">list</a>.</p>"
+          "html": "<p>Let <var>addedItems</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑧\">list</a>.</p>"
         },
         {
           "html": "Try running the following substeps atomically:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>resultList</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑧\">list</a>.</p>"
+              "html": "<p>Let <var>resultList</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑨\">list</a>.</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②②\">For each</a> <var>operation</var> in <var>operations</var>:",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②④\">For each</a> <var>operation</var> in <var>operations</var>:",
               "rationale": "if",
               "steps": [
                 {
@@ -5704,7 +5744,7 @@
                   "html": "<p>If the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#query-cache\" id=\"ref-for-query-cache③\">Query Cache</a> with <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request③\">request</a>, <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-options\" id=\"ref-for-dfn-cache-batch-operation-options①\">options</a>, and <var>addedItems</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty④\">is not empty</a>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\" id=\"ref-for-dfn-throw①⑥\">throw</a> an \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⓪\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②④\">DOMException</a></code>.</p>"
                 },
                 {
-                  "html": "<p>Let <var>requestResponses</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⑨\">list</a>.</p>"
+                  "html": "<p>Let <var>requestResponses</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③⓪\">list</a>.</p>"
                 },
                 {
                   "html": "If <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-type\" id=\"ref-for-dfn-cache-batch-operation-type⑤\">type</a> matches \"<code>delete</code>\", then:",
@@ -5714,7 +5754,7 @@
                       "html": "<p>Set <var>requestResponses</var> to the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#query-cache\" id=\"ref-for-query-cache④\">Query Cache</a> with <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request④\">request</a> and <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-options\" id=\"ref-for-dfn-cache-batch-operation-options②\">options</a>.</p>"
                     },
                     {
-                      "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②③\">For each</a> <var>requestResponse</var> in <var>requestResponses</var>:",
+                      "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑤\">For each</a> <var>requestResponse</var> in <var>requestResponses</var>:",
                       "rationale": "remove",
                       "steps": [
                         {
@@ -5747,7 +5787,7 @@
                       "html": "<p>Set <var>requestResponses</var> to the result of running <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#query-cache\" id=\"ref-for-query-cache⑤\">Query Cache</a> with <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑥\">request</a>.</p>"
                     },
                     {
-                      "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②④\">For each</a> <var>requestResponse</var> of <var>requestResponses</var>:",
+                      "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑥\">For each</a> <var>requestResponse</var> of <var>requestResponses</var>:",
                       "rationale": "remove",
                       "steps": [
                         {
@@ -5756,18 +5796,18 @@
                       ]
                     },
                     {
-                      "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑨\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑦\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response④\">response</a> to <var>cache</var>.</p>"
+                      "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⓪\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑦\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response④\">response</a> to <var>cache</var>.</p>"
                     },
                     {
                       "html": "<p>If the cache write operation in the previous two steps failed due to exceeding the granted quota limit, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\" id=\"ref-for-dfn-throw②①\">throw</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#quotaexceedederror\" id=\"ref-for-quotaexceedederror①\">QuotaExceededError</a></code>.</p>"
                     },
                     {
-                      "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⓪\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑧\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response⑤\">response</a> to <var>addedItems</var>.</p>"
+                      "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①①\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑧\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response⑤\">response</a> to <var>addedItems</var>.</p>"
                     }
                   ]
                 },
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①①\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑨\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response⑥\">response</a> to <var>resultList</var>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①②\">Append</a> <var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-request\" id=\"ref-for-dfn-cache-batch-operation-request⑨\">request</a>/<var>operation</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-cache-batch-operation-response\" id=\"ref-for-dfn-cache-batch-operation-response⑥\">response</a> to <var>resultList</var>.</p>"
                 }
               ]
             },
@@ -5784,11 +5824,11 @@
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove④\">Remove</a> all the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①③\">items</a> from the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-relevant-request-response-list\" id=\"ref-for-dfn-relevant-request-response-list④\">relevant request response list</a>.</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑤\">For each</a> <var>requestResponse</var> of <var>backupCache</var>:",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑦\">For each</a> <var>requestResponse</var> of <var>backupCache</var>:",
               "rationale": "append",
               "steps": [
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①②\">Append</a> <var>requestResponse</var> to the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-relevant-request-response-list\" id=\"ref-for-dfn-relevant-request-response-list⑤\">relevant request response list</a>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①③\">Append</a> <var>requestResponse</var> to the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/ServiceWorker/#dfn-relevant-request-response-list\" id=\"ref-for-dfn-relevant-request-response-list⑤\">relevant request response list</a>.</p>"
                 }
               ]
             },
@@ -5823,7 +5863,7 @@
           ]
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑥\">For each</a> string <var>requested</var> of <var>record</var>.[[RequestedModules]]:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②⑧\">For each</a> string <var>requested</var> of <var>record</var>.[[RequestedModules]]:",
           "rationale": "let",
           "steps": [
             {
