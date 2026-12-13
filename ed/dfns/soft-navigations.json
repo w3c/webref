@@ -93,6 +93,50 @@
       "links": []
     },
     {
+      "id": "interactioncontext-first-scroll-timestamp",
+      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-scroll-timestamp",
+      "linkingText": [
+        "first scroll timestamp"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "InteractionContext"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-interaction",
+        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
+        "title": "The InteractionContext struct",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "interactioncontext-first-input-timestamp",
+      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-input-timestamp",
+      "linkingText": [
+        "first input timestamp"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "InteractionContext"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-interaction",
+        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
+        "title": "The InteractionContext struct",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "interactioncontext-navigation-type",
       "href": "https://wicg.github.io/soft-navigations/#interactioncontext-navigation-type",
       "linkingText": [
@@ -159,50 +203,6 @@
       "links": []
     },
     {
-      "id": "interactioncontext-first-scroll-timestamp",
-      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-scroll-timestamp",
-      "linkingText": [
-        "first scroll timestamp"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "InteractionContext"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
-        "title": "The InteractionContext struct",
-        "number": "3.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "interactioncontext-first-input-timestamp",
-      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-input-timestamp",
-      "linkingText": [
-        "first input timestamp"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "InteractionContext"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
-        "title": "The InteractionContext struct",
-        "number": "3.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
       "id": "interactioncontext-first-contentful-paint-timing-info",
       "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-contentful-paint-timing-info",
       "linkingText": [
@@ -229,28 +229,6 @@
       "href": "https://wicg.github.io/soft-navigations/#interactioncontext-first-contentful-paint-flushed",
       "linkingText": [
         "first contentful paint flushed"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "InteractionContext"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
-        "title": "The InteractionContext struct",
-        "number": "3.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "interactioncontext-pending-soft-navigation-entry",
-      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-pending-soft-navigation-entry",
-      "linkingText": [
-        "pending soft navigation entry"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -313,28 +291,6 @@
       "links": []
     },
     {
-      "id": "interactioncontext-last-url-value",
-      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-last-url-value",
-      "linkingText": [
-        "last URL value"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "InteractionContext"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
-        "title": "The InteractionContext struct",
-        "number": "3.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
       "id": "interactioncontext-committed",
       "href": "https://wicg.github.io/soft-navigations/#interactioncontext-committed",
       "linkingText": [
@@ -357,60 +313,176 @@
       "links": []
     },
     {
-      "id": "get-the-current-interaction-context",
-      "href": "https://wicg.github.io/soft-navigations/#get-the-current-interaction-context",
+      "id": "interactioncontext-pending-soft-navigation-entry",
+      "href": "https://wicg.github.io/soft-navigations/#interactioncontext-pending-soft-navigation-entry",
       "linkingText": [
-        "get the current interaction context"
+        "pending soft navigation entry"
       ],
       "localLinkingText": [],
       "type": "dfn",
-      "for": [],
+      "for": [
+        "InteractionContext"
+      ],
       "access": "private",
       "informative": false,
       "heading": {
-        "id": "sec-infra-algos",
-        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
-        "title": "Infrastructure Algorithms",
+        "id": "sec-interaction",
+        "href": "https://wicg.github.io/soft-navigations/#sec-interaction",
+        "title": "The InteractionContext struct",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "document-interaction-id-to-interaction-context",
+      "href": "https://wicg.github.io/soft-navigations/#document-interaction-id-to-interaction-context",
+      "linkingText": [
+        "interaction id to interaction context"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
         "number": "3.3"
       },
       "definedIn": "prose",
       "links": []
     },
     {
-      "id": "get-or-create-the-context-for-an-interaction",
-      "href": "https://wicg.github.io/soft-navigations/#get-or-create-the-context-for-an-interaction",
+      "id": "document-active-soft-navigation-candidate",
+      "href": "https://wicg.github.io/soft-navigations/#document-active-soft-navigation-candidate",
       "linkingText": [
-        "get or create the context for an interaction"
+        "active soft navigation candidate"
       ],
       "localLinkingText": [],
       "type": "dfn",
-      "for": [],
+      "for": [
+        "document"
+      ],
       "access": "private",
       "informative": false,
       "heading": {
-        "id": "sec-infra-algos",
-        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
-        "title": "Infrastructure Algorithms",
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
         "number": "3.3"
       },
       "definedIn": "prose",
       "links": []
     },
     {
-      "id": "update-the-interaction-contexts-for-an-event",
-      "href": "https://wicg.github.io/soft-navigations/#update-the-interaction-contexts-for-an-event",
+      "id": "document-current-modification-generation-id",
+      "href": "https://wicg.github.io/soft-navigations/#document-current-modification-generation-id",
       "linkingText": [
-        "update the interaction contexts for an event"
+        "current modification generation id"
       ],
       "localLinkingText": [],
       "type": "dfn",
-      "for": [],
+      "for": [
+        "document"
+      ],
       "access": "private",
       "informative": false,
       "heading": {
-        "id": "sec-infra-algos",
-        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
-        "title": "Infrastructure Algorithms",
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
+        "number": "3.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "document-last-modification-context",
+      "href": "https://wicg.github.io/soft-navigations/#document-last-modification-context",
+      "linkingText": [
+        "last modification context"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
+        "number": "3.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "document-marked-node-state",
+      "href": "https://wicg.github.io/soft-navigations/#document-marked-node-state",
+      "linkingText": [
+        "marked node state"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
+        "number": "3.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "document-propagated-node-state",
+      "href": "https://wicg.github.io/soft-navigations/#document-propagated-node-state",
+      "linkingText": [
+        "propagated node state"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
+        "number": "3.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "document-is-interaction-paint-timing-dirty",
+      "href": "https://wicg.github.io/soft-navigations/#document-is-interaction-paint-timing-dirty",
+      "linkingText": [
+        "is interaction paint timing dirty"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-html-document",
+        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
+        "title": "Per-Document State",
         "number": "3.3"
       },
       "definedIn": "prose",
@@ -431,16 +503,16 @@
         "id": "sec-infra-algos",
         "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
         "title": "Infrastructure Algorithms",
-        "number": "3.3"
+        "number": "3.4"
       },
       "definedIn": "prose",
       "links": []
     },
     {
-      "id": "unset-the-current-interaction-context-after-event-dispatch",
-      "href": "https://wicg.github.io/soft-navigations/#unset-the-current-interaction-context-after-event-dispatch",
+      "id": "restore-the-current-interaction-context-after-event-dispatch",
+      "href": "https://wicg.github.io/soft-navigations/#restore-the-current-interaction-context-after-event-dispatch",
       "linkingText": [
-        "unset the current interaction context after event dispatch"
+        "restore the current interaction context after event dispatch"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -451,7 +523,87 @@
         "id": "sec-infra-algos",
         "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
         "title": "Infrastructure Algorithms",
-        "number": "3.3"
+        "number": "3.4"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "update-interaction-contexts-for-an-interaction",
+      "href": "https://wicg.github.io/soft-navigations/#update-interaction-contexts-for-an-interaction",
+      "linkingText": [
+        "update interaction contexts for an interaction"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-infra-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
+        "title": "Infrastructure Algorithms",
+        "number": "3.4"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "update-interaction-contexts-for-scroll",
+      "href": "https://wicg.github.io/soft-navigations/#update-interaction-contexts-for-scroll",
+      "linkingText": [
+        "update interaction contexts for scroll"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-infra-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
+        "title": "Infrastructure Algorithms",
+        "number": "3.4"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "get-or-create-the-context-for-an-interaction",
+      "href": "https://wicg.github.io/soft-navigations/#get-or-create-the-context-for-an-interaction",
+      "linkingText": [
+        "get or create the context for an interaction"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-infra-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
+        "title": "Infrastructure Algorithms",
+        "number": "3.4"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "get-the-current-interaction-context",
+      "href": "https://wicg.github.io/soft-navigations/#get-the-current-interaction-context",
+      "linkingText": [
+        "get the current interaction context"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-infra-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-infra-algos",
+        "title": "Infrastructure Algorithms",
+        "number": "3.4"
       },
       "definedIn": "prose",
       "links": []
@@ -587,10 +739,10 @@
       "links": []
     },
     {
-      "id": "create-an-interaction-contentful-paint-entry",
-      "href": "https://wicg.github.io/soft-navigations/#create-an-interaction-contentful-paint-entry",
+      "id": "compute-new-attributed-contentful-paint-candidates",
+      "href": "https://wicg.github.io/soft-navigations/#compute-new-attributed-contentful-paint-candidates",
       "linkingText": [
-        "create an interaction contentful paint entry"
+        "compute new attributed contentful paint candidates"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -627,10 +779,10 @@
       "links": []
     },
     {
-      "id": "report-interaction-contentful-paints-and-soft-navigations",
-      "href": "https://wicg.github.io/soft-navigations/#report-interaction-contentful-paints-and-soft-navigations",
+      "id": "create-an-interaction-contentful-paint-entry",
+      "href": "https://wicg.github.io/soft-navigations/#create-an-interaction-contentful-paint-entry",
       "linkingText": [
-        "report interaction contentful paints and soft navigations"
+        "create an interaction contentful paint entry"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -713,46 +865,6 @@
       "links": []
     },
     {
-      "id": "more-recent-than",
-      "href": "https://wicg.github.io/soft-navigations/#more-recent-than",
-      "linkingText": [
-        "more recent than"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction-contentful-paint-attribution",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction-contentful-paint-attribution",
-        "title": "Interaction Contentful Paint Attribution",
-        "number": "4.3"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "get-the-paint-attribution-interaction-context",
-      "href": "https://wicg.github.io/soft-navigations/#get-the-paint-attribution-interaction-context",
-      "linkingText": [
-        "get the paint attribution interaction context"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-interaction-contentful-paint-attribution",
-        "href": "https://wicg.github.io/soft-navigations/#sec-interaction-contentful-paint-attribution",
-        "title": "Interaction Contentful Paint Attribution",
-        "number": "4.3"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
       "id": "record-a-node-as-modified-for-interaction-paint-timing",
       "href": "https://wicg.github.io/soft-navigations/#record-a-node-as-modified-for-interaction-paint-timing",
       "linkingText": [
@@ -797,6 +909,46 @@
       "href": "https://wicg.github.io/soft-navigations/#update-the-interaction-context-for-a-node-and-its-descendants",
       "linkingText": [
         "update the interaction context for a node and its descendants"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-interaction-contentful-paint-attribution",
+        "href": "https://wicg.github.io/soft-navigations/#sec-interaction-contentful-paint-attribution",
+        "title": "Interaction Contentful Paint Attribution",
+        "number": "4.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "get-the-paint-attribution-interaction-context",
+      "href": "https://wicg.github.io/soft-navigations/#get-the-paint-attribution-interaction-context",
+      "linkingText": [
+        "get the paint attribution interaction context"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-interaction-contentful-paint-attribution",
+        "href": "https://wicg.github.io/soft-navigations/#sec-interaction-contentful-paint-attribution",
+        "title": "Interaction Contentful Paint Attribution",
+        "number": "4.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "more-recent-than",
+      "href": "https://wicg.github.io/soft-navigations/#more-recent-than",
+      "linkingText": [
+        "more recent than"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -963,6 +1115,46 @@
       "links": []
     },
     {
+      "id": "process-a-same-document-commit",
+      "href": "https://wicg.github.io/soft-navigations/#process-a-same-document-commit",
+      "linkingText": [
+        "process a same document commit"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-soft-nav-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-soft-nav-algos",
+        "title": "Soft Navigation Algorithms",
+        "number": "5.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "handle-paint-timing-flush-for-soft-navigations",
+      "href": "https://wicg.github.io/soft-navigations/#handle-paint-timing-flush-for-soft-navigations",
+      "linkingText": [
+        "handle paint timing flush for soft navigations"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-soft-nav-algos",
+        "href": "https://wicg.github.io/soft-navigations/#sec-soft-nav-algos",
+        "title": "Soft Navigation Algorithms",
+        "number": "5.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "evaluate-soft-navigation-emission",
       "href": "https://wicg.github.io/soft-navigations/#evaluate-soft-navigation-emission",
       "linkingText": [
@@ -1003,200 +1195,6 @@
       "links": []
     },
     {
-      "id": "handle-paint-timing-flush-for-soft-navigations",
-      "href": "https://wicg.github.io/soft-navigations/#handle-paint-timing-flush-for-soft-navigations",
-      "linkingText": [
-        "handle paint timing flush for soft navigations"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-soft-nav-algos",
-        "href": "https://wicg.github.io/soft-navigations/#sec-soft-nav-algos",
-        "title": "Soft Navigation Algorithms",
-        "number": "5.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "process-a-same-document-commit",
-      "href": "https://wicg.github.io/soft-navigations/#process-a-same-document-commit",
-      "linkingText": [
-        "process a same document commit"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-soft-nav-algos",
-        "href": "https://wicg.github.io/soft-navigations/#sec-soft-nav-algos",
-        "title": "Soft Navigation Algorithms",
-        "number": "5.2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-interaction-id-to-interaction-context",
-      "href": "https://wicg.github.io/soft-navigations/#document-interaction-id-to-interaction-context",
-      "linkingText": [
-        "interaction id to interaction context"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-active-soft-navigation-candidate",
-      "href": "https://wicg.github.io/soft-navigations/#document-active-soft-navigation-candidate",
-      "linkingText": [
-        "active soft navigation candidate"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-current-modification-generation-id",
-      "href": "https://wicg.github.io/soft-navigations/#document-current-modification-generation-id",
-      "linkingText": [
-        "current modification generation id"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-last-modification-context",
-      "href": "https://wicg.github.io/soft-navigations/#document-last-modification-context",
-      "linkingText": [
-        "last modification context"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-marked-node-state",
-      "href": "https://wicg.github.io/soft-navigations/#document-marked-node-state",
-      "linkingText": [
-        "marked node state"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-propagated-node-state",
-      "href": "https://wicg.github.io/soft-navigations/#document-propagated-node-state",
-      "linkingText": [
-        "propagated node state"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "document-is-interaction-paint-timing-dirty",
-      "href": "https://wicg.github.io/soft-navigations/#document-is-interaction-paint-timing-dirty",
-      "linkingText": [
-        "is interaction paint timing dirty"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [
-        "document"
-      ],
-      "access": "private",
-      "informative": false,
-      "heading": {
-        "id": "sec-html-document",
-        "href": "https://wicg.github.io/soft-navigations/#sec-html-document",
-        "title": "Document",
-        "number": "6.1.1"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
       "id": "get-the-next-interactionid",
       "href": "https://wicg.github.io/soft-navigations/#get-the-next-interactionid",
       "linkingText": [
@@ -1212,6 +1210,26 @@
         "href": "https://wicg.github.io/soft-navigations/#sec-event-timing-integration",
         "title": "Event Timing integration",
         "number": "6.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "report-interaction-contentful-paints-and-soft-navigations",
+      "href": "https://wicg.github.io/soft-navigations/#report-interaction-contentful-paints-and-soft-navigations",
+      "linkingText": [
+        "report interaction contentful paints and soft navigations"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-paint-timing-post-paint",
+        "href": "https://wicg.github.io/soft-navigations/#sec-paint-timing-post-paint",
+        "title": "Post-paint",
+        "number": "6.4.2"
       },
       "definedIn": "prose",
       "links": []

@@ -80,6 +80,9 @@
         },
         {
           "html": "<p>If <var>insertedNode</var> is an <code id=\"dom-trees:element-2\"><a data-x-internal=\"element\" href=\"https://dom.spec.whatwg.org/#interface-element\">Element</a></code> that is not on the\n   <a id=\"dom-trees:stack-of-open-elements\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#stack-of-open-elements\">stack of open elements</a> of an <a id=\"dom-trees:html-parser\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\">HTML parser</a>, then\n   <a id=\"dom-trees:process-internal-resource-links\" href=\"https://html.spec.whatwg.org/multipage/links.html#process-internal-resource-links\">process internal resource links</a> given <var>insertedNode</var>'s\n   <a id=\"dom-trees:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>insertedNode</var> is an element with an <code id=\"dom-trees:attr-fe-autofocus\"><a href=\"https://html.spec.whatwg.org/multipage/interaction.html#attr-fe-autofocus\">autofocus</a></code> attribute and is <a id=\"dom-trees:in-a-document-tree\" href=\"https://dom.spec.whatwg.org/#in-a-document-tree\" data-x-internal=\"in-a-document-tree\">in a document tree</a>,\n   then <a id=\"dom-trees:register-an-autofocus-candidate\" href=\"https://html.spec.whatwg.org/multipage/interaction.html#register-an-autofocus-candidate\">register an autofocus candidate</a> given <var>insertedNode</var>.</p>"
         }
       ]
     },
@@ -22032,14 +22035,16 @@
       ]
     },
     {
-      "html": "When an element with the <code id=\"the-autofocus-attribute:attr-fe-autofocus-5\"><a href=\"https://html.spec.whatwg.org/multipage/interaction.html#attr-fe-autofocus\">autofocus</a></code> attribute specified\n  is <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#insert-an-element-into-a-document\" id=\"the-autofocus-attribute:insert-an-element-into-a-document\">inserted into a document</a>, run the\n  following steps:",
+      "name": "register an autofocus candidate",
+      "href": "https://html.spec.whatwg.org/multipage/interaction.html#register-an-autofocus-candidate",
+      "html": "To <dfn id=\"register-an-autofocus-candidate\">register an autofocus candidate</dfn>, given an element <var>element</var>:",
       "rationale": "if",
       "steps": [
         {
           "html": "<p>If the user has indicated (for example, by starting to type in a form control) that they\n   do not wish focus to be changed, then optionally return.</p>"
         },
         {
-          "html": "<p>Let <var>target</var> be the element's <a id=\"the-autofocus-attribute:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
+          "html": "<p>Let <var>target</var> be <var>element</var>'s <a id=\"the-autofocus-attribute:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
         },
         {
           "html": "<p>If <var>target</var> is not <a id=\"the-autofocus-attribute:fully-active\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\">fully active</a>, then return.</p>"
@@ -22054,7 +22059,7 @@
           "html": "<p>Let <var>topDocument</var> be <var>target</var>'s <a id=\"the-autofocus-attribute:node-navigable\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\">node navigable</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-top\" id=\"the-autofocus-attribute:nav-top\">top-level traversable</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"the-autofocus-attribute:nav-document\">active\n   document</a>.</p>"
         },
         {
-          "html": "<p>If <var>topDocument</var>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-processed-flag\" id=\"the-autofocus-attribute:autofocus-processed-flag\">autofocus processed flag</a> is false, then\n   <a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"the-autofocus-attribute:list-remove\" data-x-internal=\"list-remove\">remove</a> the element from <var>topDocument</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-candidates\" id=\"the-autofocus-attribute:autofocus-candidates\">autofocus candidates</a>, and <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-autofocus-attribute:list-append\" data-x-internal=\"list-append\">append</a> the element to\n   <var>topDocument</var>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-candidates\" id=\"the-autofocus-attribute:autofocus-candidates-2\">autofocus candidates</a>.</p>"
+          "html": "<p>If <var>topDocument</var>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-processed-flag\" id=\"the-autofocus-attribute:autofocus-processed-flag\">autofocus processed flag</a> is false, then <a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"the-autofocus-attribute:list-remove\" data-x-internal=\"list-remove\">remove</a> <var>element</var> from <var>topDocument</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-candidates\" id=\"the-autofocus-attribute:autofocus-candidates\">autofocus candidates</a>, and <a href=\"https://infra.spec.whatwg.org/#list-append\" id=\"the-autofocus-attribute:list-append\" data-x-internal=\"list-append\">append</a>\n   <var>element</var> to <var>topDocument</var>'s <a href=\"https://html.spec.whatwg.org/multipage/interaction.html#autofocus-candidates\" id=\"the-autofocus-attribute:autofocus-candidates-2\">autofocus candidates</a>.</p>"
         }
       ]
     },
