@@ -15108,14 +15108,31 @@
       ]
     },
     {
-      "html": "If the form has\n  no <a href=\"https://html.spec.whatwg.org/multipage/forms.html#concept-submit-button\" id=\"implicit-submission:concept-submit-button-2\">submit button</a>, then the implicit submission\n  mechanism must perform the following steps:",
+      "name": "implicitly submit",
+      "href": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#implicitly-submit",
+      "html": "To <dfn id=\"implicitly-submit\">implicitly submit</dfn> a <code id=\"implicit-submission:the-form-element-6\"><a href=\"https://html.spec.whatwg.org/multipage/forms.html#the-form-element\">form</a></code> element <var>form</var> from an element\n  <var>control</var>:",
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If the form has more than one <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#field-that-blocks-implicit-submission\" id=\"implicit-submission:field-that-blocks-implicit-submission\">field that blocks implicit submission</a>, then\n   return.</p>"
+          "html": "If <var>form</var> has a <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#default-button\" id=\"implicit-submission:default-button\">default button</a>, then:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>defaultButton</var> be <var>form</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#default-button\" id=\"implicit-submission:default-button-2\">default button</a>.</p>"
+            },
+            {
+              "html": "<p>If <var>defaultButton</var> has <a id=\"implicit-submission:activation-behaviour\" href=\"https://dom.spec.whatwg.org/#eventtarget-activation-behavior\" data-x-internal=\"activation-behaviour\">activation behavior</a> and is not <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#concept-fe-disabled\" id=\"implicit-submission:concept-fe-disabled\">disabled</a>, then <a id=\"implicit-submission:fire-a-click-event\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#fire-a-click-event\">fire a <code>click</code> event</a> at <var>defaultButton</var>.</p>"
+            },
+            {
+              "html": "<p>Return.</p>"
+            }
+          ]
         },
         {
-          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#concept-form-submit\" id=\"implicit-submission:concept-form-submit\">Submit</a> the <code id=\"implicit-submission:the-form-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/forms.html#the-form-element\">form</a></code> element from the\n   <code id=\"implicit-submission:the-form-element-4\"><a href=\"https://html.spec.whatwg.org/multipage/forms.html#the-form-element\">form</a></code> element itself with <i id=\"implicit-submission:submit-user-involvement\"><a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#submit-user-involvement\">userInvolvement</a></i> set\n   to \"<code id=\"implicit-submission:uni-activation\"><a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#uni-activation\">activation</a></code>\".</p>"
+          "html": "<p>If <var>form</var> is not an <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#implicit-submission-form\" id=\"implicit-submission:implicit-submission-form\">implicit submission form</a>, or <var>control</var>\n   is not <var>form</var>'s <a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#implicit-submission-field\" id=\"implicit-submission:implicit-submission-field\">implicit submission field</a>, then return.</p>"
+        },
+        {
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#concept-form-submit\" id=\"implicit-submission:concept-form-submit\">Submit</a> <var>form</var> from <var>form</var> with\n   <i id=\"implicit-submission:submit-user-involvement\"><a href=\"https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#submit-user-involvement\">userInvolvement</a></i> set to \"<code id=\"implicit-submission:uni-activation\"><a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#uni-activation\">activation</a></code>\".</p>"
         }
       ]
     },
