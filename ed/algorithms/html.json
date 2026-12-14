@@ -30,11 +30,11 @@
     {
       "name": "start a new parallel queue",
       "href": "https://html.spec.whatwg.org/multipage/infrastructure.html#starting-a-new-parallel-queue",
-      "html": "To <dfn id=\"starting-a-new-parallel-queue\" data-lt=\"start a new parallel queue|starting a\n  new parallel queue\" data-export=\"\">start a new parallel queue</dfn>, run the following steps:",
+      "html": "To <dfn id=\"starting-a-new-parallel-queue\" data-lt=\"start a new parallel queue|starting a\n  new parallel queue\" data-export=\"\">start a new parallel queue</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>parallelQueue</var> be a new <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#parallel-queue\" id=\"parallelism:parallel-queue-5\">parallel queue</a>.</p>"
+          "html": "<p>Let <var>parallelQueue</var> be a new <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#parallel-queue\" id=\"parallelism:parallel-queue-4\">parallel queue</a>.</p>"
         },
         {
           "html": "Run the following steps <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"parallelism:in-parallel-2\">in parallel</a>:",
@@ -207,15 +207,15 @@
       ]
     },
     {
-      "html": "To determine the state of an attribute, use the following steps:",
+      "html": "To determine the state of <var>attribute</var> (an attribute):",
       "rationale": "if",
       "steps": [
         {
-          "html": "If the attribute is not specified:",
+          "html": "If <var>attribute</var> is not specified:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If the attribute has a <i id=\"keywords-and-enumerated-attributes:missing-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#missing-value-default\">missing value default</a></i>\n     state defined, then return that <i id=\"keywords-and-enumerated-attributes:missing-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#missing-value-default\">missing value default</a></i>\n     state.</p>"
+              "html": "<p>If <var>attribute</var> has a\n     <i id=\"keywords-and-enumerated-attributes:missing-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#missing-value-default\">missing value default</a></i> state defined, then return that\n     <i id=\"keywords-and-enumerated-attributes:missing-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#missing-value-default\">missing value default</a></i> state.</p>"
             },
             {
               "html": "<p>Otherwise, return no state.</p>"
@@ -223,13 +223,13 @@
           ]
         },
         {
-          "html": "<p>If the attribute's value is an <a id=\"keywords-and-enumerated-attributes:ascii-case-insensitive\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" data-x-internal=\"ascii-case-insensitive\">ASCII case-insensitive</a> match for one of the\n   keywords defined for the attribute, then return the state represented by that keyword.</p>"
+          "html": "<p>If <var>attribute</var>'s value is an <a id=\"keywords-and-enumerated-attributes:ascii-case-insensitive\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" data-x-internal=\"ascii-case-insensitive\">ASCII case-insensitive</a> match for one of\n   the keywords defined for <var>attribute</var>, then return the state represented by that\n   keyword.</p>"
         },
         {
-          "html": "<p>If the attribute has an <i id=\"keywords-and-enumerated-attributes:empty-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#empty-value-default\">empty value default</a></i> state\n   defined and the attribute's value is the empty string, then return that <i id=\"keywords-and-enumerated-attributes:empty-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#empty-value-default\">empty value default</a></i> state.</p>"
+          "html": "<p>If <var>attribute</var> has an <i id=\"keywords-and-enumerated-attributes:empty-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#empty-value-default\">empty value default</a></i>\n   state defined and <var>attribute</var>'s value is the empty string, then return that\n   <i id=\"keywords-and-enumerated-attributes:empty-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#empty-value-default\">empty value default</a></i> state.</p>"
         },
         {
-          "html": "<p>If the attribute has an <i id=\"keywords-and-enumerated-attributes:invalid-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#invalid-value-default\">invalid value default</a></i> state\n   defined, then return that <i id=\"keywords-and-enumerated-attributes:invalid-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#invalid-value-default\">invalid value default</a></i>\n   state.</p>"
+          "html": "<p>If <var>attribute</var> has an <i id=\"keywords-and-enumerated-attributes:invalid-value-default\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#invalid-value-default\">invalid value default</a></i>\n   state defined, then return that <i id=\"keywords-and-enumerated-attributes:invalid-value-default-2\"><a href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#invalid-value-default\">invalid value default</a></i>\n   state.</p>"
         },
         {
           "html": "<p>Return no state.</p>"
@@ -766,7 +766,7 @@
     {
       "name": "parse a month component",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#parse-a-month-component",
-      "html": "The rules to <dfn id=\"parse-a-month-component\">parse a month component</dfn>, given an <var>input</var> string and\n  a <var>position</var>, are as follows. This will return either a year and a month, or\n  nothing. If at any point the algorithm says that it \"fails\", this means that it is aborted at that\n  point and returns nothing.",
+      "html": "The rules to <dfn id=\"parse-a-month-component\">parse a month component</dfn>, given <var>input</var> (a string) and\n  <var>position</var> (a <a id=\"months:position-variable\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" data-x-internal=\"position-variable\">position variable</a> for <var>input</var>), are as follows. This\n  will return either a year and a month, or nothing. If at any point the algorithm says that it\n  \"fails\", this means that it is aborted at that point and returns nothing.",
       "rationale": "collect",
       "steps": [
         {
@@ -818,7 +818,7 @@
     {
       "name": "parse a date component",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#parse-a-date-component",
-      "html": "The rules to <dfn id=\"parse-a-date-component\">parse a date component</dfn>, given an <var>input</var> string and a\n  <var>position</var>, are as follows. This will return either a year, a month, and a day,\n  or nothing. If at any point the algorithm says that it \"fails\", this means that it is aborted at\n  that point and returns nothing.",
+      "html": "The rules to <dfn id=\"parse-a-date-component\">parse a date component</dfn>, given <var>input</var> (a string) and\n  <var>position</var> (a <a id=\"dates:position-variable\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" data-x-internal=\"position-variable\">position variable</a> for <var>input</var>), are as follows. This\n  will return either a year, a month, and a day, or nothing. If at any point the algorithm says that\n  it \"fails\", this means that it is aborted at that point and returns nothing.",
       "rationale": "parse",
       "steps": [
         {
@@ -867,7 +867,7 @@
     {
       "name": "parse a yearless date component",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#parse-a-yearless-date-component",
-      "html": "The rules to <dfn id=\"parse-a-yearless-date-component\">parse a yearless date component</dfn>, given an <var>input</var>\n  string and a <var>position</var>, are as follows. This will return either a month and a\n  day, or nothing. If at any point the algorithm says that it \"fails\", this means that it is aborted\n  at that point and returns nothing.",
+      "html": "The rules to <dfn id=\"parse-a-yearless-date-component\">parse a yearless date component</dfn>, given <var>input</var> (a string) and\n  <var>position</var> (a <a id=\"yearless-dates:position-variable\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" data-x-internal=\"position-variable\">position variable</a> for <var>input</var>), are as follows. This\n  will return either a month and a day, or nothing. If at any point the algorithm says that it\n  \"fails\", this means that it is aborted at that point and returns nothing.",
       "rationale": "collect",
       "steps": [
         {
@@ -960,7 +960,7 @@
     {
       "name": "parse a time component",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#parse-a-time-component",
-      "html": "The rules to <dfn id=\"parse-a-time-component\">parse a time component</dfn>, given an <var>input</var> string and a\n  <var>position</var>, are as follows. This will return either an hour, a minute, and a\n  second, or nothing. If at any point the algorithm says that it \"fails\", this means that it is\n  aborted at that point and returns nothing.",
+      "html": "The rules to <dfn id=\"parse-a-time-component\">parse a time component</dfn>, given <var>input</var> (a string) and\n  <var>position</var> (a <a id=\"times:position-variable\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" data-x-internal=\"position-variable\">position variable</a> for <var>input</var>), are as follows. This\n  will return either an hour, a minute, and a second, or nothing. If at any point the algorithm says\n  that it \"fails\", this means that it is aborted at that point and returns nothing.",
       "rationale": "collect",
       "steps": [
         {
@@ -1065,7 +1065,7 @@
     {
       "name": "parse a time-zone offset component",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#parse-a-time-zone-offset-component",
-      "html": "The rules to <dfn id=\"parse-a-time-zone-offset-component\">parse a time-zone offset component</dfn>, given an <var>input</var>\n  string and a <var>position</var>, are as follows. This will return either time-zone hours\n  and time-zone minutes, or nothing. If at any point the algorithm says that it \"fails\", this means\n  that it is aborted at that point and returns nothing.",
+      "html": "The rules to <dfn id=\"parse-a-time-zone-offset-component\">parse a time-zone offset component</dfn>, given <var>input</var> (a string)\n  and <var>position</var> (a <a id=\"time-zones:position-variable\" href=\"https://infra.spec.whatwg.org/#string-position-variable\" data-x-internal=\"position-variable\">position variable</a> for <var>input</var>), are as follows.\n  This will return either time-zone hours and time-zone minutes, or nothing. If at any point the\n  algorithm says that it \"fails\", this means that it is aborted at that point and returns\n  nothing.",
       "rationale": "if",
       "steps": [
         {
@@ -1449,7 +1449,7 @@
     {
       "name": "rules for parsing a legacy color value",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#rules-for-parsing-a-legacy-colour-value",
-      "html": "Some obsolete legacy attributes parse colors using the\n  <dfn id=\"rules-for-parsing-a-legacy-colour-value\">rules for parsing a legacy color\n  value</dfn>, given a string <var>input</var>. They will return either a CSS color or failure.",
+      "html": "Some obsolete legacy attributes parse colors using the\n  <dfn id=\"rules-for-parsing-a-legacy-colour-value\">rules for parsing a legacy color\n  value</dfn>, given <var>input</var> (a string). They will return either a CSS color or\n  failure.",
       "rationale": "if",
       "steps": [
         {
@@ -1532,7 +1532,7 @@
     {
       "name": "rules for parsing a hash-name reference",
       "href": "https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#rules-for-parsing-a-hash-name-reference",
-      "html": "The <dfn id=\"rules-for-parsing-a-hash-name-reference\">rules for parsing a hash-name reference</dfn> to an element of type <var>type</var>,\n  given a context node <var>scope</var>, are as follows:",
+      "html": "The <dfn id=\"rules-for-parsing-a-hash-name-reference\">rules for parsing a hash-name reference</dfn> to an element of type <var>type</var>,\n  given <var>scope</var> (a node), are as follows:",
       "rationale": "if",
       "steps": [
         {
@@ -1549,7 +1549,7 @@
     {
       "name": "parse a URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#parse-a-url",
-      "html": "To <dfn id=\"parse-a-url\" data-export=\"\">parse a URL</dfn>, given a string <var>url</var>, relative to a\n  <code id=\"resolving-urls:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object or <a id=\"resolving-urls:environment-settings-object\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment settings object</a> <var>environment</var>,\n  run these steps. They return failure or a <a id=\"resolving-urls:url\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a>.",
+      "html": "To <dfn id=\"parse-a-url\" data-export=\"\">parse a URL</dfn>, given <var>url</var> (a string), relative to\n  <var>environment</var> (a <code id=\"resolving-urls:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object or an\n  <a id=\"resolving-urls:environment-settings-object\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment settings object</a>), run these steps. They return failure or a\n  <a id=\"resolving-urls:url\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a>.",
       "rationale": "let",
       "steps": [
         {
@@ -1563,7 +1563,7 @@
     {
       "name": "encoding-parse a URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#encoding-parsing-a-url",
-      "html": "To <dfn id=\"encoding-parsing-a-url\" data-export=\"\">encoding-parse a URL</dfn>,\n  given a string <var>url</var>, relative to a <code id=\"resolving-urls:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object or <a id=\"resolving-urls:environment-settings-object-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment\n  settings object</a> <var>environment</var>, run these steps. They return failure or a\n  <a id=\"resolving-urls:url-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a>.",
+      "html": "To <dfn id=\"encoding-parsing-a-url\" data-export=\"\">encoding-parse a URL</dfn>,\n  given <var>url</var> (a string), relative to <var>environment</var> (a <code id=\"resolving-urls:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>\n  object or an <a id=\"resolving-urls:environment-settings-object-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment settings object</a>), run these steps. They return failure or a\n  <a id=\"resolving-urls:url-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a>.",
       "rationale": "let",
       "steps": [
         {
@@ -1586,7 +1586,7 @@
     {
       "name": "encoding-parse-and-serialize a URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#encoding-parsing-and-serializing-a-url",
-      "html": "To <dfn id=\"encoding-parsing-and-serializing-a-url\">encoding-parse-and-serialize a\n  URL</dfn>, given a string <var>url</var>, relative to a <code id=\"resolving-urls:document-6\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object or\n  <a id=\"resolving-urls:environment-settings-object-3\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment settings object</a> <var>environment</var>, run these steps. They return\n  failure or a string.",
+      "html": "To <dfn id=\"encoding-parsing-and-serializing-a-url\">encoding-parse-and-serialize a\n  URL</dfn>, given <var>url</var> (a string), relative to <var>environment</var> (a\n  <code id=\"resolving-urls:document-6\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object or an <a id=\"resolving-urls:environment-settings-object-3\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#environment-settings-object\">environment settings object</a>), run these steps.\n  They return failure or a string.",
       "rationale": "let",
       "steps": [
         {
@@ -1603,7 +1603,7 @@
     {
       "name": "document base URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#document-base-url",
-      "html": "The <dfn id=\"document-base-url\" data-export=\"\">document base URL</dfn> of a <code id=\"document-base-urls:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>document</var> is the\n  <a id=\"document-base-urls:url-record\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL record</a> obtained by running these steps:",
+      "html": "The <dfn id=\"document-base-url\" data-export=\"\">document base URL</dfn> of <var>document</var> (a <code id=\"document-base-urls:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) is the\n  <a id=\"document-base-urls:url-record\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL record</a> obtained by running these steps:",
       "rationale": "if",
       "steps": [
         {
@@ -1620,7 +1620,7 @@
     {
       "name": "fallback base URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#fallback-base-url",
-      "html": "The <dfn id=\"fallback-base-url\">fallback base URL</dfn> of a <code id=\"document-base-urls:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object <var>document</var> is the\n  <a id=\"document-base-urls:url-record-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL record</a> obtained by running these steps:",
+      "html": "The <dfn id=\"fallback-base-url\">fallback base URL</dfn> of <var>document</var> (a <code id=\"document-base-urls:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object) is the\n  <a id=\"document-base-urls:url-record-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL record</a> obtained by running these steps:",
       "rationale": "if",
       "steps": [
         {
@@ -1634,7 +1634,7 @@
     {
       "name": "set the URL",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#set-the-url",
-      "html": "To <dfn id=\"set-the-url\">set the URL</dfn> for a <code id=\"document-base-urls:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>document</var> to a <a id=\"document-base-urls:url-record-3\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL\n  record</a> <var>url</var>:",
+      "html": "To <dfn id=\"set-the-url\">set the URL</dfn> for <var>document</var> (a <code id=\"document-base-urls:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) to <var>url</var>\n  (a <a id=\"document-base-urls:url-record-3\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url-record\">URL record</a>):",
       "rationale": "set",
       "steps": [
         {
@@ -1648,7 +1648,7 @@
     {
       "name": "respond to base URL changes",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#respond-to-base-url-changes",
-      "html": "To <dfn id=\"respond-to-base-url-changes\">respond to base URL changes</dfn> for a\n  <code id=\"document-base-urls:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>document</var>:",
+      "html": "To <dfn id=\"respond-to-base-url-changes\">respond to base URL changes</dfn> for\n  <var>document</var> (a <code id=\"document-base-urls:document-5\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>):",
       "rationale": "ensure",
       "steps": [
         {
@@ -1686,7 +1686,7 @@
     {
       "name": "create a potential-CORS request",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#create-a-potential-cors-request",
-      "html": "To <dfn id=\"create-a-potential-cors-request\">create a potential-CORS request</dfn>, given a <var>url</var>, <var>destination</var>,\n  <var>corsAttributeState</var>, and an optional <i>same-origin fallback flag</i>, run these\n  steps:",
+      "html": "To <dfn id=\"create-a-potential-cors-request\">create a potential-CORS request</dfn>, given <var>url</var>, <var>destination</var>,\n  <var>corsAttributeState</var>, and an optional <i>same-origin fallback flag</i>:",
       "rationale": "let",
       "steps": [
         {
@@ -1709,7 +1709,7 @@
     {
       "name": "match integrity metadata",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#match-integrity-metadata",
-      "html": "To <dfn id=\"match-integrity-metadata\">match integrity metadata</dfn>, given a string\n  <var>consumerIntegrityMetadata</var> and a string <var>existingIntegrityMetadata</var>:",
+      "html": "To <dfn id=\"match-integrity-metadata\">match integrity metadata</dfn>, given <var>consumerIntegrityMetadata</var> (a string)\n  and <var>existingIntegrityMetadata</var> (a string):",
       "rationale": "let",
       "steps": [
         {
@@ -1732,14 +1732,14 @@
     {
       "name": "algorithm for extracting a character encoding from a meta element",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#algorithm-for-extracting-a-character-encoding-from-a-meta-element",
-      "html": "The <dfn id=\"algorithm-for-extracting-a-character-encoding-from-a-meta-element\">algorithm for extracting a character encoding from a <code>meta</code> element</dfn>,\n  given a string <var>s</var>, is as follows. It returns either a character encoding or\n  nothing.",
+      "html": "The <dfn id=\"algorithm-for-extracting-a-character-encoding-from-a-meta-element\">algorithm for extracting a character encoding from a <code>meta</code> element</dfn>,\n  given <var>input</var> (a string), is as follows. It returns either a character encoding or\n  nothing.",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>position</var> be a pointer into <var>s</var>, initially\n   pointing at the start of the string.</p>"
+          "html": "<p>Let <var>position</var> be a pointer into <var>input</var>, initially\n   pointing at the start of the string.</p>"
         },
         {
-          "html": "<p><i>Loop</i>: Find the first seven characters in <var>s</var> after <var>position</var> that are an <a id=\"extracting-character-encodings-from-meta-elements:ascii-case-insensitive\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" data-x-internal=\"ascii-case-insensitive\">ASCII case-insensitive</a> match for the word \"<code>charset</code>\". If no such match is found, return nothing.</p>"
+          "html": "<p><i>Loop</i>: Find the first seven characters in <var>input</var> after <var>position</var>\n   that are an <a id=\"extracting-character-encodings-from-meta-elements:ascii-case-insensitive\" href=\"https://infra.spec.whatwg.org/#ascii-case-insensitive\" data-x-internal=\"ascii-case-insensitive\">ASCII case-insensitive</a> match for the word\n   \"<code>charset</code>\". If no such match is found, return nothing.</p>"
         },
         {
           "html": "<p>Skip any <a id=\"extracting-character-encodings-from-meta-elements:space-characters\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" data-x-internal=\"space-characters\">ASCII whitespace</a> that immediately follow the word \"<code>charset</code>\" (there might not be any).</p>"
@@ -1758,11 +1758,11 @@
               "operation": "switch",
               "steps": [
                 {
-                  "case": "If it is a U+0022 QUOTATION MARK character (\") and there is a later U+0022 QUOTATION MARK character (\") in s",
+                  "case": "If it is a U+0022 QUOTATION MARK character (\") and there is a later U+0022 QUOTATION MARK character (\") in input",
                   "html": "Return the result of <a id=\"extracting-character-encodings-from-meta-elements:getting-an-encoding\" href=\"https://encoding.spec.whatwg.org/#concept-encoding-get\" data-x-internal=\"getting-an-encoding\">getting an encoding</a> from the substring that is between\n     this character and the next earliest occurrence of this character."
                 },
                 {
-                  "case": "If it is a U+0027 APOSTROPHE character (') and there is a later U+0027 APOSTROPHE character (') in s",
+                  "case": "If it is a U+0027 APOSTROPHE character (') and there is a later U+0027 APOSTROPHE character (') in input",
                   "html": "Return the result of <a id=\"extracting-character-encodings-from-meta-elements:getting-an-encoding\" href=\"https://encoding.spec.whatwg.org/#concept-encoding-get\" data-x-internal=\"getting-an-encoding\">getting an encoding</a> from the substring that is between\n     this character and the next earliest occurrence of this character."
                 },
                 {
@@ -1779,7 +1779,7 @@
                 },
                 {
                   "case": "Otherwise",
-                  "html": "Return the result of <a id=\"extracting-character-encodings-from-meta-elements:getting-an-encoding-2\" href=\"https://encoding.spec.whatwg.org/#concept-encoding-get\" data-x-internal=\"getting-an-encoding\">getting an encoding</a> from the substring that consists of\n     this character up to but not including the first <a id=\"extracting-character-encodings-from-meta-elements:space-characters-3\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" data-x-internal=\"space-characters\">ASCII whitespace</a> or U+003B\n     SEMICOLON character (;), or the end of <var>s</var>, whichever comes first."
+                  "html": "Return the result of <a id=\"extracting-character-encodings-from-meta-elements:getting-an-encoding-2\" href=\"https://encoding.spec.whatwg.org/#concept-encoding-get\" data-x-internal=\"getting-an-encoding\">getting an encoding</a> from the substring that consists of\n     this character up to but not including the first <a id=\"extracting-character-encodings-from-meta-elements:space-characters-3\" href=\"https://infra.spec.whatwg.org/#ascii-whitespace\" data-x-internal=\"space-characters\">ASCII whitespace</a> or U+003B\n     SEMICOLON character (;), or the end of <var>input</var>, whichever comes first."
                 }
               ]
             }
@@ -1815,7 +1815,7 @@
     {
       "name": "hide an element's nonce",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#hide-an-element's-nonce",
-      "html": "To <dfn id=\"hide-an-element's-nonce\">hide an element's nonce</dfn>, given an element <var>element</var> that <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"nonce-attributes:include\" data-x-internal=\"include\">includes</a> <code id=\"nonce-attributes:htmlorsvgelement-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code>:",
+      "html": "To <dfn id=\"hide-an-element's-nonce\">hide an element's nonce</dfn>, given <var>element</var> (an element that <a href=\"https://webidl.spec.whatwg.org/#include\" id=\"nonce-attributes:include\" data-x-internal=\"include\">includes</a> <code id=\"nonce-attributes:htmlorsvgelement-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlorsvgelement\">HTMLOrSVGOrMathMLElement</a></code>):",
       "rationale": "let",
       "steps": [
         {
@@ -1841,7 +1841,7 @@
     {
       "name": "will lazy load element steps",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#will-lazy-load-element-steps",
-      "html": "The <dfn id=\"will-lazy-load-element-steps\">will lazy load element steps</dfn>, given an element <var>element</var>,\n  are as follows:",
+      "html": "The <dfn id=\"will-lazy-load-element-steps\">will lazy load element steps</dfn>, given <var>element</var> (an element),\n  are as follows:",
       "rationale": "if",
       "steps": [
         {
@@ -1858,7 +1858,7 @@
     {
       "name": "start intersection-observing a lazy loading element",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#start-intersection-observing-a-lazy-loading-element",
-      "html": "To <dfn id=\"start-intersection-observing-a-lazy-loading-element\">start intersection-observing a lazy loading element</dfn> <var>element</var>, run these\n  steps:",
+      "html": "To <dfn id=\"start-intersection-observing-a-lazy-loading-element\">start intersection-observing a lazy loading element</dfn> <var>element</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -1926,7 +1926,7 @@
     {
       "name": "stop intersection-observing a lazy loading element",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#stop-intersection-observing-a-lazy-loading-element",
-      "html": "To <dfn id=\"stop-intersection-observing-a-lazy-loading-element\">stop intersection-observing a lazy loading element</dfn> <var>element</var>, run these\n  steps:",
+      "html": "To <dfn id=\"stop-intersection-observing-a-lazy-loading-element\">stop intersection-observing a lazy loading element</dfn> <var>element</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -1943,14 +1943,14 @@
     {
       "name": "blocking tokens set",
       "href": "https://html.spec.whatwg.org/multipage/urls-and-fetching.html#blocking-tokens-set",
-      "html": "The <dfn id=\"blocking-tokens-set\">blocking tokens set</dfn> for an element <var>el</var> are the result of the\n  following steps:",
+      "html": "The <dfn id=\"blocking-tokens-set\">blocking tokens set</dfn> for <var>element</var> (an element) are the result of the\n  following steps:",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>value</var> be the value of <var>el</var>'s <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#blocking-attribute\" id=\"blocking-attributes:blocking-attribute-4\">blocking attribute</a>, or\n   the empty string if no such attribute exists.</p>"
+          "html": "<p>Let <var>value</var> be the value of <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/urls-and-fetching.html#blocking-attribute\" id=\"blocking-attributes:blocking-attribute-4\">blocking attribute</a>,\n   or the empty string if no such attribute exists.</p>"
         },
         {
-          "html": "<p>Set <var>value</var> to <var>value</var>, <a id=\"blocking-attributes:converted-to-ascii-lowercase\" href=\"https://infra.spec.whatwg.org/#ascii-lowercase\" data-x-internal=\"converted-to-ascii-lowercase\">converted to ASCII lowercase</a>.</p>"
+          "html": "<p>Set <var>value</var> to <var>value</var>, <a id=\"blocking-attributes:converted-to-ascii-lowercase\" href=\"https://infra.spec.whatwg.org/#ascii-lowercase\" data-x-internal=\"converted-to-ascii-lowercase\">converted to ASCII\n   lowercase</a>.</p>"
         },
         {
           "html": "<p>Let <var>rawTokens</var> be the result of <a href=\"https://infra.spec.whatwg.org/#split-on-ascii-whitespace\" id=\"blocking-attributes:split-a-string-on-spaces\" data-x-internal=\"split-a-string-on-spaces\">splitting <var>value</var> on ASCII whitespace</a>.</p>"
@@ -2542,7 +2542,7 @@
     {
       "name": "get the \"all\"-named element(s)",
       "href": "https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#concept-get-all-named",
-      "html": "To <dfn id=\"concept-get-all-named\">get the \"all\"-named element(s)</dfn> from an\n  <code id=\"the-htmlallcollection-interface:htmlallcollection-11\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmlallcollection\">HTMLAllCollection</a></code> <var>collection</var> given a name <var>name</var>, perform the\n  following steps:",
+      "html": "To <dfn id=\"concept-get-all-named\">get the \"all\"-named element(s)</dfn> from\n  <var>collection</var> (an <code id=\"the-htmlallcollection-interface:htmlallcollection-11\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmlallcollection\">HTMLAllCollection</a></code>) given <var>name</var> (a string):",
       "rationale": "if",
       "steps": [
         {
@@ -2565,7 +2565,7 @@
     {
       "name": "get the \"all\"-indexed or named element(s)",
       "href": "https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#concept-get-all-indexed-or-named",
-      "html": "To <dfn id=\"concept-get-all-indexed-or-named\">get the \"all\"-indexed or named\n  element(s)</dfn> from an <code id=\"the-htmlallcollection-interface:htmlallcollection-12\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmlallcollection\">HTMLAllCollection</a></code> <var>collection</var> given\n  <var>nameOrIndex</var>:",
+      "html": "To <dfn id=\"concept-get-all-indexed-or-named\">get the \"all\"-indexed or named\n  element(s)</dfn> from <var>collection</var> (an <code id=\"the-htmlallcollection-interface:htmlallcollection-12\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmlallcollection\">HTMLAllCollection</a></code>) given\n  <var>nameOrIndex</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -2690,7 +2690,7 @@
     {
       "name": "append new option elements",
       "href": "https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#append-new-option-elements",
-      "html": "To <dfn id=\"append-new-option-elements\">append new option elements</dfn> to a <code id=\"the-htmloptionscollection-interface:the-select-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element\n  <var>select</var> given a non-negative integer <var>count</var>:",
+      "html": "To <dfn id=\"append-new-option-elements\">append new option elements</dfn> to <var>select</var> (a <code id=\"the-htmloptionscollection-interface:the-select-element-3\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#the-select-element\">select</a></code> element)\n  given <var>count</var> (a non-negative integer):",
       "rationale": "let",
       "steps": [
         {
@@ -2705,7 +2705,7 @@
       ]
     },
     {
-      "html": "To <a id=\"the-htmloptionscollection-interface:set-the-value-of-a-new-indexed-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-a-new-indexed-property\" data-x-internal=\"set-the-value-of-a-new-indexed-property\">set the value of a new indexed property</a>\n  or <a id=\"the-htmloptionscollection-interface:set-the-value-of-an-existing-indexed-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-an-existing-indexed-property\" data-x-internal=\"set-the-value-of-an-existing-indexed-property\">set the value of an existing indexed property</a> for an\n  <code id=\"the-htmloptionscollection-interface:htmloptionscollection-3\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmloptionscollection\">HTMLOptionsCollection</a></code> <var>collection</var>, given a property index <var>index</var>\n  and a new value <var>value</var>:",
+      "html": "To <a id=\"the-htmloptionscollection-interface:set-the-value-of-a-new-indexed-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-a-new-indexed-property\" data-x-internal=\"set-the-value-of-a-new-indexed-property\">set the value of a new indexed property</a>\n  or <a id=\"the-htmloptionscollection-interface:set-the-value-of-an-existing-indexed-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-an-existing-indexed-property\" data-x-internal=\"set-the-value-of-an-existing-indexed-property\">set the value of an existing indexed property</a> for\n  <var>collection</var> (an <code id=\"the-htmloptionscollection-interface:htmloptionscollection-3\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmloptionscollection\">HTMLOptionsCollection</a></code>), given <var>index</var>\n  and <var>value</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -2757,7 +2757,7 @@
     {
       "name": "remove an option",
       "href": "https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmloptionscollection-remove-an-option",
-      "html": "To <dfn id=\"htmloptionscollection-remove-an-option\">remove an option</dfn> from an\n  <code id=\"the-htmloptionscollection-interface:htmloptionscollection-4\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmloptionscollection\">HTMLOptionsCollection</a></code> <var>collection</var> given an integer <var>index</var>:",
+      "html": "To <dfn id=\"htmloptionscollection-remove-an-option\">remove an option</dfn> from\n  <var>collection</var> (an <code id=\"the-htmloptionscollection-interface:htmloptionscollection-4\"><a href=\"https://html.spec.whatwg.org/multipage/common-dom-interfaces.html#htmloptionscollection\">HTMLOptionsCollection</a></code>) given <var>index</var> (an\n  integer):",
       "rationale": "if",
       "steps": [
         {
@@ -2879,9 +2879,6 @@
               "html": "<p>Let <var>bufferSerialized</var> be ?\n     <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializeinternal\" id=\"structuredserializeinternal:structuredserializeinternal-2\">StructuredSerializeInternal</a>(<var>buffer</var>, <var>forStorage</var>,\n     <var>memory</var>).</p>"
             },
             {
-              "html": "<p><a id=\"structuredserializeinternal:assert\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: <var>bufferSerialized</var>.[[Type]] is \"ArrayBuffer\",\n     \"ResizableArrayBuffer\", \"SharedArrayBuffer\", or \"GrowableSharedArrayBuffer\".</p>"
-            },
-            {
               "html": "<p>If <var>value</var> has a [[DataView]] internal slot, then set <var>serialized</var> to\n     { [[Type]]: \"ArrayBufferView\", [[Constructor]]: \"DataView\", [[ArrayBufferSerialized]]:\n     <var>bufferSerialized</var>, [[ByteLength]]: <var>value</var>.[[ByteLength]], [[ByteOffset]]:\n     <var>value</var>.[[ByteOffset]] }.</p>"
             },
             {
@@ -2889,7 +2886,7 @@
               "rationale": "assert",
               "steps": [
                 {
-                  "html": "<p><a id=\"structuredserializeinternal:assert-2\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: <var>value</var> has a [[TypedArrayName]] internal slot.</p>"
+                  "html": "<p><a id=\"structuredserializeinternal:assert\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: <var>value</var> has a [[TypedArrayName]] internal slot.</p>"
                 },
                 {
                   "html": "<p>Set <var>serialized</var> to { [[Type]]: \"ArrayBufferView\", [[Constructor]]:\n       <var>value</var>.[[TypedArrayName]], [[ArrayBufferSerialized]]: <var>bufferSerialized</var>,\n       [[ByteLength]]: <var>value</var>.[[ByteLength]], [[ByteOffset]]:\n       <var>value</var>.[[ByteOffset]], [[ArrayLength]]: <var>value</var>.[[ArrayLength]] }.</p>"
@@ -3089,7 +3086,7 @@
               ]
             },
             {
-              "html": "<p>Otherwise, if <var>value</var> is a <a id=\"structuredserializeinternal:platform-object-4\" href=\"https://webidl.spec.whatwg.org/#dfn-platform-object\" data-x-internal=\"platform-object\">platform object</a> that is a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serializable-objects\" id=\"structuredserializeinternal:serializable-objects-2\">serializable object</a>, then perform the <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serialization-steps\" id=\"structuredserializeinternal:serialization-steps\">serialization\n      steps</a> for <var>value</var>'s <a id=\"structuredserializeinternal:primary-interface-3\" href=\"https://webidl.spec.whatwg.org/#dfn-primary-interface\" data-x-internal=\"primary-interface\">primary interface</a>, given <var>value</var>,\n      <var>serialized</var>, and <var>forStorage</var>.</p>\n\n      <p>The <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serialization-steps\" id=\"structuredserializeinternal:serialization-steps-2\">serialization steps</a> may need to perform a <dfn id=\"sub-serialization\" data-export=\"\">sub-serialization</dfn>. This is an operation which takes as input a value\n      <var>subValue</var>, and returns <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializeinternal\" id=\"structuredserializeinternal:structuredserializeinternal-6\">StructuredSerializeInternal</a>(<var>subValue</var>,\n      <var>forStorage</var>, <var>memory</var>). (In other words, a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#sub-serialization\" id=\"structuredserializeinternal:sub-serialization\">sub-serialization</a>\n      is a specialization of <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializeinternal\" id=\"structuredserializeinternal:structuredserializeinternal-7\">StructuredSerializeInternal</a> to be consistent within this\n      invocation.)</p>"
+              "html": "<p>Otherwise, if <var>value</var> is a <a id=\"structuredserializeinternal:platform-object-4\" href=\"https://webidl.spec.whatwg.org/#dfn-platform-object\" data-x-internal=\"platform-object\">platform object</a> that is a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serializable-objects\" id=\"structuredserializeinternal:serializable-objects-2\">serializable object</a>, then perform the <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serialization-steps\" id=\"structuredserializeinternal:serialization-steps\">serialization\n      steps</a> for <var>value</var>'s <a id=\"structuredserializeinternal:primary-interface-3\" href=\"https://webidl.spec.whatwg.org/#dfn-primary-interface\" data-x-internal=\"primary-interface\">primary interface</a>, given <var>value</var>,\n      <var>serialized</var>, and <var>forStorage</var>.</p>\n\n      <p>The <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#serialization-steps\" id=\"structuredserializeinternal:serialization-steps-2\">serialization steps</a> may need to perform a <dfn id=\"sub-serialization\" data-export=\"\">sub-serialization</dfn>. This is an operation which, given <var>subValue</var> (a\n      JavaScript value), returns <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializeinternal\" id=\"structuredserializeinternal:structuredserializeinternal-6\">StructuredSerializeInternal</a>(<var>subValue</var>,\n      <var>forStorage</var>, <var>memory</var>). (In other words, a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#sub-serialization\" id=\"structuredserializeinternal:sub-serialization\">sub-serialization</a>\n      is a specialization of <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structuredserializeinternal\" id=\"structuredserializeinternal:structuredserializeinternal-7\">StructuredSerializeInternal</a> to be consistent within this\n      invocation.)</p>"
             },
             {
               "html": "Otherwise, for each <var>key</var> in !\n      <a id=\"structuredserializeinternal:enumerableownproperties\" href=\"https://tc39.es/ecma262/#sec-enumerableownproperties\" data-x-internal=\"enumerableownproperties\">EnumerableOwnProperties</a>(<var>value</var>, key):",
@@ -3397,7 +3394,7 @@
               "rationale": "perform",
               "steps": [
                 {
-                  "html": "<p>Perform the appropriate <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#deserialization-steps\" id=\"structureddeserialize:deserialization-steps\">deserialization steps</a> for the interface identified\n        by <var>serialized</var>.[[Type]], given <var>serialized</var>, <var>value</var>, and\n        <var>targetRealm</var>.</p>\n\n        <p>The <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#deserialization-steps\" id=\"structureddeserialize:deserialization-steps-2\">deserialization steps</a> may need to perform a <dfn id=\"sub-deserialization\" data-export=\"\">sub-deserialization</dfn>. This is an operation which takes as input a\n        previously-serialized <a id=\"structureddeserialize:record-4\" href=\"https://tc39.es/ecma262/#sec-list-and-record-specification-type\" data-x-internal=\"record\">Record</a> <var>subSerialized</var>, and returns\n        <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structureddeserialize\" id=\"structureddeserialize:structureddeserialize-7\">StructuredDeserialize</a>(<var>subSerialized</var>, <var>targetRealm</var>,\n        <var>memory</var>). (In other words, a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#sub-deserialization\" id=\"structureddeserialize:sub-deserialization\">sub-deserialization</a> is a specialization\n        of <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structureddeserialize\" id=\"structureddeserialize:structureddeserialize-8\">StructuredDeserialize</a> to be consistent within this invocation.)</p>"
+                  "html": "<p>Perform the appropriate <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#deserialization-steps\" id=\"structureddeserialize:deserialization-steps\">deserialization steps</a> for the interface identified\n        by <var>serialized</var>.[[Type]], given <var>serialized</var>, <var>value</var>, and\n        <var>targetRealm</var>.</p>\n\n        <p>The <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#deserialization-steps\" id=\"structureddeserialize:deserialization-steps-2\">deserialization steps</a> may need to perform a <dfn id=\"sub-deserialization\" data-export=\"\">sub-deserialization</dfn>. This is an operation which, given\n        <var>subSerialized</var> (a <a id=\"structureddeserialize:record-4\" href=\"https://tc39.es/ecma262/#sec-list-and-record-specification-type\" data-x-internal=\"record\">Record</a>), returns\n        <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structureddeserialize\" id=\"structureddeserialize:structureddeserialize-7\">StructuredDeserialize</a>(<var>subSerialized</var>, <var>targetRealm</var>,\n        <var>memory</var>). (In other words, a <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#sub-deserialization\" id=\"structureddeserialize:sub-deserialization\">sub-deserialization</a> is a specialization\n        of <a href=\"https://html.spec.whatwg.org/multipage/structured-data.html#structureddeserialize\" id=\"structureddeserialize:structureddeserialize-8\">StructuredDeserialize</a> to be consistent within this invocation.)</p>"
                 }
               ]
             }
@@ -3633,7 +3630,7 @@
     {
       "name": "internal ancestor origin objects list creation steps",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#internal-ancestor-origin-objects-list-creation-steps",
-      "html": "The <dfn id=\"internal-ancestor-origin-objects-list-creation-steps\">internal ancestor origin objects list creation steps</dfn> given a\n  <code id=\"ancestor-origins:document-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object <var>document</var> and a <a id=\"ancestor-origins:referrer-policy\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy\" data-x-internal=\"referrer-policy\">referrer policy</a>\n  <var>referrerPolicy</var> are:",
+      "html": "The <dfn id=\"internal-ancestor-origin-objects-list-creation-steps\">internal ancestor origin objects list creation steps</dfn> given\n  <var>document</var> (a <code id=\"ancestor-origins:document-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object) and\n  <var>referrerPolicy</var> (a <a id=\"ancestor-origins:referrer-policy\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy\" data-x-internal=\"referrer-policy\">referrer policy</a>) are:",
       "rationale": "let",
       "steps": [
         {
@@ -3689,7 +3686,7 @@
     {
       "name": "ancestor origins list creation steps",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#ancestor-origins-list-creation-steps",
-      "html": "The <dfn id=\"ancestor-origins-list-creation-steps\">ancestor origins list creation steps</dfn> given a <code id=\"ancestor-origins:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object\n  <var>document</var> are:",
+      "html": "The <dfn id=\"ancestor-origins-list-creation-steps\">ancestor origins list creation steps</dfn> given <var>document</var> (a\n  <code id=\"ancestor-origins:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> object) are:",
       "rationale": "let",
       "steps": [
         {
@@ -3718,7 +3715,7 @@
     {
       "name": "update the current document readiness",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#update-the-current-document-readiness",
-      "html": "To <dfn id=\"update-the-current-document-readiness\">update the current document readiness</dfn> for <code id=\"reporting-document-loading-status:document-7\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>\n  <var>document</var> to <var>readinessValue</var>:",
+      "html": "To <dfn id=\"update-the-current-document-readiness\">update the current document readiness</dfn> for <var>document</var> (a\n  <code id=\"reporting-document-loading-status:document-7\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) to <var>readinessValue</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -3750,28 +3747,28 @@
     {
       "name": "block rendering",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#block-rendering",
-      "html": "To <dfn id=\"block-rendering\">block rendering</dfn> on an element <var>el</var>:",
+      "html": "To <dfn id=\"block-rendering\">block rendering</dfn> on <var>element</var> (an element):",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>document</var> be <var>el</var>'s <a id=\"render-blocking-mechanism:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
+          "html": "<p>Let <var>document</var> be <var>element</var>'s <a id=\"render-blocking-mechanism:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
         },
         {
-          "html": "<p>If <var>document</var> <a href=\"https://html.spec.whatwg.org/multipage/dom.html#allows-adding-render-blocking-elements\" id=\"render-blocking-mechanism:allows-adding-render-blocking-elements-2\">allows adding render-blocking elements</a>, then\n   <a href=\"https://infra.spec.whatwg.org/#set-append\" id=\"render-blocking-mechanism:set-append\" data-x-internal=\"set-append\">append</a> <var>el</var> to <var>document</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/dom.html#render-blocking-element-set\" id=\"render-blocking-mechanism:render-blocking-element-set-3\">render-blocking element set</a>.</p>"
+          "html": "<p>If <var>document</var> <a href=\"https://html.spec.whatwg.org/multipage/dom.html#allows-adding-render-blocking-elements\" id=\"render-blocking-mechanism:allows-adding-render-blocking-elements-2\">allows adding render-blocking elements</a>, then\n   <a href=\"https://infra.spec.whatwg.org/#set-append\" id=\"render-blocking-mechanism:set-append\" data-x-internal=\"set-append\">append</a> <var>element</var> to <var>document</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/dom.html#render-blocking-element-set\" id=\"render-blocking-mechanism:render-blocking-element-set-3\">render-blocking element set</a>.</p>"
         }
       ]
     },
     {
       "name": "unblock rendering",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#unblock-rendering",
-      "html": "To <dfn id=\"unblock-rendering\">unblock rendering</dfn> on an element <var>el</var>:",
+      "html": "To <dfn id=\"unblock-rendering\">unblock rendering</dfn> on <var>element</var> (an element):",
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>document</var> be <var>el</var>'s <a id=\"render-blocking-mechanism:node-document-3\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
+          "html": "<p>Let <var>document</var> be <var>element</var>'s <a id=\"render-blocking-mechanism:node-document-3\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>.</p>"
         },
         {
-          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"render-blocking-mechanism:list-remove\" data-x-internal=\"list-remove\">Remove</a> <var>el</var> from <var>document</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/dom.html#render-blocking-element-set\" id=\"render-blocking-mechanism:render-blocking-element-set-4\">render-blocking element set</a>.</p>"
+          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"render-blocking-mechanism:list-remove\" data-x-internal=\"list-remove\">Remove</a> <var>element</var> from <var>document</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/dom.html#render-blocking-element-set\" id=\"render-blocking-mechanism:render-blocking-element-set-4\">render-blocking element set</a>.</p>"
         }
       ]
     },
@@ -4048,14 +4045,14 @@
     {
       "name": "advisory information",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#advisory-information",
-      "html": "The <dfn id=\"advisory-information\">advisory information</dfn> of an element is the value that the following algorithm\n  returns, with the algorithm being aborted once a value is returned. When the algorithm returns the\n  empty string, then there is no advisory information.",
+      "html": "The <dfn id=\"advisory-information\">advisory information</dfn> of <var>element</var> (an element) is the value that the\n  following algorithm returns, with the algorithm being aborted once a value is returned. When the\n  algorithm returns the empty string, then there is no advisory information.",
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If the element has a <code id=\"the-title-attribute:attr-title-8\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#attr-title\">title</a></code> attribute, then return the\n   result of running <a id=\"the-title-attribute:normalize-newlines\" href=\"https://infra.spec.whatwg.org/#normalize-newlines\" data-x-internal=\"normalize-newlines\">normalize newlines</a> on its value.</p>"
+          "html": "<p>If <var>element</var> has a <code id=\"the-title-attribute:attr-title-8\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#attr-title\">title</a></code> attribute, then return\n   the result of running <a id=\"the-title-attribute:normalize-newlines\" href=\"https://infra.spec.whatwg.org/#normalize-newlines\" data-x-internal=\"normalize-newlines\">normalize newlines</a> on its value.</p>"
         },
         {
-          "html": "<p>If the element has a parent element, then return the parent element's <a href=\"https://html.spec.whatwg.org/multipage/dom.html#advisory-information\" id=\"the-title-attribute:advisory-information\">advisory\n   information</a>.</p>"
+          "html": "<p>If <var>element</var> has a parent element, then return the parent element's\n   <a href=\"https://html.spec.whatwg.org/multipage/dom.html#advisory-information\" id=\"the-title-attribute:advisory-information\">advisory information</a>.</p>"
         },
         {
           "html": "<p>Return the empty string.</p>"
@@ -4065,31 +4062,31 @@
     {
       "name": "Node/language",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#language",
-      "html": "To determine the <dfn data-dfn-for=\"Node\" id=\"language\" data-export=\"\">language</dfn> of a node, user agents must use the\n  first appropriate step in the following list:",
+      "html": "To determine the <dfn data-dfn-for=\"Node\" id=\"language\" data-export=\"\">language</dfn> of <var>node</var> (a node), user agents\n  must use the first appropriate step in the following list:",
       "rationale": ".switch",
       "steps": [
         {
           "operation": "switch",
           "steps": [
             {
-              "case": "If the node is an element that has a lang attribute in the XML namespace set",
+              "case": "If node is an element that has a lang attribute in the XML namespace set",
               "html": "<p>Use the value of that attribute.</p>"
             },
             {
-              "case": "If the node is an HTML element or an element in the SVG namespace, and it has a lang in no namespace attribute set",
+              "case": "If node is an HTML element or an element in the SVG namespace, and it has a lang in no namespace attribute set",
               "html": "<p>Use the value of that attribute.</p>"
             },
             {
-              "case": "If the node's parent is a shadow root",
+              "case": "If node's parent is a shadow root",
               "html": "<p>Use the <a href=\"https://html.spec.whatwg.org/multipage/dom.html#language\" id=\"the-lang-and-xml:lang-attributes:language\">language</a> of that <a id=\"the-lang-and-xml:lang-attributes:shadow-root-2\" href=\"https://dom.spec.whatwg.org/#concept-shadow-root\" data-x-internal=\"shadow-root\">shadow root</a>'s <a href=\"https://dom.spec.whatwg.org/#concept-documentfragment-host\" id=\"the-lang-and-xml:lang-attributes:concept-documentfragment-host\" data-x-internal=\"concept-documentfragment-host\">host</a>.</p>"
             },
             {
-              "case": "If the node's parent element is not null",
+              "case": "If node's parent element is not null",
               "html": "<p>Use the <a href=\"https://html.spec.whatwg.org/multipage/dom.html#language\" id=\"the-lang-and-xml:lang-attributes:language-2\">language</a> of that <a id=\"the-lang-and-xml:lang-attributes:parent-element-2\" href=\"https://dom.spec.whatwg.org/#parent-element\" data-x-internal=\"parent-element\">parent element</a>.</p>"
             },
             {
               "case": "Otherwise",
-              "html": "<p>If there is a <a id=\"the-lang-and-xml:lang-attributes:pragma-set-default-language\" href=\"https://html.spec.whatwg.org/multipage/semantics.html#pragma-set-default-language\">pragma-set default language</a> set, then that is the language of\n   the node. If there is no <a id=\"the-lang-and-xml:lang-attributes:pragma-set-default-language-2\" href=\"https://html.spec.whatwg.org/multipage/semantics.html#pragma-set-default-language\">pragma-set default language</a> set, then language information\n   from a higher-level protocol (such as HTTP), if any, must be used as the final fallback language\n   instead. In the absence of any such language information, and in cases where the higher-level\n   protocol reports multiple languages, the language of the node is unknown, and the corresponding\n   language tag is the empty string.</p>"
+              "html": "<p>If there is a <a id=\"the-lang-and-xml:lang-attributes:pragma-set-default-language\" href=\"https://html.spec.whatwg.org/multipage/semantics.html#pragma-set-default-language\">pragma-set default language</a> set, then that is the language of\n   <var>node</var>. If there is no <a id=\"the-lang-and-xml:lang-attributes:pragma-set-default-language-2\" href=\"https://html.spec.whatwg.org/multipage/semantics.html#pragma-set-default-language\">pragma-set default language</a> set, then language\n   information from a higher-level protocol (such as HTTP), if any, must be used as the final\n   fallback language instead. In the absence of any such language information, and in cases where\n   the higher-level protocol reports multiple languages, the language of <var>node</var> is unknown,\n   and the corresponding language tag is the empty string.</p>"
             }
           ]
         }
@@ -4098,7 +4095,7 @@
     {
       "name": "directionality",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#the-directionality",
-      "html": "The <dfn id=\"the-directionality\">directionality</dfn> of an element (any element, not just\n  an <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-elements\" id=\"the-dir-attribute:html-elements\">HTML element</a>) is either '<dfn id=\"concept-ltr\">ltr</dfn>' or '<dfn id=\"concept-rtl\">rtl</dfn>'. To compute the <a href=\"https://html.spec.whatwg.org/multipage/dom.html#the-directionality\" id=\"the-dir-attribute:the-directionality\">directionality</a> given an element <var>element</var>, switch on\n  <var>element</var>'s <code id=\"the-dir-attribute:attr-dir-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#attr-dir\">dir</a></code> attribute state:",
+      "html": "The <dfn id=\"the-directionality\">directionality</dfn> of an element (any element, not just\n  an <a href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-elements\" id=\"the-dir-attribute:html-elements\">HTML element</a>) is either '<dfn id=\"concept-ltr\">ltr</dfn>' or '<dfn id=\"concept-rtl\">rtl</dfn>'. To compute the <a href=\"https://html.spec.whatwg.org/multipage/dom.html#the-directionality\" id=\"the-dir-attribute:the-directionality\">directionality</a> given <var>element</var> (an element), switch on\n  <var>element</var>'s <code id=\"the-dir-attribute:attr-dir-2\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#attr-dir\">dir</a></code> attribute state:",
       "rationale": ".switch",
       "steps": [
         {
@@ -4171,7 +4168,7 @@
     {
       "name": "auto directionality",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#auto-directionality",
-      "html": "To compute the <dfn id=\"auto-directionality\">auto directionality</dfn> given an element <var>element</var>:",
+      "html": "To compute the <dfn id=\"auto-directionality\">auto directionality</dfn> given <var>element</var> (an element):",
       "rationale": "if",
       "steps": [
         {
@@ -4233,7 +4230,7 @@
     {
       "name": "contained text auto directionality",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#contained-text-auto-directionality",
-      "html": "To compute the <dfn id=\"contained-text-auto-directionality\">contained text auto directionality</dfn> of an element\n  <var>element</var> with a boolean <dfn id=\"auto-directionality-can-exclude-root\"><var>canExcludeRoot</var></dfn>:",
+      "html": "To compute the <dfn id=\"contained-text-auto-directionality\">contained text auto directionality</dfn> of\n  <var>element</var> (an element) given <dfn id=\"auto-directionality-can-exclude-root\"><var>canExcludeRoot</var></dfn> (a boolean):",
       "rationale": "for",
       "steps": [
         {
@@ -4265,7 +4262,7 @@
     {
       "name": "text node directionality",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#text-node-directionality",
-      "html": "To compute the <dfn id=\"text-node-directionality\">text node directionality</dfn> given a <code id=\"the-dir-attribute:text-3\"><a data-x-internal=\"text\" href=\"https://dom.spec.whatwg.org/#interface-text\">Text</a></code> node\n  <var>text</var>:",
+      "html": "To compute the <dfn id=\"text-node-directionality\">text node directionality</dfn> given <var>text</var> (a <code id=\"the-dir-attribute:text-3\"><a data-x-internal=\"text\" href=\"https://dom.spec.whatwg.org/#interface-text\">Text</a></code>\n  node):",
       "rationale": "if",
       "steps": [
         {
@@ -4285,7 +4282,7 @@
     {
       "name": "parent directionality",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#parent-directionality",
-      "html": "To compute the <dfn id=\"parent-directionality\">parent directionality</dfn> given an element <var>element</var>:",
+      "html": "To compute the <dfn id=\"parent-directionality\">parent directionality</dfn> given <var>element</var> (an element):",
       "rationale": "let",
       "steps": [
         {
@@ -4326,7 +4323,7 @@
     {
       "name": "get a DOMStringMap's name-value pairs",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#concept-domstringmap-pairs",
-      "html": "To <dfn id=\"concept-domstringmap-pairs\">get a <code>DOMStringMap</code>'s name-value\n  pairs</dfn>, run the following algorithm:",
+      "html": "To <dfn id=\"concept-domstringmap-pairs\">get a <code>DOMStringMap</code>'s name-value\n  pairs</dfn>:",
       "rationale": "let",
       "steps": [
         {
@@ -4344,7 +4341,7 @@
       ]
     },
     {
-      "html": "To <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:set-the-value-of-a-new-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-a-new-named-property\" data-x-internal=\"set-the-value-of-a-new-named-property\">set the value of a new named property</a> or\n  <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:set-the-value-of-an-existing-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-an-existing-named-property\" data-x-internal=\"set-the-value-of-an-existing-named-property\">set the value of an existing named property</a> for a <code id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:domstringmap-8\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#domstringmap\">DOMStringMap</a></code>, given a\n  property name <var>name</var> and a new value <var>value</var>, run the following steps:",
+      "html": "To <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:set-the-value-of-a-new-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-a-new-named-property\" data-x-internal=\"set-the-value-of-a-new-named-property\">set the value of a new named property</a> or\n  <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:set-the-value-of-an-existing-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-set-the-value-of-an-existing-named-property\" data-x-internal=\"set-the-value-of-an-existing-named-property\">set the value of an existing named property</a> for a <code id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:domstringmap-8\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#domstringmap\">DOMStringMap</a></code>, given\n  <var>name</var> (a string) and <var>value</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -4365,7 +4362,7 @@
       ]
     },
     {
-      "html": "To <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:delete-an-existing-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-delete-an-existing-named-property\" data-x-internal=\"delete-an-existing-named-property\">delete an existing named property</a>\n  <var>name</var> for a <code id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:domstringmap-10\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#domstringmap\">DOMStringMap</a></code>, run the following steps:",
+      "html": "To <a id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:delete-an-existing-named-property\" href=\"https://webidl.spec.whatwg.org/#dfn-delete-an-existing-named-property\" data-x-internal=\"delete-an-existing-named-property\">delete an existing named property</a>\n  <var>name</var> for a <code id=\"embedding-custom-non-visible-data-with-the-data-*-attributes:domstringmap-10\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#domstringmap\">DOMStringMap</a></code>:",
       "rationale": "for",
       "steps": [
         {
@@ -4382,7 +4379,7 @@
     {
       "name": "get the text steps",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#get-the-text-steps",
-      "html": "The <dfn id=\"get-the-text-steps\" data-export=\"\">get the text steps</dfn>, given an <a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"the-innertext-idl-attribute:htmlelement\">HTMLElement</a>\n  <var>element</var>, are:",
+      "html": "The <dfn id=\"get-the-text-steps\" data-export=\"\">get the text steps</dfn>, given\n  <var>element</var> (an <a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"the-innertext-idl-attribute:htmlelement\">HTMLElement</a>), are:",
       "rationale": "if",
       "steps": [
         {
@@ -4420,7 +4417,7 @@
     {
       "name": "rendered text collection steps",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#rendered-text-collection-steps",
-      "html": "The <dfn id=\"rendered-text-collection-steps\">rendered text collection steps</dfn>, given a <a id=\"the-innertext-idl-attribute:node\" href=\"https://dom.spec.whatwg.org/#interface-node\" data-x-internal=\"node\">node</a> <var>node</var>,\n  are as follows:",
+      "html": "The <dfn id=\"rendered-text-collection-steps\">rendered text collection steps</dfn>, given <var>node</var> (a <a id=\"the-innertext-idl-attribute:node\" href=\"https://dom.spec.whatwg.org/#interface-node\" data-x-internal=\"node\">node</a>),\n  are as follows:",
       "rationale": "let",
       "steps": [
         {
@@ -4458,7 +4455,7 @@
     {
       "name": "set the inner text steps",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#set-the-inner-text-steps",
-      "html": "The <dfn id=\"set-the-inner-text-steps\" data-export=\"\">set the inner text steps</dfn>, given an <a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"the-innertext-idl-attribute:htmlelement-2\">HTMLElement</a>\n  <var>element</var>, and a string <var>value</var> are:",
+      "html": "The <dfn id=\"set-the-inner-text-steps\" data-export=\"\">set the inner text steps</dfn>, given\n  <var>element</var> (an <a href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"the-innertext-idl-attribute:htmlelement-2\">HTMLElement</a>) and <var>value</var> (a string), are:",
       "rationale": "let",
       "steps": [
         {
@@ -4502,7 +4499,7 @@
     {
       "name": "rendered text fragment",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#rendered-text-fragment",
-      "html": "The <dfn id=\"rendered-text-fragment\">rendered text fragment</dfn> for a string <var>input</var> given a\n  <code id=\"the-innertext-idl-attribute:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code> <var>document</var> is the result of running the following steps:",
+      "html": "The <dfn id=\"rendered-text-fragment\">rendered text fragment</dfn> for <var>input</var> (a string) given\n  <var>document</var> (a <code id=\"the-innertext-idl-attribute:document\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) is the result of running the following steps:",
       "rationale": "let",
       "steps": [
         {
@@ -4549,7 +4546,7 @@
     {
       "name": "merge with the next text node",
       "href": "https://html.spec.whatwg.org/multipage/dom.html#merge-with-the-next-text-node",
-      "html": "To <dfn id=\"merge-with-the-next-text-node\">merge with the next text node</dfn> given a <code id=\"the-innertext-idl-attribute:text-6\"><a data-x-internal=\"text\" href=\"https://dom.spec.whatwg.org/#interface-text\">Text</a></code> node <var>node</var>:",
+      "html": "To <dfn id=\"merge-with-the-next-text-node\">merge with the next text node</dfn> given <var>node</var> (a <code id=\"the-innertext-idl-attribute:text-6\"><a data-x-internal=\"text\" href=\"https://dom.spec.whatwg.org/#interface-text\">Text</a></code>\n  node):",
       "rationale": "let",
       "steps": [
         {
@@ -4567,7 +4564,7 @@
       ]
     },
     {
-      "html": "User agent requirements for implementing Accessibility API semantics on <a id=\"wai-aria:html-elements\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-elements\">HTML\n  elements</a> are defined in <cite>HTML Accessibility API Mappings</cite>. In addition to the\n  rules there, for a <a id=\"wai-aria:custom-element\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#custom-element\">custom element</a> <var>element</var>, the default ARIA role semantics\n  are determined as follows: <a href=\"https://html.spec.whatwg.org/multipage/references.html#refsHTMLAAM\">[HTMLAAM]</a>",
+      "html": "User agent requirements for implementing Accessibility API semantics on <a id=\"wai-aria:html-elements\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#html-elements\">HTML\n  elements</a> are defined in <cite>HTML Accessibility API Mappings</cite>. In addition to the\n  rules there, for <var>element</var> (a <a id=\"wai-aria:custom-element\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#custom-element\">custom element</a>), the default ARIA role\n  semantics are determined as follows: <a href=\"https://html.spec.whatwg.org/multipage/references.html#refsHTMLAAM\">[HTMLAAM]</a>",
       "rationale": "let",
       "steps": [
         {
@@ -4582,7 +4579,7 @@
       ]
     },
     {
-      "html": "Similarly, for a <a id=\"wai-aria:custom-element-2\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#custom-element\">custom element</a> <var>element</var>, the default ARIA state and\n  property semantics, for a state or property named <var>stateOrProperty</var>, are determined as\n  follows:",
+      "html": "Similarly, for <var>element</var> (a <a id=\"wai-aria:custom-element-2\" href=\"https://html.spec.whatwg.org/multipage/custom-elements.html#custom-element\">custom element</a>), the default ARIA state and\n  property semantics, for a state or property named <var>stateOrProperty</var>, are determined as\n  follows:",
       "rationale": "if",
       "steps": [
         {
@@ -5032,7 +5029,7 @@
           "html": "<p>If <var>value</var> is one of the values given in the first column of the following table,\n      then set <var>value</var> to the value given in the second column:</p>\n\n      <table><thead><tr><th>Legacy value\n         </th><th>Referrer policy\n       </th></tr></thead><tbody><tr><td><code>never</code>\n         </td><td><code id=\"standard-metadata-names:referrer-policy-no-referrer\"><a data-x-internal=\"referrer-policy-no-referrer\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy-no-referrer\">no-referrer</a></code>\n        </td></tr><tr><td><code>default</code>\n         </td><td>the <a id=\"standard-metadata-names:default-referrer-policy\" href=\"https://w3c.github.io/webappsec-referrer-policy/#default-referrer-policy\" data-x-internal=\"default-referrer-policy\">default referrer policy</a>\n        </td></tr><tr><td><code>always</code>\n         </td><td><code id=\"standard-metadata-names:referrer-policy-unsafe-url\"><a data-x-internal=\"referrer-policy-unsafe-url\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy-unsafe-url\">unsafe-url</a></code>\n        </td></tr><tr><td><code>origin-when-crossorigin</code>\n         </td><td><code id=\"standard-metadata-names:referrer-policy-origin-when-cross-origin\"><a data-x-internal=\"referrer-policy-origin-when-cross-origin\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy-origin-when-cross-origin\">origin-when-cross-origin</a></code>\n      </td></tr></tbody></table>"
         },
         {
-          "html": "<p>If <var>value</var> is a <a id=\"standard-metadata-names:referrer-policy-3\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy\" data-x-internal=\"referrer-policy\">referrer policy</a>, then set <var>element</var>'s\n     <a id=\"standard-metadata-names:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-policy-container\" id=\"standard-metadata-names:concept-document-policy-container\">policy\n     container</a>'s <a href=\"https://html.spec.whatwg.org/multipage/browsers.html#policy-container-referrer-policy\" id=\"standard-metadata-names:policy-container-referrer-policy\">referrer policy</a> to\n     <var>policy</var>.</p>"
+          "html": "<p>If <var>value</var> is a <a id=\"standard-metadata-names:referrer-policy-3\" href=\"https://w3c.github.io/webappsec-referrer-policy/#referrer-policy\" data-x-internal=\"referrer-policy\">referrer policy</a>, then set <var>element</var>'s\n     <a id=\"standard-metadata-names:node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-policy-container\" id=\"standard-metadata-names:concept-document-policy-container\">policy\n     container</a>'s <a href=\"https://html.spec.whatwg.org/multipage/browsers.html#policy-container-referrer-policy\" id=\"standard-metadata-names:policy-container-referrer-policy\">referrer policy</a> to\n     <var>value</var>.</p>"
         }
       ]
     },
@@ -19027,7 +19024,7 @@
           "html": "<p>Let <var>newImageData</var> be a <a id=\"pixel-manipulation:new-2\" href=\"https://webidl.spec.whatwg.org/#new\" data-x-internal=\"new\">new</a> <code id=\"pixel-manipulation:imagedata-6\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#imagedata\">ImageData</a></code> object.</p>"
         },
         {
-          "html": "<p>Let <var>settings</var> be the <code id=\"pixel-manipulation:imagedatasettings\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#imagedatasettings\">ImageDataSettings</a></code> object «[\n   \"<code id=\"pixel-manipulation:dom-imagedatasettings-colorspace\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedatasettings-colorspace\">colorSpace</a></code>\" →\n   <a id=\"pixel-manipulation:this-2\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-colorspace\" id=\"pixel-manipulation:dom-imagedata-colorspace\">colorSpace</a>,\n   \"<code id=\"pixel-manipulation:dom-imagedatasettings-pixelformat\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedatasettings-pixelformat\">pixelFormat</a></code>\" →\n   <a id=\"pixel-manipulation:this-3\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-pixelformat\" id=\"pixel-manipulation:dom-imagedata-pixelformat\">pixelFormat</a> ]».</p>"
+          "html": "<p>Let <var>settings</var> be the <code id=\"pixel-manipulation:imagedatasettings\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#imagedatasettings\">ImageDataSettings</a></code> object «[\n   \"<code id=\"pixel-manipulation:dom-imagedatasettings-colorspace\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedatasettings-colorspace\">colorSpace</a></code>\" →\n   <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-colorspace\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-colorspace\">colorSpace</a></code>,\n   \"<code id=\"pixel-manipulation:dom-imagedatasettings-pixelformat\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedatasettings-pixelformat\">pixelFormat</a></code>\" →\n   <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-pixelformat\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-pixelformat\">pixelFormat</a></code> ]».</p>"
         },
         {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-an-imagedata-object\" id=\"pixel-manipulation:initialize-an-imagedata-object-2\">Initialize</a> <var>newImageData</var>\n   given the value of <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-width\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-width\">width</a></code>\n   attribute, the value of <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-height\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-height\">height</a></code>\n   attribute, and <var>settings</var>.</p>"
@@ -19053,16 +19050,22 @@
           "html": "<p>If the <code id=\"pixel-manipulation:canvasrenderingcontext2d\"><a href=\"https://html.spec.whatwg.org/multipage/canvas.html#canvasrenderingcontext2d\">CanvasRenderingContext2D</a></code>'s <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-origin-clean\" id=\"pixel-manipulation:concept-canvas-origin-clean\">origin-clean</a> flag is set to false, then throw a\n   <a id=\"pixel-manipulation:securityerror\" href=\"https://webidl.spec.whatwg.org/#securityerror\" data-x-internal=\"securityerror\">\"<code>SecurityError</code>\"</a> <code id=\"pixel-manipulation:domexception-6\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
+          "html": "<p>If <var>sw</var> is negative, then set <var>sx</var> to <span><var>sx</var>+<var>sw</var></span> and <var>sw</var> to the absolute magnitude of\n   <var>sw</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>sh</var> is negative, then set <var>sy</var> to <span><var>sy</var>+<var>sh</var></span> and <var>sh</var> to the absolute magnitude of\n   <var>sh</var>.</p>"
+        },
+        {
           "html": "<p>Let <var>imageData</var> be a <a id=\"pixel-manipulation:new-3\" href=\"https://webidl.spec.whatwg.org/#new\" data-x-internal=\"new\">new</a> <code id=\"pixel-manipulation:imagedata-7\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#imagedata\">ImageData</a></code> object.</p>"
         },
         {
-          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-an-imagedata-object\" id=\"pixel-manipulation:initialize-an-imagedata-object-3\">Initialize</a> <var>imageData</var> given\n   <var>sw</var>, <var>sh</var>, <var>settings</var>, and\n   <i><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-imagedata-defaultcolorspace\" id=\"pixel-manipulation:initialize-imagedata-defaultcolorspace-2\">defaultColorSpace</a></i> set to\n   <a id=\"pixel-manipulation:this-4\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-color-space\" id=\"pixel-manipulation:concept-canvas-color-space-4\">color space</a>.</p>"
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-an-imagedata-object\" id=\"pixel-manipulation:initialize-an-imagedata-object-3\">Initialize</a> <var>imageData</var> given\n   <var>sw</var>, <var>sh</var>, <var>settings</var>, and\n   <i><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-imagedata-defaultcolorspace\" id=\"pixel-manipulation:initialize-imagedata-defaultcolorspace-2\">defaultColorSpace</a></i> set to\n   <a id=\"pixel-manipulation:this-2\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-color-space\" id=\"pixel-manipulation:concept-canvas-color-space-4\">color space</a>.</p>"
         },
         {
           "html": "<p>Let the source rectangle be the rectangle whose corners are the four points\n   (<var>sx</var>, <var>sy</var>), (<span><var>sx</var>+<var>sw</var></span>,\n   <var>sy</var>), (<span><var>sx</var>+<var>sw</var></span>, <span><var>sy</var>+<var>sh</var></span>), (<var>sx</var>,\n   <var>sy</var>+<var>sh</var>).</p>"
         },
         {
-          "html": "<p>Set the pixel values of <var>imageData</var> to be the pixels of <a id=\"pixel-manipulation:this-5\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#output-bitmap\" id=\"pixel-manipulation:output-bitmap\">output bitmap</a> in the area specified by the source rectangle in the bitmap's\n   coordinate space units, converted from <a id=\"pixel-manipulation:this-6\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-color-space\" id=\"pixel-manipulation:concept-canvas-color-space-5\">color space</a> to <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-colorspace-2\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-colorspace\">colorSpace</a></code> using <a id=\"pixel-manipulation:'relative-colorimetric'\" href=\"https://drafts.csswg.org/css-color-5/#valdef-color-profile-rendering-intent-relative-colorimetric\" data-x-internal=\"'relative-colorimetric'\">'relative-colorimetric'</a>\n   rendering intent.</p>"
+          "html": "<p>Set the pixel values of <var>imageData</var> to be the pixels of <a id=\"pixel-manipulation:this-3\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#output-bitmap\" id=\"pixel-manipulation:output-bitmap\">output bitmap</a> in the area specified by the source rectangle in the bitmap's\n   coordinate space units, converted from <a id=\"pixel-manipulation:this-4\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-color-space\" id=\"pixel-manipulation:concept-canvas-color-space-5\">color space</a> to <var>imageData</var>'s <code id=\"pixel-manipulation:dom-imagedata-colorspace-2\"><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#dom-imagedata-colorspace\">colorSpace</a></code> using <a id=\"pixel-manipulation:'relative-colorimetric'\" href=\"https://drafts.csswg.org/css-color-5/#valdef-color-profile-rendering-intent-relative-colorimetric\" data-x-internal=\"'relative-colorimetric'\">'relative-colorimetric'</a>\n   rendering intent.</p>"
         },
         {
           "html": "<p>Set the pixels values of <var>imageData</var> for areas of the source rectangle that are\n   outside of the <a href=\"https://html.spec.whatwg.org/multipage/canvas.html#output-bitmap\" id=\"pixel-manipulation:output-bitmap-2\">output bitmap</a> to <a id=\"pixel-manipulation:transparent-black-5\" href=\"https://drafts.csswg.org/css-color/#transparent-black\" data-x-internal=\"transparent-black\">transparent black</a>.</p>"
@@ -23325,11 +23328,14 @@
           "html": "<p>Let <var>effectiveType</var> be <var>originalType</var>.</p>"
         },
         {
+          "html": "<p>Let <var>ancestor</var> be null.</p>"
+        },
+        {
           "html": "If <var>originalType</var> is <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-auto-state\" id=\"the-popover-attribute:attr-popover-auto-state-4\">Auto</a> or <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint-state\" id=\"the-popover-attribute:attr-popover-hint-state\">Hint</a>:",
-          "rationale": "let",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>Let <var>ancestor</var> be the result of running the <a href=\"https://html.spec.whatwg.org/multipage/popover.html#topmost-popover-ancestor\" id=\"the-popover-attribute:topmost-popover-ancestor-2\">topmost popover\n     ancestor</a> algorithm given <var>element</var>, <var>source</var>, and true.</p>"
+              "html": "<p>Set <var>ancestor</var> to the result of running the <a href=\"https://html.spec.whatwg.org/multipage/popover.html#topmost-popover-ancestor\" id=\"the-popover-attribute:topmost-popover-ancestor-2\">topmost popover\n     ancestor</a> algorithm given <var>element</var>, <var>source</var>, and true.</p>"
             },
             {
               "html": "<p>If all of the following are true:</p>\n\n      <ul><li><p><var>ancestor</var> is not null;</p></li><li><p><var>ancestor</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#opened-in-popover-mode\" id=\"the-popover-attribute:opened-in-popover-mode-2\">opened in popover mode</a> is \"<code>hint</code>\"; and</p></li><li><p><var>effectiveType</var> is the <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-auto-state\" id=\"the-popover-attribute:attr-popover-auto-state-5\">Auto</a>\n       state,</p></li></ul>\n\n      <p>then set <var>effectiveType</var> to the <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint-state\" id=\"the-popover-attribute:attr-popover-hint-state-2\">Hint</a>\n      state.</p>"
@@ -23341,7 +23347,7 @@
               "html": "<p>If <var>effectiveType</var> is the <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-auto-state\" id=\"the-popover-attribute:attr-popover-auto-state-8\">Auto</a>\n     state, then run <a href=\"https://html.spec.whatwg.org/multipage/popover.html#hide-popover-stack-until\" id=\"the-popover-attribute:hide-popover-stack-until-2\">hide popover stack until</a> given <var>document</var>,\n     <var>ancestor</var>, <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-auto-state\" id=\"the-popover-attribute:attr-popover-auto-state-9\">Auto</a>,\n     <var>shouldRestoreFocus</var>, and true.</p>"
             },
             {
-              "html": "If <var>originalType</var> is not equal to the value of <var>element</var>'s <code id=\"the-popover-attribute:attr-popover-9\"><a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover\">popover</a></code> attribute:",
+              "html": "If <var>originalType</var> is not equal to the current state of <var>element</var>'s <code id=\"the-popover-attribute:attr-popover-9\"><a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover\">popover</a></code> attribute:",
               "rationale": "run",
               "steps": [
                 {
@@ -23420,7 +23426,7 @@
           "html": "<p><a id=\"the-popover-attribute:add-an-element-to-the-top-layer\" href=\"https://drafts.csswg.org/css-position-4/#add-an-element-to-the-top-layer\" data-x-internal=\"add-an-element-to-the-top-layer\">Add an element to the top layer</a> given <var>element</var>.</p>"
         },
         {
-          "html": "<p>If <var>effectiveType</var> is <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint-state\" id=\"the-popover-attribute:attr-popover-hint-state-8\">Hint</a> and\n   <var>ancestor</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#opened-in-popover-mode\" id=\"the-popover-attribute:opened-in-popover-mode-5\">opened in popover mode</a> is \"<code>auto</code>\", then\n   set <var>document</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#hint-stack-parent\" id=\"the-popover-attribute:hint-stack-parent-3\">hint stack parent</a> to <var>ancestor</var>.</p>"
+          "html": "<p>If <var>effectiveType</var> is <a href=\"https://html.spec.whatwg.org/multipage/popover.html#attr-popover-hint-state\" id=\"the-popover-attribute:attr-popover-hint-state-8\">Hint</a>,\n   <var>ancestor</var> is not null, and <var>ancestor</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#opened-in-popover-mode\" id=\"the-popover-attribute:opened-in-popover-mode-5\">opened in popover mode</a> is\n   \"<code>auto</code>\", then set <var>document</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#hint-stack-parent\" id=\"the-popover-attribute:hint-stack-parent-3\">hint stack parent</a> to\n   <var>ancestor</var>.</p>"
         },
         {
           "html": "<p>Set <var>element</var>'s <a href=\"https://html.spec.whatwg.org/multipage/popover.html#popover-visibility-state\" id=\"the-popover-attribute:popover-visibility-state\">popover visibility state</a> to <a href=\"https://html.spec.whatwg.org/multipage/popover.html#popover-showing-state\" id=\"the-popover-attribute:popover-showing-state\">showing</a>.</p>"
@@ -24175,13 +24181,13 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>element</var> is a <a href=\"https://html.spec.whatwg.org/multipage/forms.html#concept-submit-button\" id=\"popover-light-dismiss:concept-submit-button\">submit button</a>,\n     then return null.</p>"
+              "html": "<p>If <var>node</var> is a <a href=\"https://html.spec.whatwg.org/multipage/forms.html#concept-submit-button\" id=\"popover-light-dismiss:concept-submit-button\">submit button</a>,\n     then return null.</p>"
             },
             {
-              "html": "<p>If <var>element</var>'s <code id=\"popover-light-dismiss:attr-button-type\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type\">type</a></code> attribute is in the\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type-reset-state\" id=\"popover-light-dismiss:attr-button-type-reset-state\">Reset Button</a> state, then return\n     null.</p>"
+              "html": "<p>If <var>node</var>'s <code id=\"popover-light-dismiss:attr-button-type\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type\">type</a></code> attribute is in the\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type-reset-state\" id=\"popover-light-dismiss:attr-button-type-reset-state\">Reset Button</a> state, then return\n     null.</p>"
             },
             {
-              "html": "<p>If <var>element</var>'s <code id=\"popover-light-dismiss:attr-button-type-2\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type\">type</a></code> attribute is in the\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type-auto-state\" id=\"popover-light-dismiss:attr-button-type-auto-state\">Auto</a> state, then return null.</p>"
+              "html": "<p>If <var>node</var>'s <code id=\"popover-light-dismiss:attr-button-type-2\"><a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type\">type</a></code> attribute is in the\n     <a href=\"https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-type-auto-state\" id=\"popover-light-dismiss:attr-button-type-auto-state\">Auto</a> state, then return null.</p>"
             }
           ]
         },
@@ -34978,7 +34984,7 @@
           ]
         },
         {
-          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-sort-in-ascending-order\" id=\"speculation-rules-processing-model:list-sort\" data-x-internal=\"list-sort\">Sort in ascending order</a> <var>tags</var>, with\n   <var>tagA</var> being less than <var>tagB</var> if <var>tagA</var> is null, or if <var>tagA</var>\n   is <a id=\"speculation-rules-processing-model:code-unit-less-than\" href=\"https://infra.spec.whatwg.org/#code-unit-less-than\" data-x-internal=\"code-unit-less-than\">code unit less than</a> <var>tagB</var>.</p>"
+          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-sort-in-ascending-order\" id=\"speculation-rules-processing-model:list-sort\" data-x-internal=\"list-sort\">Sort in ascending order</a> <var>tags</var>, with\n   <var>tagA</var> being less than <var>tagB</var> if <var>tagB</var> is not null and either\n   <var>tagA</var> is null or <var>tagA</var> is <a id=\"speculation-rules-processing-model:code-unit-less-than\" href=\"https://infra.spec.whatwg.org/#code-unit-less-than\" data-x-internal=\"code-unit-less-than\">code unit less than</a>\n   <var>tagB</var>.</p>"
         },
         {
           "html": "<p>Return <var>tags</var>.</p>"
@@ -37037,7 +37043,7 @@
           "html": "<p>If <var>parsed</var>'s <a href=\"https://infra.spec.whatwg.org/#map-key\" id=\"import-map-processing-model:map-key-3\" data-x-internal=\"map-key\">keys</a> <a href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"import-map-processing-model:list-contains\" data-x-internal=\"list-contains\">contains</a> any items besides \"<code>imports</code>\", \"<code>scopes</code>\", or \"<code>integrity</code>\", then the user agent should\n    <a id=\"import-map-processing-model:report-a-warning-to-the-console\" href=\"https://console.spec.whatwg.org/#report-a-warning-to-the-console\" data-x-internal=\"report-a-warning-to-the-console\">report a warning to the console</a> indicating that an invalid top-level key was\n    present in the import map.</p>"
         },
         {
-          "html": "<p>Return an <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#import-map\" id=\"import-map-processing-model:import-map-2\">import map</a> whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-imports\" id=\"import-map-processing-model:concept-import-map-imports-2\">imports</a> are <var>sortedAndNormalizedImports</var>,\n   whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-scopes\" id=\"import-map-processing-model:concept-import-map-scopes-2\">scopes</a> are\n   <var>sortedAndNormalizedScopes</var>, and whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity\">integrity</a> are\n   <var>normalizedIntegrity</var>.</p>"
+          "html": "<p>Return an <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#import-map\" id=\"import-map-processing-model:import-map-2\">import map</a> whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-imports\" id=\"import-map-processing-model:concept-import-map-imports-2\">imports</a> are <var>sortedAndNormalizedImports</var>,\n   whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-scopes\" id=\"import-map-processing-model:concept-import-map-scopes-2\">scopes</a> are\n   <var>sortedAndNormalizedScopes</var>, and whose <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-2\">integrity</a> are\n   <var>normalizedIntegrity</var>.</p>"
         }
       ]
     },
@@ -37134,11 +37140,11 @@
           ]
         },
         {
-          "html": "<a href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"import-map-processing-model:map-iterate-3\" data-x-internal=\"map-iterate\">For each</a> <var>url</var> →\n    <var>integrity</var> of <var>newImportMap</var>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-2\">integrity</a>:",
+          "html": "<a href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"import-map-processing-model:map-iterate-3\" data-x-internal=\"map-iterate\">For each</a> <var>url</var> →\n    <var>integrity</var> of <var>newImportMap</var>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-3\">integrity</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>url</var> <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"import-map-processing-model:map-exists-6\" data-x-internal=\"map-exists\">exists</a> in <var>oldImportMap</var>'s\n      <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-3\">integrity</a>:",
+              "html": "If <var>url</var> <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"import-map-processing-model:map-exists-6\" data-x-internal=\"map-exists\">exists</a> in <var>oldImportMap</var>'s\n      <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-4\">integrity</a>:",
               "rationale": "continue",
               "steps": [
                 {
@@ -37150,7 +37156,7 @@
               ]
             },
             {
-              "html": "<p>Set <var>oldImportMap</var>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-4\">integrity</a>[<var>url</var>] to\n     <var>integrity</var>.</p>"
+              "html": "<p>Set <var>oldImportMap</var>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-import-map-integrity\" id=\"import-map-processing-model:concept-import-map-integrity-5\">integrity</a>[<var>url</var>] to\n     <var>integrity</var>.</p>"
             }
           ]
         },
@@ -42445,7 +42451,7 @@
           "html": "<p>If <var>length</var> is not a nonzero integral multiple of <var>bytesPerPixel</var>, then throw an\n   <a id=\"the-imagedata-interface:invalidstateerror-3\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" data-x-internal=\"invalidstateerror\">\"<code>InvalidStateError</code>\"</a> <code id=\"the-imagedata-interface:domexception-6\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>length</var> be <var>length</var> divided by <var>bytesPerPixel</var>.</p>"
+          "html": "<p>Set <var>length</var> to <var>length</var> divided by <var>bytesPerPixel</var>.</p>"
         },
         {
           "html": "<p>If <var>length</var> is not an integral multiple of <var>sw</var>, then throw an\n    <a id=\"the-imagedata-interface:indexsizeerror-4\" href=\"https://webidl.spec.whatwg.org/#indexsizeerror\" data-x-internal=\"indexsizeerror\">\"<code>IndexSizeError</code>\"</a> <code id=\"the-imagedata-interface:domexception-7\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
@@ -42457,7 +42463,7 @@
           "html": "<p>If <var>sh</var> was given and its value is not equal to <var>height</var>, then throw an\n   <a id=\"the-imagedata-interface:indexsizeerror-5\" href=\"https://webidl.spec.whatwg.org/#indexsizeerror\" data-x-internal=\"indexsizeerror\">\"<code>IndexSizeError</code>\"</a> <code id=\"the-imagedata-interface:domexception-8\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-an-imagedata-object\" id=\"the-imagedata-interface:initialize-an-imagedata-object-2\">Initialize</a> <a id=\"the-imagedata-interface:this-3\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a> given\n    <var>sw</var>, <var>sh</var>, <var>settings</var>, and\n    <i><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-imagedata-source\" id=\"the-imagedata-interface:initialize-imagedata-source\">source</a></i> set to <var>data</var>.</p>"
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-an-imagedata-object\" id=\"the-imagedata-interface:initialize-an-imagedata-object-2\">Initialize</a> <a id=\"the-imagedata-interface:this-3\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a> given\n    <var>sw</var>, <var>height</var>, <var>settings</var>, and\n    <i><a href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#initialize-imagedata-source\" id=\"the-imagedata-interface:initialize-imagedata-source\">source</a></i> set to <var>data</var>.</p>"
         }
       ]
     },
@@ -44672,7 +44678,7 @@
           "html": "<p>If <a id=\"the-storage-interface:this-11\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-storage-interface:concept-storage-map-11\">map</a>[<var>key</var>] does\n   not <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"the-storage-interface:map-exists-3\" data-x-internal=\"map-exists\">exist</a>, then return.</p>"
         },
         {
-          "html": "<p>Set <var>oldValue</var> to <a id=\"the-storage-interface:this-12\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-storage-interface:concept-storage-map-12\">map</a>[<var>key</var>].</p>"
+          "html": "<p>Let <var>oldValue</var> be <a id=\"the-storage-interface:this-12\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-storage-interface:concept-storage-map-12\">map</a>[<var>key</var>].</p>"
         },
         {
           "html": "<p><a href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"the-storage-interface:map-remove\" data-x-internal=\"map-remove\">Remove</a> <a id=\"the-storage-interface:this-13\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-storage-interface:concept-storage-map-13\">map</a>[<var>key</var>].</p>"
@@ -44718,7 +44724,7 @@
           "html": "<p>If <var>map</var> is failure, then throw a <a id=\"the-sessionstorage-attribute:securityerror-2\" href=\"https://webidl.spec.whatwg.org/#securityerror\" data-x-internal=\"securityerror\">\"<code>SecurityError</code>\"</a>\n   <code id=\"the-sessionstorage-attribute:domexception-2\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>storage</var> be a new <code id=\"the-sessionstorage-attribute:storage-2-4\"><a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#storage-2\">Storage</a></code> object whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-sessionstorage-attribute:concept-storage-map\">map</a> is <var>map</var>.\n\n   </p>"
+          "html": "<p>Let <var>storage</var> be a new <code id=\"the-sessionstorage-attribute:storage-2-4\"><a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#storage-2\">Storage</a></code> object whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-sessionstorage-attribute:concept-storage-map\">map</a> is <var>map</var> and whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-type\" id=\"the-sessionstorage-attribute:concept-storage-type\">type</a> is \"<code>session</code>\".</p>"
         },
         {
           "html": "<p>Set <a id=\"the-sessionstorage-attribute:this-4\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"the-sessionstorage-attribute:concept-document-window-3\">associated\n   <code>Document</code></a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#session-storage-holder\" id=\"the-sessionstorage-attribute:session-storage-holder-3\">session storage holder</a> to\n   <var>storage</var>.</p>"
@@ -44744,7 +44750,7 @@
           "html": "<p>If <var>map</var> is failure, then throw a <a id=\"the-localstorage-attribute:securityerror-2\" href=\"https://webidl.spec.whatwg.org/#securityerror\" data-x-internal=\"securityerror\">\"<code>SecurityError</code>\"</a>\n   <code id=\"the-localstorage-attribute:domexception-2\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>storage</var> be a new <code id=\"the-localstorage-attribute:storage-2-4\"><a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#storage-2\">Storage</a></code> object whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-localstorage-attribute:concept-storage-map\">map</a> is <var>map</var>.\n\n   </p>"
+          "html": "<p>Let <var>storage</var> be a new <code id=\"the-localstorage-attribute:storage-2-4\"><a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#storage-2\">Storage</a></code> object whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-map\" id=\"the-localstorage-attribute:concept-storage-map\">map</a> is <var>map</var> and whose <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#concept-storage-type\" id=\"the-localstorage-attribute:concept-storage-type\">type</a> is \"<code>local</code>\".</p>"
         },
         {
           "html": "<p>Set <a id=\"the-localstorage-attribute:this-4\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"the-localstorage-attribute:concept-document-window-3\">associated\n   <code>Document</code></a>'s <a href=\"https://html.spec.whatwg.org/multipage/webstorage.html#local-storage-holder\" id=\"the-localstorage-attribute:local-storage-holder-3\">local storage holder</a> to <var>storage</var>.</p>"
@@ -52522,7 +52528,7 @@
     {
       "name": "process the frame attributes",
       "href": "https://html.spec.whatwg.org/multipage/obsolete.html#process-the-frame-attributes",
-      "html": "To <dfn id=\"process-the-frame-attributes\">process the <code>frame</code> attributes</dfn> for an element <var>element</var>, with\n  an optional boolean <dfn id=\"process-frame-initial-insertion\"><var>initialInsertion</var></dfn> (default false):",
+      "html": "To <dfn id=\"process-the-frame-attributes\">process the <code>frame</code> attributes</dfn> for <var>element</var> (an element),\n  given <dfn id=\"process-frame-initial-insertion\"><var>initialInsertion</var></dfn> (a boolean) with\n  default false:",
       "rationale": "let",
       "steps": [
         {

@@ -94,6 +94,9 @@
       "https://drafts.csswg.org/css-sizing-3/": {
         "specShortname": "css-sizing-3"
       },
+      "https://drafts.csswg.org/css-sizing-4/": {
+        "specShortname": "css-sizing-4"
+      },
       "https://drafts.csswg.org/css-syntax/": {
         "specShortname": "css-syntax-3"
       },
@@ -279,6 +282,7 @@
           "concept-tree-root",
           "document-element",
           "concept-node",
+          "connected",
           "concept-node-tree",
           "concept-shadow-tree",
           "concept-tree",
@@ -292,7 +296,6 @@
           "concept-class",
           "concept-id",
           "concept-tree-order",
-          "connected",
           "concept-tree-inclusive-ancestor",
           "concept-document-origin",
           "concept-tree-ancestor",
@@ -378,6 +381,8 @@
         "anchors": [
           "layout-containment",
           "skips-its-contents",
+          "propdef-contain",
+          "size-containment",
           "element-contents"
         ],
         "specShortname": "css-contain-2"
@@ -469,6 +474,15 @@
         ],
         "specShortname": "css-sizing-3"
       },
+      "https://drafts.csswg.org/css-sizing-4/": {
+        "anchors": [
+          "propdef-contain-intrinsic-size",
+          "explicit-intrinsic-inner-size",
+          "propdef-contain-intrinsic-width",
+          "propdef-contain-intrinsic-height"
+        ],
+        "specShortname": "css-sizing-4"
+      },
       "https://drafts.csswg.org/css-syntax-3/": {
         "anchors": [
           "typedef-declaration-list"
@@ -498,6 +512,7 @@
       },
       "https://drafts.csswg.org/css-values-4/": {
         "anchors": [
+          "length-value",
           "identifier-value",
           "comb-one",
           "mult-comma",
