@@ -35,6 +35,9 @@
       "https://www.nngroup.com/articles/response-times-3-important-limits/": {},
       "https://www.w3.org/TR/": {},
       "https://www.w3.org/TR/hr-time-2/": {},
+      "https://www.w3.org/TR/hr-time-3/": {
+        "specShortname": "hr-time-3"
+      },
       "https://www.w3.org/TR/paint-timing/": {
         "specShortname": "paint-timing"
       },
@@ -69,14 +72,13 @@
       "https://dom.spec.whatwg.org/": {
         "anchors": [
           "dom-event-timestamp",
-          "dom-event-istrusted",
-          "dom-event-type",
           "event",
-          "concept-event-dispatch",
           "node",
-          "document",
+          "dom-event-type",
           "dom-event-cancelable",
-          "dom-event-target",
+          "dom-event-istrusted",
+          "concept-event-dispatch",
+          "document",
           "retarget",
           "concept-tree-root",
           "eventtarget",
@@ -104,8 +106,8 @@
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
-          "window",
-          "concept-document-window"
+          "concept-document-window",
+          "window"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
@@ -117,6 +119,7 @@
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
+          "list",
           "ordered-map",
           "map-remove",
           "map-getting-the-values",
@@ -129,10 +132,10 @@
       },
       "https://w3c.github.io/hr-time/": {
         "anchors": [
-          "dom-performance-now",
           "idl-def-domhighrestimestamp",
           "dom-performance",
-          "dfn-current-high-resolution-time"
+          "dfn-current-high-resolution-time",
+          "dom-performance-now"
         ],
         "specShortname": "hr-time-3"
       },
@@ -145,13 +148,13 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
+          "dom-performanceentry-starttime",
           "dom-performanceentry-duration",
           "the-performanceobserver-interface",
-          "dom-performanceentry-starttime",
           "the-performanceentry-interface",
-          "supportedentrytypes-attribute",
           "dom-performanceentry-name",
           "dom-performanceentry-entrytype",
+          "supportedentrytypes-attribute",
           "performanceobserverinit-dictionary",
           "dfn-queue-a-performanceentry"
         ],
@@ -200,6 +203,12 @@
           "implements"
         ],
         "specShortname": "webidl"
+      },
+      "https://www.w3.org/TR/hr-time-3/": {
+        "anchors": [
+          "dom-domhighrestimestamp"
+        ],
+        "specShortname": "hr-time-3"
       },
       "https://www.w3.org/TR/pointerevents4/": {
         "anchors": [
