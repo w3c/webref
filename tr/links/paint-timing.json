@@ -11,6 +11,7 @@
       },
       "https://github.com/w3c/paint-timing/graphs/contributors": {},
       "https://github.com/w3c/paint-timing/issues": {},
+      "https://github.com/w3c/paint-timing/issues/126": {},
       "https://html.spec.whatwg.org/multipage/": {},
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
@@ -58,6 +59,9 @@
       "https://www.w3.org/TR/hr-time-3/": {
         "specShortname": "hr-time-3"
       },
+      "https://www.w3.org/TR/intersection-observer/": {
+        "specShortname": "intersection-observer"
+      },
       "https://www.w3.org/TR/largest-contentful-paint/": {
         "specShortname": "largest-contentful-paint"
       },
@@ -66,6 +70,12 @@
       },
       "https://www.w3.org/TR/performance-timeline/": {
         "specShortname": "performance-timeline"
+      },
+      "https://www.w3.org/TR/resize-observer-1/": {
+        "specShortname": "resize-observer-1"
+      },
+      "https://www.w3.org/TR/resource-timing/": {
+        "specShortname": "resource-timing"
       },
       "https://www.w3.org/TR/selectors-4/": {
         "specShortname": "selectors-4"
@@ -95,7 +105,9 @@
           "document",
           "concept-tree-root",
           "concept-tree-descendant",
-          "connected"
+          "concept-node",
+          "connected",
+          "concept-shadow-tree"
         ],
         "specShortname": "dom"
       },
@@ -135,6 +147,11 @@
           "htmlimageelement"
         ]
       },
+      "https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html": {
+        "anchors": [
+          "dom-animationframeprovider-requestanimationframe"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/images.html": {
         "anchors": [
           "img-available",
@@ -164,12 +181,18 @@
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
           "window-bc",
+          "window",
           "concept-document-window"
         ]
       },
       "https://html.spec.whatwg.org/multipage/rendering.html": {
         "anchors": [
           "being-rendered"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/web-messaging.html": {
+        "anchors": [
+          "messagechannel"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
@@ -191,6 +214,10 @@
           "string",
           "list",
           "set-append",
+          "list-clone",
+          "list-empty",
+          "list-iterate",
+          "assert",
           "list-append"
         ],
         "specShortname": "infra"
@@ -213,6 +240,19 @@
           "queue-a-long-animation-frame-entry"
         ],
         "specShortname": "long-animation-frames"
+      },
+      "https://w3c.github.io/performance-timeline/": {
+        "anchors": [
+          "dfn-current-navigation-id",
+          "dfn-navigation-id"
+        ],
+        "specShortname": "performance-timeline"
+      },
+      "https://w3c.github.io/svgwg/svg2-draft/embedded.html": {
+        "anchors": [
+          "svgimageelement"
+        ],
+        "specShortname": "SVG2"
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
@@ -245,8 +285,7 @@
       },
       "https://www.w3.org/TR/SVG2/embedded.html": {
         "anchors": [
-          "elementdef-image",
-          "InterfaceSVGImageElement"
+          "elementdef-image"
         ],
         "specShortname": "SVG2"
       },
@@ -340,6 +379,12 @@
         ],
         "specShortname": "hr-time-3"
       },
+      "https://www.w3.org/TR/intersection-observer/": {
+        "anchors": [
+          "intersectionobserver"
+        ],
+        "specShortname": "intersection-observer"
+      },
       "https://www.w3.org/TR/largest-contentful-paint/": {
         "anchors": [
           "largestcontentfulpaint",
@@ -361,10 +406,24 @@
           "dom-performanceentry-entrytype",
           "dom-performanceentry-duration",
           "dom-performanceobserver-supportedentrytypes",
+          "dom-performanceentry-navigationid",
+          "dfn-queue-a-performanceentry",
           "dfn-performance-timeline-task-source",
-          "dfn-queue-a-performanceentry"
+          "dom-performanceobserver"
         ],
         "specShortname": "performance-timeline"
+      },
+      "https://www.w3.org/TR/resize-observer-1/": {
+        "anchors": [
+          "resizeobserver"
+        ],
+        "specShortname": "resize-observer-1"
+      },
+      "https://www.w3.org/TR/resource-timing/": {
+        "anchors": [
+          "dom-performanceresourcetiming-responseend"
+        ],
+        "specShortname": "resource-timing"
       },
       "https://www.w3.org/TR/selectors-4/": {
         "anchors": [

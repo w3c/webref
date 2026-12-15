@@ -165,26 +165,6 @@
       "links": []
     },
     {
-      "id": "first-paint",
-      "href": "https://www.w3.org/TR/paint-timing/#first-paint",
-      "linkingText": [
-        "First paint"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "sec-terminology",
-        "href": "https://www.w3.org/TR/paint-timing/#sec-terminology",
-        "title": "Terminology",
-        "number": "2"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
       "id": "paint-timing-eligible",
       "href": "https://www.w3.org/TR/paint-timing/#paint-timing-eligible",
       "linkingText": [
@@ -279,7 +259,7 @@
       "for": [
         "PaintTimingMixin"
       ],
-      "access": "private",
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "sec-PaintTimingMixin",
@@ -321,7 +301,7 @@
       "for": [
         "paint timing info"
       ],
-      "access": "private",
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "sec-PaintTimingMixin",
@@ -343,7 +323,7 @@
       "for": [
         "paint timing info"
       ],
-      "access": "private",
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "sec-PaintTimingMixin",
@@ -363,7 +343,7 @@
       "localLinkingText": [],
       "type": "dfn",
       "for": [],
-      "access": "private",
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "sec-PaintTimingMixin",
@@ -645,6 +625,26 @@
       "links": []
     },
     {
+      "id": "pending-paint-timed-entries",
+      "href": "https://www.w3.org/TR/paint-timing/#pending-paint-timed-entries",
+      "linkingText": [
+        "pending paint-timed entries"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-recording-paint-timing",
+        "href": "https://www.w3.org/TR/paint-timing/#sec-recording-paint-timing",
+        "title": "Recording paint timing",
+        "number": "5.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "process-image-that-finished-loading",
       "href": "https://www.w3.org/TR/paint-timing/#process-image-that-finished-loading",
       "linkingText": [
@@ -685,6 +685,46 @@
       "links": []
     },
     {
+      "id": "first-paint",
+      "href": "https://www.w3.org/TR/paint-timing/#first-paint",
+      "linkingText": [
+        "First Paint"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "first-paint",
+        "href": "https://www.w3.org/TR/paint-timing/#first-paint",
+        "title": "First Paint",
+        "number": "5.3.1"
+      },
+      "definedIn": "heading",
+      "links": []
+    },
+    {
+      "id": "should-report-first-paint",
+      "href": "https://www.w3.org/TR/paint-timing/#should-report-first-paint",
+      "linkingText": [
+        "should report first paint"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "first-paint",
+        "href": "https://www.w3.org/TR/paint-timing/#first-paint",
+        "title": "First Paint",
+        "number": "5.3.1"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "first-contentful-paint",
       "href": "https://www.w3.org/TR/paint-timing/#first-contentful-paint",
       "linkingText": [
@@ -699,7 +739,7 @@
         "id": "first-contentful-paint",
         "href": "https://www.w3.org/TR/paint-timing/#first-contentful-paint",
         "title": "First Contentful Paint",
-        "number": "5.3.1"
+        "number": "5.3.2"
       },
       "definedIn": "heading",
       "links": []
@@ -719,7 +759,7 @@
         "id": "first-contentful-paint",
         "href": "https://www.w3.org/TR/paint-timing/#first-contentful-paint",
         "title": "First Contentful Paint",
-        "number": "5.3.1"
+        "number": "5.3.2"
       },
       "definedIn": "prose",
       "links": []
@@ -739,7 +779,27 @@
         "id": "mark-paint-timing",
         "href": "https://www.w3.org/TR/paint-timing/#mark-paint-timing",
         "title": "Mark paint timing",
-        "number": "5.3.2"
+        "number": "5.3.3"
+      },
+      "definedIn": "heading",
+      "links": []
+    },
+    {
+      "id": "queue-a-paint-timed-performanceentry",
+      "href": "https://www.w3.org/TR/paint-timing/#queue-a-paint-timed-performanceentry",
+      "linkingText": [
+        "Queue a paint-timed PerformanceEntry"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "queue-a-paint-timed-performanceentry",
+        "href": "https://www.w3.org/TR/paint-timing/#queue-a-paint-timed-performanceentry",
+        "title": "Queue a paint-timed PerformanceEntry",
+        "number": "5.3.4"
       },
       "definedIn": "heading",
       "links": []
@@ -759,7 +819,7 @@
         "id": "report-paint-timing",
         "href": "https://www.w3.org/TR/paint-timing/#report-paint-timing",
         "title": "Report paint timing",
-        "number": "5.3.3"
+        "number": "5.3.5"
       },
       "definedIn": "heading",
       "links": []
