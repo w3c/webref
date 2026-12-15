@@ -98,12 +98,7 @@ const supersededBy = {
 
   // CSS Gap Decorations supersedes CSS Multi-column layout
   // https://drafts.csswg.org/css-gaps-1/#color-style-width
-  // Same thing for the definition of column-width in CSS Sizing 3:
-  // https://drafts.csswg.org/css-sizing-3/#column-sizing
-  'css-multicol': [
-    'css-gaps',
-    'css-sizing'
-  ],
+  'css-multicol': 'css-gaps',
 
   // See note in https://svgwg.org/specs/strokes/#sotd
   // "In the future, this specification will supersede the SVG 2 Stroke
@@ -171,7 +166,11 @@ async function dropCSSPropertyDuplicates(folder) {
 
   function filterSuperseded(spec, specs, type, name) {
     const shortname = spec.series.shortname;
-    const superseding = [supersededBy[shortname]].flat();
+    // CSS Sizing 3 still has a partial column-width definition pending
+    // https://github.com/w3c/csswg-drafts/issues/14574. Keep Multicol's base
+    // definition; CSS Sizing 4's newValues remain a separate extension.
+    const superseding = shortname === 'css-sizing' && type === 'properties' &&
+      name === 'column-width' ? ['css-multicol'] : [supersededBy[shortname]].flat();
     if (superseding[0] === '*' ||
         specs.find(s => superseding.includes(s.series.shortname))) {
       // Property name defined in a spec that supersedes the current one,
