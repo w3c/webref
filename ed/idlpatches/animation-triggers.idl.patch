@@ -1,0 +1,55 @@
+From 4581d267a346b6ab591736fa9a7a13c1fd362c5d Mon Sep 17 00:00:00 2001
+From: Francois Daoust <fd@tidoust.net>
+Date: Tue, 15 Dec 2026 10:20:42 +0100
+Subject: [PATCH] Temp rollback to previous interface definitions
+
+The `AnimationTrigger` interface was replaced with `TimelineTrigger`
+but that change has not yet propagated to web-animations-2:
+https://github.com/w3c/csswg-drafts/issues/15025
+
+Also, the definition of `TimelineTrigger` is currently invalid IDL, with
+different options being considered for addressing the problem:
+https://github.com/w3c/csswg-drafts/issues/15007
+
+This patch rolls things back to the previous IDL while problems get sorted out
+in the specs.
+---
+ ed/idl/animation-triggers.idl | 22 +++++++++++++++++++---
+ 1 file changed, 19 insertions(+), 3 deletions(-)
+
+diff --git a/ed/idl/animation-triggers.idl b/ed/idl/animation-triggers.idl
+index aec4f51060..78bd03b30b 100644
+--- a/ed/idl/animation-triggers.idl
++++ b/ed/idl/animation-triggers.idl
+@@ -4,9 +4,25 @@
+ // Source: Animation Triggers (https://drafts.csswg.org/animation-triggers-1/)
+ 
+ [Exposed=Window]
+-interface TimelineTrigger {
+-  constructor(optional sequence<(TimelineTriggerRange or TimelineTriggerRangeOptions)> ranges = []);
+-  attribute sequence<TimelineTriggerRange> ranges;
++interface AnimationTrigger {
++  constructor(optional AnimationTriggerOptions options = {});
++  attribute AnimationTimeline timeline;
++  attribute AnimationTriggerBehavior behavior;
++  attribute any activationRangeStart;
++  attribute any activationRangeEnd;
++  attribute any activeRangeStart;
++  attribute any activeRangeEnd;
++};
++
++enum AnimationTriggerBehavior { "once", "repeat", "alternate", "state" };
++
++dictionary AnimationTriggerOptions {
++  AnimationTimeline? timeline;
++  AnimationTriggerBehavior? behavior = "once";
++  (TimelineRangeOffset or CSSNumericValue or CSSKeywordValue or DOMString) activationRangeStart = "normal";
++  (TimelineRangeOffset or CSSNumericValue or CSSKeywordValue or DOMString) activationRangeEnd = "normal";
++  (TimelineRangeOffset or CSSNumericValue or CSSKeywordValue or DOMString) activeRangeStart = "auto";
++  (TimelineRangeOffset or CSSNumericValue or CSSKeywordValue or DOMString) activeRangeEnd = "auto";
+ };
+ 
+ [Exposed=Window]
+-- 
+2.56.1
+
