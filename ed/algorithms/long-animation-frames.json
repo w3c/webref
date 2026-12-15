@@ -350,16 +350,7 @@
           "html": "<p>If <var>paintTimingInfo</var> is not null, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#queue-a-paint-timed-performanceentry\" id=\"ref-for-queue-a-paint-timed-performanceentry\">queue a paint-timed PerformanceEntry</a> given <var>entry</var>.</p>"
         },
         {
-          "html": "Otherwise:",
-          "rationale": "set",
-          "steps": [
-            {
-              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info\">paint timing info</a> to a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info①\">paint timing info</a> whose <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info-rendering-update-end-time\" id=\"ref-for-paint-timing-info-rendering-update-end-time\">rendering update end time</a> is 0.</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">Queue</a> <var>entry</var>.</p>"
-            }
-          ]
+          "html": "<p>Otherwise, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">queue</a> <var>entry</var>.</p>"
         }
       ]
     },

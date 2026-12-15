@@ -208,7 +208,8 @@ BrowserResult = (
   browser.GetUserContextsResult /
   browser.RemoveUserContextResult /
   browser.SetClientWindowStateResult /
-  browser.SetDownloadBehaviorResult
+  browser.SetDownloadBehaviorResult /
+  browser.SetFileDialogBehaviorResult
 )
 
 browser.ClientWindow = text;
@@ -246,6 +247,8 @@ browser.RemoveUserContextResult = EmptyResult
 browser.SetClientWindowStateResult = browser.ClientWindowInfo
 
 browser.SetDownloadBehaviorResult = EmptyResult
+
+browser.SetFileDialogBehaviorResult = EmptyResult
 
 BrowsingContextResult = (
   browsingContext.ActivateResult /

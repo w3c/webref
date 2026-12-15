@@ -167,21 +167,21 @@
     },
     {
       "name": "model-source-removing-steps",
-      "html": "The <code><a data-link-type=\"element\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element\" id=\"ref-for-the-source-element①⑥\">source</a></code> <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element:html-element-removing-steps\" id=\"ref-for-the-source-element:html-element-removing-steps\">HTML element removing steps</a>,\ngiven <var>removedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>,\nare extended with the following additional step:",
+      "html": "The <code><a data-link-type=\"element\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element\" id=\"ref-for-the-source-element①⑥\">source</a></code> <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element:html-element-removing-steps\" id=\"ref-for-the-source-element:html-element-removing-steps\">HTML element removing steps</a>,\ngiven <var>removedNode</var> and <var>oldAncestor</var>,\nare extended with the following additional step:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>isSubtreeRoot</var> is true and <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⓪\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source③\">update the model source</a> for <var>oldAncestor</var>.</p>"
+          "html": "<p>If <var>removedNode</var>’s parent is null and <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⓪\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source③\">update the model source</a> for <var>oldAncestor</var>.</p>"
         }
       ]
     },
     {
       "name": "model-source-moving-steps",
-      "html": "The <code><a data-link-type=\"element\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element\" id=\"ref-for-the-source-element①⑦\">source</a></code> <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element:html-element-moving-steps\" id=\"ref-for-the-source-element:html-element-moving-steps\">HTML element moving steps</a>,\ngiven <var>movedNode</var>, <var>isSubtreeRoot</var>, and <var>oldAncestor</var>,\nare extended with the following additional steps:",
+      "html": "The <code><a data-link-type=\"element\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element\" id=\"ref-for-the-source-element①⑦\">source</a></code> <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/embedded-content.html#the-source-element:html-element-moving-steps\" id=\"ref-for-the-source-element:html-element-moving-steps\">HTML element moving steps</a>,\ngiven <var>movedNode</var>, <var>oldAncestor</var>, and <var>subtreeRoot</var>,\nare extended with the following additional steps:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>isSubtreeRoot</var> is false, return.</p>"
+          "html": "<p>If <var>movedNode</var> is not <var>subtreeRoot</var>, return.</p>"
         },
         {
           "html": "<p>If <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③①\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source④\">update the model source</a> for <var>oldAncestor</var>.</p>"
