@@ -1,0 +1,41 @@
+From 78b5875e8b8d75058da78bbba8c3c41def79b9fb Mon Sep 17 00:00:00 2001
+From: Francois Daoust <fd@tidoust.net>
+Date: Tue, 15 Dec 2026 10:29:24 +0100
+Subject: [PATCH] Drop `background-tbd`
+
+Pending decision on the actual name:
+https://github.com/w3c/csswg-drafts/issues/9083
+---
+ ed/css/css-backgrounds-4.json | 16 ----------------
+ 1 file changed, 16 deletions(-)
+
+diff --git a/ed/css/css-backgrounds-4.json b/ed/css/css-backgrounds-4.json
+index 8cd2602e45..7c95a0e572 100644
+--- a/ed/css/css-backgrounds-4.json
++++ b/ed/css/css-backgrounds-4.json
+@@ -554,22 +554,6 @@
+         "backgroundSize"
+       ]
+     },
+-    {
+-      "name": "background-tbd",
+-      "href": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background-tbd",
+-      "value": "<bg-layer>#",
+-      "initial": "see individual properties",
+-      "appliesTo": "all elements",
+-      "inherited": "no",
+-      "percentages": "see individual properties",
+-      "computedValue": "see individual properties",
+-      "canonicalOrder": "per grammar",
+-      "animationType": "see individual properties",
+-      "styleDeclaration": [
+-        "background-tbd",
+-        "backgroundTbd"
+-      ]
+-    },
+     {
+       "name": "background",
+       "href": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background",
+-- 
+2.56.1
+

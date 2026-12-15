@@ -437,8 +437,6 @@ function extractPropertyRefs(syntax) {
  * or have other issues.
  */
 const NOT_SHORTHANDS = new Set([
-  // background-tbd is a placeholder property
-  'background-tbd'
 ]);
 
 
