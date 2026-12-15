@@ -1542,7 +1542,7 @@
     {
       "name": "filter()",
       "href": "https://drafts.csswg.org/filter-effects-1/#funcdef-filter",
-      "syntax": "filter( [ <image> | <string> ], <filter-value-list> )",
+      "syntax": "filter( <image>, <filter-value-list> )",
       "extended": []
     },
     {
@@ -1572,6 +1572,12 @@
       "name": "focusout()",
       "href": "https://drafts.csswg.org/animation-triggers-1/#funcdef-focusout",
       "syntax": "focusout()",
+      "extended": []
+    },
+    {
+      "name": "freeform-gradient()",
+      "href": "https://drafts.csswg.org/css-images-5/#funcdef-freeform-gradient",
+      "syntax": "freeform-gradient( <color-interpolation-method>? , <freeform-color-stop># )",
       "extended": []
     },
     {
@@ -1792,6 +1798,12 @@
       "name": "media()",
       "href": "https://drafts.csswg.org/css-conditional-5/#funcdef-media",
       "syntax": "media( [ <mf-plain> | <mf-boolean> | <mf-range> ] )",
+      "extended": []
+    },
+    {
+      "name": "mesh-gradient()",
+      "href": "https://drafts.csswg.org/css-images-5/#funcdef-mesh-gradient",
+      "syntax": "mesh-gradient( <color-interpolation-method>?, <mesh-point>#{2,} [ ';' <mesh-point>#{2,} ]+ )",
       "extended": []
     },
     {
@@ -13357,7 +13369,7 @@
         "reading-flow",
         "readingFlow"
       ],
-      "syntax": "normal | source-order | flex-visual | flex-flow | grid-rows | grid-columns | grid-order",
+      "syntax": "normal | source-order | flex-visual | flex-flow | grid-rows | grid-columns | grid-order | grid-lanes-flow | grid-lanes-track | grid-lanes-order",
       "extended": []
     },
     {
@@ -18606,6 +18618,12 @@
       "extended": []
     },
     {
+      "name": "2d-gradient",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-2d-gradient",
+      "syntax": "[ <mesh-gradient()> | <freeform-gradient()> ]",
+      "extended": []
+    },
+    {
       "name": "3d-position",
       "href": "https://drafts.csswg.org/css-spatial-1/#typedef-3d-position",
       "prose": "The offset-anchor and transform-origin properties are extended to add a third dimension, replacing <position> with a new <3d-position> type",
@@ -19784,6 +19802,12 @@
       "extended": []
     },
     {
+      "name": "freeform-color-stop",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-freeform-color-stop",
+      "syntax": "<color> <position> [ / <number [-∞,∞]> ]?",
+      "extended": []
+    },
+    {
       "name": "frequency",
       "prose": "Frequency values are dimensions denoted by <frequency>. The frequency unit identifiers are:",
       "href": "https://drafts.csswg.org/css-values-4/#frequency-value",
@@ -19902,8 +19926,8 @@
     },
     {
       "name": "gradient",
-      "href": "https://drafts.csswg.org/css-images-4/#typedef-gradient",
-      "syntax": "[ <linear-gradient()> | <repeating-linear-gradient()> | <radial-gradient()> | <repeating-radial-gradient()> | <conic-gradient()> | <repeating-conic-gradient()> ]",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-gradient",
+      "syntax": "[ <linear-gradient()> | <repeating-linear-gradient()> | <radial-gradient()> | <repeating-radial-gradient()> | <conic-gradient()> | <repeating-conic-gradient()> | <2d-gradient> ]",
       "extended": []
     },
     {
@@ -20464,6 +20488,30 @@
       "name": "media-type",
       "href": "https://drafts.csswg.org/mediaqueries-5/#typedef-media-type",
       "syntax": "<ident>",
+      "extended": []
+    },
+    {
+      "name": "mesh-absolute-position",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-mesh-absolute-position",
+      "syntax": "<position> [ with <position> [ / <position> ]{0,3} ]?",
+      "extended": []
+    },
+    {
+      "name": "mesh-point",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-mesh-point",
+      "syntax": "<color> [ <mesh-absolute-position> | <mesh-relative-position> ]?",
+      "extended": []
+    },
+    {
+      "name": "mesh-relative-control-point",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-mesh-relative-control-point",
+      "syntax": "<coordinate-pair> [from origin]?",
+      "extended": []
+    },
+    {
+      "name": "mesh-relative-position",
+      "href": "https://drafts.csswg.org/css-images-5/#typedef-mesh-relative-position",
+      "syntax": "by <coordinate-pair> [ with <mesh-relative-control-point> [ / <mesh-relative-control-point> ]{0,3} ]?",
       "extended": []
     },
     {
@@ -21422,7 +21470,7 @@
     {
       "name": "spacing-trim",
       "href": "https://drafts.csswg.org/css-text-4/#typedef-spacing-trim",
-      "syntax": "[ trim-start | space-start | space-first ] || [ trim-adjacent | space-adjacent ] || [ trim-end | space-end | allow-end ] | trim-both | space-all | trim-all",
+      "syntax": "[ trim-start | space-start | space-first ] || [ trim-adjacent | space-adjacent ] || [ trim-end | space-end | allow-end ] | normal | trim-both | space-all | trim-all",
       "extended": []
     },
     {

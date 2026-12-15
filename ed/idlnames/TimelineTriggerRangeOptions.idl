@@ -1,0 +1,8 @@
+// Source: Animation Triggers (https://www.w3.org/TR/animation-triggers-1/)
+dictionary TimelineTriggerRangeOptions {
+  AnimationTimeline? timeline;
+  (DOMString or TimelineRangeOffset) activationRangeStart = "normal";
+  (DOMString or TimelineRangeOffset) activationRangeEnd = "normal";
+  (DOMString or TimelineRangeOffset) activeRangeStart = "auto";
+  (DOMString or TimelineRangeOffset) activeRangeEnd = "auto";
+};

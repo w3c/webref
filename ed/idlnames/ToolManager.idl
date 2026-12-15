@@ -1,0 +1,9 @@
+// Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
+[Exposed=Window, SecureContext]
+interface ToolManager : EventTarget {
+  Promise<undefined> registerTool(ToolManagerTool tool, optional ToolManagerRegisterToolOptions options = {});
+  undefined waitForToolsUntil(Promise<any> promise);
+
+  attribute EventHandler ontoolactivated;
+  attribute EventHandler ontoolcancel;
+};

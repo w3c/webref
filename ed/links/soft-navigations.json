@@ -13,9 +13,9 @@
         "specShortname": "css-display-4"
       },
       "https://explainers-by-googlers.github.io/user-dictionary-leaks/": {},
-      "https://github.com/WICG/container-timing": {},
+      "https://github.com/WICG/soft-navigations/issues/55": {},
       "https://github.com/explainers-by-googlers/Partitioning-visited-links-history": {},
-      "https://github.com/tc39/proposal-async-context": {},
+      "https://github.com/w3c/largest-contentful-paint/issues/105": {},
       "https://github.com/w3c/paint-timing/issues/126": {},
       "https://github.com/w3c/performance-timeline/issues/182": {
         "anchors": [
@@ -23,13 +23,12 @@
         ]
       },
       "https://html.spec.whatwg.org/multipage/": {},
-      "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
-        "anchors": [
-          "shared-history-push/replace-steps"
-        ]
-      },
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
+      },
+      "https://tc39.es/proposal-async-context/": {},
+      "https://w3c.github.io/container-timing/": {
+        "specShortname": "container-timing"
       },
       "https://w3c.github.io/event-timing/": {
         "specShortname": "event-timing"
@@ -55,17 +54,19 @@
     "autolinks": {
       "https://dom.spec.whatwg.org/": {
         "anchors": [
+          "concept-event-dispatch",
           "concept-document",
-          "concept-event",
+          "concept-node",
           "document",
           "concept-element",
-          "concept-node",
           "concept-node-document",
           "text",
           "concept-tree-child",
           "concept-document-url",
           "concept-node-insert",
-          "concept-event-dispatch",
+          "concept-cd-data",
+          "concept-cd-replace",
+          "dom-event-istrusted",
           "element"
         ],
         "specShortname": "dom"
@@ -79,7 +80,8 @@
       "https://html.spec.whatwg.org/multipage/browsing-the-web.html": {
         "anchors": [
           "update-document-for-history-step-application",
-          "she-url"
+          "she-url",
+          "url-and-history-update-steps"
         ]
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
@@ -88,6 +90,7 @@
           "navigationtype",
           "concept-document-window",
           "dom-navigationtype-traverse",
+          "shared-history-push/replace-state-steps",
           "dom-navigationtype-push",
           "dom-navigationtype-replace"
         ]
@@ -103,14 +106,14 @@
           "struct",
           "struct-item",
           "64-bit-unsigned-integer",
+          "ordered-map",
           "assert",
+          "map-iterate",
           "map-exists",
           "map-set",
           "ordered-set",
-          "ordered-map",
           "list-iterate",
           "set-append",
-          "map-iterate",
           "map-with-default",
           "map-remove",
           "string"
@@ -119,9 +122,8 @@
       },
       "https://pr-preview.s3.amazonaws.com/mmocny/event-timing/pull/165.html": {
         "anchors": [
-          "has-dispatched-input-event",
           "performanceeventtiming-associated-event",
-          "dfn-interaction",
+          "interaction",
           "window-interaction-count",
           "window-initial-interactionid-value",
           "window-interactionid-increment",
@@ -132,7 +134,8 @@
       "https://w3c.github.io/event-timing/": {
         "anchors": [
           "dom-performanceeventtiming-interactionid",
-          "performanceeventtiming"
+          "performanceeventtiming",
+          "dom-performanceeventtiming-processingstart"
         ],
         "specShortname": "event-timing"
       },
@@ -146,8 +149,9 @@
         "anchors": [
           "largest-contentful-paint-candidate",
           "largestcontentfulpaint",
-          "create-a-largestcontentfulpaint-entry",
           "compute-a-new-largest-contentful-paint-candidate",
+          "create-a-largestcontentfulpaint-entry",
+          "has-dispatched-scroll-event",
           "report-largest-contentful-paint"
         ],
         "specShortname": "largest-contentful-paint"
@@ -155,15 +159,15 @@
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
           "paint-timing-info",
-          "paint-timing-mixin",
+          "painttimingmixin",
           "default-paint-timestamp",
-          "queue-a-paint-timed-performanceentry",
+          "painttimingmixin-paint-timing-info",
           "pending-image-record",
           "pending-image-record-element",
           "paint-timing-info-rendering-update-end-time",
+          "queue-a-paint-timed-performanceentry",
           "exposed-for-paint-timing",
           "timing-eligible",
-          "painttimingmixin-paint-timing-info",
           "mark-paint-timing",
           "pending-paint-timed-entries"
         ],
@@ -171,12 +175,12 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
+          "dfn-current-navigation-id",
           "dom-performanceentry-navigationid",
           "performanceentry",
-          "dfn-current-navigation-id",
           "dfn-increment-the-current-navigation-id",
-          "dom-performanceentry-starttime",
           "dom-performanceentry-name",
+          "dom-performanceentry-starttime",
           "dom-performanceentry-entrytype",
           "dom-performanceentry-duration",
           "dfn-queue-a-performanceentry"

@@ -85,6 +85,15 @@
       "https://w3c.github.io/webcrypto/": {
         "specShortname": "webcrypto-2"
       },
+      "https://w3c.github.io/webdriver-bidi/": {
+        "anchors": [
+          "cddl-module-remote-end-definition"
+        ],
+        "specShortname": "webdriver-bidi"
+      },
+      "https://w3c.github.io/webdriver/": {
+        "specShortname": "webdriver2"
+      },
       "https://webidl.spec.whatwg.org/": {
         "specShortname": "webidl"
       },
@@ -274,8 +283,8 @@
           "set-append",
           "list-iterate",
           "implementation-defined",
-          "map-exists",
           "list-item",
+          "map-exists",
           "list-clone",
           "byte-sequence-length",
           "map-set",
@@ -284,7 +293,10 @@
           "list-is-empty",
           "set-intersection",
           "strip-leading-and-trailing-ascii-whitespace",
-          "list-remove"
+          "list-remove",
+          "map-clear",
+          "map-iterate",
+          "list-extend"
         ],
         "specShortname": "infra"
       },
@@ -299,6 +311,12 @@
         "anchors": [
           "realm"
         ]
+      },
+      "https://tc39.es/ecma262/multipage/indexed-collections.html": {
+        "anchors": [
+          "sec-array-objects"
+        ],
+        "specShortname": "ecmascript"
       },
       "https://url.spec.whatwg.org/": {
         "anchors": [
@@ -347,6 +365,27 @@
           "dfn-Algorithm"
         ],
         "specShortname": "webcrypto-2"
+      },
+      "https://w3c.github.io/webdriver-bidi/": {
+        "anchors": [
+          "user-context",
+          "storage-partition",
+          "get-user-context",
+          "errors-no-such-user-context"
+        ],
+        "specShortname": "webdriver-bidi"
+      },
+      "https://w3c.github.io/webdriver/": {
+        "anchors": [
+          "dfn-extension-commands",
+          "dfn-remote-end-steps",
+          "dfn-success",
+          "dfn-getting-properties",
+          "dfn-error",
+          "dfn-error-code",
+          "dfn-invalid-argument"
+        ],
+        "specShortname": "webdriver2"
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [

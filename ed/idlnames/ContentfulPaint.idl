@@ -1,0 +1,16 @@
+// Source: Container Timing API (https://w3c.github.io/container-timing/)
+[Exposed=Window]
+interface ContentfulPaint : PerformanceEntry {
+    readonly attribute DOMHighResTimeStamp loadTime;
+    readonly attribute unsigned long long size;
+    readonly attribute unsigned long naturalWidth;
+    readonly attribute unsigned long naturalHeight;
+    readonly attribute DOMString id;
+    readonly attribute Element? element;
+    readonly attribute DOMString url;
+
+    [Default] object toJSON();
+};
+
+// Source: Container Timing API (https://w3c.github.io/container-timing/)
+ContentfulPaint includes PaintTimingMixin;

@@ -20,7 +20,13 @@
           "html": "<p>Let <var>domain sessions</var> be the user agent’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#session-store\" id=\"ref-for-session-store①\">session store</a>[<var>domain</var>] as a\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#sessions-by-id-map\" id=\"ref-for-sessions-by-id-map①\">sessions by id map</a>.</p>"
         },
         {
-          "html": "<p>Return <var>domain sessions</var>[<var>session identifier</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default\">with default</a> null.</p>"
+          "html": "<p>Let <var>session</var> be <var>domain sessions</var>[<var>session identifier</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-with-default\" id=\"ref-for-map-with-default\">with default</a> null.</p>"
+        },
+        {
+          "html": "<p>If <var>session</var> is not null and <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp\">expiration timestamp</a> is before\n the present, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove\">remove</a> <var>domain sessions</var>[<var>session identifier</var>] and\n return null.</p>"
+        },
+        {
+          "html": "<p>Return <var>session</var>.</p>"
         }
       ]
     },
@@ -43,6 +49,9 @@
           "html": "<p>If <var>URL</var> matches <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-refresh-url\" id=\"ref-for-device-bound-session-refresh-url\">refresh URL</a>, return \"exclude\".</p>"
         },
         {
+          "html": "<p>Let <var>path</var> be the result of <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#url-path-serializer\" id=\"ref-for-url-path-serializer\">URL path serializing</a> <var>URL</var>.</p>"
+        },
+        {
           "html": "<p>Let <var>specifications</var> be the reverse of <var>scope</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#session-scope-scope-specifications\" id=\"ref-for-session-scope-scope-specifications\">scope specifications</a>.</p>"
         },
         {
@@ -58,7 +67,7 @@
             {
               "html": "<p>If any of the following hold, return <var>scope specification</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#scope-specification-type\" id=\"ref-for-scope-specification-type\">type</a>:</p>",
               "ignored": [
-                "URL’s path is exactly path pattern. path pattern ends in '/' and URL’s path starts with path pattern. URL’s path starts with path pattern followed by a '/'."
+                "path is exactly path pattern. path pattern ends in '/' and path starts with path pattern. path starts with path pattern followed by a '/'."
               ]
             }
           ]
@@ -143,7 +152,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp\">expiration timestamp</a> is before the present, remove\n<var>session</var> from <var>domain sessions</var> and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①\">continue</a>.</p>"
+              "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp①\">expiration timestamp</a> is before the present, remove\n<var>session</var> from <var>domain sessions</var> and <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①\">continue</a>.</p>"
             },
             {
               "html": "<p>Let <var>id</var> be <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-session-identifier\" id=\"ref-for-device-bound-session-session-identifier③\">session identifier</a>.</p>"
@@ -164,7 +173,7 @@
               "html": "<p>Add (<var>domain</var>, <var>id</var>) to <var>request</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#request-deferred-device-bound-session-ids\" id=\"ref-for-request-deferred-device-bound-session-ids①\">deferred device bound session ids</a>.</p>"
             },
             {
-              "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp①\">expiration timestamp</a> set to a future timestamp. The\n exact choice of expiration timestamp is left up to the user agent. It is\n recommended to align with the maximum cookie lifetime.</p>"
+              "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp②\">expiration timestamp</a> set to a future timestamp. The\n exact choice of expiration timestamp is left up to the user agent. It is\n recommended to align with the maximum cookie lifetime.</p>"
             },
             {
               "html": "<p>Return <var>session</var>.</p>"
@@ -519,7 +528,7 @@
           "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-allowed-refresh-initiators\" id=\"ref-for-device-bound-session-allowed-refresh-initiators①\">allowed refresh initiators</a> to <var>JSON session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#json-session-instructions-allowed_refresh_initiators\" id=\"ref-for-json-session-instructions-allowed_refresh_initiators\">allowed_refresh_initiators</a>.</p>"
         },
         {
-          "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp②\">expiration timestamp</a> to a future timestamp. The\n exact choice of expiration timestamp is left up to the user agent. It is\n recommended to align with the maximum cookie lifetime.</p>"
+          "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-expiration-timestamp\" id=\"ref-for-device-bound-session-expiration-timestamp③\">expiration timestamp</a> to a future timestamp. The\n exact choice of expiration timestamp is left up to the user agent. It is\n recommended to align with the maximum cookie lifetime.</p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑧\">For each</a> <var>credential</var> in <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#device-bound-session-session-credentials\" id=\"ref-for-device-bound-session-session-credentials③\">session credentials</a>:",
@@ -647,13 +656,10 @@
               "html": "<p>If <var>provider origin</var> is opaque, return \"failure\".</p>"
             },
             {
-              "html": "<p>Let <var>provider domain</var> be the <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#host-registrable-domain\" id=\"ref-for-host-registrable-domain①①\">registrable domain</a> of\n <var>provider URL</var>’s <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-host\" id=\"ref-for-concept-url-host⑧\">host</a>.</p>"
-            },
-            {
               "html": "<p>Let <var>provider session identifier</var> be <var>params</var>[\"provider_session_id\"].</p>"
             },
             {
-              "html": "<p>Let <var>provider session</var> be the session in the user agent’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-dbsc/#session-store\" id=\"ref-for-session-store⑦\">session store</a>[<var>provider domain</var>][<var>provider session identifier</var>].</p>"
+              "html": "<p>Let <var>provider session</var> be the result of running <a href=\"https://w3c.github.io/webappsec-dbsc/#algo-identify-session\">§ 8.1 Identify session</a>\n given <var>provider URL</var> and <var>provider session identifier</var>.</p>"
             },
             {
               "html": "<p>If <var>provider session</var> is null, return \"failure\".</p>"

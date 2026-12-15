@@ -1,5 +1,5 @@
 // Source: HTML Standard (https://html.spec.whatwg.org/multipage/)
-[Exposed=(Window,Worker), Transferable]
+[Exposed=(Window,Worker), Transferable, SameAgentCluster]
 interface OffscreenCanvas : EventTarget {
   constructor([EnforceRange] unsigned long long width, [EnforceRange] unsigned long long height);
 

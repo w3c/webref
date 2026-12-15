@@ -1,0 +1,53 @@
+{
+  "name": "ContentfulPaint",
+  "type": "interface",
+  "defined": {
+    "spec": {
+      "title": "Container Timing API",
+      "url": "https://w3c.github.io/container-timing/"
+    },
+    "fragment": "[Exposed=Window]\ninterface ContentfulPaint : PerformanceEntry {\n    readonly attribute DOMHighResTimeStamp loadTime;\n    readonly attribute unsigned long long size;\n    readonly attribute unsigned long naturalWidth;\n    readonly attribute unsigned long naturalHeight;\n    readonly attribute DOMString id;\n    readonly attribute Element? element;\n    readonly attribute DOMString url;\n\n    [Default] object toJSON();\n};",
+    "href": "https://w3c.github.io/container-timing/#contentfulpaint"
+  },
+  "extended": [
+    {
+      "spec": {
+        "title": "Container Timing API",
+        "url": "https://w3c.github.io/container-timing/"
+      },
+      "fragment": "ContentfulPaint includes PaintTimingMixin;"
+    }
+  ],
+  "inheritance": {
+    "name": "PerformanceEntry",
+    "type": "interface",
+    "defined": {
+      "spec": {
+        "title": "Performance Timeline",
+        "url": "https://www.w3.org/TR/performance-timeline/"
+      },
+      "fragment": "[Exposed=(Window,Worker)]\ninterface PerformanceEntry {\n  readonly    attribute DOMString           name;\n  readonly    attribute DOMString           entryType;\n  readonly    attribute DOMHighResTimeStamp startTime;\n  readonly    attribute DOMHighResTimeStamp duration;\n  readonly    attribute unsigned long long  navigationId;\n  [Default] object toJSON();\n};",
+      "href": "https://w3c.github.io/performance-timeline/#performanceentry"
+    },
+    "extended": [],
+    "inheritance": null,
+    "includes": []
+  },
+  "includes": [
+    {
+      "name": "PaintTimingMixin",
+      "type": "interface mixin",
+      "defined": {
+        "spec": {
+          "title": "Paint Timing",
+          "url": "https://www.w3.org/TR/paint-timing/"
+        },
+        "fragment": "[Exposed=Window]\ninterface mixin PaintTimingMixin {\n    readonly attribute DOMHighResTimeStamp paintTime;\n    readonly attribute DOMHighResTimeStamp? presentationTime;\n};",
+        "href": "https://w3c.github.io/paint-timing/#painttimingmixin"
+      },
+      "extended": [],
+      "inheritance": null,
+      "includes": []
+    }
+  ]
+}

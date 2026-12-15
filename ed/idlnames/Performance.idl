@@ -6,6 +6,12 @@ interface Performance : EventTarget {
     [Default] object toJSON();
 };
 
+// Source: Container Timing API (https://w3c.github.io/container-timing/)
+[Exposed=Window]
+partial interface Performance {
+    PerformanceContainerTiming? getContainerTiming(HTMLElement element);
+};
+
 // Source: Measure Memory API (https://wicg.github.io/performance-measure-memory/)
 partial interface Performance {
   [Exposed=(Window,ServiceWorker,SharedWorker), CrossOriginIsolated] Promise<MemoryMeasurement> measureUserAgentSpecificMemory();

@@ -1,12 +1,8 @@
 // Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
 [Exposed=Window, SecureContext]
 interface ModelContext : EventTarget {
-  Promise<undefined> registerTool(ModelContextTool tool, optional ModelContextRegisterToolOptions options = {});
-  undefined waitForToolsUntil(Promise<any> promise);
   Promise<sequence<Tool>> getTools(optional ModelContextGetToolOptions options = {});
   Promise<DOMString> executeTool(Tool tool, optional object inputObject, optional ModelContextExecuteToolOptions options = {});
 
   attribute EventHandler ontoolchange;
-  attribute EventHandler ontoolactivated;
-  attribute EventHandler ontoolcancel;
 };

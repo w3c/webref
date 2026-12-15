@@ -2,11 +2,11 @@
 [Exposed=Window]
 interface PerformanceContainerTiming : PerformanceEntry {
     readonly attribute DOMString identifier;
-    readonly attribute DOMRectReadOnly intersectionRect;
-    readonly attribute unsigned long long size;
-    readonly attribute DOMHighResTimeStamp firstRenderTime;
-    readonly attribute HTMLElement? lastPaintedElement;
     readonly attribute HTMLElement? rootElement;
+    readonly attribute unsigned long long size;
+    readonly attribute ContentfulPaint largestNewElementPaint;
+    readonly attribute LargestContentfulPaint? largestContentfulPaint;
+    readonly attribute PerformancePaintTiming firstContentfulPaint;
 
     [Default] object toJSON();
 };

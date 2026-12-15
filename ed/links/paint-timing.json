@@ -33,6 +33,9 @@
       "https://drafts.csswg.org/cssom-view/": {
         "specShortname": "cssom-view-1"
       },
+      "https://drafts.csswg.org/resize-observer/": {
+        "specShortname": "resize-observer-1"
+      },
       "https://drafts.csswg.org/selectors/": {
         "specShortname": "selectors-4"
       },
@@ -45,6 +48,9 @@
       },
       "https://url.spec.whatwg.org/": {
         "specShortname": "url"
+      },
+      "https://w3c.github.io/IntersectionObserver/": {
+        "specShortname": "intersection-observer"
       },
       "https://w3c.github.io/element-timing/": {
         "specShortname": "element-timing"
@@ -63,6 +69,9 @@
       },
       "https://w3c.github.io/performance-timeline/": {
         "specShortname": "performance-timeline"
+      },
+      "https://w3c.github.io/resource-timing/": {
+        "specShortname": "resource-timing"
       },
       "https://w3c.github.io/svgwg/svg2-draft/": {
         "specShortname": "SVG2"
@@ -83,7 +92,8 @@
           "concept-tree-root",
           "concept-tree-descendant",
           "concept-node",
-          "connected"
+          "connected",
+          "concept-shadow-tree"
         ],
         "specShortname": "dom"
       },
@@ -138,6 +148,12 @@
         ],
         "specShortname": "cssom-view-1"
       },
+      "https://drafts.csswg.org/resize-observer-1/": {
+        "anchors": [
+          "resizeobserver"
+        ],
+        "specShortname": "resize-observer-1"
+      },
       "https://drafts.csswg.org/selectors-4/": {
         "anchors": [
           "originating-element"
@@ -172,6 +188,11 @@
         "anchors": [
           "the-img-element",
           "htmlimageelement"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html": {
+        "anchors": [
+          "dom-animationframeprovider-requestanimationframe"
         ]
       },
       "https://html.spec.whatwg.org/multipage/images.html": {
@@ -212,6 +233,11 @@
           "being-rendered"
         ]
       },
+      "https://html.spec.whatwg.org/multipage/web-messaging.html": {
+        "anchors": [
+          "messagechannel"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
           "update-the-rendering",
@@ -244,6 +270,12 @@
           "concept-url-scheme"
         ],
         "specShortname": "url"
+      },
+      "https://w3c.github.io/IntersectionObserver/": {
+        "anchors": [
+          "intersectionobserver"
+        ],
+        "specShortname": "intersection-observer"
       },
       "https://w3c.github.io/element-timing/": {
         "anchors": [
@@ -291,9 +323,16 @@
           "dfn-navigation-id",
           "dom-performanceentry-navigationid",
           "dfn-queue-a-performanceentry",
-          "dfn-performance-timeline-task-source"
+          "dfn-performance-timeline-task-source",
+          "performanceobserver"
         ],
         "specShortname": "performance-timeline"
+      },
+      "https://w3c.github.io/resource-timing/": {
+        "anchors": [
+          "dom-performanceresourcetiming-responseend"
+        ],
+        "specShortname": "resource-timing"
       },
       "https://w3c.github.io/svgwg/svg2-draft/embedded.html": {
         "anchors": [

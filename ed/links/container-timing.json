@@ -13,6 +13,7 @@
         "specShortname": "geometry-1"
       },
       "https://github.com/w3c/container-timing/issues": {},
+      "https://github.com/w3c/container-timing/issues/78": {},
       "https://html.spec.whatwg.org/multipage/": {},
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
@@ -22,6 +23,9 @@
       },
       "https://w3c.github.io/hr-time/": {
         "specShortname": "hr-time-3"
+      },
+      "https://w3c.github.io/largest-contentful-paint/": {
+        "specShortname": "largest-contentful-paint"
       },
       "https://w3c.github.io/paint-timing/": {
         "specShortname": "paint-timing"
@@ -38,12 +42,14 @@
     "autolinks": {
       "https://dom.spec.whatwg.org/": {
         "anchors": [
+          "element",
           "document",
           "concept-event-dispatch",
           "dom-event-istrusted",
           "dom-event-type",
           "concept-node-document",
-          "dom-parentnode-movebefore"
+          "dom-parentnode-movebefore",
+          "concept-id"
         ],
         "specShortname": "dom"
       },
@@ -70,12 +76,14 @@
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
-          "window"
+          "window",
+          "concept-document-window"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
-          "concept-relevant-global"
+          "concept-relevant-global",
+          "concept-relevant-realm"
         ]
       },
       "https://infra.spec.whatwg.org/": {
@@ -92,27 +100,47 @@
       },
       "https://w3c.github.io/hr-time/": {
         "anchors": [
-          "typedefdef-domhighrestimestamp"
+          "typedefdef-domhighrestimestamp",
+          "performance"
         ],
         "specShortname": "hr-time-3"
       },
+      "https://w3c.github.io/largest-contentful-paint/": {
+        "anchors": [
+          "largestcontentfulpaint",
+          "largest-contentful-paint-candidate",
+          "compute-a-new-largest-contentful-paint-candidate",
+          "create-a-largestcontentfulpaint-entry"
+        ],
+        "specShortname": "largest-contentful-paint"
+      },
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
+          "performancepainttiming",
           "painttimingmixin",
+          "default-paint-timestamp",
           "painttimingmixin-paint-timing-info",
+          "exposed-for-paint-timing",
+          "dom-painttimingmixin-painttime",
+          "dom-painttimingmixin-presentationtime",
+          "pending-image-record",
           "set-of-owned-text-nodes",
-          "dom-painttimingmixin-painttime"
+          "pending-image-record-request",
+          "pending-image-record-loadtime"
         ],
         "specShortname": "paint-timing"
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
           "performanceentry",
+          "performanceobserver",
           "dom-performanceentry-entrytype",
           "dom-performanceentry-name",
           "dom-performanceentry-duration",
           "dom-performanceentry-starttime",
           "dom-performanceobserver-supportedentrytypes",
+          "performance-entry-buffer",
+          "relevant-performance-entry-tuple",
           "dfn-queue-a-performanceentry"
         ],
         "specShortname": "performance-timeline"
@@ -126,6 +154,7 @@
           "idl-object",
           "this",
           "default-tojson-steps",
+          "idl-unsigned-long",
           "idl-boolean"
         ],
         "specShortname": "webidl"

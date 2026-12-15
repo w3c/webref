@@ -115,6 +115,11 @@ partial interface Window {
     [SameObject] readonly attribute SpeechSynthesis speechSynthesis;
 };
 
+// Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
+partial interface Window {
+  [SecureContext] readonly attribute ToolManager toolManager;
+};
+
 // Source: Iframe credentialless (https://wicg.github.io/anonymous-iframe/)
 partial interface Window {
   readonly attribute boolean credentialless;
@@ -277,4 +282,6 @@ partial interface Window {
 
   [SecureContext]
   Promise<undefined> setResizable(boolean resizable);
+
+  readonly attribute boolean alwaysOnTopPopup;
 };
