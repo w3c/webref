@@ -7,14 +7,14 @@
     {
       "name": "paintable bounding rect",
       "href": "https://w3c.github.io/paint-timing/#paintable-bounding-rect",
-      "html": "To compute the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"paintable-bounding-rect\">paintable bounding rect</dfn> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element②\">element</a> <var>target</var>, run the following steps:",
+      "html": "To compute the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"paintable-bounding-rect\">paintable bounding rect</dfn> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element②\">element</a> <var>target</var>, run the following steps:",
       "rationale": "let",
       "steps": [
         {
           "html": "<p>Let <var>boundingRect</var> be the result of running the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/cssom-view-1/#dom-element-getboundingclientrect\" id=\"ref-for-dom-element-getboundingclientrect\">getBoundingClientRect()</a></code> on <var>target</var>.</p>"
         },
         {
-          "html": "<p>Clip <var>boundingRect</var> with the <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document\">document</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/cssom-view#scrolling-area\" id=\"ref-for-scrolling-area\">scrolling area</a>.</p>"
+          "html": "<p>Clip <var>boundingRect</var> with the <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document\">document</a>’s <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/cssom-view-1/#scrolling-area\" id=\"ref-for-scrolling-area\">scrolling area</a>.</p>"
         },
         {
           "html": "<p>Return <var>boundingRect</var>.</p>"
@@ -65,7 +65,7 @@
     {
       "name": "image element loaded",
       "href": "https://w3c.github.io/paint-timing/#process-an-image-that-finished-loading",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-an-image-that-finished-loading\">process an image that finished loading</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element①②\">Element</a></code> <var>element</var> and an <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"ref-for-image-request⑨\">image request</a> <var>imageRequest</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"process-an-image-that-finished-loading\">process an image that finished loading</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element①②\">Element</a></code> <var>element</var> and an <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"ref-for-image-request⑨\">image request</a> <var>imageRequest</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -140,7 +140,7 @@
           "html": "<p>Let <var>paintedTextNodes</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set④\">ordered set</a></p>"
         },
         {
-          "html": "For each <var>record</var> in <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering①\">images pending rendering</a> list:",
+          "html": "For each <var>record</var> in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering①\">images pending rendering</a> list:",
           "rationale": "if",
           "steps": [
             {
@@ -151,24 +151,24 @@
                   "html": "<p>Append <var>record</var> to <var>paintedImages</var>.</p>"
                 },
                 {
-                  "html": "<p>Remove <var>record</var> from <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering②\">images pending rendering</a> list.</p>"
+                  "html": "<p>Remove <var>record</var> from <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering②\">images pending rendering</a> list.</p>"
                 }
               ]
             }
           ]
         },
         {
-          "html": "For each <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element①③\">Element</a></code> <var>element</var> in <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"ref-for-concept-tree-descendant\">descendants</a>:",
+          "html": "For each <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element①③\">Element</a></code> <var>element</var> in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-tree-descendant\" id=\"ref-for-concept-tree-descendant\">descendants</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>element</var> is contained in <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text\">set of elements with rendered text</a>, continue.</p>"
+              "html": "<p>If <var>element</var> is contained in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text\">set of elements with rendered text</a>, continue.</p>"
             },
             {
               "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-owned-text-nodes\" id=\"ref-for-set-of-owned-text-nodes①\">set of owned text nodes</a> is empty, continue.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">Append</a> <var>element</var> to <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text①\">set of elements with rendered text</a>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">Append</a> <var>element</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text①\">set of elements with rendered text</a>.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append②\">Append</a> <var>element</var> to <var>paintedTextNodes</var>.</p>"
@@ -200,10 +200,10 @@
           ]
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">Report largest contentful paint</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">Report largest contentful paint</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://wicg.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">Report element timing</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">Report element timing</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
         },
         {
           "html": "<p>If <var>frameTimingInfo</var> is not null, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#queue-a-long-animation-frame-entry\" id=\"ref-for-queue-a-long-animation-frame-entry\">queue a long animation frame entry</a> given <var>document</var>, <var>frameTimingInfo</var>, and <var>paintTimingInfo</var>.</p>"

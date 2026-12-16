@@ -24,8 +24,17 @@
       "https://drafts.csswg.org/css-fonts-4/": {
         "specShortname": "css-fonts-4"
       },
+      "https://drafts.csswg.org/css-images-3/": {
+        "specShortname": "css-images-3"
+      },
+      "https://drafts.csswg.org/css-pseudo-4/": {
+        "specShortname": "css-pseudo-4"
+      },
       "https://drafts.csswg.org/css-text-4/": {
         "specShortname": "css-text-4"
+      },
+      "https://drafts.csswg.org/css-values-4/": {
+        "specShortname": "css-values-4"
       },
       "https://drafts.csswg.org/css2/": {
         "specShortname": "CSS2"
@@ -97,6 +106,15 @@
         ],
         "specShortname": "dom"
       },
+      "https://drafts.csswg.org/css-backgrounds-3/": {
+        "anchors": [
+          "propdef-background-image",
+          "propdef-background-size",
+          "propdef-border-image-source",
+          "propdef-border-image-width"
+        ],
+        "specShortname": "css-backgrounds-3"
+      },
       "https://drafts.csswg.org/css-cascade-5/": {
         "anchors": [
           "used-value"
@@ -124,17 +142,30 @@
         ],
         "specShortname": "css-fonts-4"
       },
-      "https://drafts.csswg.org/css-pseudo-4": {
+      "https://drafts.csswg.org/css-images-3/": {
+        "anchors": [
+          "typedef-image"
+        ],
+        "specShortname": "css-images-3"
+      },
+      "https://drafts.csswg.org/css-pseudo-4/": {
         "anchors": [
           "generated-content",
           "typographic-pseudos"
-        ]
+        ],
+        "specShortname": "css-pseudo-4"
       },
       "https://drafts.csswg.org/css-text-4/": {
         "anchors": [
           "white-space"
         ],
         "specShortname": "css-text-4"
+      },
+      "https://drafts.csswg.org/css-values-4/": {
+        "anchors": [
+          "url-value"
+        ],
+        "specShortname": "css-values-4"
       },
       "https://drafts.csswg.org/css2/": {
         "anchors": [
@@ -144,7 +175,8 @@
       },
       "https://drafts.csswg.org/cssom-view-1/": {
         "anchors": [
-          "dom-element-getboundingclientrect"
+          "dom-element-getboundingclientrect",
+          "scrolling-area"
         ],
         "specShortname": "cssom-view-1"
       },
@@ -162,7 +194,6 @@
       },
       "https://html.spec.whatwg.org/multipage/browsers.html": {
         "anchors": [
-          "browsing-context",
           "nested-browsing-context"
         ]
       },
@@ -174,6 +205,7 @@
       },
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
+          "browsing-context",
           "top-level-browsing-context",
           "concept-document-bc",
           "fully-active"
@@ -279,7 +311,8 @@
       },
       "https://w3c.github.io/element-timing/": {
         "anchors": [
-          "performanceelementtiming"
+          "performanceelementtiming",
+          "report-element-timing"
         ],
         "specShortname": "element-timing"
       },
@@ -298,7 +331,8 @@
       },
       "https://w3c.github.io/largest-contentful-paint/": {
         "anchors": [
-          "largestcontentfulpaint"
+          "largestcontentfulpaint",
+          "report-largest-contentful-paint"
         ],
         "specShortname": "largest-contentful-paint"
       },
@@ -359,47 +393,11 @@
         ],
         "specShortname": "webidl"
       },
-      "https://wicg.github.io/element-timing/": {
-        "anchors": [
-          "report-element-timing"
-        ]
-      },
-      "https://wicg.github.io/largest-contentful-paint/": {
-        "anchors": [
-          "report-largest-contentful-paint"
-        ]
-      },
       "https://www.w3.org/TR/SVG2/render.html": {
         "anchors": [
           "Rendered-vs-NonRendered"
         ],
         "specShortname": "SVG2"
-      },
-      "https://www.w3.org/TR/css-backgrounds-3/": {
-        "anchors": [
-          "propdef-background-image",
-          "background-size",
-          "propdef-border-image-source",
-          "border-image-width"
-        ],
-        "specShortname": "css-backgrounds-3"
-      },
-      "https://www.w3.org/TR/css-images-3/": {
-        "anchors": [
-          "typedef-image"
-        ],
-        "specShortname": "css-images-3"
-      },
-      "https://www.w3.org/TR/css3-values/": {
-        "anchors": [
-          "url-value"
-        ]
-      },
-      "https://www.w3.org/TR/cssom-view": {
-        "anchors": [
-          "scrolling-area"
-        ],
-        "specShortname": "cssom-view-1"
       }
     }
   }

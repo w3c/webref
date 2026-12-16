@@ -3,7 +3,7 @@
 interface ViewTransition {
   readonly attribute Promise<undefined> updateCallbackDone;
   readonly attribute Promise<undefined> ready;
-  readonly attribute Promise<undefined> finished;
+  readonly attribute Promise<ViewTransitionResult> finished;
   undefined skipTransition();
   [SameObject] readonly attribute ViewTransitionTypeSet types;
   readonly attribute Element transitionRoot;

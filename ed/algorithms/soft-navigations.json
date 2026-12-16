@@ -493,7 +493,7 @@
     {
       "name": "handle paint timing flush for soft navigations",
       "href": "https://wicg.github.io/soft-navigations/#handle-paint-timing-flush-for-soft-navigations",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-paint-timing-flush-for-soft-navigations\">handle paint timing flush for soft navigations</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑨\">Document</a> <var>document</var> and\n  a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info④\">paint timing info</a> <var>paintTimingInfo</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"handle-paint-timing-flush-for-soft-navigations\">handle paint timing flush for soft navigations</dfn> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑨\">Document</a>\n  <var>document</var> and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info④\">paint timing info</a> <var>paintTimingInfo</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -686,7 +686,7 @@
     },
     {
       "name": "mark paint timing pre-paint",
-      "html": "Before painting, change <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing①\">mark paint timing</a> to add the following step after step 1, given a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code> <var>document</var>:",
+      "html": "Before painting, change <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing\">mark paint timing</a> to add the following step after step 1, given a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code> <var>document</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -696,7 +696,7 @@
     },
     {
       "name": "mark paint timing post-paint",
-      "html": "After painting and before timing flush (i.e., before <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries\">pending paint-timed entries</a> are cloned\n  and stamped), change <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing③\">mark paint timing</a> to add the following step immediately after the step\n  that calls <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">report largest contentful paint</a>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>document</var>, a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑥\">paint timing info</a> <var>paintTimingInfo</var>, an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set②\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record①\">pending image records</a>\n  <var>paintedImages</var>, and an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①\">elements</a> <var>paintedTextNodes</var>:",
+      "html": "After painting and before timing flush (i.e., before <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries\">pending paint-timed entries</a> are cloned\n  and stamped), change <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing②\">mark paint timing</a> to add the following step immediately after the step\n  that calls <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">report largest contentful paint</a>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>document</var>, a\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑥\">paint timing info</a> <var>paintTimingInfo</var>, an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set②\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record①\">pending image records</a>\n  <var>paintedImages</var>, and an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set③\">ordered set</a> of <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-element\" id=\"ref-for-concept-element①\">elements</a> <var>paintedTextNodes</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -738,7 +738,7 @@
     },
     {
       "name": "mark paint timing flush",
-      "html": "Change <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing④\">mark paint timing</a> to append the following step to\n  <var>flushPaintTimings</var>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document④\">Document</a></code> <var>document</var> and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑧\">paint timing info</a>\n  <var>paintTimingInfo</var>:",
+      "html": "Change <a data-link-type=\"biblio\" href=\"https://wicg.github.io/soft-navigations/#biblio-paint-timing\" title=\"Paint Timing\">[PAINT-TIMING]</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#flush-paint-timings\" id=\"ref-for-flush-paint-timings\">flush paint timings</a> algorithm, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document④\">Document</a></code> <var>document</var> and\n  a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info⑧\">paint timing info</a> <var>paintTimingInfo</var>, to add the following step immediately after the step\n  that flushes container timing entries:",
       "rationale": ".algorithm",
       "steps": [
         {
