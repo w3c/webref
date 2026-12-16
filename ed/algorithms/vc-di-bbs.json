@@ -58,7 +58,7 @@
               "html": "Initialize a byte array, <var>proofValue</var>, that starts with the BBS base proof\nheader bytes <code>0xd9</code>, <code>0x5d</code>, and <code>0x04</code>."
             },
             {
-              "html": "Initialize <var>components</var> to an array with six elements containing the values of:\n<var>bbsSignature</var>, <var>bbsHeader</var>, <var>publicKey</var>, <var>hmacKey</var>, and <var>mandatoryPointers</var>."
+              "html": "Initialize <var>components</var> to an array with five elements containing the values of:\n<var>bbsSignature</var>, <var>bbsHeader</var>, <var>publicKey</var>, <var>hmacKey</var>, and <var>mandatoryPointers</var>."
             }
           ]
         },
@@ -156,7 +156,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Initialize <code>compressedLabelMap</code> to the result of calling the algorithm in\nSection <a href=\"https://w3c.github.io/vc-di-bbs/VC-DATA-INTEGRITY-1.1#compresslabelmap\"></a>, passing <code>labelMap</code> as the parameter."
+          "html": "Initialize <code>compressedLabelMap</code> to the result of calling the <a data-cite=\"VC-DATA-INTEGRITY-1.1#compresslabelmap\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#compresslabelmap\">compressLabelMap</a> algorithm,\npassing <code>labelMap</code>."
         },
         {
           "html": "Depending on the value of <var>featureOption</var> do the following:",
@@ -252,7 +252,7 @@
           "html": "Initialize <code>components</code> to an array that is the result of CBOR-decoding the\nbytes that follow the three-byte BBS disclosure proof header. If the result\nis not an array of five, six, seven, or eight elements,\nan error <em class=\"rfc2119\">MUST</em> be raised and <em class=\"rfc2119\">SHOULD</em> convey an error type of\n<a data-cite=\"VC-DATA-INTEGRITY-1.1#PROOF_VERIFICATION_ERROR\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#PROOF_VERIFICATION_ERROR\">PROOF_VERIFICATION_ERROR</a>."
         },
         {
-          "html": "Replace the second element in <code>components</code> using the result of calling the\nalgorithm in Section <a href=\"https://w3c.github.io/vc-di-bbs/VC-DATA-INTEGRITY-1.1#decompresslabelmap\"></a>, passing the existing\nsecond element of <code>components</code> as <code>compressedLabelMap</code>."
+          "html": "Replace the second element in <code>components</code> using the result of calling the\n<a data-cite=\"VC-DATA-INTEGRITY-1.1#decompresslabelmap\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#decompresslabelmap\">decompressLabelMap</a> algorithm,\npassing the existing second element of <code>components</code> as <code>compressedLabelMap</code>."
         },
         {
           "html": "Return <em>derived proof value</em> as an object with properties set to the five,\nsix, seven, or eight elements, using the names \"bbsProof\", \"labelMap\",\n\"mandatoryIndexes\", \"selectiveIndexes\", \"presentationHeader\", and optional\n\"nym_domain\", \"pseudonym\", and/or \"lengthBBSMessages\", respectively.\nIn addition, add <var>featureOption</var> and its value to the object."
@@ -323,7 +323,7 @@
       ]
     },
     {
-      "html": "If <var>featureOption</var> equals <code>\"holder_binding_pseudonym\"</code>, the <em class=\"rfc2119\">REQUIRED</em>\nadditional inputs are <var>holder_secret</var>, <var>prover_nym</var>, and <var>proverBlind</var>, which are\nall known to the holder, and <var>nym_dofmain</var>, which is either set by the holder or\ncommunicated to the holder by the verifier.\nSee <a href=\"https://w3c.github.io/vc-di-bbs/#holder-binding-and-pseudonyms\">Holder Binding and Pseudonyms</a> for\nbackground information.",
+      "html": "If <var>featureOption</var> equals <code>\"holder_binding_pseudonym\"</code>, the <em class=\"rfc2119\">REQUIRED</em>\nadditional inputs are <var>holder_secret</var>, <var>prover_nym</var>, and <var>proverBlind</var>, which are\nall known to the holder, and <var>nym_domain</var>, which is either set by the holder or\ncommunicated to the holder by the verifier.\nSee <a href=\"https://w3c.github.io/vc-di-bbs/#holder-binding-and-pseudonyms\">Holder Binding and Pseudonyms</a> for\nbackground information.",
       "rationale": "let",
       "steps": [
         {
@@ -384,19 +384,19 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Let <var>unsecuredDocument</var> be a copy of <var>document</var> with the <code>proof</code> value removed."
+          "html": "Let <var>unsecuredDocument</var> be a copy of <var>securedDocument</var> with the <code>proof</code> value removed.\nLet <var>proof</var> be <var>securedDocument</var>.<var>proof</var>."
         },
         {
-          "html": "Initialize the <var>proofData</var> object to the result returned by the algorithm of\n<a href=\"https://w3c.github.io/vc-di-bbs/#parsederivedproofvalue\" data-matched-text=\"[[[#parsederivedproofvalue]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.4 </bdi>parseDerivedProofValue</a>.\nAt a minimum, the <var>proofData</var> object will contain the fields \n<var>bbsProof</var>, <var>labelMap</var>, <var>mandatoryIndexes</var>, <var>selectiveIndexes</var>, \n<var>presentationHeader</var>  and <var>featureOption</var>. It may also contain the fields \n<var>nym_domain</var>, |pseudonym, and/or <var>lengthBBSMessages</var> depending on the value\nof <var>featureOption</var>.\", respectively."
+          "html": "Initialize <var>proofData</var> to the result of the algorithm in Section\n<a href=\"https://w3c.github.io/vc-di-bbs/#parsederivedproofvalue\" data-matched-text=\"[[[#parsederivedproofvalue]]]\" class=\"sec-ref\"><bdi class=\"secno\">3.2.4 </bdi>parseDerivedProofValue</a>, passing <var>proof</var>.<var>proofValue</var>.\nAt a minimum, the <var>proofData</var> object will contain the fields \n<var>bbsProof</var>, <var>labelMap</var>, <var>mandatoryIndexes</var>, <var>selectiveIndexes</var>, \n<var>presentationHeader</var>  and <var>featureOption</var>. It may also contain the fields \n<var>nym_domain</var>, <var>pseudonym</var>, and/or <var>lengthBBSMessages</var> depending on the value\nof <var>featureOption</var>."
         },
         {
-          "html": "Initialize the <var>verifyData</var> object to the value returned by calling the \nalgorithm in Section <a data-cite=\"VC-DATA-INTEGRITY-1.1\" data-cite-frag=\"CreateVerifyData\" data-matched-text=\"[[[VC-DATA-INTEGRITY-1.1#CreateVerifyData]]]\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#CreateVerifyData\" class=\"sec-ref\">§&nbsp;<bdi class=\"secno\">4.4.4 </bdi>CreateVerifyData</a>, passing the\n<var>document</var>, <var>proofData</var>, and any custom JSON-LD API options, such as a document \nloader. \nThe <var>verifyData</var> object will contain the following fields: <var>proofHash</var>, \n<var>mandatoryHash</var>, and <var>nonMandatory</var>."
+          "html": "Set <var>proofData</var>.<var>verifierLabelMap</var> to <var>proofData</var>.<var>labelMap</var> for the\nCreateVerifyData call. Let <var>bbsProof</var>, <var>selectiveIndexes</var>,\n<var>presentationHeader</var>, <var>featureOption</var>, and, if present,\n<var>lengthBBSMessages</var> be the corresponding fields of <var>proofData</var>.\nInitialize <var>verifyData</var> to the result of the algorithm in Section\n<a data-cite=\"VC-DATA-INTEGRITY-1.1\" data-cite-frag=\"CreateVerifyData\" data-matched-text=\"[[[VC-DATA-INTEGRITY-1.1#CreateVerifyData]]]\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#CreateVerifyData\" class=\"sec-ref\">§&nbsp;<bdi class=\"secno\">4.4.4 </bdi>CreateVerifyData</a>, passing the\n<var>unsecuredDocument</var>, <var>proofData</var>, and any custom JSON-LD API options,\nsuch as a document loader."
         },
         {
           "html": "Let <var>publicKeyBytes</var> be the result of retrieving the\npublic key bytes associated with the\n<var>proof</var>.<var>verificationMethod</var> value as described in the\nData Integrity [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/vc-di-bbs/#bib-vc-data-integrity-1-1\" title=\"Verifiable Credential Data Integrity 1.1\">VC-DATA-INTEGRITY-1.1</a></cite>] specification,\n<a data-cite=\"vc-data-integrity-1.1#algorithms\" href=\"https://www.w3.org/TR/vc-data-integrity-1.1/#algorithms\">\nSection 4: Retrieve Verification Method</a>."
         },
         {
-          "html": "Initialize <var>bbsHeader</var> to the concatenation of <var>proofHash</var> and <var>mandatoryHash</var>\nin that order. Initialize <var>disclosedMessages</var> to an array of byte arrays\nobtained from the UTF-8 encoding of the elements of the <var>nonMandatory</var> array."
+          "html": "Initialize <var>bbsHeader</var> to the concatenation of <var>verifyData</var>.<var>proofHash</var>\nand <var>verifyData</var>.<var>mandatoryHash</var> in that order. Initialize <var>disclosedMessages</var>\nto an array of byte arrays obtained from the UTF-8 encoding of the elements\nof <var>verifyData</var>.<var>nonMandatory</var>."
         },
         {
           "html": "Initialize <var>verified</var> to the result of applying the verification\nalgorithm below, depending the <var>featureOption</var> value.",
@@ -414,7 +414,7 @@
           ]
         },
         {
-          "html": "Return a <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verification-result\" class=\"internalDFN\" id=\"ref-for-dfn-verification-result-1\">verification result</a> with <a data-link-type=\"dfn\" data-link-for=\"struct\" data-xref-for=\"struct\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"struct-item\" href=\"https://infra.spec.whatwg.org/#struct-item\">items</a>:\n              <dl data-link-for=\"verification result\">\n                <dt><a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verified\" class=\"internalDFN\" id=\"ref-for-dfn-verified-2\">verified</a></dt>\n                <dd><var>verified</var></dd>\n                <dt><a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verifieddocument\" class=\"internalDFN\" id=\"ref-for-dfn-verifieddocument-1\">verifiedDocument</a></dt>\n                <dd>\n<var>unsecuredDocument</var> if <var>verified</var> is <code>true</code>, otherwise\n<a data-cite=\"INFRA#nulls\" href=\"https://infra.spec.whatwg.org/#nulls\">Null</a>\n                </dd>\n              </dl>"
+          "html": "Return a <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verification-result\" class=\"internalDFN\" id=\"ref-for-dfn-verification-result-1\">verification result</a> with <a data-link-type=\"dfn\" data-link-for=\"struct\" data-xref-for=\"struct\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"struct-item\" href=\"https://infra.spec.whatwg.org/#struct-item\">items</a>:\n              <dl data-link-for=\"verification result\">\n                <dt><a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verified\" class=\"internalDFN\" id=\"ref-for-dfn-verified-2\">verified</a></dt>\n                <dd><var>verified</var></dd>\n                <dt><a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/vc-di-bbs/#dfn-verifieddocument\" class=\"internalDFN\" id=\"ref-for-dfn-verifieddocument-1\">verifiedDocument</a></dt>\n                <dd>\n<var>unsecuredDocument</var> if <var>verified</var> is <code>true</code>, otherwise\n<a data-cite=\"INFRA#nulls\" href=\"https://infra.spec.whatwg.org/#nulls\">Null</a>\n                </dd>\n              </dl>"
         }
       ]
     }

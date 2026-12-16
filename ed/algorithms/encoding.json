@@ -7,7 +7,7 @@
     {
       "name": "I/O queue/read",
       "href": "https://encoding.spec.whatwg.org/#concept-stream-read",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-stream-read\">read</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item④\">item</a> from an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑤\">I/O queue</a> <var>ioQueue</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-stream-read\">read</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item④\">item</a> from\n<var>ioQueue</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑤\">I/O queue</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -23,7 +23,7 @@
     },
     {
       "name": "I/O queue/read items",
-      "html": "To <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream-read\" id=\"ref-for-concept-stream-read①\">read</a> a number <var>number</var> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑤\">items</a> from\n<var>ioQueue</var>:",
+      "html": "To <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream-read\" id=\"ref-for-concept-stream-read①\">read</a> <var>number</var> (a number) <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑤\">items</a> from\n<var>ioQueue</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -49,7 +49,7 @@
     {
       "name": "I/O queue/peek",
       "href": "https://encoding.spec.whatwg.org/#i-o-queue-peek",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"i-o-queue-peek\">peek</dfn> a number <var>number</var> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑥\">items</a>\nfrom an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑥\">I/O queue</a> <var>ioQueue</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"i-o-queue-peek\">peek</dfn> <var>number</var> (a number) <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑥\">items</a>\nfrom <var>ioQueue</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑥\">I/O queue</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -78,18 +78,18 @@
     {
       "name": "I/O queue/push",
       "href": "https://encoding.spec.whatwg.org/#concept-stream-push",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-stream-push\">push</dfn> an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑦\">item</a>\n<var>item</var> to an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑦\">I/O queue</a> <var>ioQueue</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"I/O queue\" data-dfn-type=\"dfn\" data-export=\"\" id=\"concept-stream-push\">push</dfn> <var>item</var> to\n<var>ioQueue</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream⑦\">I/O queue</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "If the last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑧\">item</a> in <var>ioQueue</var> is <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream⑧\">end-of-queue</a>:",
+          "html": "If the last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑦\">item</a> in <var>ioQueue</var> is <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream⑧\">end-of-queue</a>:",
           "rationale": "if",
           "steps": [
             {
               "html": "<p>If <var>item</var> is <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream⑨\">end-of-queue</a>, do nothing.\n\n   </p>"
             },
             {
-              "html": "<p>Otherwise, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-insert\" id=\"ref-for-list-insert\">insert</a> <var>item</var> before the last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑨\">item</a> in\n   <var>ioQueue</var>.\n  </p>"
+              "html": "<p>Otherwise, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-insert\" id=\"ref-for-list-insert\">insert</a> <var>item</var> before the last <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item⑧\">item</a> in\n   <var>ioQueue</var>.\n  </p>"
             }
           ]
         },
@@ -101,21 +101,21 @@
     {
       "name": "to I/O queue/convert",
       "href": "https://encoding.spec.whatwg.org/#to-i-o-queue-convert",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"to I/O queue\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"to-i-o-queue-convert\">convert</dfn> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④\">list</a>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string①\">string</a>, or\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①\">byte sequence</a> <var>input</var> into an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①②\">I/O queue</a>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"to I/O queue\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"to-i-o-queue-convert\">convert</dfn> <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④\">list</a>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string①\">string</a>,\nor a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①\">byte sequence</a>) into an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①②\">I/O queue</a>:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert\">Assert</a>: <var>input</var> is not a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤\">list</a> or it does not\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain①\">contain</a> <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream①④\">end-of-queue</a>.\n\n </p>"
         },
         {
-          "html": "<p>Return an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①③\">I/O queue</a> containing the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①③\">items</a> in <var>input</var>,\n in order, followed by <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream①⑤\">end-of-queue</a>.\n</p>"
+          "html": "<p>Return an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①③\">I/O queue</a> containing the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①②\">items</a> in <var>input</var>,\n in order, followed by <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#end-of-stream\" id=\"ref-for-end-of-stream①⑤\">end-of-queue</a>.\n</p>"
         }
       ]
     },
     {
       "name": "create a Uint8Array object",
       "href": "https://encoding.spec.whatwg.org/#create-a-uint8array-object",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-uint8array-object\">create a <code>Uint8Array</code> object</dfn>, given an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑤\">I/O queue</a>\n<var>ioQueue</var> and a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/multipage/executable-code-and-execution-contexts.html#realm\" id=\"ref-for-realm\">realm</a> <var>realm</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-uint8array-object\">create a <code>Uint8Array</code> object</dfn>, given <var>ioQueue</var> (an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑤\">I/O queue</a>) and <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/multipage/executable-code-and-execution-contexts.html#realm\" id=\"ref-for-realm\">realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -129,7 +129,7 @@
     {
       "name": "process a queue",
       "href": "https://encoding.spec.whatwg.org/#concept-encoding-run",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"process a queue|processing a queue\" data-noexport=\"\" id=\"concept-encoding-run\">process a queue</dfn>\ngiven an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding⑦\">encoding</a>’s <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#decoder\" id=\"ref-for-decoder②\">decoder</a> or <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder④\">encoder</a> instance\n<var>encoderDecoder</var>, <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑦\">I/O queue</a> <var>input</var>, <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑧\">I/O queue</a>\n<var>output</var>, and <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode③\">error mode</a> <var>mode</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"process a queue|processing a queue\" data-noexport=\"\" id=\"concept-encoding-run\">process a queue</dfn>\ngiven <var>encoderDecoder</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding⑦\">encoding</a>’s <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#decoder\" id=\"ref-for-decoder②\">decoder</a> or\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder④\">encoder</a> instance), <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑦\">I/O queue</a>), <var>output</var> (an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑧\">I/O queue</a>), and <var>mode</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode③\">error mode</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -149,7 +149,7 @@
     {
       "name": "process an item",
       "href": "https://encoding.spec.whatwg.org/#concept-encoding-process",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"process an item|processing an item\" data-noexport=\"\" id=\"concept-encoding-process\">process an item</dfn>\ngiven an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑥\">item</a> <var>item</var>, <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding⑧\">encoding</a>’s <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder⑤\">encoder</a> or\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#decoder\" id=\"ref-for-decoder③\">decoder</a> instance <var>encoderDecoder</var>, <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑨\">I/O queue</a> <var>input</var>,\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream②⓪\">I/O queue</a> <var>output</var>, and <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode④\">error mode</a> <var>mode</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"process an item|processing an item\" data-noexport=\"\" id=\"concept-encoding-process\">process an item</dfn>\ngiven <var>item</var>, <var>encoderDecoder</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding⑧\">encoding</a>’s <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder⑤\">encoder</a>\nor <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#decoder\" id=\"ref-for-decoder③\">decoder</a> instance), <var>input</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream①⑨\">I/O queue</a>), <var>output</var>\n(an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream②⓪\">I/O queue</a>), and <var>mode</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode④\">error mode</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -177,7 +177,7 @@
           ]
         },
         {
-          "html": "Otherwise, if <var>result</var> is one or more <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑦\">items</a>:",
+          "html": "Otherwise, if <var>result</var> is one or more <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-item\" id=\"ref-for-list-item①⑤\">items</a>:",
           "rationale": "assert",
           "steps": [
             {
@@ -219,7 +219,7 @@
     {
       "name": "get an encoding",
       "href": "https://encoding.spec.whatwg.org/#concept-encoding-get",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get an encoding|getting an encoding\" id=\"concept-encoding-get\">get an encoding</dfn>\nfrom a string <var>label</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get an encoding|getting an encoding\" id=\"concept-encoding-get\">get an encoding</dfn>\nfrom <var>label</var> (a string):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -233,7 +233,7 @@
     {
       "name": "get an output encoding",
       "href": "https://encoding.spec.whatwg.org/#get-an-output-encoding",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-an-output-encoding\">get an output encoding</dfn> from an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding①⑨\">encoding</a>\n<var>encoding</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-an-output-encoding\">get an output encoding</dfn> from <var>encoding</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding①⑨\">encoding</a>):",
       "rationale": "if",
       "steps": [
         {
@@ -315,7 +315,7 @@
     {
       "name": "UTF-8 decode",
       "href": "https://encoding.spec.whatwg.org/#utf-8-decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode\">UTF-8 decode</dfn> an I/O queue of bytes <var>ioQueue</var> given an optional I/O\nqueue of scalar values <var>output</var> (default « »):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode\">UTF-8 decode</dfn> <var>ioQueue</var> (an I/O queue of bytes) given\n<var>output</var> (an I/O queue of scalar values) with default « »:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -335,7 +335,7 @@
     {
       "name": "UTF-8 decode without BOM",
       "href": "https://encoding.spec.whatwg.org/#utf-8-decode-without-bom",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode-without-bom\">UTF-8 decode without BOM</dfn> an I/O queue of bytes <var>ioQueue</var> given an\noptional I/O queue of scalar values <var>output</var> (default « »):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode-without-bom\">UTF-8 decode without BOM</dfn> <var>ioQueue</var> (an I/O queue of bytes) given\n<var>output</var> (an I/O queue of scalar values) with default « »:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -349,7 +349,7 @@
     {
       "name": "UTF-8 decode without BOM or fail",
       "href": "https://encoding.spec.whatwg.org/#utf-8-decode-without-bom-or-fail",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode-without-bom-or-fail\">UTF-8 decode without BOM or fail</dfn> an I/O queue of bytes <var>ioQueue</var>\ngiven an optional I/O queue of scalar values <var>output</var> (default « »):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-decode-without-bom-or-fail\">UTF-8 decode without BOM or fail</dfn> <var>ioQueue</var> (an I/O queue of bytes)\ngiven <var>output</var> (an I/O queue of scalar values) with default « »:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -366,13 +366,13 @@
     {
       "name": "UTF-8 encode",
       "href": "https://encoding.spec.whatwg.org/#utf-8-encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-encode\">UTF-8 encode</dfn> an I/O queue of scalar values <var>ioQueue</var> given an\noptional I/O queue of bytes <var>output</var> (default « »), return the result of\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encode\" id=\"ref-for-encode②\">encoding</a> <var>ioQueue</var> with encoding <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①⓪\">UTF-8</a> and <var>output</var>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"utf-8-encode\">UTF-8 encode</dfn> <var>ioQueue</var> (an I/O queue of scalar values) given\n<var>output</var> (an I/O queue of bytes) with default « », return the result of\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encode\" id=\"ref-for-encode②\">encoding</a> <var>ioQueue</var> with encoding <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①⓪\">UTF-8</a> and <var>output</var>.",
       "rationale": "To <dfn>"
     },
     {
       "name": "decode",
       "href": "https://encoding.spec.whatwg.org/#decode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"decode\">decode</dfn> an I/O queue of bytes <var>ioQueue</var> given a fallback encoding\n<var>encoding</var> and an optional I/O queue of scalar values <var>output</var> (default « »):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"decode\">decode</dfn> <var>ioQueue</var> (an I/O queue of bytes) given <var>encoding</var>\n(an encoding) and <var>output</var> (an I/O queue of scalar values) with default « »:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -401,7 +401,7 @@
     {
       "name": "BOM sniff",
       "href": "https://encoding.spec.whatwg.org/#bom-sniff",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"bom-sniff\">BOM sniff</dfn> an I/O queue of bytes <var>ioQueue</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"bom-sniff\">BOM sniff</dfn> <var>ioQueue</var> (an I/O queue of bytes):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -415,7 +415,7 @@
     {
       "name": "encode",
       "href": "https://encoding.spec.whatwg.org/#encode",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"encode\">encode</dfn> an I/O queue of scalar values <var>ioQueue</var> given an encoding\n<var>encoding</var> and an optional I/O queue of bytes <var>output</var> (default « »):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"encode\">encode</dfn> <var>ioQueue</var> (an I/O queue of scalar values) given\n<var>encoding</var> (an encoding) and <var>output</var> (an I/O queue of bytes) with default « »:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -432,7 +432,7 @@
     {
       "name": "get an encoder",
       "href": "https://encoding.spec.whatwg.org/#get-an-encoder",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get an encoder|getting an encoder\" id=\"get-an-encoder\">get an encoder</dfn> from an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②⑥\">encoding</a> <var>encoding</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"get an encoder|getting an encoder\" id=\"get-an-encoder\">get an encoder</dfn> from\n<var>encoding</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②⑥\">encoding</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -446,7 +446,7 @@
     {
       "name": "encode or fail",
       "href": "https://encoding.spec.whatwg.org/#encode-or-fail",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"encode-or-fail\">encode or fail</dfn> an I/O queue of scalar values <var>ioQueue</var> given an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder①⓪\">encoder</a> instance <var>encoder</var> and an I/O queue of bytes <var>output</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"encode-or-fail\">encode or fail</dfn> <var>ioQueue</var> (an I/O queue of scalar values) given\n<var>encoder</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoder\" id=\"ref-for-encoder①⓪\">encoder</a> instance) and <var>output</var> (an I/O queue of bytes):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -466,7 +466,7 @@
     {
       "name": "serialize I/O queue",
       "href": "https://encoding.spec.whatwg.org/#concept-td-serialize",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-td-serialize\">serialize I/O queue</dfn> algorithm, given a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecodercommon\" id=\"ref-for-textdecodercommon②\">TextDecoderCommon</a></code> <var>decoder</var> and an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream②②\">I/O queue</a> of scalar values\n<var>ioQueue</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"concept-td-serialize\">serialize I/O queue</dfn> algorithm, given <var>decoder</var>\n(a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecodercommon\" id=\"ref-for-textdecodercommon②\">TextDecoderCommon</a></code>) and <var>ioQueue</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream②②\">I/O queue</a> of scalar values),\nruns these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -697,7 +697,7 @@
     {
       "name": "set up a text decoder stream",
       "href": "https://encoding.spec.whatwg.org/#set-up-a-text-decoder-stream",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-up-a-text-decoder-stream\">set up a text decoder stream</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑤\">TextDecoderStream</a></code> object\n<var>stream</var>, an optional <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②⑧\">encoding</a> <var>encoding</var> (default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①⑧\">UTF-8</a>), an optional\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode⑥\">error mode</a> <var>errorMode</var> (default \"<code>replacement</code>\"), and an optional\nboolean <var>ignoreBOM</var> (default false):",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"set-up-a-text-decoder-stream\">set up a text decoder stream</dfn> given <var>stream</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑤\">TextDecoderStream</a></code> object), <var>encoding</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#encoding\" id=\"ref-for-encoding②⑧\">encoding</a>) with default <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#utf-8\" id=\"ref-for-utf-8①⑧\">UTF-8</a>,\n<var>errorMode</var> (an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#error-mode\" id=\"ref-for-error-mode⑥\">error mode</a>) with default \"<code>replacement</code>\", and\n<var>ignoreBOM</var> (a boolean) with default false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -738,7 +738,7 @@
     {
       "name": "decode and enqueue a chunk",
       "href": "https://encoding.spec.whatwg.org/#decode-and-enqueue-a-chunk",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"decode-and-enqueue-a-chunk\">decode and enqueue a chunk</dfn> algorithm, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑥\">TextDecoderStream</a></code> object\n<var>decoder</var> and a <var>chunk</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"decode-and-enqueue-a-chunk\">decode and enqueue a chunk</dfn> algorithm, given <var>decoder</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑥\">TextDecoderStream</a></code> object) and <var>chunk</var>, runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -785,7 +785,7 @@
     {
       "name": "flush and enqueue",
       "href": "https://encoding.spec.whatwg.org/#flush-and-enqueue",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"flush-and-enqueue\">flush and enqueue</dfn> algorithm, which handles the end of data from the input\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#readablestream\" id=\"ref-for-readablestream①\">ReadableStream</a></code> object, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑦\">TextDecoderStream</a></code> object <var>decoder</var>, runs these\nsteps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"flush-and-enqueue\">flush and enqueue</dfn> algorithm, which handles the end of data from the input\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#readablestream\" id=\"ref-for-readablestream①\">ReadableStream</a></code> object, given <var>decoder</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textdecoderstream\" id=\"ref-for-textdecoderstream⑦\">TextDecoderStream</a></code> object), runs these\nsteps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -852,7 +852,7 @@
     {
       "name": "encode and enqueue a chunk",
       "href": "https://encoding.spec.whatwg.org/#encode-and-enqueue-a-chunk",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"encode-and-enqueue-a-chunk\">encode and enqueue a chunk</dfn> algorithm, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑦\">TextEncoderStream</a></code> object\n<var>encoder</var> and <var>chunk</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"encode-and-enqueue-a-chunk\">encode and enqueue a chunk</dfn> algorithm, given <var>encoder</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑦\">TextEncoderStream</a></code> object) and <var>chunk</var>, runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -908,7 +908,7 @@
     {
       "name": "convert code unit to scalar value",
       "href": "https://encoding.spec.whatwg.org/#convert-code-unit-to-scalar-value",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-code-unit-to-scalar-value\">convert code unit to scalar value</dfn> algorithm, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑧\">TextEncoderStream</a></code> object\n<var>encoder</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-unit\" id=\"ref-for-code-unit②\">code unit</a> <var>item</var>, and an <a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream③⑤\">I/O queue</a> of code units\n<var>input</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"convert-code-unit-to-scalar-value\">convert code unit to scalar value</dfn> algorithm, given <var>encoder</var> (a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑧\">TextEncoderStream</a></code> object), <var>item</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#code-unit\" id=\"ref-for-code-unit②\">code unit</a>), and <var>input</var> (an\n<a data-link-type=\"dfn\" href=\"https://encoding.spec.whatwg.org/#concept-stream\" id=\"ref-for-concept-stream③⑤\">I/O queue</a> of code units), runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -946,7 +946,7 @@
     {
       "name": "encode and flush",
       "href": "https://encoding.spec.whatwg.org/#encode-and-flush",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"encode-and-flush\">encode and flush</dfn> algorithm, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑨\">TextEncoderStream</a></code> object\n<var>encoder</var>, runs these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"encode-and-flush\">encode and flush</dfn> algorithm, given <var>encoder</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://encoding.spec.whatwg.org/#textencoderstream\" id=\"ref-for-textencoderstream⑨\">TextEncoderStream</a></code>\nobject), runs these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
