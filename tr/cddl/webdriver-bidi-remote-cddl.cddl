@@ -174,7 +174,8 @@ BrowserCommand = (
   browser.GetUserContexts //
   browser.RemoveUserContext //
   browser.SetClientWindowState //
-  browser.SetDownloadBehavior
+  browser.SetDownloadBehavior //
+  browser.SetFileDialogBehavior
 )
 
 browser.ClientWindow = text;
@@ -276,6 +277,32 @@ browser.DownloadBehaviorAllowed = (
 
 browser.DownloadBehaviorDenied = (
   type: "denied"
+)
+
+browser.SetFileDialogBehavior = (
+  method: "browser.setFileDialogBehavior",
+  params: browser.SetFileDialogBehaviorParameters
+)
+
+browser.SetFileDialogBehaviorParameters = {
+  fileDialogBehavior: browser.FileDialogBehavior / null,
+  ? userContexts: [+browser.UserContext]
+}
+
+browser.FileDialogBehavior = {
+  (
+    browser.FileDialogBehaviorAccept //
+    browser.FileDialogBehaviorDismiss
+  )
+}
+
+browser.FileDialogBehaviorAccept = (
+  type: "accept",
+  paths: [+text]
+)
+
+browser.FileDialogBehaviorDismiss = (
+  type: "dismiss"
 )
 
 BrowsingContextCommand = (

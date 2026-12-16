@@ -22,6 +22,47 @@
       ]
     },
     {
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/paint-timing/#dom-painttimingmixin-painttime\" id=\"ref-for-dom-painttimingmixin-painttime②\">paintTime</a></code> attribute’s getter steps are:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this\">this</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info\">paint timing info</a> is null, return 0.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①\">this</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info①\">paint timing info</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-rendering-update-end-time\" id=\"ref-for-paint-timing-info-rendering-update-end-time\">rendering update end time</a>.</p>"
+        }
+      ]
+    },
+    {
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/paint-timing/#dom-painttimingmixin-presentationtime\" id=\"ref-for-dom-painttimingmixin-presentationtime③\">presentationTime</a></code> attribute’s getter steps are:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②\">this</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info②\">paint timing info</a> is null, return null.</p>"
+        },
+        {
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③\">this</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info③\">paint timing info</a>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time\">implementation-defined presentation time</a>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "default paint timestamp",
+      "href": "https://www.w3.org/TR/paint-timing/#default-paint-timestamp",
+      "html": "To get the <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"default-paint-timestamp\">default paint timestamp</dfn> for a <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info①\">paint timing info</a> or null <var>paintTimingInfo</var>:",
+      "rationale": "if",
+      "steps": [
+        {
+          "html": "<p>If <var>paintTimingInfo</var> is null, return 0.</p>"
+        },
+        {
+          "html": "<p>If <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time①\">implementation-defined presentation time</a> is non-null, return <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time②\">implementation-defined presentation time</a>.</p>"
+        },
+        {
+          "html": "<p>Return <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-rendering-update-end-time\" id=\"ref-for-paint-timing-info-rendering-update-end-time①\">rendering update end time</a>.</p>"
+        }
+      ]
+    },
+    {
       "name": "image element loaded",
       "href": "https://www.w3.org/TR/paint-timing/#process-an-image-that-finished-loading",
       "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"process-an-image-that-finished-loading\">process an image that finished loading</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element①②\">Element</a></code> <var>element</var> and an <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/images.html#image-request\" id=\"ref-for-image-request⑨\">image request</a> <var>imageRequest</var>:",
@@ -184,7 +225,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info③\">paint timing info</a> to <var>paintTimingInfo</var>.</p>"
+              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info⑤\">paint timing info</a> to <var>paintTimingInfo</var>.</p>"
             },
             {
               "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-navigation-id\" id=\"ref-for-dfn-navigation-id\">navigation id</a> to <var>navigationId</var>.</p>"
@@ -214,20 +255,26 @@
           "rationale": "wait",
           "steps": [
             {
-              "html": "<p>Wait until an implementation-defined time when the current frame has been presented to the user.</p>"
+              "html": "<p>Wait until an implementation-defined time when the current frame has been presented to the user, or until presentation is aborted or cannot be measured (for example, because <var>document</var> becomes hidden or frame presentation fails).</p>"
             },
             {
-              "html": "<p>Set <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time②\">implementation-defined presentation time</a> to the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a> given <var>window</var>.</p>"
-            },
-            {
-              "html": "If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-settings-object-cross-origin-isolated-capability\" id=\"ref-for-concept-settings-object-cross-origin-isolated-capability\">cross-origin isolated capability</a> is false, then:",
-              "rationale": "wait",
+              "html": "If the current frame was presented to the user:",
+              "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Coarsen <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time③\">implementation-defined presentation time</a> to the next multiple of 4 milliseconds, or coarser.</p>"
+                  "html": "<p>Set <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time③\">implementation-defined presentation time</a> to the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a> given <var>window</var>.</p>"
                 },
                 {
-                  "html": "<p>Wait until the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time③\">current high resolution time</a> is <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time④\">implementation-defined presentation time</a>.</p>"
+                  "html": "If <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-settings-object-cross-origin-isolated-capability\" id=\"ref-for-concept-settings-object-cross-origin-isolated-capability\">cross-origin isolated capability</a> is false, then:",
+                  "rationale": "wait",
+                  "steps": [
+                    {
+                      "html": "<p>Coarsen <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time④\">implementation-defined presentation time</a> to the next multiple of 4 milliseconds, or coarser.</p>"
+                    },
+                    {
+                      "html": "<p>Wait until the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time③\">current high resolution time</a> is <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time⑤\">implementation-defined presentation time</a>.</p>"
+                    }
+                  ]
                 }
               ]
             },
