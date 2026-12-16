@@ -268,6 +268,25 @@
       ]
     },
     {
+      "id": "dom-gpudevice-features",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gpudevice-features",
+      "linkingText": [
+        "features"
+      ],
+      "type": "attribute",
+      "for": [
+        "GPUDevice"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
       "id": "dom-gpudevice-limits",
       "href": "https://gpuweb.github.io/gpuweb/#dom-gpudevice-limits",
       "linkingText": [
@@ -751,6 +770,25 @@
       ]
     },
     {
+      "id": "dom-gputextureviewdescriptor-format",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureviewdescriptor-format",
+      "linkingText": [
+        "format"
+      ],
+      "type": "dict-member",
+      "for": [
+        "GPUTextureViewDescriptor"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
       "id": "dom-gputextureviewdescriptor-dimension",
       "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureviewdescriptor-dimension",
       "linkingText": [
@@ -766,6 +804,25 @@
           "shortname": "webxr-depth-sensing-1",
           "title": "WebXR Depth Sensing Module",
           "url": "https://immersive-web.github.io/depth-sensing/"
+        }
+      ]
+    },
+    {
+      "id": "dom-gputextureviewdescriptor-usage",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureviewdescriptor-usage",
+      "linkingText": [
+        "usage"
+      ],
+      "type": "dict-member",
+      "for": [
+        "GPUTextureViewDescriptor"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
         }
       ]
     },
@@ -1001,6 +1058,26 @@
       ]
     },
     {
+      "id": "dom-gputexture-createview",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputexture-createview",
+      "linkingText": [
+        "createView(descriptor)",
+        "createView()"
+      ],
+      "type": "method",
+      "for": [
+        "GPUTexture"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
       "id": "enumdef-gputextureformat",
       "href": "https://gpuweb.github.io/gpuweb/#enumdef-gputextureformat",
       "linkingText": [
@@ -1062,6 +1139,82 @@
           "shortname": "webxr-depth-sensing-1",
           "title": "WebXR Depth Sensing Module",
           "url": "https://immersive-web.github.io/depth-sensing/"
+        }
+      ]
+    },
+    {
+      "id": "dom-gputextureformat-rgba8unorm",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureformat-rgba8unorm",
+      "linkingText": [
+        "\"rgba8unorm\""
+      ],
+      "type": "enum-value",
+      "for": [
+        "GPUTextureFormat"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
+      "id": "dom-gputextureformat-rgba8unorm-srgb",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureformat-rgba8unorm-srgb",
+      "linkingText": [
+        "\"rgba8unorm-srgb\""
+      ],
+      "type": "enum-value",
+      "for": [
+        "GPUTextureFormat"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
+      "id": "dom-gputextureformat-bgra8unorm",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureformat-bgra8unorm",
+      "linkingText": [
+        "\"bgra8unorm\""
+      ],
+      "type": "enum-value",
+      "for": [
+        "GPUTextureFormat"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
+        }
+      ]
+    },
+    {
+      "id": "dom-gputextureformat-bgra8unorm-srgb",
+      "href": "https://gpuweb.github.io/gpuweb/#dom-gputextureformat-bgra8unorm-srgb",
+      "linkingText": [
+        "\"bgra8unorm-srgb\""
+      ],
+      "type": "enum-value",
+      "for": [
+        "GPUTextureFormat"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
         }
       ]
     },
@@ -2323,6 +2476,25 @@
           "shortname": "webxr-depth-sensing-1",
           "title": "WebXR Depth Sensing Module",
           "url": "https://immersive-web.github.io/depth-sensing/"
+        }
+      ]
+    },
+    {
+      "id": "core-features-and-limits",
+      "href": "https://gpuweb.github.io/gpuweb/#core-features-and-limits",
+      "linkingText": [
+        "\"core-features-and-limits\""
+      ],
+      "type": "enum-value",
+      "for": [
+        "GPUFeatureName"
+      ],
+      "access": "public",
+      "referencedBy": [
+        {
+          "shortname": "webxr-webgpu-binding",
+          "title": "WebXR/WebGPU Binding Module - Level 1",
+          "url": "https://immersive-web.github.io/webxr-webgpu-binding/"
         }
       ]
     },

@@ -55,6 +55,9 @@
         "specShortname": "streams"
       },
       "https://w3c.github.io/element-timing/": {
+        "anchors": [
+          "sec-security"
+        ],
         "specShortname": "element-timing"
       },
       "https://w3c.github.io/event-timing/": {
@@ -64,6 +67,9 @@
         "specShortname": "hr-time-3"
       },
       "https://w3c.github.io/paint-timing/": {
+        "anchors": [
+          "sec-security"
+        ],
         "specShortname": "paint-timing"
       },
       "https://w3c.github.io/performance-timeline/": {
@@ -215,8 +221,7 @@
         "anchors": [
           "timing-eligible",
           "painttimingmixin",
-          "default-paint-timestamp",
-          "painttimingmixin-paint-timing-info",
+          "dom-painttimingmixin-rendertime",
           "exposed-for-paint-timing",
           "paint-timing-info",
           "pending-image-record",
@@ -225,7 +230,10 @@
           "pending-image-record-element",
           "pending-image-record-request",
           "pending-image-record-loadtime",
-          "set-of-owned-text-nodes"
+          "set-of-owned-text-nodes",
+          "painttimingmixin-paint-timing-info",
+          "dom-painttimingmixin-painttime",
+          "dom-painttimingmixin-presentationtime"
         ],
         "specShortname": "paint-timing"
       },

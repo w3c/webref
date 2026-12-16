@@ -6,7 +6,7 @@
       "title": "Paint Timing",
       "url": "https://www.w3.org/TR/paint-timing/"
     },
-    "fragment": "[Exposed=Window]\ninterface mixin PaintTimingMixin {\n    readonly attribute DOMHighResTimeStamp paintTime;\n    readonly attribute DOMHighResTimeStamp? presentationTime;\n};",
+    "fragment": "[Exposed=Window]\ninterface mixin PaintTimingMixin {\n    readonly attribute DOMHighResTimeStamp paintTime;\n    readonly attribute DOMHighResTimeStamp? presentationTime;\n    readonly attribute DOMHighResTimeStamp renderTime;\n};",
     "href": "https://w3c.github.io/paint-timing/#painttimingmixin"
   },
   "extended": [],
