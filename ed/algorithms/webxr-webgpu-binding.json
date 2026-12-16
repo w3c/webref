@@ -31,14 +31,29 @@
     {
       "name": "create an XR GPU texture descriptor",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#create-an-xr-gpu-texture-descriptor",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-xr-gpu-texture-descriptor\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">create an XR GPU texture descriptor</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding⑥\">XRGPUBinding</a></code> <var>binding</var>, positive\nintegers <var>width</var>, <var>height</var>, <var>arrayLayerCount</var>, and <var>mipLevelCount</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#enumdef-gputextureformat\" id=\"ref-for-enumdef-gputextureformat①\">GPUTextureFormat</a></code> <var>format</var>,\nand <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#typedefdef-gputextureusageflags\" id=\"ref-for-typedefdef-gputextureusageflags①\">GPUTextureUsageFlags</a></code> <var>usage</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-an-xr-gpu-texture-descriptor\">create an XR GPU texture descriptor</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding⑥\">XRGPUBinding</a></code> <var>binding</var>, positive\nintegers <var>width</var>, <var>height</var>, <var>arrayLayerCount</var>, and <var>mipLevelCount</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#enumdef-gputextureformat\" id=\"ref-for-enumdef-gputextureformat①\">GPUTextureFormat</a></code> <var>format</var>,\nand <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#typedefdef-gputextureusageflags\" id=\"ref-for-typedefdef-gputextureusageflags①\">GPUTextureUsageFlags</a></code> <var>usage</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>descriptor</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor①\">GPUTextureDescriptor</a></code> with the following members:</p>\n      <ul>\n       <li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-size\" id=\"ref-for-dom-gputexturedescriptor-size⑨\">size</a></code> set to a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#typedefdef-gpuextent3d\" id=\"ref-for-typedefdef-gpuextent3d\">GPUExtent3D</a></code> whose width is <var>width</var>, height is <var>height</var>, and depth or array layer count is <var>arrayLayerCount</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-miplevelcount\" id=\"ref-for-dom-gputexturedescriptor-miplevelcount③\">mipLevelCount</a></code> set to <var>mipLevelCount</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-samplecount\" id=\"ref-for-dom-gputexturedescriptor-samplecount\">sampleCount</a></code> set to <code>1</code>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-dimension\" id=\"ref-for-dom-gputexturedescriptor-dimension③\">dimension</a></code> set to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedimension-2d\" id=\"ref-for-dom-gputexturedimension-2d\">\"2d\"</a></code>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-format\" id=\"ref-for-dom-gputexturedescriptor-format③\">format</a></code> set to <var>format</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-usage\" id=\"ref-for-dom-gputexturedescriptor-usage③\">usage</a></code> set to <var>usage</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-viewformats\" id=\"ref-for-dom-gputexturedescriptor-viewformats\">viewFormats</a></code> set to an empty sequence.</p>\n      </li></ul>"
+          "html": "<p>Let <var>viewFormats</var> be an empty sequence.</p>"
         },
         {
-          "html": "<p>If <var>descriptor</var> would not satisfy the validation requirements for\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gpudevice-createtexture\" id=\"ref-for-dom-gpudevice-createtexture①\">createTexture()</a></code> when invoked on <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①\">device</a>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror\">NotSupportedError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException\">DOMException</a></code>.</p>"
+          "html": "If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①\">device</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gpudevice-features\" id=\"ref-for-dom-gpudevice-features\">features</a></code> contains\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#core-features-and-limits\" id=\"ref-for-core-features-and-limits①\">\"core-features-and-limits\"</a></code>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>format</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputextureformat-rgba8unorm\" id=\"ref-for-dom-gputextureformat-rgba8unorm①\">\"rgba8unorm\"</a></code>, set <var>viewFormats</var> to a sequence containing\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputextureformat-rgba8unorm-srgb\" id=\"ref-for-dom-gputextureformat-rgba8unorm-srgb\">\"rgba8unorm-srgb\"</a></code>.</p>"
+            },
+            {
+              "html": "<p>Otherwise, if <var>format</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputextureformat-bgra8unorm\" id=\"ref-for-dom-gputextureformat-bgra8unorm①\">\"bgra8unorm\"</a></code>, set <var>viewFormats</var> to a sequence\ncontaining <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputextureformat-bgra8unorm-srgb\" id=\"ref-for-dom-gputextureformat-bgra8unorm-srgb\">\"bgra8unorm-srgb\"</a></code>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Let <var>descriptor</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor①\">GPUTextureDescriptor</a></code> with the following members:</p>\n      <ul>\n       <li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-size\" id=\"ref-for-dom-gputexturedescriptor-size⑨\">size</a></code> set to a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#typedefdef-gpuextent3d\" id=\"ref-for-typedefdef-gpuextent3d\">GPUExtent3D</a></code> whose width is <var>width</var>, height is <var>height</var>, and depth or array layer count is <var>arrayLayerCount</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-miplevelcount\" id=\"ref-for-dom-gputexturedescriptor-miplevelcount③\">mipLevelCount</a></code> set to <var>mipLevelCount</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-samplecount\" id=\"ref-for-dom-gputexturedescriptor-samplecount\">sampleCount</a></code> set to <code>1</code>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-dimension\" id=\"ref-for-dom-gputexturedescriptor-dimension③\">dimension</a></code> set to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedimension-2d\" id=\"ref-for-dom-gputexturedimension-2d\">\"2d\"</a></code>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-format\" id=\"ref-for-dom-gputexturedescriptor-format③\">format</a></code> set to <var>format</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-usage\" id=\"ref-for-dom-gputexturedescriptor-usage③\">usage</a></code> set to <var>usage</var>.</p>\n       </li><li data-md=\"\">\n        <p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gputexturedescriptor-viewformats\" id=\"ref-for-dom-gputexturedescriptor-viewformats\">viewFormats</a></code> set to <var>viewFormats</var>.</p>\n      </li></ul>"
+        },
+        {
+          "html": "<p>If <var>descriptor</var> would not satisfy the validation requirements for\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#dom-gpudevice-createtexture\" id=\"ref-for-dom-gpudevice-createtexture①\">createTexture()</a></code> when invoked on <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device②\">device</a>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror\">NotSupportedError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return <var>descriptor</var>.</p>"
@@ -48,7 +63,7 @@
     {
       "name": "allocate WebGPU layer texture sets",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#allocate-webgpu-layer-texture-sets",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-webgpu-layer-texture-sets\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">allocate WebGPU layer texture sets</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding⑦\">XRGPUBinding</a></code> <var>binding</var>, a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor②\">GPUTextureDescriptor</a></code> <var>colorDescriptor</var>, a nullable <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor③\">GPUTextureDescriptor</a></code>\n<var>depthStencilDescriptor</var>, and a nullable <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor④\">GPUTextureDescriptor</a></code> <var>motionVectorDescriptor</var>, the user\nagent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-webgpu-layer-texture-sets\">allocate WebGPU layer texture sets</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding⑦\">XRGPUBinding</a></code> <var>binding</var>, a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor②\">GPUTextureDescriptor</a></code> <var>colorDescriptor</var>, a nullable <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor③\">GPUTextureDescriptor</a></code>\n<var>depthStencilDescriptor</var>, and a nullable <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gputexturedescriptor\" id=\"ref-for-gputexturedescriptor④\">GPUTextureDescriptor</a></code> <var>motionVectorDescriptor</var>, the user\nagent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -65,13 +80,13 @@
               "html": "<p>Let <var>textureSet</var> be a new <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-layer-texture-set\" id=\"ref-for-webgpu-layer-texture-set\">WebGPU layer texture set</a>.</p>"
             },
             {
-              "html": "<p>Allocate <var>textureSet</var>’s color resource using <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device②\">device</a> with the\nstorage properties described by <var>colorDescriptor</var>.</p>"
+              "html": "<p>Allocate <var>textureSet</var>’s color resource using <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device③\">device</a> with the\nstorage properties described by <var>colorDescriptor</var>.</p>"
             },
             {
-              "html": "<p>If <var>depthStencilDescriptor</var> is not <code>null</code>, allocate <var>textureSet</var>’s depth-stencil resource\nusing <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device③\">device</a> with the storage properties described by\n<var>depthStencilDescriptor</var>. Otherwise, set its depth-stencil resource to <code>null</code>.</p>"
+              "html": "<p>If <var>depthStencilDescriptor</var> is not <code>null</code>, allocate <var>textureSet</var>’s depth-stencil resource\nusing <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device④\">device</a> with the storage properties described by\n<var>depthStencilDescriptor</var>. Otherwise, set its depth-stencil resource to <code>null</code>.</p>"
             },
             {
-              "html": "<p>If <var>motionVectorDescriptor</var> is not <code>null</code>, allocate <var>textureSet</var>’s motion vector resource\nusing <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device④\">device</a> with the storage properties described by\n<var>motionVectorDescriptor</var>. Otherwise, set its motion vector resource to <code>null</code>.</p>"
+              "html": "<p>If <var>motionVectorDescriptor</var> is not <code>null</code>, allocate <var>textureSet</var>’s motion vector resource\nusing <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑤\">device</a> with the storage properties described by\n<var>motionVectorDescriptor</var>. Otherwise, set its motion vector resource to <code>null</code>.</p>"
             },
             {
               "html": "<p>If the user agent was unable to allocate any resource for <var>textureSet</var>, release every\nresource allocated by these steps and throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#operationerror\" id=\"ref-for-operationerror\">OperationError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①\">DOMException</a></code>.</p>"
@@ -92,7 +107,7 @@
     {
       "name": "acquire WebGPU textures",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#acquire-webgpu-textures",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"acquire-webgpu-textures\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">acquire WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑥\">WebGPU-backed layer</a> <var>layer</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe①\">XRFrame</a></code>\n<var>frame</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"acquire-webgpu-textures\">acquire WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑥\">WebGPU-backed layer</a> <var>layer</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe①\">XRFrame</a></code>\n<var>frame</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -145,7 +160,7 @@
     {
       "name": "expire WebGPU textures",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#expire-the-webgpu-textures",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"expire-the-webgpu-textures\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">expire the WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑦\">WebGPU-backed layer</a> <var>layer</var>, the user agent MUST\nrun the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"expire-the-webgpu-textures\">expire the WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑦\">WebGPU-backed layer</a> <var>layer</var>, the user agent MUST\nrun the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -171,7 +186,7 @@
     {
       "name": "release WebGPU textures",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#release-the-webgpu-textures",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"release-the-webgpu-textures\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">release the WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑧\">WebGPU-backed layer</a> <var>layer</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe②\">XRFrame</a></code>\n<var>frame</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"release-the-webgpu-textures\">release the WebGPU textures</dfn> for a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#webgpu-backed-layer\" id=\"ref-for-webgpu-backed-layer⑧\">WebGPU-backed layer</a> <var>layer</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe②\">XRFrame</a></code>\n<var>frame</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -219,7 +234,7 @@
     {
       "name": "construct XRGPUBinding",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-xrgpubinding",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"XRGPUBinding(session, device)|constructor(session, device)\" id=\"dom-xrgpubinding-xrgpubinding\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>XRGPUBinding(<var>session</var>, <var>device</var>)</code></dfn> constructor MUST perform the following steps when invoked:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"XRGPUBinding(session, device)|constructor(session, device)\" id=\"dom-xrgpubinding-xrgpubinding\"><code>XRGPUBinding(<var>session</var>, <var>device</var>)</code></dfn> constructor MUST perform the following steps when invoked:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -241,7 +256,7 @@
           "html": "<p>Set <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-session\" id=\"ref-for-xrgpubinding-session①\">session</a> to <var>session</var>.</p>"
         },
         {
-          "html": "<p>Set <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑦\">device</a> to <var>device</var>.</p>"
+          "html": "<p>Set <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑧\">device</a> to <var>device</var>.</p>"
         },
         {
           "html": "<p>Return <var>binding</var>.</p>"
@@ -251,7 +266,7 @@
     {
       "name": "scale an XR GPU texture size",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#scale-an-xr-gpu-texture-size",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"scale-an-xr-gpu-texture-size\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">scale an XR GPU texture size</dfn> <var>recommendedSize</var> by a double <var>scaleFactor</var> for a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gpudevice\" id=\"ref-for-gpudevice⑨\">GPUDevice</a></code> <var>device</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"scale-an-xr-gpu-texture-size\">scale an XR GPU texture size</dfn> <var>recommendedSize</var> by a double <var>scaleFactor</var> for a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://gpuweb.github.io/gpuweb/#gpudevice\" id=\"ref-for-gpudevice⑨\">GPUDevice</a></code> <var>device</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -286,14 +301,14 @@
     {
       "name": "createProjectionLayer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-createprojectionlayer",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createProjectionLayer(init)|createProjectionLayer()\" id=\"dom-xrgpubinding-createprojectionlayer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>createProjectionLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrprojectionlayer\" id=\"ref-for-xrprojectionlayer①⓪\">XRProjectionLayer</a></code> backed by WebGPU textures.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createProjectionLayer(init)|createProjectionLayer()\" id=\"dom-xrgpubinding-createprojectionlayer\"><code>createProjectionLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrprojectionlayer\" id=\"ref-for-xrprojectionlayer①⓪\">XRProjectionLayer</a></code> backed by WebGPU textures.",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>Let <var>session</var> be <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-session\" id=\"ref-for-xrgpubinding-session②\">session</a>.</p>"
         },
         {
-          "html": "<p>Let <var>device</var> be <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑧\">device</a>.</p>"
+          "html": "<p>Let <var>device</var> be <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑨\">device</a>.</p>"
         },
         {
           "html": "<p>If <var>session</var> has <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#dom-xrsession-ended\" id=\"ref-for-dom-xrsession-ended①\">ended</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑥\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑧\">DOMException</a></code>.</p>"
@@ -426,14 +441,14 @@
     {
       "name": "validate WebGPU layer creation",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#validate-webgpu-layer-creation",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-webgpu-layer-creation\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">validate WebGPU layer creation</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding①⑦\">XRGPUBinding</a></code> <var>binding</var>, the user agent MUST\nrun the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-webgpu-layer-creation\">validate WebGPU layer creation</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding①⑦\">XRGPUBinding</a></code> <var>binding</var>, the user agent MUST\nrun the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-session\" id=\"ref-for-xrgpubinding-session③\">session</a> has <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#dom-xrsession-ended\" id=\"ref-for-dom-xrsession-ended②\">ended</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑧\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①②\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device⑨\">device</a> has been <a data-link-type=\"dfn\" href=\"https://gpuweb.github.io/gpuweb/#destroyed\" id=\"ref-for-destroyed③\">destroyed</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑨\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①③\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①⓪\">device</a> has been <a data-link-type=\"dfn\" href=\"https://gpuweb.github.io/gpuweb/#destroyed\" id=\"ref-for-destroyed③\">destroyed</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑨\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①③\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#feature-descriptor-layers\" id=\"ref-for-feature-descriptor-layers\">layers</a> <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#feature-descriptor\" id=\"ref-for-feature-descriptor①①\">feature descriptor</a> is not enabled for <var>binding</var>’s\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-session\" id=\"ref-for-xrgpubinding-session④\">session</a>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror③\">NotSupportedError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①④\">DOMException</a></code>.</p>"
@@ -443,7 +458,7 @@
     {
       "name": "determine a WebGPU layer texture layout",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#determine-a-webgpu-layer-texture-layout",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-webgpu-layer-texture-layout\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">determine a WebGPU layer texture layout</dfn> from an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dictdef-xrgpulayerinit\" id=\"ref-for-dictdef-xrgpulayerinit⑤\">XRGPULayerInit</a></code> <var>init</var>, the user\nagent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-webgpu-layer-texture-layout\">determine a WebGPU layer texture layout</dfn> from an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dictdef-xrgpulayerinit\" id=\"ref-for-dictdef-xrgpulayerinit⑤\">XRGPULayerInit</a></code> <var>init</var>, the user\nagent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -494,7 +509,7 @@
     {
       "name": "initialize a WebGPU-backed layer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#initialize-a-webgpu-backed-layer",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"initialize-a-webgpu-backed-layer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">initialize a WebGPU-backed layer</dfn> <var>layer</var> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding①⑧\">XRGPUBinding</a></code> <var>binding</var>, an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dictdef-xrgpulayerinit\" id=\"ref-for-dictdef-xrgpulayerinit⑥\">XRGPULayerInit</a></code> <var>init</var>, non-negative integers <var>width</var> and <var>height</var>, and a positive integer\n<var>arrayLayerCount</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"initialize-a-webgpu-backed-layer\">initialize a WebGPU-backed layer</dfn> <var>layer</var> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding①⑧\">XRGPUBinding</a></code> <var>binding</var>, an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dictdef-xrgpulayerinit\" id=\"ref-for-dictdef-xrgpulayerinit⑥\">XRGPULayerInit</a></code> <var>init</var>, non-negative integers <var>width</var> and <var>height</var>, and a positive integer\n<var>arrayLayerCount</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -534,7 +549,7 @@
           "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#setting-the-space-on-a-layer\" id=\"ref-for-setting-the-space-on-a-layer\">setting the space on a layer</a> with <var>init</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpulayerinit-space\" id=\"ref-for-dom-xrgpulayerinit-space②\">space</a></code> and <var>layer</var>.</p>"
         },
         {
-          "html": "<p>Set <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrcompositionlayer-webgpu-device\" id=\"ref-for-xrcompositionlayer-webgpu-device③\">WebGPU device</a> to <var>binding</var>’s\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①⓪\">device</a>.</p>"
+          "html": "<p>Set <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrcompositionlayer-webgpu-device\" id=\"ref-for-xrcompositionlayer-webgpu-device③\">WebGPU device</a> to <var>binding</var>’s\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①①\">device</a>.</p>"
         },
         {
           "html": "<p>Set <var>layer</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dom-xrcompositionlayer-layout\" id=\"ref-for-dom-xrcompositionlayer-layout①\">layout</a></code> to <var>init</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpulayerinit-layout\" id=\"ref-for-dom-xrgpulayerinit-layout②\">layout</a></code>.</p>"
@@ -565,7 +580,7 @@
     {
       "name": "createQuadLayer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-createquadlayer",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createQuadLayer(init)|createQuadLayer()\" id=\"dom-xrgpubinding-createquadlayer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>createQuadLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrquadlayer\" id=\"ref-for-xrquadlayer③\">XRQuadLayer</a></code> backed by WebGPU textures.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createQuadLayer(init)|createQuadLayer()\" id=\"dom-xrgpubinding-createquadlayer\"><code>createQuadLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrquadlayer\" id=\"ref-for-xrquadlayer③\">XRQuadLayer</a></code> backed by WebGPU textures.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -600,7 +615,7 @@
     {
       "name": "createCylinderLayer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-createcylinderlayer",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createCylinderLayer(init)|createCylinderLayer()\" id=\"dom-xrgpubinding-createcylinderlayer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>createCylinderLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcylinderlayer\" id=\"ref-for-xrcylinderlayer③\">XRCylinderLayer</a></code> backed by WebGPU textures.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createCylinderLayer(init)|createCylinderLayer()\" id=\"dom-xrgpubinding-createcylinderlayer\"><code>createCylinderLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcylinderlayer\" id=\"ref-for-xrcylinderlayer③\">XRCylinderLayer</a></code> backed by WebGPU textures.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -638,7 +653,7 @@
     {
       "name": "createEquirectLayer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-createequirectlayer",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createEquirectLayer(init)|createEquirectLayer()\" id=\"dom-xrgpubinding-createequirectlayer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>createEquirectLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrequirectlayer\" id=\"ref-for-xrequirectlayer④\">XREquirectLayer</a></code> backed by WebGPU textures.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createEquirectLayer(init)|createEquirectLayer()\" id=\"dom-xrgpubinding-createequirectlayer\"><code>createEquirectLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrequirectlayer\" id=\"ref-for-xrequirectlayer④\">XREquirectLayer</a></code> backed by WebGPU textures.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -685,7 +700,7 @@
     {
       "name": "createCubeLayer",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-createcubelayer",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createCubeLayer(init)|createCubeLayer()\" id=\"dom-xrgpubinding-createcubelayer\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>createCubeLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcubelayer\" id=\"ref-for-xrcubelayer⑤\">XRCubeLayer</a></code> backed by WebGPU textures.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"createCubeLayer(init)|createCubeLayer()\" id=\"dom-xrgpubinding-createcubelayer\"><code>createCubeLayer(<var>init</var>)</code></dfn> method creates a new\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcubelayer\" id=\"ref-for-xrcubelayer⑤\">XRCubeLayer</a></code> backed by WebGPU textures.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -726,7 +741,7 @@
     {
       "name": "validate WebGPU subimage creation",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#validate-webgpu-subimage-creation",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-webgpu-subimage-creation\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">validate WebGPU subimage creation</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding②③\">XRGPUBinding</a></code> <var>binding</var>, an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑦\">XRCompositionLayer</a></code> <var>layer</var>, and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe⑤\">XRFrame</a></code> <var>frame</var>, the user agent MUST run the following\nsteps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-webgpu-subimage-creation\">validate WebGPU subimage creation</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding\" id=\"ref-for-xrgpubinding②③\">XRGPUBinding</a></code> <var>binding</var>, an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑦\">XRCompositionLayer</a></code> <var>layer</var>, and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe⑤\">XRFrame</a></code> <var>frame</var>, the user agent MUST run the following\nsteps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -742,10 +757,10 @@
           "html": "<p>If <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-session\" id=\"ref-for-xrcompositionlayer-session\">session</a> is not <var>session</var>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①③\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⓪\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>If <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrcompositionlayer-webgpu-device\" id=\"ref-for-xrcompositionlayer-webgpu-device④\">WebGPU device</a> is not <var>binding</var>’s\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①①\">device</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①④\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②①\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrcompositionlayer-webgpu-device\" id=\"ref-for-xrcompositionlayer-webgpu-device④\">WebGPU device</a> is not <var>binding</var>’s\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①②\">device</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①④\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②①\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①②\">device</a> has been <a data-link-type=\"dfn\" href=\"https://gpuweb.github.io/gpuweb/#destroyed\" id=\"ref-for-destroyed④\">destroyed</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑤\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②②\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpubinding-device\" id=\"ref-for-xrgpubinding-device①③\">device</a> has been <a data-link-type=\"dfn\" href=\"https://gpuweb.github.io/gpuweb/#destroyed\" id=\"ref-for-destroyed④\">destroyed</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑤\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②②\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If <var>frame</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#dom-xrframe-session\" id=\"ref-for-dom-xrframe-session\">session</a> is not <var>session</var>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑥\">InvalidStateError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②③\">DOMException</a></code>.</p>"
@@ -767,7 +782,7 @@
     {
       "name": "getSubImage",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-getsubimage",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"getSubImage(layer, frame, eye)|getSubImage(layer, frame)\" id=\"dom-xrgpubinding-getsubimage\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>getSubImage(<var>layer</var>, <var>frame</var>, <var>eye</var>)</code></dfn> method returns an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpusubimage\" id=\"ref-for-xrgpusubimage⑧\">XRGPUSubImage</a></code> for non-projection layers.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"getSubImage(layer, frame, eye)|getSubImage(layer, frame)\" id=\"dom-xrgpubinding-getsubimage\"><code>getSubImage(<var>layer</var>, <var>frame</var>, <var>eye</var>)</code></dfn> method returns an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpusubimage\" id=\"ref-for-xrgpusubimage⑧\">XRGPUSubImage</a></code> for non-projection layers.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -840,7 +855,7 @@
     {
       "name": "getViewSubImage",
       "href": "https://immersive-web.github.io/webxr-webgpu-binding/#dom-xrgpubinding-getviewsubimage",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-xrgpubinding-getviewsubimage\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>getViewSubImage(<var>layer</var>, <var>view</var>)</code></dfn> method returns an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpusubimage\" id=\"ref-for-xrgpusubimage①⓪\">XRGPUSubImage</a></code> for a specific view of a projection layer.",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRGPUBinding\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-xrgpubinding-getviewsubimage\"><code>getViewSubImage(<var>layer</var>, <var>view</var>)</code></dfn> method returns an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr-webgpu-binding/#xrgpusubimage\" id=\"ref-for-xrgpusubimage①⓪\">XRGPUSubImage</a></code> for a specific view of a projection layer.",
       "rationale": ".algorithm",
       "steps": [
         {
