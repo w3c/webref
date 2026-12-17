@@ -5,43 +5,9 @@
   },
   "algorithms": [
     {
-      "name": "initialize-model-animation-playback",
-      "href": "https://immersive-web.github.io/model-element/#initialize-model-animation-playback",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"initialize-model-animation-playback\">initialize model animation playback</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①②\">model</a></code> element\n<var>element</var>:",
-      "rationale": ".algorithm",
-      "steps": [
-        {
-          "html": "<p>If <var>element</var>’s loaded model resource contains no animation, return.</p>"
-        },
-        {
-          "html": "<p>Set the animation to its first frame and initialize playback in the paused\nstate.</p>"
-        },
-        {
-          "html": "<p>If <var>element</var> has an <code><a data-link-type=\"element-sub\" href=\"https://immersive-web.github.io/model-element/#element-attrdef-model-autoplay\" id=\"ref-for-element-attrdef-model-autoplay②\">autoplay</a></code> attribute, begin animation playback.</p>"
-        }
-      ]
-    },
-    {
-      "name": "handle-model-animation-boundary",
-      "href": "https://immersive-web.github.io/model-element/#handle-a-model-animation-boundary",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-a-model-animation-boundary\">handle a model animation boundary</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①④\">model</a></code> element\n<var>element</var>:",
-      "rationale": ".algorithm",
-      "steps": [
-        {
-          "html": "<p>If <var>element</var> has no <code><a data-link-type=\"element-sub\" href=\"https://immersive-web.github.io/model-element/#element-attrdef-model-loop\" id=\"ref-for-element-attrdef-model-loop②\">loop</a></code> attribute, pause the animation at the\nendpoint it reached and return.</p>"
-        },
-        {
-          "html": "<p>If playback is forward, seek to the animation’s beginning; otherwise, seek\nto its end.</p>"
-        },
-        {
-          "html": "<p>Continue playback with the same direction and speed.</p>"
-        }
-      ]
-    },
-    {
       "name": "determine-model-poster-frame",
       "href": "https://immersive-web.github.io/model-element/#determine-a-model-poster-frame",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-model-poster-frame\">determine a model poster frame</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①⑦\">model</a></code> element <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-model-poster-frame\">determine a model poster frame</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①⑤\">model</a></code> element <var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -73,7 +39,7 @@
     {
       "name": "determine-model-surface-color",
       "href": "https://immersive-web.github.io/model-element/#determine-a-model-surface-color",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-model-surface-color\">determine a model surface color</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①⑨\">model</a></code> element\n<var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-a-model-surface-color\">determine a model surface color</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model①⑦\">model</a></code> element\n<var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -96,7 +62,7 @@
     {
       "name": "select-model-source",
       "href": "https://immersive-web.github.io/model-element/#select-a-model-source",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"select-a-model-source\">select a model source</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model②⑦\">model</a></code> element <var>element</var>,\nreturn a URL or null as follows:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"select-a-model-source\">select a model source</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model②⑤\">model</a></code> element <var>element</var>,\nreturn a URL or null as follows:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -140,7 +106,7 @@
     {
       "name": "update-model-source",
       "href": "https://immersive-web.github.io/model-element/#update-the-model-source",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-source\">update the model source</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model②⑧\">model</a></code> element <var>element</var>,\nwith an optional boolean <var>forceReload</var>, defaulting to false:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-source\">update the model source</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model②⑥\">model</a></code> element <var>element</var>,\nwith an optional boolean <var>forceReload</var>, defaulting to false:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -153,7 +119,10 @@
           "html": "<p>If <var>forceReload</var> is false and both are URLs whose\n<a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-serializer\" id=\"ref-for-concept-url-serializer\">serializations</a> are identical, return.</p>"
         },
         {
-          "html": "<p>Abort any pending model fetch and decoding operations for <var>element</var> and\ndiscard its previous model content, stored bounds, and animation playback state.\nAny completion of an aborted load MUST be ignored.</p>"
+          "html": "<p>Abort any pending model fetch and decoding operations for <var>element</var> and\ndiscard its previous model content and stored bounds.\nAny completion of an aborted load MUST be ignored.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#reset-model-animation-playback\" id=\"ref-for-reset-model-animation-playback\">Reset model animation playback</a> for <var>element</var>.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-entity-transform\" id=\"ref-for-update-the-model-entity-transform\">Update the model entity transform</a> for <var>element</var>, given the identity matrix.</p>"
@@ -162,7 +131,7 @@
           "html": "<p>Set <var>element</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-boundingboxcenter\" id=\"ref-for-dom-htmlmodelelement-boundingboxcenter\">boundingBoxCenter</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-boundingboxextents\" id=\"ref-for-dom-htmlmodelelement-boundingboxextents\">boundingBoxExtents</a></code> to separate new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dompointreadonly\" id=\"ref-for-dompointreadonly②\">DOMPointReadOnly</a></code>\nobjects with X, Y, and Z components set to zero and W set to one.</p>"
         },
         {
-          "html": "<p>Reject <var>element</var>’s unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready③\">ready</a></code> promise, if any,\nwith an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror\">AbortError</a></code> exception, and replace it with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise\">a new promise</a>.</p>"
+          "html": "<p>Reject <var>element</var>’s unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready②\">ready</a></code> promise, if any,\nwith an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror\">AbortError</a></code> exception, and replace it with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise\">a new promise</a>.</p>"
         },
         {
           "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-selected-source-url\" id=\"ref-for-model-selected-source-url①\">selected source URL</a> to <var>url</var>.</p>"
@@ -174,10 +143,10 @@
           "html": "<p>If <var>url</var> is null, <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\" id=\"ref-for-queue-an-element-task\">queue an element task</a> on the\n<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\" id=\"ref-for-dom-manipulation-task-source\">DOM manipulation task source</a> given <var>element</var> to <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"ref-for-concept-event-fire\">fire an event</a>\nnamed <code>error</code> at <var>element</var>.</p>"
         },
         {
-          "html": "<p>Otherwise, begin loading that resource, subject to\n<a href=\"https://immersive-web.github.io/model-element/#model-secure-contexts\">§ 15.1 Secure contexts</a>, <a href=\"https://immersive-web.github.io/model-element/#cors\">§ 15.2 CORS</a>, and <a href=\"https://immersive-web.github.io/model-element/#content-security-policy\">§ 15.4 Content Security Policy</a>.\nThe user agent MAY defer fetching as for other model loads.</p>"
+          "html": "<p>Otherwise, begin loading that resource, subject to\n<a href=\"https://immersive-web.github.io/model-element/#model-secure-contexts\">§ 16.1 Secure contexts</a>, <a href=\"https://immersive-web.github.io/model-element/#cors\">§ 16.2 CORS</a>, and <a href=\"https://immersive-web.github.io/model-element/#content-security-policy\">§ 16.4 Content Security Policy</a>.\nThe user agent MAY defer fetching as for other model loads.</p>"
         },
         {
-          "html": "<p>Re-evaluate <a href=\"https://immersive-web.github.io/model-element/#model-poster-display\">§ 8.3.2 Poster display</a>.</p>"
+          "html": "<p>Re-evaluate <a href=\"https://immersive-web.github.io/model-element/#model-poster-display\">§ 9.3.2 Poster display</a>.</p>"
         }
       ]
     },
@@ -187,7 +156,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>insertedNode</var>’s parent is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③①\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source③\">update the model source</a> for that parent.</p>"
+          "html": "<p>If <var>insertedNode</var>’s parent is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model②⑨\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source③\">update the model source</a> for that parent.</p>"
         }
       ]
     },
@@ -197,7 +166,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>removedNode</var>’s parent is null and <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③②\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source④\">update the model source</a> for <var>oldAncestor</var>.</p>"
+          "html": "<p>If <var>removedNode</var>’s parent is null and <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⓪\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source④\">update the model source</a> for <var>oldAncestor</var>.</p>"
         }
       ]
     },
@@ -210,10 +179,122 @@
           "html": "<p>If <var>movedNode</var> is not <var>subtreeRoot</var>, return.</p>"
         },
         {
-          "html": "<p>If <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③③\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source⑤\">update the model source</a> for <var>oldAncestor</var>.</p>"
+          "html": "<p>If <var>oldAncestor</var> is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③①\">model</a></code> element,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source⑤\">update the model source</a> for <var>oldAncestor</var>.</p>"
         },
         {
-          "html": "<p>If <var>movedNode</var>’s parent is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③④\">model</a></code> element other than <var>oldAncestor</var>,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source⑥\">update the model source</a> for that parent.</p>"
+          "html": "<p>If <var>movedNode</var>’s parent is a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③②\">model</a></code> element other than <var>oldAncestor</var>,\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#update-the-model-source\" id=\"ref-for-update-the-model-source⑥\">update the model source</a> for that parent.</p>"
+        }
+      ]
+    },
+    {
+      "name": "reset-model-animation-playback",
+      "href": "https://immersive-web.github.io/model-element/#reset-model-animation-playback",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reset-model-animation-playback\">reset model animation playback</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③④\">model</a></code> element\n<var>element</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation\" id=\"ref-for-model-animation②\">model animation</a> to null.</p>"
+        },
+        {
+          "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-position\" id=\"ref-for-model-animation-position①\">model animation position</a> to zero.</p>"
+        },
+        {
+          "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state①\">model animation playback state</a> to paused.</p>"
+        }
+      ]
+    },
+    {
+      "name": "set-model-current-time",
+      "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-currenttime\" id=\"ref-for-dom-htmlmodelelement-currenttime①\">currentTime</a></code> setter steps, given <var>time</var>, are:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑤\">model</a></code> element.</p>"
+        },
+        {
+          "html": "<p>Let <var>duration</var> be <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-duration\" id=\"ref-for-model-animation-duration②\">model animation duration</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>duration</var> is zero, return.</p>"
+        },
+        {
+          "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-position\" id=\"ref-for-model-animation-position③\">model animation position</a> to <var>time</var> clamped to the\ninclusive range from zero to <var>duration</var>.</p>"
+        },
+        {
+          "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state③\">model animation playback state</a> is finished, set it to\npaused.</p>"
+        }
+      ]
+    },
+    {
+      "name": "set-model-animation-paused",
+      "href": "https://immersive-web.github.io/model-element/#set-model-animation-paused",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-model-animation-paused\">set model animation paused</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑥\">model</a></code> element\n<var>element</var>, given a boolean <var>shouldPause</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①\">a new promise</a>.</p>"
+        },
+        {
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-content-is-available\" id=\"ref-for-model-content-is-available\">model content is available</a> is false for <var>element</var>, reject <var>promise</var>\nwith <code>undefined</code> and return <var>promise</var>.</p>"
+        },
+        {
+          "html": "<p>Let <var>ready</var> be <var>element</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready④\">ready</a></code> promise.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\" id=\"ref-for-queue-an-element-task①\">Queue an element task</a> on the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#dom-manipulation-task-source\" id=\"ref-for-dom-manipulation-task-source①\">DOM manipulation task source</a> given\n<var>element</var> to run these steps:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>element</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready⑤\">ready</a></code> promise is no longer <var>ready</var>\nor <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-content-is-available\" id=\"ref-for-model-content-is-available①\">model content is available</a> is false for <var>element</var>, reject\n<var>promise</var> with <code>undefined</code> and return.</p>"
+            },
+            {
+              "html": "If <var>shouldPause</var> is true:",
+              "rationale": "if",
+              "steps": [
+                {
+                  "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state④\">model animation playback state</a> is playing, set it\nto paused.</p>"
+                }
+              ]
+            },
+            {
+              "html": "Otherwise:",
+              "rationale": "if",
+              "steps": [
+                {
+                  "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-duration\" id=\"ref-for-model-animation-duration③\">model animation duration</a> is zero, reject\n<var>promise</var> with <code>undefined</code> and return.</p>"
+                },
+                {
+                  "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state⑤\">model animation playback state</a> is finished, set\n<var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-position\" id=\"ref-for-model-animation-position④\">model animation position</a> to zero.</p>"
+                },
+                {
+                  "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state⑥\">model animation playback state</a> to playing.</p>"
+                }
+              ]
+            },
+            {
+              "html": "<p>Resolve <var>promise</var> with <code>undefined</code>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Return <var>promise</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "handle-model-animation-boundary",
+      "href": "https://immersive-web.github.io/model-element/#handle-a-model-animation-boundary",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-a-model-animation-boundary\">handle a model animation boundary</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑦\">model</a></code> element\n<var>element</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>element</var> has no <code><a data-link-type=\"element-sub\" href=\"https://immersive-web.github.io/model-element/#element-attrdef-model-loop\" id=\"ref-for-element-attrdef-model-loop③\">loop</a></code> attribute, set its\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-playback-state\" id=\"ref-for-model-animation-playback-state⑧\">model animation playback state</a> to finished and retain the position at\nthe endpoint it reached. Return.</p>"
+        },
+        {
+          "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-playback-rate\" id=\"ref-for-model-playback-rate③\">model playback rate</a> is positive, set its\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-position\" id=\"ref-for-model-animation-position⑥\">model animation position</a> to zero. Otherwise, set it to the\n<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation-duration\" id=\"ref-for-model-animation-duration⑤\">model animation duration</a>.</p>"
+        },
+        {
+          "html": "<p>Continue playback with the same direction and speed.</p>"
         }
       ]
     },
@@ -233,7 +314,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑥\">model</a></code> element.</p>"
+          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑨\">model</a></code> element.</p>"
         },
         {
           "html": "<p>Let <var>matrix</var> be a copy of <var>value</var>’s 16 matrix components.</p>"
@@ -265,7 +346,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑧\">model</a></code> element.</p>"
+          "html": "<p>Let <var>element</var> be this <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④①\">model</a></code> element.</p>"
         },
         {
           "html": "<p>If <var>element</var> is in <code>orbit</code> mode, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror\">InvalidStateError</a></code> exception.</p>"
@@ -290,7 +371,7 @@
     {
       "name": "update-model-entity-transform",
       "href": "https://immersive-web.github.io/model-element/#update-the-model-entity-transform",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-entity-transform\">update the model entity transform</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model③⑨\">model</a></code> element\n<var>element</var>, given a matrix <var>matrix</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-model-entity-transform\">update the model entity transform</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④②\">model</a></code> element\n<var>element</var>, given a matrix <var>matrix</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -308,7 +389,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>With the model scene loaded and normalized to <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space④\">model space</a>, set the animation to\nthe first frame if present.</p>"
+          "html": "<p>With the model scene loaded and normalized to <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-space\" id=\"ref-for-model-space④\">model space</a>, evaluate\nthe <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-animation\" id=\"ref-for-model-animation③\">model animation</a>, if present, at position zero.</p>"
         },
         {
           "html": "<p>let <var>max</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#dompoint\" id=\"ref-for-dompoint\">DOMPoint</a></code> with values of <code>-Infinity</code>.</p>"
@@ -449,7 +530,7 @@
     {
       "name": "determine-model-natural-dimensions",
       "href": "https://immersive-web.github.io/model-element/#determine-model-natural-dimensions",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-model-natural-dimensions\">determine model natural dimensions</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④①\">model</a></code> element\n<var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"determine-model-natural-dimensions\">determine model natural dimensions</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④④\">model</a></code> element\n<var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -461,14 +542,14 @@
       ]
     },
     {
-      "html": "A <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④③\">model</a></code> element MUST represent the content given by the first matching\ncondition below:",
+      "html": "A <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model④⑥\">model</a></code> element MUST represent the content given by the first matching\ncondition below:",
       "rationale": "if",
       "steps": [
         {
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-resource-loading-is-permitted\" id=\"ref-for-model-resource-loading-is-permitted\">model resource loading is permitted</a> is false, one or more model sources\nwere specified but source selection has finished without finding a supported\nresource, or the selected model resource cannot be loaded or decoded, the\nelement represents its <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/dom.html#fallback-content\" id=\"ref-for-fallback-content③\">fallback content</a>.</p>"
         },
         {
-          "html": "<p>Otherwise, if <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-content-is-available\" id=\"ref-for-model-content-is-available\">model content is available</a>, the element represents that\nmodel content.</p>"
+          "html": "<p>Otherwise, if <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-content-is-available\" id=\"ref-for-model-content-is-available②\">model content is available</a>, the element represents that\nmodel content.</p>"
         },
         {
           "html": "<p>Otherwise, if its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-poster-frame\" id=\"ref-for-model-poster-frame⑤\">poster frame</a> is not null, the element represents\nthat poster frame.</p>"
@@ -480,7 +561,7 @@
     },
     {
       "name": "model-adopting-steps",
-      "html": "The <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"ref-for-concept-node-adopt-ext\">adopting steps</a> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑦\">model</a></code> element, given <var>node</var> and\n<var>oldDocument</var>, are:",
+      "html": "The <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-node-adopt-ext\" id=\"ref-for-concept-node-adopt-ext\">adopting steps</a> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑥⓪\">model</a></code> element, given <var>node</var> and\n<var>oldDocument</var>, are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -494,7 +575,7 @@
     {
       "name": "block-model-resource-loading",
       "href": "https://immersive-web.github.io/model-element/#block-model-resource-loading",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"block-model-resource-loading\">block model resource loading</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑧\">model</a></code> element\n<var>element</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"block-model-resource-loading\">block model resource loading</dfn> for a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑥①\">model</a></code> element\n<var>element</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -504,10 +585,13 @@
           "html": "<p>Stop rendering <var>element</var>’s model and environment map, including any\npreviously loaded content.</p>"
         },
         {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#reset-model-animation-playback\" id=\"ref-for-reset-model-animation-playback①\">Reset model animation playback</a> for <var>element</var>.</p>"
+        },
+        {
           "html": "<p>Set <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/model-element/#model-selected-source-url\" id=\"ref-for-model-selected-source-url②\">selected source URL</a> to null.</p>"
         },
         {
-          "html": "<p>Reject any unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready⑦\">ready</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmapready\" id=\"ref-for-dom-htmlmodelelement-environmentmapready②\">environmentMapReady</a></code> promises of <var>element</var>, if they\nexist, with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror\">SecurityError</a></code> exception.</p>"
+          "html": "<p>Reject any unsettled <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-ready\" id=\"ref-for-dom-htmlmodelelement-ready⑨\">ready</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/model-element/#dom-htmlmodelelement-environmentmapready\" id=\"ref-for-dom-htmlmodelelement-environmentmapready②\">environmentMapReady</a></code> promises of <var>element</var>, if they\nexist, with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror\">SecurityError</a></code> exception.</p>"
         },
         {
           "html": "<p>Make <var>element</var> represent its <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/dom.html#fallback-content\" id=\"ref-for-fallback-content④\">fallback content</a> instead of\nthe model.</p>"
@@ -517,7 +601,7 @@
     {
       "name": "configure-model-request",
       "href": "https://immersive-web.github.io/model-element/#configure-a-model-request",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"configure-a-model-request\">configure a model request</dfn>, given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request\" id=\"ref-for-concept-request①\">request</a> <var>request</var>\nand a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑤⑨\">model</a></code> element <var>element</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"configure-a-model-request\">configure a model request</dfn>, given a <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-request\" id=\"ref-for-concept-request①\">request</a> <var>request</var>\nand a <code><a data-link-type=\"element\" href=\"https://immersive-web.github.io/model-element/#elementdef-model\" id=\"ref-for-elementdef-model⑥②\">model</a></code> element <var>element</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
