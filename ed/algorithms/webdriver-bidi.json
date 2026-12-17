@@ -3422,7 +3422,7 @@
           "html": "<p class=\"assertion\">Assert: <var>navigable</var> is not null.</p>"
         },
         {
-          "html": "<p>Let <var>ignore cache</var> be the the value of the <code>ignoreCache</code> field of <var>command\n parameters</var> if present, or false otherwise.</p>"
+          "html": "<p>Let <var>ignore cache</var> be the value of the <code>ignoreCache</code> field of <var>command\n parameters</var> if present, or false otherwise.</p>"
         },
         {
           "html": "<p>Let <var>wait condition</var> be \"<code>committed</code>\".</p>"
@@ -8950,7 +8950,7 @@
                   "html": "<p>If <var>preload script</var>’s <code>sandbox</code> is not null, let <var>realm</var> be <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-or-create-a-sandbox-realm\" id=\"ref-for-get-or-create-a-sandbox-realm\">get or create a sandbox realm</a> with <var>preload script</var>’s <code>sandbox</code> and\n <var>navigable</var>. Otherwise let <var>realm</var> be <var>environment settings</var>’\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#realm-execution-context\" id=\"ref-for-realm-execution-context④\">realm execution context</a>’s Realm component.</p>"
                 },
                 {
-                  "html": "<p>Let <var>exception reporting global</var> be be <var>environment settings</var>’\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#realm-execution-context\" id=\"ref-for-realm-execution-context⑤\">realm execution context</a>’s Realm component’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-realm-global\" id=\"ref-for-concept-realm-global②\">global object</a>.</p>"
+                  "html": "<p>Let <var>exception reporting global</var> be <var>environment settings</var>’\n <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#realm-execution-context\" id=\"ref-for-realm-execution-context⑤\">realm execution context</a>’s Realm component’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-realm-global\" id=\"ref-for-concept-realm-global②\">global object</a>.</p>"
                 },
                 {
                   "html": "<p>Let <var>arguments</var> be <var>preload script</var>’s <code>arguments</code>.</p>"
@@ -9780,7 +9780,7 @@
               "html": "<p>Let <var>flags</var> be <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#sec-tostring\" id=\"ref-for-sec-tostring②\">ToString</a>(<a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#sec-get-o-p\" id=\"ref-for-sec-get-o-p①\">Get</a>(<var>value</var>, \"flags\")).</p>"
             },
             {
-              "html": "<p>Let <var>serialized</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑨②\">map</a> matching the <code>script.RegExpValue</code> production in the\n <code class=\"cddl\"><a data-link-type=\"cddl\" href=\"https://w3c.github.io/webdriver-bidi/#cddl-module-local-end-definition\" id=\"ref-for-cddl-module-local-end-definition⑤⑤\">local end definition</a></code>, with the <code>pattern</code> property set to the\n <var>pattern</var> and the the <code>flags</code> property set to the <var>flags</var>.</p>"
+              "html": "<p>Let <var>serialized</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑨②\">map</a> matching the <code>script.RegExpValue</code> production in the\n <code class=\"cddl\"><a data-link-type=\"cddl\" href=\"https://w3c.github.io/webdriver-bidi/#cddl-module-local-end-definition\" id=\"ref-for-cddl-module-local-end-definition⑤⑤\">local end definition</a></code>, with the <code>pattern</code> property set to the\n <var>pattern</var> and the <code>flags</code> property set to the <var>flags</var>.</p>"
             },
             {
               "html": "<p>Let <var>remote value</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑨③\">map</a> matching the <code>script.RegExpRemoteValue</code>\n production in the <code class=\"cddl\"><a data-link-type=\"cddl\" href=\"https://w3c.github.io/webdriver-bidi/#cddl-module-local-end-definition\" id=\"ref-for-cddl-module-local-end-definition⑤⑥\">local end definition</a></code>, with the <code>handle</code>\n property set to <var>handle id</var> if it’s not null, or omitted otherwise, and\n the <code>value</code> property set to <var>serialized</var>.</p>"
@@ -11393,7 +11393,7 @@
               "html": "<p>Let <var>stack</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#current-stack-trace\" id=\"ref-for-current-stack-trace①\">current stack trace</a>.</p>"
             },
             {
-              "html": "<p>Let <var>entry</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑤③\">map</a> matching the <code>log.ConsoleLogEntry</code> production,\n with the the <code>level</code> field set to <var>level</var>, the <code>text</code>\n field set to <var>text</var>, the <code>timestamp</code> field set to <var>timestamp</var>, the\n <code>stackTrace</code> field set to <var>stack</var>, the <var>method</var> field set to <var>method</var>,\n the <code>source</code> field set to <var>source</var>,\n and the <code>args</code> field set to <var>serialized args</var>.</p>"
+              "html": "<p>Let <var>entry</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑤③\">map</a> matching the <code>log.ConsoleLogEntry</code> production,\n with the <code>level</code> field set to <var>level</var>, the <code>text</code>\n field set to <var>text</var>, the <code>timestamp</code> field set to <var>timestamp</var>, the\n <code>stackTrace</code> field set to <var>stack</var>, the <var>method</var> field set to <var>method</var>,\n the <code>source</code> field set to <var>source</var>,\n and the <code>args</code> field set to <var>serialized args</var>.</p>"
             },
             {
               "html": "<p>Let <var>body</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑤④\">map</a> matching the <code>log.EntryAdded</code> production, with\n the <code>params</code> field set to <var>entry</var>.</p>"

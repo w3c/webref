@@ -41747,7 +41747,10 @@
           "html": "<p>If <var>previousId</var> was given, let <var>id</var> be <var>previousId</var>;\n   otherwise, let <var>id</var> be an <a id=\"timers:implementation-defined\" href=\"https://infra.spec.whatwg.org/#implementation-defined\" data-x-internal=\"implementation-defined\">implementation-defined</a> integer that is greater\n   than zero and does not already <a href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"timers:map-exists\" data-x-internal=\"map-exists\">exist</a> in <var>global</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/timers-and-user-prompts.html#map-of-settimeout-and-setinterval-ids\" id=\"timers:map-of-settimeout-and-setinterval-ids-2\">map of setTimeout and setInterval IDs</a>.</p>"
         },
         {
-          "html": "<p>If the <a id=\"timers:surrounding-agent\" href=\"https://tc39.es/ecma262/#surrounding-agent\" data-x-internal=\"surrounding-agent\">surrounding agent</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-agent-event-loop\" id=\"timers:concept-agent-event-loop\">event\n    loop</a>'s <a id=\"timers:currently-running-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#currently-running-task\">currently running task</a> is a task that was created by this algorithm,\n    then let <var>nestingLevel</var> be the <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-task\" id=\"timers:concept-task\">task</a>'s <a href=\"https://html.spec.whatwg.org/multipage/timers-and-user-prompts.html#timer-nesting-level\" id=\"timers:timer-nesting-level\">timer\n    nesting level</a>. Otherwise, let <var>nestingLevel</var> be 0.</p>"
+          "html": "<p>Let <var>runningTask</var> be the <a id=\"timers:surrounding-agent\" href=\"https://tc39.es/ecma262/#surrounding-agent\" data-x-internal=\"surrounding-agent\">surrounding agent</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-agent-event-loop\" id=\"timers:concept-agent-event-loop\">event loop</a>'s <a id=\"timers:currently-running-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#currently-running-task\">currently running\n   task</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>runningTask</var> is not null and has a <a href=\"https://html.spec.whatwg.org/multipage/timers-and-user-prompts.html#timer-nesting-level\" id=\"timers:timer-nesting-level\">timer nesting level</a>, then let\n    <var>nestingLevel</var> be <var>runningTask</var>'s <a href=\"https://html.spec.whatwg.org/multipage/timers-and-user-prompts.html#timer-nesting-level\" id=\"timers:timer-nesting-level-2\">timer nesting level</a>.\n    Otherwise, let <var>nestingLevel</var> be 0.</p>"
         },
         {
           "html": "<p>If <var>timeout</var> is less than 0, then set <var>timeout</var> to 0.</p>"
@@ -41762,7 +41765,7 @@
           "html": "<p>Let <var>uniqueHandle</var> be null.</p>"
         },
         {
-          "html": "Let <var>task</var> be a <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-task\" id=\"timers:concept-task-2\">task</a> that runs the following\n    substeps:",
+          "html": "Let <var>timerSteps</var> be the following steps:",
           "rationale": "assert",
           "steps": [
             {
@@ -41837,10 +41840,16 @@
           "html": "<p>Increment <var>nestingLevel</var> by one.</p>"
         },
         {
-          "html": "<p>Set <var>task</var>'s <dfn id=\"timer-nesting-level\">timer nesting level</dfn> to <var>nestingLevel</var>.</p>"
-        },
-        {
-          "html": "<p>Let <var>completionStep</var> be an algorithm step which <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"timers:queue-a-global-task\">queues a global task</a> on the <dfn id=\"timer-task-source\" data-export=\"\">timer task source</dfn> given\n   <var>global</var> to run <var>task</var>.</p>"
+          "html": "Let <var>completionStep</var> be an algorithm step which <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"timers:queue-a-global-task\">queues a global task</a> on the <dfn id=\"timer-task-source\" data-export=\"\">timer task source</dfn> given\n    <var>global</var> to run these steps:",
+          "rationale": "set",
+          "steps": [
+            {
+              "html": "<p>Set the <a id=\"timers:surrounding-agent-2\" href=\"https://tc39.es/ecma262/#surrounding-agent\" data-x-internal=\"surrounding-agent\">surrounding agent</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-agent-event-loop\" id=\"timers:concept-agent-event-loop-2\">event\n     loop</a>'s <a id=\"timers:currently-running-task-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#currently-running-task\">currently running task</a>'s <dfn id=\"timer-nesting-level\">timer nesting level</dfn> to\n     <var>nestingLevel</var>.</p>"
+            },
+            {
+              "html": "<p>Perform <var>timerSteps</var>.</p>"
+            }
+          ]
         },
         {
           "html": "<p>Set <var>uniqueHandle</var> to the result of <a href=\"https://html.spec.whatwg.org/multipage/timers-and-user-prompts.html#run-steps-after-a-timeout\" id=\"timers:run-steps-after-a-timeout\">running steps after a timeout</a> given <var>global</var>, \"<code>setTimeout/setInterval</code>\", <var>timeout</var>, and\n   <var>completionStep</var>.</p>"
