@@ -7,9 +7,12 @@
     {
       "name": "redrawLayerAlgo",
       "href": "https://immersive-web.github.io/layers/#the-underlying-resources-of-a-layer-are-lost",
-      "html": "When <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"the-underlying-resources-of-a-layer-are-lost\">the underlying resources of a layer are lost</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer④\">XRCompositionLayer</a></code> <var>layer</var>,\nthe user agent MUST run the following steps:",
+      "html": "When <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"the-underlying-resources-of-a-layer-are-lost\">the underlying resources of a layer are lost</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③\">XRCompositionLayer</a></code> <var>layer</var>,\nthe user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
+        {
+          "html": "<p>If <var>layer</var> was created through <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrmediabinding\" id=\"ref-for-xrmediabinding②\">XRMediaBinding</a></code>, abort these steps.</p>"
+        },
         {
           "html": "<p>Set <var>layer</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dom-xrcompositionlayer-needsredraw\" id=\"ref-for-dom-xrcompositionlayer-needsredraw①\">needsRedraw</a></code> to <code>true</code>.</p>"
         },
@@ -21,7 +24,7 @@
     {
       "name": "destroy the resources for a layer",
       "href": "https://immersive-web.github.io/layers/#destroy-the-resources-for-a-layer",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"destroy-the-resources-for-a-layer\">destroy the resources for a layer</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑥\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"destroy-the-resources-for-a-layer\">destroy the resources for a layer</dfn> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑤\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -81,7 +84,7 @@
     },
     {
       "name": "calling destroy on a layer",
-      "html": "When calling <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dom-xrcompositionlayer-destroy\" id=\"ref-for-dom-xrcompositionlayer-destroy②\">destroy()</a></code> on an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑦\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps:",
+      "html": "When calling <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dom-xrcompositionlayer-destroy\" id=\"ref-for-dom-xrcompositionlayer-destroy②\">destroy()</a></code> on an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑥\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -122,7 +125,7 @@
     {
       "name": "setting the space on a layer",
       "href": "https://immersive-web.github.io/layers/#setting-the-space-on-a-layer",
-      "html": "When <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"setting-the-space-on-a-layer\">setting the space on a layer</dfn> with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrspace\" id=\"ref-for-xrspace\">XRSpace</a></code> <var>space</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer①⓪\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps to validate if the <var>space</var> is valid:",
+      "html": "When <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"setting-the-space-on-a-layer\">setting the space on a layer</dfn> with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrspace\" id=\"ref-for-xrspace\">XRSpace</a></code> <var>space</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer⑨\">XRCompositionLayer</a></code> <var>layer</var>, the user agent MUST run the following steps to validate if the <var>space</var> is valid:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1005,7 +1008,7 @@
     {
       "name": "allocate color textures",
       "href": "https://immersive-web.github.io/layers/#allocate-color-textures",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-color-textures\">allocate color textures</dfn> using an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑥\">XRCompositionLayer</a></code> <var>layer</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#enumdef-xrtexturetype\" id=\"ref-for-enumdef-xrtexturetype⑨\">XRTextureType</a></code> <var>textureType</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dictdef-xrlayerinit\" id=\"ref-for-dictdef-xrlayerinit⑥\">XRLayerInit</a></code> <var>init</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-color-textures\">allocate color textures</dfn> using an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑤\">XRCompositionLayer</a></code> <var>layer</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#enumdef-xrtexturetype\" id=\"ref-for-enumdef-xrtexturetype⑨\">XRTextureType</a></code> <var>textureType</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dictdef-xrlayerinit\" id=\"ref-for-dictdef-xrlayerinit⑥\">XRLayerInit</a></code> <var>init</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1075,7 +1078,7 @@
     {
       "name": "allocate depth textures",
       "href": "https://immersive-web.github.io/layers/#allocate-depth-textures",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-depth-textures\">allocate depth textures</dfn> using an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑦\">XRCompositionLayer</a></code> <var>layer</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#enumdef-xrtexturetype\" id=\"ref-for-enumdef-xrtexturetype①⓪\">XRTextureType</a></code> <var>textureType</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dictdef-xrlayerinit\" id=\"ref-for-dictdef-xrlayerinit⑦\">XRLayerInit</a></code> <var>init</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"allocate-depth-textures\">allocate depth textures</dfn> using an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑥\">XRCompositionLayer</a></code> <var>layer</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#enumdef-xrtexturetype\" id=\"ref-for-enumdef-xrtexturetype①⓪\">XRTextureType</a></code> <var>textureType</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#dictdef-xrlayerinit\" id=\"ref-for-dictdef-xrlayerinit⑦\">XRLayerInit</a></code> <var>init</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1638,7 +1641,7 @@
     {
       "name": "validate the state of the XRWebGLSubImage creation function",
       "href": "https://immersive-web.github.io/layers/#validate-the-state-of-the-xrwebglsubimage-creation-function",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-the-state-of-the-xrwebglsubimage-creation-function\">validate the state of the XRWebGLSubImage creation function</dfn> of an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrwebglbinding\" id=\"ref-for-xrwebglbinding①⑧\">XRWebGLBinding</a></code> <var>binding</var> with parameters of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑧\">XRCompositionLayer</a></code> <var>layer</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe⑤\">XRFrame</a></code> <var>frame</var>, the user agent MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"validate-the-state-of-the-xrwebglsubimage-creation-function\">validate the state of the XRWebGLSubImage creation function</dfn> of an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrwebglbinding\" id=\"ref-for-xrwebglbinding①⑧\">XRWebGLBinding</a></code> <var>binding</var> with parameters of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer②⑦\">XRCompositionLayer</a></code> <var>layer</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrframe\" id=\"ref-for-xrframe⑤\">XRFrame</a></code> <var>frame</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2078,7 +2081,7 @@
     },
     {
       "name": "render-media-layer",
-      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③②\">XRCompositionLayer</a></code> <var>layer</var> with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/media.html#htmlvideoelement\" id=\"ref-for-htmlvideoelement⑦\">HTMLVideoElement</a></code> <var>media</var> needs to be rendered, the user agent\nMUST run the following steps:",
+      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③①\">XRCompositionLayer</a></code> <var>layer</var> with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/media.html#htmlvideoelement\" id=\"ref-for-htmlvideoelement⑦\">HTMLVideoElement</a></code> <var>media</var> needs to be rendered, the user agent\nMUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2108,7 +2111,7 @@
           "html": "<p>If <var>session</var> is not an <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/webxr/#immersive-session\" id=\"ref-for-immersive-session①\">immersive session</a>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②⑧\">InvalidStateError</a></code> and abort these steps.</p>"
         },
         {
-          "html": "<p>Let <var>binding</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new⑥⑥\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrmediabinding\" id=\"ref-for-xrmediabinding⑦\">XRMediaBinding</a></code>in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑥⑥\">relevant realm</a> of <var>session</var>.</p>"
+          "html": "<p>Let <var>binding</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new⑥⑥\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrmediabinding\" id=\"ref-for-xrmediabinding⑨\">XRMediaBinding</a></code>in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑥⑥\">relevant realm</a> of <var>session</var>.</p>"
         },
         {
           "html": "<p>Initialize <var>binding</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrmediabinding-session\" id=\"ref-for-xrmediabinding-session\">session</a> to <var>session</var>.</p>"
@@ -2470,7 +2473,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>newState</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrrenderstateinit-layers\" id=\"ref-for-dom-xrrenderstateinit-layers⑥\">layers</a></code> contains an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③③\">XRCompositionLayer</a></code> whose <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-destroyed\" id=\"ref-for-xrcompositionlayer-destroyed⑨\">destroyed</a> boolean is <code>true</code>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror③⑤\">InvalidStateError</a></code> and abort these steps.</p>"
+              "html": "<p>If <var>newState</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrrenderstateinit-layers\" id=\"ref-for-dom-xrrenderstateinit-layers⑥\">layers</a></code> contains an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③②\">XRCompositionLayer</a></code> whose <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-destroyed\" id=\"ref-for-xrcompositionlayer-destroyed⑨\">destroyed</a> boolean is <code>true</code>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror③⑤\">InvalidStateError</a></code> and abort these steps.</p>"
             },
             {
               "html": "<p>If <var>session</var> was not created with \"<a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#feature-descriptor-layers\" id=\"ref-for-feature-descriptor-layers①②\">layers</a>\" enabled and <var>newState</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrrenderstateinit-layers\" id=\"ref-for-dom-xrrenderstateinit-layers⑦\">layers</a></code> contains more than <code>1</code> instance, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror②①\">NotSupportedError</a></code> and abort these steps.</p>"
@@ -2489,7 +2492,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>layer</var> is an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③④\">XRCompositionLayer</a></code> and <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-session\" id=\"ref-for-xrcompositionlayer-session①⓪\">session</a> is different from <var>session</var>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror④②\">TypeError</a></code> and abort these steps.</p>"
+                  "html": "<p>If <var>layer</var> is an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③③\">XRCompositionLayer</a></code> and <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-session\" id=\"ref-for-xrcompositionlayer-session①⓪\">session</a> is different from <var>session</var>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror④②\">TypeError</a></code> and abort these steps.</p>"
                 },
                 {
                   "html": "<p>If <var>layer</var> is an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrwebgllayer\" id=\"ref-for-xrwebgllayer④\">XRWebGLLayer</a></code> and <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrwebgllayer-session\" id=\"ref-for-xrwebgllayer-session\">session</a> is different from <var>session</var>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror④③\">TypeError</a></code> and abort these steps.</p>"
@@ -2520,7 +2523,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>layer</var> is not an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③⑥\">XRCompositionLayer</a></code> or <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-destroyed\" id=\"ref-for-xrcompositionlayer-destroyed①⓪\">destroyed</a> boolean is <code>false</code>, return <code>true</code>.</p>"
+              "html": "<p>If <var>layer</var> is not an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer\" id=\"ref-for-xrcompositionlayer③⑤\">XRCompositionLayer</a></code> or <var>layer</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/layers/#xrcompositionlayer-destroyed\" id=\"ref-for-xrcompositionlayer-destroyed①⓪\">destroyed</a> boolean is <code>false</code>, return <code>true</code>.</p>"
             }
           ]
         },

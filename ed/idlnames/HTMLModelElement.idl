@@ -8,6 +8,7 @@ interface HTMLModelElement : HTMLElement {
   [CEReactions, Reflect] attribute boolean loop;
   [CEReactions] attribute DOMString? crossOrigin;
   [CEReactions, ReflectURL] attribute USVString poster;
+  [CEReactions, Reflect] attribute DOMString surfaceColor;
 
   readonly attribute Promise<HTMLModelElement> ready;
   readonly attribute DOMPointReadOnly boundingBoxCenter;

@@ -24,7 +24,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>prefix</var> to the result of passing <var>registryEntryId</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#get-cbor-tag-structure-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.6.1 </bdi>Get CBOR Tag Structure Algorithm</a>."
+          "html": "Set <var>prefix</var> to the result of passing <var>registryEntryId</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#get-cbor-tag-structure-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.6.1 </bdi>Get CBOR Tag Structure Algorithm</a>."
         },
         {
           "html": "Set <var>state</var> to an empty map."
@@ -33,7 +33,7 @@
           "html": "Set <var>state</var><code>.typeTable</code> to <var>typeTable</var> and <var>state</var><code>.registryEntryId</code> to <var>registryEntryId</var>."
         },
         {
-          "html": "Set <var>state</var> to the result of passing <var>state</var> and the <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-6\">CBOR-LD Registry Entry</a>\nassociated with <var>registryEntryId</var> as <var>registryEntry</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-processing-model-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.1.3 </bdi>Initialize Processing Model Algorithm</a>."
+          "html": "Set <var>state</var> to the result of passing <var>state</var> and the <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-10\">CBOR-LD Registry Entry</a>\nassociated with <var>registryEntryId</var> as <var>registryEntry</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-processing-model-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.1.3 </bdi>Initialize Processing Model Algorithm</a>."
         },
         {
           "html": "If <var>state</var><code>.semanticCompression</code> is <code>true</code>, <var>state</var><code>.processingModeTypeEncoders</code> is not empty,\nor <var>state</var><code>.typeTable</code> contains at least one registry dictionary that is not empty:",
@@ -43,10 +43,10 @@
               "html": "Set <var>state</var><code>.strategy</code> to \"compression\"."
             },
             {
-              "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.1 </bdi>Initialize Conversion Algorithm</a>."
+              "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.1 </bdi>Initialize Conversion Algorithm</a>."
             },
             {
-              "html": "Set <var>output</var> to the result of passing <var>state</var> and <var>jsonldDocument</var>\nas <var>inputDocuments</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.2 </bdi>Convert Document Algorithm</a>."
+              "html": "Set <var>output</var> to the result of passing <var>state</var> and <var>jsonldDocument</var>\nas <var>inputDocuments</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.2 </bdi>Convert Document Algorithm</a>."
             },
             {
               "html": "Set <var>suffix</var> to the <a href=\"https://w3c.github.io/cbor-ld/#serializing-the-internal-representation-in-cbor\">CBOR serialization</a>\nof <var>output</var>."
@@ -72,19 +72,19 @@
           "html": "Set <var>state</var> to an empty map."
         },
         {
-          "html": "Set <var>result</var> to the result of passing <var>cborldBytes</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#get-registry-entry-id-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.6.2 </bdi>Get Registry Entry ID Algorithm</a>."
+          "html": "Set <var>result</var> to the result of passing <var>cborldBytes</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#get-registry-entry-id-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.6.2 </bdi>Get Registry Entry ID Algorithm</a>."
         },
         {
           "html": "Set <var>state</var><code>.registryEntryId</code> to <var>result</var><code>.registryEntryId</code> and <var>suffix</var> to <var>result</var><code>.suffix</code>."
         },
         {
-          "html": "Set <var>registryEntry</var> to the <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-7\">CBOR-LD Registry Entry</a> associated with\n<var>state</var><code>.registryEntryId</code>."
+          "html": "Set <var>registryEntry</var> to the <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-11\">CBOR-LD Registry Entry</a> associated with\n<var>state</var><code>.registryEntryId</code>."
         },
         {
           "html": "Set <var>state</var><code>.typeTable</code> and <var>state</var><code>.reverseTypeTable</code> to empty maps. For each entry\n<em><var>type</var>: <var>map</var></em> in the <code>typeTables</code> array in <var>registryEntry</var>, add that entry to\n<var>state</var><code>.typeTable</code>, and set the value of <var>type</var> in <var>state</var><code>.reverseTypeTable</code> to <var>inverseMap</var>,\nwhere <var>inverseMap</var> is <var>map</var> with the mapping inverted."
         },
         {
-          "html": "Set <var>state</var> to the result of passing <var>state</var> and <var>registryEntry</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-processing-model-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.1.3 </bdi>Initialize Processing Model Algorithm</a>."
+          "html": "Set <var>state</var> to the result of passing <var>state</var> and <var>registryEntry</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-processing-model-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.1.3 </bdi>Initialize Processing Model Algorithm</a>."
         },
         {
           "html": "If <var>state</var><code>.semanticCompression</code> is <code>true</code>, <var>state</var><code>.processingModeTypeDecoders</code> is not empty,\nor <var>state</var><code>.typeTable</code> contains at least one registry dictionary that is not empty:",
@@ -94,13 +94,13 @@
               "html": "Set <var>state</var><code>.strategy</code> to \"decompression\"."
             },
             {
-              "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.1 </bdi>Initialize Conversion Algorithm</a>."
+              "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.1 </bdi>Initialize Conversion Algorithm</a>."
             },
             {
               "html": "Set <var>input</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#parsing-cbor-into-the-internal-representation\">parsing</a>\n<var>suffix</var> from CBOR bytes. If the result is not a map or an array, throw an error\n<code>ERR_INVALID_PAYLOAD_STRUCTURE</code>."
             },
             {
-              "html": "Set <var>jsonldDocument</var> to the result of passing <var>state</var> and <var>input</var> as <var>inputDocuments</var>\nto <a href=\"https://w3c.github.io/cbor-ld/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.2 </bdi>Convert Document Algorithm</a>."
+              "html": "Set <var>jsonldDocument</var> to the result of passing <var>state</var> and <var>input</var> as <var>inputDocuments</var>\nto <a href=\"https://w3c.github.io/cbor-ld/#convert-document-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.2 </bdi>Convert Document Algorithm</a>."
             }
           ]
         },
@@ -113,11 +113,11 @@
       ]
     },
     {
-      "html": "This algorithm takes a map <var>state</var> and a <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-8\">CBOR-LD Registry Entry</a> <var>registryEntry</var>, and\nreturns <var>state</var>. It records in <var>state</var> the <a href=\"https://w3c.github.io/cbor-ld/#dfn-processing-model\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-processing-model-4\">processing model</a> used by <var>registryEntry</var>\n(see <a href=\"https://w3c.github.io/cbor-ld/#expressing-a-processing-model\" class=\"sec-ref\"><bdi class=\"secno\">4.2 </bdi>Expressing a Processing Model</a>).",
+      "html": "This algorithm takes a map <var>state</var> and a <a href=\"https://w3c.github.io/cbor-ld/#dfn-cbor-ld-registry-entry\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-cbor-ld-registry-entry-12\">CBOR-LD Registry Entry</a> <var>registryEntry</var>, and\nreturns <var>state</var>. It records in <var>state</var> the <a href=\"https://w3c.github.io/cbor-ld/#dfn-processing-model\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-processing-model-6\">processing model</a> used by <var>registryEntry</var>\n(see <a href=\"https://w3c.github.io/cbor-ld/#expressing-a-processing-model\" class=\"sec-ref\"><bdi class=\"secno\">5.2 </bdi>Expressing a Processing Model</a>).",
       "rationale": "if",
       "steps": [
         {
-          "html": "If <var>registryEntry</var> has a <code>processingModel</code> member, set <var>processingModel</var> to its value.\nOtherwise, set <var>processingModel</var> to the <a href=\"https://w3c.github.io/cbor-ld/#dfn-default-processing-model\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-default-processing-model-6\">default processing model</a>: a map whose\n<code>semanticCompression</code> member is <code>true</code> and whose <code>codecs</code> member maps each type in the third\ncolumn of the table in <a href=\"https://w3c.github.io/cbor-ld/#codec-identifiers\" class=\"sec-ref\"><bdi class=\"secno\">4.2.1 </bdi>Codec Identifiers</a> to the codec identifier in the first\ncolumn of the same row."
+          "html": "If <var>registryEntry</var> has a <code>processingModel</code> member, set <var>processingModel</var> to its value.\nOtherwise, set <var>processingModel</var> to the <a href=\"https://w3c.github.io/cbor-ld/#dfn-default-processing-model\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-default-processing-model-7\">default processing model</a>: a map whose\n<code>semanticCompression</code> member is <code>true</code> and whose <code>codecs</code> member maps each type in the third\ncolumn of the table in <a href=\"https://w3c.github.io/cbor-ld/#codec-identifiers\" class=\"sec-ref\"><bdi class=\"secno\">5.2.1 </bdi>Codec Identifiers</a> to the codec identifier in the first\ncolumn of the same row."
         },
         {
           "html": "If <var>processingModel</var> has a <code>semanticCompression</code> member, set <var>state</var><code>.semanticCompression</code> to\nits value. Otherwise, set <var>state</var><code>.semanticCompression</code> to <code>true</code>."
@@ -147,10 +147,10 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-context-loader-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.4.1 </bdi>Initialize Context Loader Algorithm</a>."
+          "html": "Set <var>state</var> to the result of passing <var>state</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#initialize-context-loader-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.4.1 </bdi>Initialize Context Loader Algorithm</a>."
         },
         {
-          "html": "Set <var>state</var><code>.initialActiveContext</code> to the result of passing empty maps <var>termMap</var> and\n<var>previousActiveContext</var> to <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.1 </bdi>Initialize Active Context Algorithm</a>."
+          "html": "Set <var>state</var><code>.initialActiveContext</code> to the result of passing empty maps <var>termMap</var> and\n<var>previousActiveContext</var> to <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.1 </bdi>Initialize Active Context Algorithm</a>."
         },
         {
           "html": "Set <var>state</var><code>.typesEncodedAsBytes</code> to an empty set."
@@ -181,7 +181,7 @@
               "html": "Set <var>output</var> to an empty map."
             },
             {
-              "html": "Set <var>result</var> to the result of passing <var>state</var>, <var>input</var>, <var>output</var>, and\n<var>state</var><code>.initialActiveContext</code> as <var>activeContext</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.3 </bdi>General Conversion Algorithm</a>."
+              "html": "Set <var>result</var> to the result of passing <var>state</var>, <var>input</var>, <var>output</var>, and\n<var>state</var><code>.initialActiveContext</code> as <var>activeContext</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.3 </bdi>General Conversion Algorithm</a>."
             },
             {
               "html": "Add <var>result</var><code>.output</code> to <var>outputMaps</var>."
@@ -205,7 +205,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <var>contextConversionResult</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#convert-contexts-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.5.1 </bdi>Convert Contexts for Compression Algorithm</a>, passing\n<var>state</var>, <var>activeContext</var>, <var>input</var>, and <var>output</var>."
+              "html": "Set <var>contextConversionResult</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#convert-contexts-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.5.1 </bdi>Convert Contexts for Compression Algorithm</a>, passing\n<var>state</var>, <var>activeContext</var>, <var>input</var>, and <var>output</var>."
             },
             {
               "html": "Set <var>activeContext</var> to <var>contextConversionResult</var><code>.activeContext</code>, <var>output</var>\nto <var>contextConversionResult</var><code>.output</code>, and <var>state</var> to <var>contextConversionResult</var><code>.state</code>."
@@ -213,22 +213,22 @@
           ]
         },
         {
-          "html": "Otherwise, set <var>activeContext</var> to\n<var>result</var><code>.activeContext</code>, <var>output</var> to <var>result</var><code>.output</code>, and <var>state</var> to <var>result</var><code>.state</code> of <var>result</var> resulting from\n<a href=\"https://w3c.github.io/cbor-ld/#convert-contexts-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.6.1 </bdi>Convert Contexts for Decompression Algorithm</a>, passing <var>state</var>,\n<var>activeContext</var>, <var>input</var>, and <var>output</var>."
+          "html": "Otherwise, set <var>activeContext</var> to\n<var>result</var><code>.activeContext</code>, <var>output</var> to <var>result</var><code>.output</code>, and <var>state</var> to <var>result</var><code>.state</code> of <var>result</var> resulting from\n<a href=\"https://w3c.github.io/cbor-ld/#convert-contexts-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.6.1 </bdi>Convert Contexts for Decompression Algorithm</a>, passing <var>state</var>,\n<var>activeContext</var>, <var>input</var>, and <var>output</var>."
         },
         {
-          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set\n<var>objectTypes</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-object-types-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.5.4 </bdi>Get Object Types for Compression Algorithm</a>, passing <var>activeContext</var>, and <var>input</var>."
+          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set\n<var>objectTypes</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-object-types-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.5.4 </bdi>Get Object Types for Compression Algorithm</a>, passing <var>activeContext</var>, and <var>input</var>."
         },
         {
-          "html": "Otherwise, set <var>objectTypes</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-object-types-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.6.4 </bdi>Get Object Types for Decompression Algorithm</a>,\npassing <var>state</var>, <var>activeContext</var>, and <var>input</var>."
+          "html": "Otherwise, set <var>objectTypes</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-object-types-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.6.4 </bdi>Get Object Types for Decompression Algorithm</a>,\npassing <var>state</var>, <var>activeContext</var>, and <var>input</var>."
         },
         {
-          "html": "Pass <var>state</var>, <var>activeContext</var>, and <var>objectTypes</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#apply-type-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.4 </bdi>Apply Type-Scoped Contexts Algorithm</a>, and, from the returned object <var>result</var>, \nset <var>activeContext</var> to <var>result</var><code>.activeContext</code> and <var>state</var> to <var>result</var><code>.state</code>."
+          "html": "Pass <var>state</var>, <var>activeContext</var>, and <var>objectTypes</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#apply-type-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.4 </bdi>Apply Type-Scoped Contexts Algorithm</a>, and, from the returned object <var>result</var>, \nset <var>activeContext</var> to <var>result</var><code>.activeContext</code> and <var>state</var> to <var>result</var><code>.state</code>."
         },
         {
-          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set\n<var>termEntries</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-input-entries-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.5.3 </bdi>Get Input Entries for Compression Algorithm</a>, passing <var>state</var>,\n<var>input</var>, and <var>activeContext</var>."
+          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set\n<var>termEntries</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-input-entries-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.5.3 </bdi>Get Input Entries for Compression Algorithm</a>, passing <var>state</var>,\n<var>input</var>, and <var>activeContext</var>."
         },
         {
-          "html": "Otherwise, set\n<var>termEntries</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-input-entries-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.6.3 </bdi>Get Input Entries for Decompression Algorithm</a>,\npassing <var>state</var>, <var>input</var>, output, and <var>activeContext</var>."
+          "html": "Otherwise, set\n<var>termEntries</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#get-input-entries-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.6.3 </bdi>Get Input Entries for Decompression Algorithm</a>,\npassing <var>state</var>, <var>input</var>, output, and <var>activeContext</var>."
         },
         {
           "html": "For <code>[</code><var>termInfo</var><code>,</code> <var>value</var><code>]</code> in <var>termEntries</var>:",
@@ -238,7 +238,7 @@
               "html": "Set <var>term</var> to <var>termInfo</var><code>.term</code>."
             },
             {
-              "html": "Set <var>valueActiveContext</var> to the result of passing <var>activeContext</var> and <var>term</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#apply-property-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.3 </bdi>Apply Property Scoped Contexts Algorithm</a>."
+              "html": "Set <var>valueActiveContext</var> to the result of passing <var>activeContext</var> and <var>term</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#apply-property-scoped-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.3 </bdi>Apply Property Scoped Contexts Algorithm</a>."
             },
             {
               "html": "Set <var>plural</var> to the value of <var>termInfo</var><code>.plural</code> and <var>termType</var> to the value of <code>@type</code>\nin <var>termInfo</var><code>.def</code>."
@@ -254,7 +254,7 @@
               "rationale": "set",
               "steps": [
                 {
-                  "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.4 </bdi>Convert Value Algorithm</a>,\npassing <var>state</var>, <var>termInfo</var>, <var>termType</var>, <var>unconvertedValue</var> as <var>value</var>, and\n<var>valueActiveContext</var> as <var>activeContext</var>."
+                  "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.4 </bdi>Convert Value Algorithm</a>,\npassing <var>state</var>, <var>termInfo</var>, <var>termType</var>, <var>unconvertedValue</var> as <var>value</var>, and\n<var>valueActiveContext</var> as <var>activeContext</var>."
                 },
                 {
                   "html": "Set <var>state</var> to <var>result</var><code>.state</code> and add <var>result</var><code>.output</code> to <var>outputs</var>."
@@ -288,10 +288,10 @@
           "html": "If <var>value</var> is <code>null</code>, return <code>null</code>."
         },
         {
-          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set <var>output</var> to the result of passing <var>state</var>, <var>termType</var>,\n<var>termInfo</var>, and <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-value-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.5.2 </bdi>Convert Value for Compression Algorithm</a>."
+          "html": "If <var>state</var><code>.strategy</code> is set to \"compression\", set <var>output</var> to the result of passing <var>state</var>, <var>termType</var>,\n<var>termInfo</var>, and <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-value-for-compression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.5.2 </bdi>Convert Value for Compression Algorithm</a>."
         },
         {
-          "html": "Otherwise, set <var>output</var> to the result of passing <var>state</var>, <var>termType</var>,\n<var>termInfo</var>, and <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-value-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.6.2 </bdi>Convert Value for Decompression Algorithm</a>."
+          "html": "Otherwise, set <var>output</var> to the result of passing <var>state</var>, <var>termType</var>,\n<var>termInfo</var>, and <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#convert-value-for-decompression-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.6.2 </bdi>Convert Value for Decompression Algorithm</a>."
         },
         {
           "html": "If <var>output</var> is defined, return <var>result</var>, a map containing <var>state</var> and <var>output</var>."
@@ -308,7 +308,7 @@
               "rationale": "let",
               "steps": [
                 {
-                  "html": "Let <var>result</var> be the result of <a href=\"https://w3c.github.io/cbor-ld/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.4 </bdi>Convert Value Algorithm</a>, passing <var>activeContext</var>, <var>state</var>,\n<var>termInfo</var>, <var>termType</var>, and <var>element</var> as <var>value</var>. Set <var>state</var> to <var>result</var><code>.state</code> and add <var>result</var><code>.output</code>\nto <var>outputs</var>."
+                  "html": "Let <var>result</var> be the result of <a href=\"https://w3c.github.io/cbor-ld/#convert-value-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.4 </bdi>Convert Value Algorithm</a>, passing <var>activeContext</var>, <var>state</var>,\n<var>termInfo</var>, <var>termType</var>, and <var>element</var> as <var>value</var>. Set <var>state</var> to <var>result</var><code>.state</code> and add <var>result</var><code>.output</code>\nto <var>outputs</var>."
                 }
               ]
             },
@@ -324,7 +324,7 @@
           "html": "Set <var>output</var> to an empty map."
         },
         {
-          "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.2.3 </bdi>General Conversion Algorithm</a>, passing <var>state</var>,\n<var>activeContext</var>, <var>value</var> as <var>input</var>, and <var>output</var>."
+          "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#general-conversion-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.2.3 </bdi>General Conversion Algorithm</a>, passing <var>state</var>,\n<var>activeContext</var>, <var>value</var> as <var>input</var>, and <var>output</var>."
         },
         {
           "html": "Return <var>result</var>."
@@ -336,7 +336,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>applyEmbeddedResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.2 </bdi>Apply Embedded Contexts Algorithm</a>,\npassing <var>state</var>, <var>activeContext</var>, and <var>input</var>."
+          "html": "Set <var>applyEmbeddedResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.2 </bdi>Apply Embedded Contexts Algorithm</a>,\npassing <var>state</var>, <var>activeContext</var>, and <var>input</var>."
         },
         {
           "html": "Set <var>activeContext</var> to <var>applyEmbeddedResult</var><code>.activeContext</code> and <var>state</var> to\n<var>applyEmbeddedResult</var><code>.state</code>."
@@ -370,7 +370,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <var>encodedData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#encode-context\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.1 </bdi>Encode Context</a>, passing\n<var>state</var><code>.typeTable</code> and <var>contextValue</var>."
+              "html": "Set <var>encodedData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#encode-context\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.1 </bdi>Encode Context</a>, passing\n<var>state</var><code>.typeTable</code> and <var>contextValue</var>."
             },
             {
               "html": "If <var>encodedData</var> is defined, add <var>encodedData</var> to <var>encodedContexts</var>."
@@ -414,7 +414,7 @@
           "html": "If <var>valueToEncode</var> is an object, return."
         },
         {
-          "html": "Otherwise, set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#encode-value\" class=\"sec-ref\"><bdi class=\"secno\">8.5.2.1 </bdi>Encode Value</a>, passing\n<var>state</var>, <var>termInfo</var>, <var>valueToEncode</var>, and <var>termType</var>."
+          "html": "Otherwise, set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#encode-value\" class=\"sec-ref\"><bdi class=\"secno\">9.5.2.1 </bdi>Encode Value</a>, passing\n<var>state</var>, <var>termInfo</var>, <var>valueToEncode</var>, and <var>termType</var>."
         },
         {
           "html": "Return <var>result</var>."
@@ -510,7 +510,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-context-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.2 </bdi>Create Context Decoder</a>, passing <var>state</var><code>.reverseTypeTable</code>."
+          "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-context-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.2 </bdi>Create Context Decoder</a>, passing <var>state</var><code>.reverseTypeTable</code>."
         },
         {
           "html": "If <var>state</var><code>.semanticCompression</code> is <code>false</code> and \"@context\" has an entry in <var>input</var>:",
@@ -520,10 +520,10 @@
               "html": "Set <var>encodedContext</var> to the value of \"@context\" in <var>input</var>."
             },
             {
-              "html": "If <var>encodedContext</var> is an array, set the value of \"@context\" in <var>output</var> to an array containing,\nfor each <var>valueToDecode</var> in <var>encodedContext</var> in order, the result of passing <var>decoderData</var> and\n<var>valueToDecode</var> as <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.3 </bdi>Decode Context</a>."
+              "html": "If <var>encodedContext</var> is an array, set the value of \"@context\" in <var>output</var> to an array containing,\nfor each <var>valueToDecode</var> in <var>encodedContext</var> in order, the result of passing <var>decoderData</var> and\n<var>valueToDecode</var> as <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.3 </bdi>Decode Context</a>."
             },
             {
-              "html": "Otherwise, set the value of \"@context\" in <var>output</var> to the result of passing <var>decoderData</var> and\n<var>encodedContext</var> as <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.3 </bdi>Decode Context</a>."
+              "html": "Otherwise, set the value of \"@context\" in <var>output</var> to the result of passing <var>decoderData</var> and\n<var>encodedContext</var> as <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.3 </bdi>Decode Context</a>."
             }
           ]
         },
@@ -535,7 +535,7 @@
               "html": "Set <var>contextTermId</var> to the value of \"@context\" in <var>state</var><code>.keywordsMap</code>."
             },
             {
-              "html": "If <var>contextTermId</var> has an entry in <var>input</var>, set the value of\n\"@context\" in <var>output</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.3 </bdi>Decode Context</a>, passing <var>decoderData</var> and\nthe value of <var>contextTermId</var> in <var>input</var> as <var>value</var>."
+              "html": "If <var>contextTermId</var> has an entry in <var>input</var>, set the value of\n\"@context\" in <var>output</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.3 </bdi>Decode Context</a>, passing <var>decoderData</var> and\nthe value of <var>contextTermId</var> in <var>input</var> as <var>value</var>."
             },
             {
               "html": "Set <var>contextTermIdPlural</var> to the value of <var>contextTermId</var> plus 1."
@@ -554,7 +554,7 @@
                   "html": "Set <var>contexts</var> to be an empty array."
                 },
                 {
-                  "html": "For each <var>valueToDecode</var> in <var>encodedContexts</var>, add the result of passing <var>decoderData</var> and <var>valueToDecode</var>\nas <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">8.5.1.3 </bdi>Decode Context</a> to <var>contexts</var>."
+                  "html": "For each <var>valueToDecode</var> in <var>encodedContexts</var>, add the result of passing <var>decoderData</var> and <var>valueToDecode</var>\nas <var>value</var> to <a href=\"https://w3c.github.io/cbor-ld/#decode-context\" class=\"sec-ref\"><bdi class=\"secno\">9.5.1.3 </bdi>Decode Context</a> to <var>contexts</var>."
                 },
                 {
                   "html": "Set the value of \"@context\" in <var>output</var> to <var>contexts</var>."
@@ -564,7 +564,7 @@
           ]
         },
         {
-          "html": "Set <var>embeddedContextResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.2 </bdi>Apply Embedded Contexts Algorithm</a>, passing\n<var>activeContext</var>, <var>output</var> as <var>input</var>, and <var>state</var>."
+          "html": "Set <var>embeddedContextResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#apply-embedded-contexts-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.2 </bdi>Apply Embedded Contexts Algorithm</a>, passing\n<var>activeContext</var>, <var>output</var> as <var>input</var>, and <var>state</var>."
         },
         {
           "html": "Set <var>result</var> to <var>embeddedContextResult</var> and <var>result</var><code>.output</code> to <var>output</var>. Return <var>result</var>."
@@ -579,10 +579,10 @@
           "html": "If <var>value</var> is a map, return."
         },
         {
-          "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.2.2 </bdi>Create Value Decoder</a>, passing <var>valueToDecode</var>,\n<var>state</var>, <var>termInfo</var>, and <var>termType</var>."
+          "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.2.2 </bdi>Create Value Decoder</a>, passing <var>valueToDecode</var>,\n<var>state</var>, <var>termInfo</var>, and <var>termType</var>."
         },
         {
-          "html": "Set <var>decodedValue</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">8.5.2.3 </bdi>Decode Value</a>, passing <var>decoderData</var>."
+          "html": "Set <var>decodedValue</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">9.5.2.3 </bdi>Decode Value</a>, passing <var>decoderData</var>."
         },
         {
           "html": "Return <var>decodedValue</var>."
@@ -710,10 +710,10 @@
               "rationale": "set",
               "steps": [
                 {
-                  "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.2.2 </bdi>Create Value Decoder</a>, passing <var>value</var>,\n<var>termInfo</var>, <var>state</var>, and \"@vocab\" as <var>termType</var>."
+                  "html": "Set <var>decoderData</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#create-value-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.2.2 </bdi>Create Value Decoder</a>, passing <var>value</var>,\n<var>termInfo</var>, <var>state</var>, and \"@vocab\" as <var>termType</var>."
                 },
                 {
-                  "html": "If <var>decoderData</var> exists, add the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">8.5.2.3 </bdi>Decode Value</a>, passing <var>decoderData</var>, to <var>objectTypes</var>."
+                  "html": "If <var>decoderData</var> exists, add the result of <a href=\"https://w3c.github.io/cbor-ld/#decode-value\" class=\"sec-ref\"><bdi class=\"secno\">9.5.2.3 </bdi>Decode Value</a>, passing <var>decoderData</var>, to <var>objectTypes</var>."
                 },
                 {
                   "html": "Otherwise, add <var>value</var> to <var>objectTypes</var>."
@@ -762,7 +762,7 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>activeContext</var><code>.termMap</code> as\n<var>activeTermMap</var>, and the value of '@context' in <var>input</var> as <var>contexts</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.5 </bdi>Update Term Map Algorithm</a>."
+          "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>activeContext</var><code>.termMap</code> as\n<var>activeTermMap</var>, and the value of '@context' in <var>input</var> as <var>contexts</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.5 </bdi>Update Term Map Algorithm</a>."
         },
         {
           "html": "Set <var>state</var> to <var>termMapUpdateResult</var><code>.state</code>."
@@ -771,7 +771,7 @@
           "html": "Set <var>termMap</var> to <var>termMapUpdateResult</var><code>.activeTermMap</code>."
         },
         {
-          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
+          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
         },
         {
           "html": "Set <var>result</var> to be a new map, and set <var>result</var><code>.activeContext</code> to <var>newActiveContext</var> and\n<var>result</var><code>.state</code> to <var>state</var>."
@@ -786,13 +786,13 @@
       "rationale": "set",
       "steps": [
         {
-          "html": "Set <var>revertedTermMap</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#revert-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.6 </bdi>Revert Term Map Algorithm</a>,\npassing <var>activeContext</var>."
+          "html": "Set <var>revertedTermMap</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#revert-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.6 </bdi>Revert Term Map Algorithm</a>,\npassing <var>activeContext</var>."
         },
         {
           "html": "Set <var>termDef</var> to the value of <var>term</var> in <var>activeContext</var><code>.termMap</code>. Set <var>contexts</var> to the value of\n\"@context\" in <var>termDef</var>."
         },
         {
-          "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>revertedTermMap</var> as\n<var>activeTermMap</var>, <code>true</code> as <var>propertyScope</var>, and <var>contexts</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.5 </bdi>Update Term Map Algorithm</a>."
+          "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>revertedTermMap</var> as\n<var>activeTermMap</var>, <code>true</code> as <var>propertyScope</var>, and <var>contexts</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.5 </bdi>Update Term Map Algorithm</a>."
         },
         {
           "html": "Set <var>state</var> to <var>termMapUpdateResult</var><code>.state</code>."
@@ -801,7 +801,7 @@
           "html": "Set <var>termMap</var> to <var>termMapUpdateResult</var><code>.activeTermMap</code>."
         },
         {
-          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
+          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
         },
         {
           "html": "Set <var>result</var> to be a new map, and set <var>result</var><code>.activeContext</code> to <var>newActiveContext</var> and\n<var>result</var><code>.state</code> to <var>state</var>."
@@ -832,7 +832,7 @@
               "html": "Set <var>typeDef</var> to the value of <var>type</var> in <var>newTermMap</var>. Set <var>contexts</var> to the value of\n\"@context\" in <var>typeDef</var>."
             },
             {
-              "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>newTermMap</var> as\n<var>activeTermMap</var>, <var>contexts</var>, and <code>true</code> as <var>typeScope</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.5 </bdi>Update Term Map Algorithm</a>."
+              "html": "Set <var>termMapUpdateResult</var> to the result of passing <var>state</var>, <var>newTermMap</var> as\n<var>activeTermMap</var>, <var>contexts</var>, and <code>true</code> as <var>typeScope</var> to\n<a href=\"https://w3c.github.io/cbor-ld/#update-term-map-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.5 </bdi>Update Term Map Algorithm</a>."
             },
             {
               "html": "Set <var>state</var> to <var>termMapUpdateResult</var><code>.state</code> and <var>newTermMap</var> to\n<var>termMapUpdateResult</var><code>.activeTermMap</code>."
@@ -840,7 +840,7 @@
           ]
         },
         {
-          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>newTermMap</var> as <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
+          "html": "Set <var>newActiveContext</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#initialize-active-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.3.1 </bdi>Initialize Active Context Algorithm</a>,\npassing <var>newTermMap</var> as <var>termMap</var> and <var>activeContext</var> as <var>previousActiveContext</var>."
         },
         {
           "html": "Set <var>result</var> to be a new map, and set <var>result</var><code>.activeContext</code> to <var>newActiveContext</var> and\n<var>result</var><code>.state</code> to <var>state</var>."
@@ -868,7 +868,7 @@
           "rationale": "set",
           "steps": [
             {
-              "html": "Set <var>loadResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#load-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.4.2 </bdi>Load Context Algorithm</a>, passing <var>state</var> and\n<var>contextIdentifier</var>."
+              "html": "Set <var>loadResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#load-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.4.2 </bdi>Load Context Algorithm</a>, passing <var>state</var> and\n<var>contextIdentifier</var>."
             },
             {
               "html": "Set <var>entry</var> to <var>loadResult</var><code>.entry</code>, <var>context</var> to <var>entry</var><code>.context</code>, and <var>state</var> to <var>loadResult</var><code>.state</code>."
@@ -1050,7 +1050,7 @@
           "html": "Otherwise, set <var>context</var> to <var>contextIdentifier</var>."
         },
         {
-          "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.4.3 </bdi>Add Context Algorithm</a>, passing\n<var>state</var>, <var>context</var>, and <var>contextUrl</var> if set."
+          "html": "Set <var>result</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.4.3 </bdi>Add Context Algorithm</a>, passing\n<var>state</var>, <var>context</var>, and <var>contextUrl</var> if set."
         },
         {
           "html": "Return <var>result</var>."
@@ -1076,7 +1076,7 @@
                   "html": "Fetch the context object associated with <var>importUrl</var> and set <var>importContext</var> to the value of\n\"@context\" in that object."
                 },
                 {
-                  "html": "Set <var>importedContextAdditionResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">8.4.3 </bdi>Add Context Algorithm</a>,\npassing <var>state</var>, <var>importContext</var> as <var>context</var>, and <var>importUrl</var> as <var>contextUrl</var>."
+                  "html": "Set <var>importedContextAdditionResult</var> to the result of <a href=\"https://w3c.github.io/cbor-ld/#add-context-algorithm\" class=\"sec-ref\"><bdi class=\"secno\">9.4.3 </bdi>Add Context Algorithm</a>,\npassing <var>state</var>, <var>importContext</var> as <var>context</var>, and <var>importUrl</var> as <var>contextUrl</var>."
                 },
                 {
                   "html": "Set <var>state</var> to <var>importedContextAdditionResult</var><code>.state</code> and <var>importEntry</var> to\n<var>importedContextAdditionResult</var><code>.entry</code>."
@@ -1296,7 +1296,7 @@
           "html": "If <var>tableType</var> has an entry in <var>state</var><code>.processingModeTypeEncoders</code>, set <var>encodedData</var> to the result of\ncalling the <code>Encode Value</code> algorithm associated with that entry's codec."
         },
         {
-          "html": "If <var>encodedData</var> is defined, return <var>encodedData</var>, unless <var>state</var><code>.semanticCompression</code> is\n<code>false</code>, <var>termInfo</var><code>.plural</code> is <code>false</code>, and <var>encodedData</var> is an <a data-link-type=\"dfn|abstract-op\" data-cite=\"INFRA#list\" href=\"https://infra.spec.whatwg.org/#list\">array</a> (see the note below)."
+          "html": "If <var>encodedData</var> is defined, return <var>encodedData</var>, unless <var>state</var><code>.semanticCompression</code> is\n<code>false</code>, <var>termInfo</var><code>.plural</code> is <code>false</code>, and <var>encodedData</var> is an <a data-link-type=\"dfn|abstract-op|event\" data-cite=\"INFRA#list\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-index-term-array-8\">array</a> (see the note below)."
         },
         {
           "html": "Return <var>valueToEncode</var>."
@@ -1422,16 +1422,16 @@
           "html": "Set <var>prefix</var> to the entry in the <a href=\"https://w3c.github.io/cbor-ld/#dfn-url-prefix-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-table-2\">URL Prefix Table</a>\nsuch that <var>valueToEncode</var> starts with <var>prefix</var> and\nthe remainder of <var>valueToEncode</var> following <var>prefix</var>\ndoes not contain a \"<code>:</code>\" (U+003A COLON) character. If no such\nentry exists, return (meaning, no compression is\npossible for this URL)."
         },
         {
-          "html": "If <var>prefix</var> is \"<code>https://</code>\" or\n\"<code>http://</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-http-url\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.5.1 </bdi>Encode HTTP URL</a> passing\n<var>valueToEncode</var>."
+          "html": "If <var>prefix</var> is \"<code>https://</code>\" or\n\"<code>http://</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-http-url\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.5.1 </bdi>Encode HTTP URL</a> passing\n<var>valueToEncode</var>."
         },
         {
-          "html": "If <var>prefix</var> is \"<code>urn:uuid:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-uuid-urn\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.6.1 </bdi>Encode UUID URN</a> passing\n<var>valueToEncode</var>."
+          "html": "If <var>prefix</var> is \"<code>urn:uuid:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-uuid-urn\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.6.1 </bdi>Encode UUID URN</a> passing\n<var>valueToEncode</var>."
         },
         {
-          "html": "If <var>prefix</var> is \"<code>data:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-data-url\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.7.1 </bdi>Encode Data URL</a> passing\n<var>valueToEncode</var>."
+          "html": "If <var>prefix</var> is \"<code>data:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-data-url\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.7.1 </bdi>Encode Data URL</a> passing\n<var>valueToEncode</var>."
         },
         {
-          "html": "If <var>prefix</var> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-base58-did-url\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.8.1 </bdi>Encode Base58 DID URL</a> passing\n<var>valueToEncode</var>."
+          "html": "If <var>prefix</var> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", return the result of\n<a href=\"https://w3c.github.io/cbor-ld/#encode-base58-did-url\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.8.1 </bdi>Encode Base58 DID URL</a> passing\n<var>valueToEncode</var>."
         },
         {
           "html": "Return (meaning, no compression&nbsp;is possible for this URL)."
@@ -1456,16 +1456,16 @@
               "html": "Set <var>prefix</var> to the value corresponding to <var>prefixId</var>\nin the <a href=\"https://w3c.github.io/cbor-ld/#dfn-url-prefix-reverse-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-reverse-table-1\">URL Prefix Reverse Table</a>."
             },
             {
-              "html": "If <var>prefix</var> is \"<code>http://</code>\" or\n\"<code>https://</code>\", set <var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.5.2 </bdi>Create HTTP URL Decoder</a> passing\n<var>valueToDecode</var>."
+              "html": "If <var>prefix</var> is \"<code>http://</code>\" or\n\"<code>https://</code>\", set <var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.5.2 </bdi>Create HTTP URL Decoder</a> passing\n<var>valueToDecode</var>."
             },
             {
-              "html": "Otherwise, if <var>prefix</var> is \"<code>urn:uuid:</code>\", set\n<var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-uuid-urn-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.6.2 </bdi>Create UUID URN Decoder</a> passing\n<var>valueToDecode</var>."
+              "html": "Otherwise, if <var>prefix</var> is \"<code>urn:uuid:</code>\", set\n<var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-uuid-urn-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.6.2 </bdi>Create UUID URN Decoder</a> passing\n<var>valueToDecode</var>."
             },
             {
-              "html": "Otherwise, if <var>prefix</var> is \"<code>data:</code>\", set\n<var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-data-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.7.2 </bdi>Create Data URL Decoder</a> passing\n<var>valueToDecode</var>."
+              "html": "Otherwise, if <var>prefix</var> is \"<code>data:</code>\", set\n<var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-data-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.7.2 </bdi>Create Data URL Decoder</a> passing\n<var>valueToDecode</var>."
             },
             {
-              "html": "Otherwise, if <var>prefix</var> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", set <var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> passing\n<var>valueToDecode</var>."
+              "html": "Otherwise, if <var>prefix</var> is \"<code>did:v1:nym:</code>\" or\n\"<code>did:key:</code>\", set <var>decoder</var> to the result of\n<a href=\"https://w3c.github.io/cbor-ld/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> passing\n<var>valueToDecode</var>."
             },
             {
               "html": "If <var>prefix</var> did not match any of the above (including when\n<var>prefixId</var> has no entry in the\n<a href=\"https://w3c.github.io/cbor-ld/#dfn-url-prefix-reverse-table\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-url-prefix-reverse-table-2\">URL Prefix Reverse Table</a>), or if <var>decoder</var> is\nnot defined (meaning, the sub-decoder rejected the shape of\n<var>valueToDecode</var>), throw an\n<code>ERR_UNKNOWN_COMPRESSED_VALUE</code> error."
@@ -1480,7 +1480,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>state</var><code>.semanticCompression</code> is <code>false</code>, throw an\n<code>ERR_UNKNOWN_COMPRESSED_VALUE</code> error; otherwise, set\n<var>term</var> to the result of looking up <var>valueToDecode</var> in\n<var>state</var><code>.idToTerm</code> and return a decoder whose\n<a href=\"https://w3c.github.io/cbor-ld/#decode-url\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.4 </bdi>Decode URL</a> invocation returns <var>term</var>."
+              "html": "If <var>state</var><code>.semanticCompression</code> is <code>false</code>, throw an\n<code>ERR_UNKNOWN_COMPRESSED_VALUE</code> error; otherwise, set\n<var>term</var> to the result of looking up <var>valueToDecode</var> in\n<var>state</var><code>.idToTerm</code> and return a decoder whose\n<a href=\"https://w3c.github.io/cbor-ld/#decode-url\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.4 </bdi>Decode URL</a> invocation returns <var>term</var>."
             }
           ]
         },
@@ -1490,11 +1490,11 @@
       ]
     },
     {
-      "html": "This algorithm takes a decoder object produced by\n<a href=\"https://w3c.github.io/cbor-ld/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.3 </bdi>Create URL Decoder</a>, and returns a string value.",
+      "html": "This algorithm takes a decoder object produced by\n<a href=\"https://w3c.github.io/cbor-ld/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.3 </bdi>Create URL Decoder</a>, and returns a string value.",
       "rationale": "if",
       "steps": [
         {
-          "html": "If the decoder was created for an integer term-ID value (step 3 of\n<a href=\"https://w3c.github.io/cbor-ld/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.3 </bdi>Create URL Decoder</a>), return the associated\n<var>term</var> string."
+          "html": "If the decoder was created for an integer term-ID value (step 3 of\n<a href=\"https://w3c.github.io/cbor-ld/#create-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.3 </bdi>Create URL Decoder</a>), return the associated\n<var>term</var> string."
         },
         {
           "html": "Otherwise, invoke the <code>decode</code> method of the appropriate\nprefix-specific sub-decoder and return the resulting string."
@@ -1547,7 +1547,7 @@
       ]
     },
     {
-      "html": "This algorithm takes a decoder object from\n<a href=\"https://w3c.github.io/cbor-ld/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.5.2 </bdi>Create HTTP URL Decoder</a> and a CBOR array\n<var>valueToDecode</var>, and returns a string.",
+      "html": "This algorithm takes a decoder object from\n<a href=\"https://w3c.github.io/cbor-ld/#create-http-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.5.2 </bdi>Create HTTP URL Decoder</a> and a CBOR array\n<var>valueToDecode</var>, and returns a string.",
       "rationale": "return",
       "steps": [
         {
@@ -1789,7 +1789,7 @@
       ]
     },
     {
-      "html": "This algorithm takes a decoder object from\n<a href=\"https://w3c.github.io/cbor-ld/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">8.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> and a CBOR array\n<var>valueToDecode</var>, and returns a string.",
+      "html": "This algorithm takes a decoder object from\n<a href=\"https://w3c.github.io/cbor-ld/#create-base58-did-url-decoder\" class=\"sec-ref\"><bdi class=\"secno\">9.5.3.8.3 </bdi>Create Base58 DID URL Decoder</a> and a CBOR array\n<var>valueToDecode</var>, and returns a string.",
       "rationale": "set",
       "steps": [
         {
