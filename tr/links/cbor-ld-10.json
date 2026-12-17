@@ -7,20 +7,19 @@
     "rawlinks": {
       "http://irc.w3.org/": {},
       "http://irc.w3.org/?channels=json-ld": {},
-      "https://datatracker.ietf.org/doc/html/rfc8949": {
-        "anchors": [
-          "name-major-types"
-        ]
-      },
       "https://github.com/digitalbazaar/cborld/": {},
       "https://infra.spec.whatwg.org/": {
         "anchors": [
           "list",
-          "ordered-map",
-          "javascript-string",
           "boolean",
+          "byte-sequence",
+          "map-entry",
+          "map-key",
+          "map-value",
+          "ordered-map",
           "nulls",
-          "byte-sequence"
+          "ordered-set",
+          "string"
         ],
         "specShortname": "infra"
       },
@@ -48,13 +47,43 @@
       },
       "https://www.rfc-editor.org/info/rfc4122/": {},
       "https://www.rfc-editor.org/info/rfc8174/": {},
-      "https://www.rfc-editor.org/info/rfc8949/": {},
+      "https://www.rfc-editor.org/rfc/rfc3987": {
+        "anchors": [
+          "section-2"
+        ]
+      },
+      "https://www.rfc-editor.org/rfc/rfc8949": {
+        "anchors": [
+          "section-3.1",
+          "section-1.2",
+          "section-4.1",
+          "section-3.4",
+          "section-9.2"
+        ]
+      },
       "https://www.w3.org/TR/": {},
       "https://www.w3.org/TR/json-ld11-api/": {
         "anchors": [
           "dfn-internal-representation"
         ],
         "specShortname": "json-ld11-api"
+      },
+      "https://www.w3.org/TR/json-ld11/": {
+        "anchors": [
+          "dfn-active-context",
+          "dfn-context",
+          "dfn-embedded-context",
+          "dfn-json-ld-document",
+          "dfn-keyword",
+          "dfn-node-reference",
+          "dfn-property-scoped-context",
+          "dfn-scoped-context",
+          "dfn-term",
+          "dfn-term-definition",
+          "dfn-type-scoped-context",
+          "dfn-typed-value"
+        ],
+        "specShortname": "json-ld11"
       },
       "https://www.w3.org/groups/wg/json-ld": {},
       "https://www.w3.org/groups/wg/json-ld/ipr": {},
@@ -74,12 +103,14 @@
     "autolinks": {
       "https://infra.spec.whatwg.org/": {
         "anchors": [
-          "list",
-          "byte-sequence",
-          "javascript-string",
           "ordered-map",
+          "map-entry",
+          "string",
+          "code-point",
+          "list",
           "boolean",
-          "nulls"
+          "nulls",
+          "byte-sequence"
         ],
         "specShortname": "infra"
       },
@@ -88,6 +119,41 @@
           "sec-terms-and-definitions-number-value"
         ],
         "specShortname": "ecmascript"
+      },
+      "https://www.rfc-editor.org/rfc/rfc3987": {
+        "anchors": [
+          "section-2"
+        ]
+      },
+      "https://www.rfc-editor.org/rfc/rfc8949": {
+        "anchors": [
+          "section-3.1",
+          "section-1.2",
+          "section-3.4",
+          "section-4.1"
+        ]
+      },
+      "https://www.w3.org/TR/json-ld11-api/": {
+        "anchors": [
+          "dfn-internal-representation"
+        ],
+        "specShortname": "json-ld11-api"
+      },
+      "https://www.w3.org/TR/json-ld11/": {
+        "anchors": [
+          "dfn-scoped-context",
+          "dfn-context",
+          "dfn-term",
+          "dfn-json-ld-document",
+          "dfn-term-definition",
+          "dfn-type-scoped-context",
+          "dfn-property-scoped-context",
+          "dfn-keyword",
+          "dfn-typed-value",
+          "dfn-node-reference",
+          "dfn-embedded-context"
+        ],
+        "specShortname": "json-ld11"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "spec": {
-    "title": "Web Cryptography Level 2",
+    "title": "Web Cryptography API Level 2",
     "url": "https://www.w3.org/TR/webcrypto-2/"
   },
   "dfns": [
@@ -144,6 +144,29 @@
       "links": []
     },
     {
+      "id": "dfn-convert-byte-sequence-to-integer",
+      "href": "https://www.w3.org/TR/webcrypto-2/#dfn-convert-byte-sequence-to-integer",
+      "linkingText": [
+        "convert a byte sequence to a non-negative integer"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "terminology",
+        "href": "https://www.w3.org/TR/webcrypto-2/#terminology",
+        "title": "Terminology",
+        "alternateIds": [
+          "x9-terminology"
+        ],
+        "number": "9"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "case-sensitive",
       "href": "https://www.w3.org/TR/webcrypto-2/#case-sensitive",
       "linkingText": [
@@ -170,8 +193,7 @@
       "id": "case-insensitive",
       "href": "https://www.w3.org/TR/webcrypto-2/#case-insensitive",
       "linkingText": [
-        "ASCII case-insensitive",
-        "case-insensitive"
+        "ASCII case-insensitive"
       ],
       "localLinkingText": [
         "case-insensitive"
@@ -334,8 +356,7 @@
       "id": "concept-normalized-usages",
       "href": "https://www.w3.org/TR/webcrypto-2/#concept-normalized-usages",
       "linkingText": [
-        "normalized value of a usages list",
-        "normalized value"
+        "normalized value of a usages list"
       ],
       "localLinkingText": [
         "normalized value"
@@ -2936,6 +2957,29 @@
       "links": []
     },
     {
+      "id": "dfn-validate-rsa-key-generation-parameters",
+      "href": "https://www.w3.org/TR/webcrypto-2/#dfn-validate-rsa-key-generation-parameters",
+      "linkingText": [
+        "validate RSA key generation parameters"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "rsa-key-generation-parameter-validation",
+        "href": "https://www.w3.org/TR/webcrypto-2/#rsa-key-generation-parameter-validation",
+        "title": "RSA key generation parameter validation",
+        "alternateIds": [
+          "x20-5-rsa-key-generation-parameter-validation"
+        ],
+        "number": "20.5"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "dfn-RsaKeyAlgorithm",
       "href": "https://www.w3.org/TR/webcrypto-2/#dfn-RsaKeyAlgorithm",
       "linkingText": [
@@ -2951,9 +2995,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaKeyAlgorithm-dictionary",
         "title": "RsaKeyAlgorithm dictionary",
         "alternateIds": [
-          "x20-5-rsakeyalgorithm-dictionary"
+          "x20-6-rsakeyalgorithm-dictionary"
         ],
-        "number": "20.5"
+        "number": "20.6"
       },
       "definedIn": "heading",
       "links": []
@@ -2976,9 +3020,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaKeyAlgorithm-dictionary",
         "title": "RsaKeyAlgorithm dictionary",
         "alternateIds": [
-          "x20-5-rsakeyalgorithm-dictionary"
+          "x20-6-rsakeyalgorithm-dictionary"
         ],
-        "number": "20.5"
+        "number": "20.6"
       },
       "definedIn": "prose",
       "links": []
@@ -3001,9 +3045,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaKeyAlgorithm-dictionary",
         "title": "RsaKeyAlgorithm dictionary",
         "alternateIds": [
-          "x20-5-rsakeyalgorithm-dictionary"
+          "x20-6-rsakeyalgorithm-dictionary"
         ],
-        "number": "20.5"
+        "number": "20.6"
       },
       "definedIn": "prose",
       "links": []
@@ -3024,9 +3068,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaHashedKeyAlgorithm-dictionary",
         "title": "RsaHashedKeyAlgorithm dictionary",
         "alternateIds": [
-          "x20-6-rsahashedkeyalgorithm-dictionary"
+          "x20-7-rsahashedkeyalgorithm-dictionary"
         ],
-        "number": "20.6"
+        "number": "20.7"
       },
       "definedIn": "heading",
       "links": []
@@ -3049,9 +3093,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaHashedKeyAlgorithm-dictionary",
         "title": "RsaHashedKeyAlgorithm dictionary",
         "alternateIds": [
-          "x20-6-rsahashedkeyalgorithm-dictionary"
+          "x20-7-rsahashedkeyalgorithm-dictionary"
         ],
-        "number": "20.6"
+        "number": "20.7"
       },
       "definedIn": "prose",
       "links": []
@@ -3072,9 +3116,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaHashedImportParams-dictionary",
         "title": "RsaHashedImportParams dictionary",
         "alternateIds": [
-          "x20-7-rsahashedimportparams-dictionary"
+          "x20-8-rsahashedimportparams-dictionary"
         ],
-        "number": "20.7"
+        "number": "20.8"
       },
       "definedIn": "heading",
       "links": []
@@ -3097,9 +3141,9 @@
         "href": "https://www.w3.org/TR/webcrypto-2/#RsaHashedImportParams-dictionary",
         "title": "RsaHashedImportParams dictionary",
         "alternateIds": [
-          "x20-7-rsahashedimportparams-dictionary"
+          "x20-8-rsahashedimportparams-dictionary"
         ],
-        "number": "20.7"
+        "number": "20.8"
       },
       "definedIn": "prose",
       "links": []
