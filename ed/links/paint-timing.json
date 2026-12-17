@@ -61,6 +61,9 @@
       "https://w3c.github.io/IntersectionObserver/": {
         "specShortname": "intersection-observer"
       },
+      "https://w3c.github.io/container-timing/": {
+        "specShortname": "container-timing"
+      },
       "https://w3c.github.io/element-timing/": {
         "specShortname": "element-timing"
       },
@@ -292,8 +295,8 @@
           "list-clone",
           "list-empty",
           "list-iterate",
-          "assert",
-          "list-append"
+          "list-append",
+          "assert"
         ],
         "specShortname": "infra"
       },
@@ -309,6 +312,12 @@
         ],
         "specShortname": "intersection-observer"
       },
+      "https://w3c.github.io/container-timing/": {
+        "anchors": [
+          "flush-container-timing-entries"
+        ],
+        "specShortname": "container-timing"
+      },
       "https://w3c.github.io/element-timing/": {
         "anchors": [
           "performanceelementtiming",
@@ -318,7 +327,8 @@
       },
       "https://w3c.github.io/event-timing/": {
         "anchors": [
-          "performanceeventtiming"
+          "performanceeventtiming",
+          "flush-event-timing-entries"
         ],
         "specShortname": "event-timing"
       },
@@ -340,7 +350,8 @@
         "anchors": [
           "performancelonganimationframetiming",
           "current-frame-timing-info",
-          "queue-a-long-animation-frame-entry"
+          "queue-a-long-animation-frame-entry",
+          "flush-long-animation-frame-entries"
         ],
         "specShortname": "long-animation-frames"
       },
@@ -352,11 +363,11 @@
           "dom-performanceentry-starttime",
           "dom-performanceentry-duration",
           "dom-performanceobserver-supportedentrytypes",
-          "dfn-current-navigation-id",
           "dfn-navigation-id",
           "dom-performanceentry-navigationid",
-          "dfn-queue-a-performanceentry",
+          "dfn-current-navigation-id",
           "dfn-performance-timeline-task-source",
+          "dfn-queue-a-performanceentry",
           "performanceobserver"
         ],
         "specShortname": "performance-timeline"

@@ -123,17 +123,17 @@
     {
       "name": "add a candidate pair",
       "href": "https://w3c.github.io/webrtc-extensions/#rtcicetransport-add",
-      "html": "When the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-3\">ICE agent</a> has <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-form\" class=\"internalDFN\" id=\"ref-for-dfn-form-1\">formed</a> a candidate pair, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-4\">user agent</a> <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-add\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">add a candidate pair</dfn>:",
+      "html": "When the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-3\">ICE agent</a> has <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-form\" class=\"internalDFN\" id=\"ref-for-dfn-form-1\">formed</a> a candidate pair, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-4\">user agent</a> <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-add\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">add a candidate pair</dfn>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-4\">ICE agent</a>.\n        </p>"
+          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-4\">ICE agent</a>.\n        </p>"
         },
         {
           "html": "<p>\n          If <var data-type=\"RTCPeerConnection\">connection</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCPeerConnection\" data-xref-for=\"RTCPeerConnection\" data-lt=\"[[IsClosed]]\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dfn-isclosed\" href=\"https://www.w3.org/TR/webrtc/#dfn-isclosed\"><code>[[IsClosed]]</code></a> is\n          <code>true</code>, abort these steps.\n        </p>"
         },
         {
-          "html": "<p>\n          Let <var data-type=\"RTCIceCandidatePair\">candidatePair</var> be the result of <a data-link-type=\"dfn\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dfn-creating-an-rtcicecandidatepair\" href=\"https://www.w3.org/TR/webrtc/#dfn-creating-an-rtcicecandidatepair\">creating an RTCIceCandidatePair</a> with\n          <var data-type=\"RTCIceCandidate\">local</var> and <var data-type=\"RTCIceCandidate\">remote</var>, representing the local and remote candidates of the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-form\" class=\"internalDFN\" id=\"ref-for-dfn-form-2\">formed</a>\n          pair respectively.\n        </p>"
+          "html": "<p>\n          Let <var data-type=\"RTCIceCandidatePair\">candidatePair</var> be the result of <a data-link-type=\"dfn\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dfn-creating-an-rtcicecandidatepair\" href=\"https://www.w3.org/TR/webrtc/#dfn-creating-an-rtcicecandidatepair\">creating an RTCIceCandidatePair</a> with\n          <var data-type=\"RTCIceCandidate\">local</var> and <var data-type=\"RTCIceCandidate\">remote</var>, representing the local and remote candidates of the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-form\" class=\"internalDFN\" id=\"ref-for-dfn-form-2\">formed</a>\n          pair respectively.\n        </p>"
         },
         {
           "html": "<p>\n          Let <var data-type=\"RTCIceTransport\">transport</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCIceTransport\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicetransport\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicetransport\"><code>RTCIceTransport</code></a> object associated with <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n        </p>"
@@ -152,11 +152,11 @@
     {
       "name": "nominate the candidate pair",
       "href": "https://w3c.github.io/webrtc-extensions/#rtcicetransport-nominate",
-      "html": "When the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-5\">ICE agent</a> has picked a candidate pair to <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"nominate\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-nominate\" class=\"internalDFN\" id=\"ref-for-dfn-nominate-2\"><code>nominate</code></a> as the selected candidate pair, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-5\">user agent</a>\n      <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-nominate\" data-lt=\"nominate the candidate pair|nominate a candidate pair\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">nominate a\n        candidate pair</dfn>:",
+      "html": "When the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-5\">ICE agent</a> has picked a candidate pair to <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"nominate\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-nominate\" class=\"internalDFN\" id=\"ref-for-dfn-nominate-2\"><code>nominate</code></a> as the selected candidate pair, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-5\">user agent</a>\n      <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-nominate\" data-lt=\"nominate the candidate pair|nominate a candidate pair\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">nominate a\n        candidate pair</dfn>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-6\">ICE agent</a>.\n        </p>"
+          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-6\">ICE agent</a>.\n        </p>"
         },
         {
           "html": "<p>\n          If <var data-type=\"RTCPeerConnection\">connection</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCPeerConnection\" data-xref-for=\"RTCPeerConnection\" data-lt=\"[[IsClosed]]\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dfn-isclosed\" href=\"https://www.w3.org/TR/webrtc/#dfn-isclosed\"><code>[[IsClosed]]</code></a> is\n          <code>true</code>, abort these steps.\n        </p>"
@@ -177,21 +177,21 @@
           "html": "<p>\n          Set <var data-type=\"RTCIceTransport\">transport</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[ProposalPending]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-proposalpending\" class=\"internalDFN\" id=\"ref-for-dfn-proposalpending-2\"><code>[[ProposalPending]]</code></a> to <code>false</code>.\n        </p>"
         },
         {
-          "html": "<p>\n          If <var data-type=\"boolean\">accepted</var> is <code>false</code>, abort these steps and instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-7\">ICE agent</a> to continue to perform connectivity checks.\n        </p>"
+          "html": "<p>\n          If <var data-type=\"boolean\">accepted</var> is <code>false</code>, abort these steps and instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-7\">ICE agent</a> to continue to perform connectivity checks.\n        </p>"
         },
         {
-          "html": "<p>\n          Otherwise, instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-8\">ICE agent</a> to <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"nominate\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-nominate\" class=\"internalDFN\" id=\"ref-for-dfn-nominate-4\"><code>nominate</code></a> the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n        </p>"
+          "html": "<p>\n          Otherwise, instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-8\">ICE agent</a> to <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"nominate\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-nominate\" class=\"internalDFN\" id=\"ref-for-dfn-nominate-4\"><code>nominate</code></a> the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n        </p>"
         }
       ]
     },
     {
       "name": "remove a candidate pair",
       "href": "https://w3c.github.io/webrtc-extensions/#rtcicetransport-remove",
-      "html": "When the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-11\">ICE agent</a> has decided to remove a candidate pair, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-6\">user agent</a> <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-remove\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">remove a candidate pair</dfn>:",
+      "html": "When the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-11\">ICE agent</a> has decided to remove a candidate pair, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-6\">user agent</a> <em class=\"rfc2119\">MUST</em> <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to <dfn id=\"rtcicetransport-remove\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">remove a candidate pair</dfn>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-12\">ICE agent</a>.\n        </p>"
+          "html": "<p>\n          Let <var data-type=\"RTCPeerConnection\">connection</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCPeerConnection\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcpeerconnection\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcpeerconnection\"><code>RTCPeerConnection</code></a> object associated with this <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-12\">ICE agent</a>.\n        </p>"
         },
         {
           "html": "<p>\n          If <var data-type=\"RTCPeerConnection\">connection</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCPeerConnection\" data-xref-for=\"RTCPeerConnection\" data-lt=\"[[IsClosed]]\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dfn-isclosed\" href=\"https://www.w3.org/TR/webrtc/#dfn-isclosed\"><code>[[IsClosed]]</code></a> is\n          <code>true</code>, abort these steps.\n        </p>"
@@ -203,7 +203,7 @@
           "html": "<p>\n          Let <var data-type=\"RTCIceTransport\">transport</var> be the <a data-xref-type=\"_IDL_\" data-link-type=\"interface\" data-lt=\"RTCIceTransport\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicetransport\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicetransport\"><code>RTCIceTransport</code></a> object associated with <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n        </p>"
         },
         {
-          "html": "<p>\n          Let <var data-type=\"boolean\">cancelable</var> be <code>true</code> if the candidate pair is being removed in order to <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-free\" class=\"internalDFN\" id=\"ref-for-dfn-free-2\">free</a> an unused\n          candidate, and\n          <code>false</code> otherwise.\n        </p>"
+          "html": "<p>\n          Let <var data-type=\"boolean\">cancelable</var> be <code>true</code> if the candidate pair is being removed in order to <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-free\" class=\"internalDFN\" id=\"ref-for-dfn-free-2\">free</a> an unused\n          candidate, and\n          <code>false</code> otherwise.\n        </p>"
         },
         {
           "html": "<p>\n          Set <var data-type=\"RTCIceTransport\">transport</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[ProposalPending]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-proposalpending\" class=\"internalDFN\" id=\"ref-for-dfn-proposalpending-3\"><code>[[ProposalPending]]</code></a> to <code>true</code>.\n        </p>"
@@ -215,7 +215,7 @@
           "html": "<p>\n          Set <var data-type=\"RTCIceTransport\">transport</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[ProposalPending]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-proposalpending\" class=\"internalDFN\" id=\"ref-for-dfn-proposalpending-4\"><code>[[ProposalPending]]</code></a> to <code>false</code>.\n        </p>"
         },
         {
-          "html": "<p>\n          If <var data-type=\"boolean\">accepted</var> is <code>false</code>, instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-13\">ICE agent</a> to not remove the candidate pair indicated by\n          <var data-type=\"RTCIceCandidatePair\">candidatePair</var>, and instead continue to send and respond to ICE connectivity checks on the candidate pair as\n          before.\n        </p>"
+          "html": "<p>\n          If <var data-type=\"boolean\">accepted</var> is <code>false</code>, instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-13\">ICE agent</a> to not remove the candidate pair indicated by\n          <var data-type=\"RTCIceCandidatePair\">candidatePair</var>, and instead continue to send and respond to ICE connectivity checks on the candidate pair as\n          before.\n        </p>"
         },
         {
           "html": "Otherwise (if <var data-type=\"boolean\">accepted</var> is <code>true</code>), run the following steps:",
@@ -225,7 +225,7 @@
               "html": "<p>\n              <a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-remove\" href=\"https://infra.spec.whatwg.org/#list-remove\">Remove</a> <var data-type=\"RTCIceCandidatePair\">candidatePair</var> from <var data-type=\"RTCIceTransport\">transport</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[CandidatePairs]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-candidatepairs\" class=\"internalDFN\" id=\"ref-for-dfn-candidatepairs-3\"><code>[[CandidatePairs]]</code></a>.\n            </p>"
             },
             {
-              "html": "<p>\n              Instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-14\">ICE agent</a> to remove the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n            </p>"
+              "html": "<p>\n              Instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-14\">ICE agent</a> to remove the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.\n            </p>"
             }
           ]
         }
@@ -234,7 +234,7 @@
     {
       "name": "RTCIceTransport/selectCandidatePair()",
       "href": "https://w3c.github.io/webrtc-extensions/#dom-rtcicetransport-selectcandidatepair",
-      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-7\">user agent</a> <em class=\"rfc2119\">MUST</em> run the following steps:",
+      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-7\">user agent</a> <em class=\"rfc2119\">MUST</em> run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -259,11 +259,11 @@
           "html": "<p>\n                Let <var data-type=\"Promise\">p</var> be a new promise.\n              </p>"
         },
         {
-          "html": "In parallel, instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-15\">ICE agent</a> to use <var data-type=\"RTCIceCandidatePair\">candidatePair</var> to send data.",
+          "html": "In parallel, instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-15\">ICE agent</a> to use <var data-type=\"RTCIceCandidatePair\">candidatePair</var> to send data.",
           "rationale": "resolve",
           "steps": [
             {
-              "html": "When the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-16\">ICE agent</a> has completed selecting <var data-type=\"RTCIceCandidatePair\">candidatePair</var>, <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to run the following steps:",
+              "html": "When the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-16\">ICE agent</a> has completed selecting <var data-type=\"RTCIceCandidatePair\">candidatePair</var>, <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to run the following steps:",
               "rationale": "run",
               "steps": [
                 {
@@ -284,7 +284,7 @@
     {
       "name": "RTCIceTransport/removeCandidatePair()",
       "href": "https://w3c.github.io/webrtc-extensions/#dom-rtcicetransport-removecandidatepair",
-      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-8\">user agent</a> <em class=\"rfc2119\">MUST</em> run the following steps:",
+      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-8\">user agent</a> <em class=\"rfc2119\">MUST</em> run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -312,11 +312,11 @@
           "html": "<p>\n                Let <var data-type=\"Promise\">p</var> be a new promise.\n              </p>"
         },
         {
-          "html": "In parallel, instruct the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-20\">ICE agent</a> to remove the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.",
+          "html": "In parallel, instruct the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-20\">ICE agent</a> to remove the candidate pair indicated by <var data-type=\"RTCIceCandidatePair\">candidatePair</var>.",
           "rationale": "fire an event",
           "steps": [
             {
-              "html": "When the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-21\">ICE agent</a> has completed the removal, <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to run the following steps:",
+              "html": "When the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-ice-agent\" class=\"internalDFN\" id=\"ref-for-dfn-ice-agent-21\">ICE agent</a> has completed the removal, <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queue a task</a> to run the following steps:",
               "rationale": "fire",
               "steps": [
                 {
@@ -339,7 +339,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Let <var>newCandidatePair</var> be the <a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-item\" href=\"https://infra.spec.whatwg.org/#list-item\">item</a> <a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-contain\" href=\"https://infra.spec.whatwg.org/#list-contain\">contained</a> in <var>this</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[CandidatePairs]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-candidatepairs\" class=\"internalDFN\" id=\"ref-for-dfn-candidatepairs-7\"><code>[[CandidatePairs]]</code></a> whose <a data-link-type=\"attribute\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCIceCandidatePair\" data-xref-for=\"RTCIceCandidatePair\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicecandidatepair-local\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicecandidatepair-local\"><code>local</code></a> and <a data-link-type=\"attribute\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCIceCandidatePair\" data-xref-for=\"RTCIceCandidatePair\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicecandidatepair-remote\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicecandidatepair-remote\"><code>remote</code></a> attributes respectively <a data-link-type=\"dfn|abstract-op\" data-lt=\"candidate match\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-candidate-match\" class=\"internalDFN\" id=\"ref-for-dfn-candidate-match-1\">match</a> the local and remote candidates of the indicated pair if one is selected, and <code>null</code> otherwise."
+          "html": "Let <var>newCandidatePair</var> be the <a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-item\" href=\"https://infra.spec.whatwg.org/#list-item\">item</a> <a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-contain\" href=\"https://infra.spec.whatwg.org/#list-contain\">contained</a> in <var>this</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"RTCIceTransport\" data-xref-for=\"RTCIceTransport\" data-lt=\"[[CandidatePairs]]\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-candidatepairs\" class=\"internalDFN\" id=\"ref-for-dfn-candidatepairs-7\"><code>[[CandidatePairs]]</code></a> whose <a data-link-type=\"attribute\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCIceCandidatePair\" data-xref-for=\"RTCIceCandidatePair\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicecandidatepair-local\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicecandidatepair-local\"><code>local</code></a> and <a data-link-type=\"attribute\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCIceCandidatePair\" data-xref-for=\"RTCIceCandidatePair\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcicecandidatepair-remote\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcicecandidatepair-remote\"><code>remote</code></a> attributes respectively <a data-link-type=\"dfn|abstract-op|event\" data-lt=\"candidate match\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-candidate-match\" class=\"internalDFN\" id=\"ref-for-dfn-candidate-match-1\">match</a> the local and remote candidates of the indicated pair if one is selected, and <code>null</code> otherwise."
         }
       ]
     },
@@ -410,7 +410,7 @@
       ]
     },
     {
-      "html": "Whenever the <a data-link-type=\"dict-member\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCRtpContributingSource\" data-xref-for=\"RTCRtpContributingSource\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcrtpcontributingsource-source\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcrtpcontributingsource-source\"><code>source</code></a> identifier(s) are updated based on the last decoded\n      frame as defined <a data-cite=\"WEBRTC#dom-rtcrtpcontributingsource\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcrtpcontributingsource\">here</a>, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-11\">user agent</a>\n      <em class=\"rfc2119\">MUST</em> append the following steps to the end of the same <a data-link-type=\"dfn\" data-lt=\"queue a task\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queued task</a>:",
+      "html": "Whenever the <a data-link-type=\"dict-member\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"RTCRtpContributingSource\" data-xref-for=\"RTCRtpContributingSource\" data-cite=\"webrtc\" data-cite-path=\"\" data-cite-frag=\"dom-rtcrtpcontributingsource-source\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcrtpcontributingsource-source\"><code>source</code></a> identifier(s) are updated based on the last decoded\n      frame as defined <a data-cite=\"WEBRTC#dom-rtcrtpcontributingsource\" href=\"https://www.w3.org/TR/webrtc/#dom-rtcrtpcontributingsource\">here</a>, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-11\">user agent</a>\n      <em class=\"rfc2119\">MUST</em> append the following steps to the end of the same <a data-link-type=\"dfn\" data-lt=\"queue a task\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\">queued task</a>:",
       "rationale": "if",
       "steps": [
         {
@@ -448,7 +448,7 @@
     {
       "name": "RTCPeerConnection/startDiagnosticLogging()",
       "href": "https://w3c.github.io/webrtc-extensions/#dom-rtcpeerconnection-startdiagnosticlogging",
-      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-12\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n               following steps:",
+      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-12\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n               following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -480,7 +480,7 @@
     {
       "name": "RTCPeerConnection/stopDiagnosticLogging()",
       "href": "https://w3c.github.io/webrtc-extensions/#dom-rtcpeerconnection-stopdiagnosticlogging",
-      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-14\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n              following steps:",
+      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-14\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n              following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -500,7 +500,7 @@
     {
       "name": "RTCPeerConnection/cancelDiagnosticLogging()",
       "href": "https://w3c.github.io/webrtc-extensions/#dom-rtcpeerconnection-canceldiagnosticlogging",
-      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-16\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n               following steps:",
+      "html": "When this method is invoked, the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/webrtc-extensions/#dfn-user-agent\" class=\"internalDFN\" id=\"ref-for-dfn-user-agent-16\">user agent</a> <em class=\"rfc2119\">MUST</em> run the\n               following steps:",
       "rationale": ".algorithm",
       "steps": [
         {

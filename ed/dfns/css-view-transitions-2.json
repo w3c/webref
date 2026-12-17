@@ -380,9 +380,9 @@
       "links": [
         {
           "type": "dev",
-          "id": "ref-for-viewtransition③",
+          "id": "ref-for-viewtransition④",
           "name": "viewTransition = document.startViewTransition(updateCallback)",
-          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A2",
+          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A3",
           "heading": {
             "id": "additions-to-document-api",
             "href": "https://drafts.csswg.org/css-view-transitions-2/#additions-to-document-api",
@@ -392,9 +392,9 @@
         },
         {
           "type": "dev",
-          "id": "ref-for-viewtransition⑦",
+          "id": "ref-for-viewtransition⑧",
           "name": "viewTransition = el.startViewTransition(updateCallback)",
-          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A6",
+          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A7",
           "heading": {
             "id": "additions-to-element-api",
             "href": "https://drafts.csswg.org/css-view-transitions-2/#additions-to-element-api",
@@ -404,20 +404,8 @@
         },
         {
           "type": "dev",
-          "id": "ref-for-viewtransition①②",
-          "name": "viewTransition.updateCallbackDone",
-          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A1",
-          "heading": {
-            "id": "the-domtransition-interface",
-            "href": "https://drafts.csswg.org/css-view-transitions-2/#the-domtransition-interface",
-            "title": "The ViewTransition interface",
-            "number": "2.3"
-          }
-        },
-        {
-          "type": "dev",
           "id": "ref-for-viewtransition①③",
-          "name": "viewTransition.ready",
+          "name": "viewTransition.updateCallbackDone",
           "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A2",
           "heading": {
             "id": "the-domtransition-interface",
@@ -429,7 +417,7 @@
         {
           "type": "dev",
           "id": "ref-for-viewtransition①④",
-          "name": "viewTransition.finished",
+          "name": "viewTransition.ready",
           "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A3",
           "heading": {
             "id": "the-domtransition-interface",
@@ -441,7 +429,7 @@
         {
           "type": "dev",
           "id": "ref-for-viewtransition①⑤",
-          "name": "viewTransition.skipTransition()",
+          "name": "viewTransition.finished",
           "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A4",
           "heading": {
             "id": "the-domtransition-interface",
@@ -453,7 +441,7 @@
         {
           "type": "dev",
           "id": "ref-for-viewtransition①⑥",
-          "name": "viewTransition.transitionRoot",
+          "name": "viewTransition.skipTransition()",
           "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A5",
           "heading": {
             "id": "the-domtransition-interface",
@@ -464,9 +452,21 @@
         },
         {
           "type": "dev",
-          "id": "ref-for-viewtransition①⑧",
+          "id": "ref-for-viewtransition①⑦",
+          "name": "viewTransition.transitionRoot",
+          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A6",
+          "heading": {
+            "id": "the-domtransition-interface",
+            "href": "https://drafts.csswg.org/css-view-transitions-2/#the-domtransition-interface",
+            "title": "The ViewTransition interface",
+            "number": "2.3"
+          }
+        },
+        {
+          "type": "dev",
+          "id": "ref-for-viewtransition①⑨",
           "name": "viewTransition.waitUntil()",
-          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A7",
+          "href": "https://drafts.csswg.org/css-view-transitions-2/#ref-for-viewtransition%E2%91%A0%E2%91%A8",
           "heading": {
             "id": "the-domtransition-interface",
             "href": "https://drafts.csswg.org/css-view-transitions-2/#the-domtransition-interface",
@@ -929,6 +929,28 @@
       "href": "https://drafts.csswg.org/css-view-transitions-2/#viewtransition-wait-until-promise-count",
       "linkingText": [
         "wait until promise count"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "ViewTransition"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "the-domtransition-interface",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#the-domtransition-interface",
+        "title": "The ViewTransition interface",
+        "number": "2.3"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "viewtransition-creation-index",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#viewtransition-creation-index",
+      "linkingText": [
+        "creation index"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -2226,6 +2248,28 @@
       "links": []
     },
     {
+      "id": "document-next-view-transition-index",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#document-next-view-transition-index",
+      "linkingText": [
+        "next view transition index"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "document"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "additions-to-document",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#additions-to-document",
+        "title": "Additions to Document",
+        "number": "12.1.1"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
       "id": "document-inbound-view-transition-params",
       "href": "https://drafts.csswg.org/css-view-transitions-2/#document-inbound-view-transition-params",
       "linkingText": [
@@ -2664,6 +2708,50 @@
       "links": []
     },
     {
+      "id": "captured-element-old-border-radius",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-element-old-border-radius",
+      "linkingText": [
+        "old border radius"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "captured element"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "captured-elements",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-elements",
+        "title": "Captured elements",
+        "number": "12.1.3"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "captured-element-old-corner-shape",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-element-old-corner-shape",
+      "linkingText": [
+        "old corner shape"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "captured element"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "captured-elements",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-elements",
+        "title": "Captured elements",
+        "number": "12.1.3"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
       "id": "captured-element-clips-overflow-x",
       "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-element-clips-overflow-x",
       "linkingText": [
@@ -2844,6 +2932,28 @@
       "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-element-image-animation-name-rule",
       "linkingText": [
         "image animation name rule"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "captured element"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "captured-elements",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-elements",
+        "title": "Captured elements",
+        "number": "12.1.3"
+      },
+      "definedIn": "dt",
+      "links": []
+    },
+    {
+      "id": "captured-element-group-children-styles-rule",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#captured-element-group-children-styles-rule",
+      "linkingText": [
+        "group children styles rule"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -3368,6 +3478,26 @@
       "links": []
     },
     {
+      "id": "view-transition-removing-steps①",
+      "href": "https://drafts.csswg.org/css-view-transitions-2/#view-transition-removing-steps%E2%91%A0",
+      "linkingText": [
+        "view transition removing steps"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "view-transition-removing-steps",
+        "href": "https://drafts.csswg.org/css-view-transitions-2/#view-transition-removing-steps",
+        "title": "View transition removing steps",
+        "number": "12.9"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
       "id": "capture-the-image",
       "href": "https://drafts.csswg.org/css-view-transitions-2/#capture-the-image",
       "linkingText": [
@@ -3383,7 +3513,7 @@
         "id": "capture-the-image-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#capture-the-image-algorithm",
         "title": "Capture the image",
-        "number": "12.9"
+        "number": "12.10"
       },
       "definedIn": "prose",
       "links": []
@@ -3403,7 +3533,7 @@
         "id": "capture-rendering-characteristics-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#capture-rendering-characteristics-algorithm",
         "title": "Capture rendering characteristics",
-        "number": "12.9.1"
+        "number": "12.10.1"
       },
       "definedIn": "prose",
       "links": []
@@ -3423,7 +3553,7 @@
         "id": "capture-rendering-characteristics-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#capture-rendering-characteristics-algorithm",
         "title": "Capture rendering characteristics",
-        "number": "12.9.1"
+        "number": "12.10.1"
       },
       "definedIn": "prose",
       "links": []
@@ -3443,7 +3573,7 @@
         "id": "handle-transition-frame-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#handle-transition-frame-algorithm",
         "title": "Handle transition frame",
-        "number": "12.10"
+        "number": "12.11"
       },
       "definedIn": "prose",
       "links": []
@@ -3463,7 +3593,7 @@
         "id": "style-transition-pseudo-elements-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#style-transition-pseudo-elements-algorithm",
         "title": "Update pseudo-element styles",
-        "number": "12.11"
+        "number": "12.12"
       },
       "definedIn": "prose",
       "links": []
@@ -3483,7 +3613,7 @@
         "id": "clear-view-transition-algorithm",
         "href": "https://drafts.csswg.org/css-view-transitions-2/#clear-view-transition-algorithm",
         "title": "Clear view transition",
-        "number": "12.12"
+        "number": "12.13"
       },
       "definedIn": "prose",
       "links": []
