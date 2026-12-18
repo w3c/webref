@@ -7,7 +7,7 @@
     {
       "name": "file entry/lock/take",
       "href": "https://fs.spec.whatwg.org/#file-entry-lock-take",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file entry/lock\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"file-entry-lock-take\">take</dfn> a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-entry-lock\" id=\"ref-for-file-entry-lock\">lock</a> with a <var>value</var> of\n\"<code>exclusive</code>\" or \"<code>shared</code>\" on a given <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file①\">file entry</a> <var>file</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file entry/lock\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"file-entry-lock-take\">take</dfn> a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-entry-lock\" id=\"ref-for-file-entry-lock\">lock</a> with <var>value</var>\n(\"<code>exclusive</code>\" or \"<code>shared</code>\") on <var>file</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file①\">file entry</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -75,7 +75,7 @@
     {
       "name": "file entry/lock/release",
       "href": "https://fs.spec.whatwg.org/#file-entry-lock-release",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file entry/lock\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"file-entry-lock-release\">release</dfn> a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-entry-lock\" id=\"ref-for-file-entry-lock②\">lock</a> on a given\n<a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②\">file entry</a> <var>file</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file entry/lock\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"file-entry-lock-release\">release</dfn> a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-entry-lock\" id=\"ref-for-file-entry-lock②\">lock</a> on\n<var>file</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②\">file entry</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -104,7 +104,7 @@
     {
       "name": "file system locator/resolve",
       "href": "https://fs.spec.whatwg.org/#locator-resolve",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file system locator\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"locator-resolve\">resolve</dfn> a\n<a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-locator\" id=\"ref-for-file-system-locator\">file system locator</a> <var>child</var> relative to a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator\">directory locator</a> <var>root</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"file system locator\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"locator-resolve\">resolve</dfn>\n<var>child</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-locator\" id=\"ref-for-file-system-locator\">file system locator</a>) relative to <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator\">directory locator</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -212,7 +212,7 @@
     {
       "name": "creating a child FileSystemFileHandle",
       "href": "https://fs.spec.whatwg.org/#creating-a-child-filesystemfilehandle",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"creating a child FileSystemFileHandle\" data-noexport=\"\" id=\"creating-a-child-filesystemfilehandle\">create a child <code>FileSystemFileHandle</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator⑤\">directory locator</a> <var>parentLocator</var> and a string <var>name</var> in a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"creating a child FileSystemFileHandle\" data-noexport=\"\" id=\"creating-a-child-filesystemfilehandle\">create a child <code>FileSystemFileHandle</code></dfn>\ngiven <var>parentLocator</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator⑤\">directory locator</a>) and <var>name</var> (a string) in <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -238,7 +238,7 @@
     {
       "name": "creating a new FileSystemFileHandle",
       "href": "https://fs.spec.whatwg.org/#creating-a-new-filesystemfilehandle",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating a new FileSystemFileHandle\" id=\"creating-a-new-filesystemfilehandle\">create a new <code>FileSystemFileHandle</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-root\" id=\"ref-for-file-system-root①\">file system root</a> <var>root</var> and a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-path\" id=\"ref-for-file-system-path④\">file system path</a> <var>path</var>\nin a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm①\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating a new FileSystemFileHandle\" id=\"creating-a-new-filesystemfilehandle\">create a new <code>FileSystemFileHandle</code></dfn>\ngiven <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-root\" id=\"ref-for-file-system-root①\">file system root</a>) and <var>path</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-path\" id=\"ref-for-file-system-path④\">file system path</a>)\nin <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm①\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -462,7 +462,7 @@
     {
       "name": "creating a child FileSystemDirectoryHandle",
       "href": "https://fs.spec.whatwg.org/#creating-a-child-filesystemdirectoryhandle",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"creating a child FileSystemDirectoryHandle\" data-noexport=\"\" id=\"creating-a-child-filesystemdirectoryhandle\">create a child <code>FileSystemDirectoryHandle</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator⑥\">directory locator</a> <var>parentLocator</var> and a string <var>name</var> in a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm②\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"creating a child FileSystemDirectoryHandle\" data-noexport=\"\" id=\"creating-a-child-filesystemdirectoryhandle\">create a child <code>FileSystemDirectoryHandle</code></dfn>\ngiven <var>parentLocator</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#directory-locator\" id=\"ref-for-directory-locator⑥\">directory locator</a>) and <var>name</var> (a string) in <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm②\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -488,7 +488,7 @@
     {
       "name": "creating a new FileSystemDirectoryHandle",
       "href": "https://fs.spec.whatwg.org/#creating-a-new-filesystemdirectoryhandle",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating a new FileSystemDirectoryHandle\" id=\"creating-a-new-filesystemdirectoryhandle\">create a new <code>FileSystemDirectoryHandle</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-root\" id=\"ref-for-file-system-root②\">file system root</a> <var>root</var> and a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-path\" id=\"ref-for-file-system-path⑤\">file system path</a> <var>path</var>\nin a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm③\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"creating a new FileSystemDirectoryHandle\" id=\"creating-a-new-filesystemdirectoryhandle\">create a new <code>FileSystemDirectoryHandle</code></dfn>\ngiven <var>root</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-root\" id=\"ref-for-file-system-root②\">file system root</a>) and <var>path</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file-system-path\" id=\"ref-for-file-system-path⑤\">file system path</a>)\nin <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm③\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -505,7 +505,7 @@
     {
       "name": "iterator initialization",
       "href": "https://fs.spec.whatwg.org/#filesystemdirectoryhandle-iterator-past-results",
-      "html": "The <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#asynchronous-iterator-initialization-steps\" id=\"ref-for-asynchronous-iterator-initialization-steps\">asynchronous iterator initialization steps</a> for a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemdirectoryhandle\" id=\"ref-for-filesystemdirectoryhandle⑦\">FileSystemDirectoryHandle</a></code> <var>handle</var>\nand its async iterator <var>iterator</var> are:",
+      "html": "The <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#asynchronous-iterator-initialization-steps\" id=\"ref-for-asynchronous-iterator-initialization-steps\">asynchronous iterator initialization steps</a> for\n<var>handle</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemdirectoryhandle\" id=\"ref-for-filesystemdirectoryhandle⑦\">FileSystemDirectoryHandle</a></code>)\nand <var>iterator</var> (an async iterator) are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -515,7 +515,7 @@
     },
     {
       "name": "next iteration result",
-      "html": "To <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-the-next-iteration-result\" id=\"ref-for-dfn-get-the-next-iteration-result\">get the next iteration result</a> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemdirectoryhandle\" id=\"ref-for-filesystemdirectoryhandle⑧\">FileSystemDirectoryHandle</a></code> <var>handle</var>\nand its async iterator <var>iterator</var>:",
+      "html": "To <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-the-next-iteration-result\" id=\"ref-for-dfn-get-the-next-iteration-result\">get the next iteration result</a> for <var>handle</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemdirectoryhandle\" id=\"ref-for-filesystemdirectoryhandle⑧\">FileSystemDirectoryHandle</a></code>)\nand <var>iterator</var> (an async iterator):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -919,7 +919,7 @@
     {
       "name": "create a new FileSystemWritableFileStream",
       "href": "https://fs.spec.whatwg.org/#create-a-new-filesystemwritablefilestream",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-local-lt=\"creating a new FileSystemWritableFileStream\" data-noexport=\"\" id=\"create-a-new-filesystemwritablefilestream\">create a new <code>FileSystemWritableFileStream</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②⓪\">file entry</a> <var>file</var> in a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm④\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-local-lt=\"creating a new FileSystemWritableFileStream\" data-noexport=\"\" id=\"create-a-new-filesystemwritablefilestream\">create a new <code>FileSystemWritableFileStream</code></dfn>\ngiven <var>file</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②⓪\">file entry</a>) in <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm④\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1011,7 +1011,7 @@
     {
       "name": "write a chunk",
       "href": "https://fs.spec.whatwg.org/#write-a-chunk",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"write-a-chunk\">write a chunk</dfn> algorithm,\ngiven a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemwritablefilestream\" id=\"ref-for-filesystemwritablefilestream①③\">FileSystemWritableFileStream</a></code> <var>stream</var> and <var>chunk</var>,\nruns these steps:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"write-a-chunk\">write a chunk</dfn> algorithm,\ngiven <var>stream</var> (a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://fs.spec.whatwg.org/#filesystemwritablefilestream\" id=\"ref-for-filesystemwritablefilestream①③\">FileSystemWritableFileStream</a></code>) and <var>chunk</var>,\nruns these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1247,7 +1247,7 @@
     {
       "name": "create a new FileSystemSyncAccessHandle",
       "href": "https://fs.spec.whatwg.org/#create-a-new-filesystemsyncaccesshandle",
-      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-local-lt=\"creating a new FileSystemSyncAccessHandle\" data-noexport=\"\" id=\"create-a-new-filesystemsyncaccesshandle\">create a new <code>FileSystemSyncAccessHandle</code></dfn>\ngiven a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②②\">file entry</a> <var>file</var> in a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm⑤\">Realm</a> <var>realm</var>:",
+      "html": "To\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-local-lt=\"creating a new FileSystemSyncAccessHandle\" data-noexport=\"\" id=\"create-a-new-filesystemsyncaccesshandle\">create a new <code>FileSystemSyncAccessHandle</code></dfn>\ngiven <var>file</var> (a <a data-link-type=\"dfn\" href=\"https://fs.spec.whatwg.org/#file\" id=\"ref-for-file②②\">file entry</a>) in <var>realm</var> (a <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#realm\" id=\"ref-for-realm⑤\">Realm</a>):",
       "rationale": ".algorithm",
       "steps": [
         {

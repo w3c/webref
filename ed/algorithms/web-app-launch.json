@@ -9,7 +9,7 @@
       "rationale": "run",
       "steps": [
         {
-          "html": "Run the steps for <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-processing-the-launch_handler-member\" class=\"internalDFN\" id=\"ref-for-dfn-processing-the-launch_handler-member-1\">processing the launch_handler member</a>\n        given <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ordered-map\" href=\"https://infra.spec.whatwg.org/#ordered-map\">ordered map</a> <var data-type=\"ordered map\">json</var> and <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ordered-map\" href=\"https://infra.spec.whatwg.org/#ordered-map\">ordered map</a>\n        <var data-type=\"ordered map\">manifest</var>."
+          "html": "Run the steps for <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-processing-the-launch_handler-member\" class=\"internalDFN\" id=\"ref-for-dfn-processing-the-launch_handler-member-1\">processing the launch_handler member</a>\n        given <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ordered-map\" href=\"https://infra.spec.whatwg.org/#ordered-map\">ordered map</a> <var data-type=\"ordered map\">json</var> and <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ordered-map\" href=\"https://infra.spec.whatwg.org/#ordered-map\">ordered map</a>\n        <var data-type=\"ordered map\">manifest</var>."
         }
       ]
     },
@@ -29,7 +29,7 @@
           "html": "Set <var data-type=\"ordered map\">manifest</var>[\"launch_handler\"] to a new <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"ordered-map\" href=\"https://infra.spec.whatwg.org/#ordered-map\">ordered map</a>."
         },
         {
-          "html": "<a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-the-client_mode-member\" class=\"internalDFN\" id=\"ref-for-dfn-process-the-client_mode-member-1\">Process the <code>client_mode</code> member</a> passing\n          <var data-type=\"ordered map\">json</var>[\"launch_handler\"], <var data-type=\"ordered map\">manifest</var>[\"launch_handler\"]."
+          "html": "<a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-the-client_mode-member\" class=\"internalDFN\" id=\"ref-for-dfn-process-the-client_mode-member-1\">Process the <code>client_mode</code> member</a> passing\n          <var data-type=\"ordered map\">json</var>[\"launch_handler\"], <var data-type=\"ordered map\">manifest</var>[\"launch_handler\"]."
         }
       ]
     },
@@ -64,7 +64,7 @@
           "html": "If <var data-type=\"ordered map\">json_launch_handler</var>[\"client_mode\"] is <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"string\" href=\"https://infra.spec.whatwg.org/#string\">string</a> and supported\n              by the user agent, set <var data-type=\"ordered map\">manifest_launch_handler</var>[\"client_mode\"] to\n              <var data-type=\"ordered map\">json_launch_handler</var>[\"client_mode\"] and return."
         },
         {
-          "html": "Set <var data-type=\"ordered map\">manifest_launch_handler</var>[\"client_mode\"] to <a data-link-type=\"dfn|abstract-op\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-auto\" class=\"internalDFN\" id=\"ref-for-dfn-auto-1\">auto</a>."
+          "html": "Set <var data-type=\"ordered map\">manifest_launch_handler</var>[\"client_mode\"] to <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-auto\" class=\"internalDFN\" id=\"ref-for-dfn-auto-1\">auto</a>."
         }
       ]
     },
@@ -84,13 +84,13 @@
           "html": "<a data-cite=\"INFRA#assert\" href=\"https://infra.spec.whatwg.org/#assert\">Assert</a>: <var>params</var>.<a data-link-type=\"idl\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"LaunchParams\" data-xref-for=\"LaunchParams\" href=\"https://wicg.github.io/web-app-launch/#dom-launchparams-targeturl\" class=\"internalDFN\" id=\"ref-for-dom-launchparams-targeturl-3\"><code>targetURL</code></a> is <a data-link-type=\"dfn\" data-link-for=\"manifest\" data-xref-for=\"manifest\" data-cite=\"appmanifest\" data-cite-path=\"\" data-cite-frag=\"dfn-within-scope-0\" href=\"https://www.w3.org/TR/appmanifest/#dfn-within-scope-0\">within scope</a> of <var data-type=\"processed manifest\">manifest</var>."
         },
         {
-          "html": "Set <var>application context</var> to the result of running the steps to\n              <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-prepare-an-application-context\" class=\"internalDFN\" id=\"ref-for-dfn-prepare-an-application-context-1\">prepare an application context</a> passing <var data-type=\"processed manifest\">manifest</var>, <var>params</var>\n              and <var>POST resource</var>."
+          "html": "Set <var>application context</var> to the result of running the steps to\n              <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-prepare-an-application-context\" class=\"internalDFN\" id=\"ref-for-dfn-prepare-an-application-context-1\">prepare an application context</a> passing <var data-type=\"processed manifest\">manifest</var>, <var>params</var>\n              and <var>POST resource</var>."
         },
         {
-          "html": "Append <var>params</var> to the <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-1\">unconsumed launch params</a> of the\n              <var>application context</var>'s document's <a data-link-type=\"idl\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"Window\" data-xref-for=\"Window\" href=\"https://wicg.github.io/web-app-launch/#dom-window-launchqueue\" class=\"internalDFN\" id=\"ref-for-dom-window-launchqueue-4\"><code>launchQueue</code></a>."
+          "html": "Append <var>params</var> to the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-1\">unconsumed launch params</a> of the\n              <var>application context</var>'s document's <a data-link-type=\"idl\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"Window\" data-xref-for=\"Window\" href=\"https://wicg.github.io/web-app-launch/#dom-window-launchqueue\" class=\"internalDFN\" id=\"ref-for-dom-window-launchqueue-4\"><code>launchQueue</code></a>."
         },
         {
-          "html": "Run the steps to <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-process-unconsumed-launch-params-1\">process unconsumed launch params</a> on the\n              <var>application context</var>'s <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a>'s\n              <a data-link-type=\"idl\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"Window\" data-xref-for=\"Window\" href=\"https://wicg.github.io/web-app-launch/#dom-window-launchqueue\" class=\"internalDFN\" id=\"ref-for-dom-window-launchqueue-5\"><code>launchQueue</code></a>."
+          "html": "Run the steps to <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-process-unconsumed-launch-params-1\">process unconsumed launch params</a> on the\n              <var>application context</var>'s <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a>'s\n              <a data-link-type=\"idl\" data-xref-type=\"attribute|dict-member|const\" data-link-for=\"Window\" data-xref-for=\"Window\" href=\"https://wicg.github.io/web-app-launch/#dom-window-launchqueue\" class=\"internalDFN\" id=\"ref-for-dom-window-launchqueue-5\"><code>launchQueue</code></a>."
         }
       ]
     },
@@ -101,10 +101,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Let <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-client-mode-targets\" class=\"internalDFN\" id=\"ref-for-dfn-client-mode-targets-7\">client mode target</a> <var>client_mode</var> be\n              <var data-type=\"processed manifest\">manifest</var>.<a data-link-type=\"dfn|abstract-op\" data-link-for=\"manifest\" data-xref-for=\"manifest\" href=\"https://wicg.github.io/web-app-launch/#dfn-launch_handler\" class=\"internalDFN\" id=\"ref-for-dfn-launch_handler-6\"><code>launch_handler</code></a>.<a data-link-type=\"dfn|abstract-op\" data-link-for=\"manifest\" data-xref-for=\"manifest\" href=\"https://wicg.github.io/web-app-launch/#dfn-client_mode\" class=\"internalDFN\" id=\"ref-for-dfn-client_mode-4\"><code>client_mode</code></a>."
+          "html": "Let <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-client-mode-targets\" class=\"internalDFN\" id=\"ref-for-dfn-client-mode-targets-7\">client mode target</a> <var>client_mode</var> be\n              <var data-type=\"processed manifest\">manifest</var>.<a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"manifest\" data-xref-for=\"manifest\" href=\"https://wicg.github.io/web-app-launch/#dfn-launch_handler\" class=\"internalDFN\" id=\"ref-for-dfn-launch_handler-6\"><code>launch_handler</code></a>.<a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"manifest\" data-xref-for=\"manifest\" href=\"https://wicg.github.io/web-app-launch/#dfn-client_mode\" class=\"internalDFN\" id=\"ref-for-dfn-client_mode-4\"><code>client_mode</code></a>."
         },
         {
-          "html": "If <var>client_mode</var> is <a data-link-type=\"dfn|abstract-op\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-auto\" class=\"internalDFN\" id=\"ref-for-dfn-auto-2\">auto</a>, set <var>client_mode</var> to\n              either <a data-link-type=\"dfn|abstract-op\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-navigate-new\" class=\"internalDFN\" id=\"ref-for-dfn-navigate-new-3\">navigate-new</a> or\n              <a data-link-type=\"dfn|abstract-op\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-navigate-existing\" class=\"internalDFN\" id=\"ref-for-dfn-navigate-existing-1\">navigate-existing</a> according to the user agent's\n              decision for which is most appropriate."
+          "html": "If <var>client_mode</var> is <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-auto\" class=\"internalDFN\" id=\"ref-for-dfn-auto-2\">auto</a>, set <var>client_mode</var> to\n              either <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-navigate-new\" class=\"internalDFN\" id=\"ref-for-dfn-navigate-new-3\">navigate-new</a> or\n              <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-navigate-existing\" class=\"internalDFN\" id=\"ref-for-dfn-navigate-existing-1\">navigate-existing</a> according to the user agent's\n              decision for which is most appropriate."
         },
         {
           "html": "Switching on <var>client mode</var>, run the following substeps:",
@@ -141,7 +141,7 @@
                       "html": "Let <var>application context</var> be an <a data-link-type=\"dfn\" data-cite=\"appmanifest\" data-cite-path=\"\" data-cite-frag=\"dfn-application-context\" href=\"https://www.w3.org/TR/appmanifest/#dfn-application-context\">application context</a>\n                      that has <var data-type=\"processed manifest\">manifest</var> <a data-link-type=\"dfn\" data-cite=\"appmanifest\" data-cite-path=\"\" data-cite-frag=\"dfn-apply\" href=\"https://www.w3.org/TR/appmanifest/#dfn-apply\">applied</a>, the user agent selects\n                      the most appropriate one if there are multiple."
                     },
                     {
-                      "html": "If <var>client mode</var> is <a data-link-type=\"dfn|abstract-op\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-focus-existing\" class=\"internalDFN\" id=\"ref-for-dfn-focus-existing-3\">focus-existing</a> and\n                    <var>application context</var>'s\n                    <a data-cite=\"html#nav-current-history-entry\" href=\"https://html.spec.whatwg.org/multipage/#nav-current-history-entry\">current\n                    session history entry</a>'s\n                    <a data-cite=\"html#she-url\" href=\"https://html.spec.whatwg.org/multipage/#she-url\">URL</a> is <a data-link-type=\"dfn\" data-link-for=\"manifest\" data-xref-for=\"manifest\" data-cite=\"appmanifest\" data-cite-path=\"\" data-cite-frag=\"dfn-within-scope-0\" href=\"https://www.w3.org/TR/appmanifest/#dfn-within-scope-0\">within scope</a> of <var data-type=\"processed manifest\">manifest</var>:",
+                      "html": "If <var>client mode</var> is <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"client mode\" data-xref-for=\"client mode\" href=\"https://wicg.github.io/web-app-launch/#dfn-focus-existing\" class=\"internalDFN\" id=\"ref-for-dfn-focus-existing-3\">focus-existing</a> and\n                    <var>application context</var>'s\n                    <a data-cite=\"html#nav-current-history-entry\" href=\"https://html.spec.whatwg.org/multipage/#nav-current-history-entry\">current\n                    session history entry</a>'s\n                    <a data-cite=\"html#she-url\" href=\"https://html.spec.whatwg.org/multipage/#she-url\">URL</a> is <a data-link-type=\"dfn\" data-link-for=\"manifest\" data-xref-for=\"manifest\" data-cite=\"appmanifest\" data-cite-path=\"\" data-cite-frag=\"dfn-within-scope-0\" href=\"https://www.w3.org/TR/appmanifest/#dfn-within-scope-0\">within scope</a> of <var data-type=\"processed manifest\">manifest</var>:",
                       "rationale": "run",
                       "steps": [
                         {
@@ -176,11 +176,11 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "If the <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-assigned-launch-consumer\" class=\"internalDFN\" id=\"ref-for-dfn-assigned-launch-consumer-3\">assigned launch consumer</a> <var>consumer</var> is set on\n                <var>queue</var>:",
+          "html": "If the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-assigned-launch-consumer\" class=\"internalDFN\" id=\"ref-for-dfn-assigned-launch-consumer-3\">assigned launch consumer</a> <var>consumer</var> is set on\n                <var>queue</var>:",
           "rationale": "for",
           "steps": [
             {
-              "html": "<a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-iterate\" href=\"https://infra.spec.whatwg.org/#list-iterate\">For each</a> <var data-type=\"LaunchParams\">launch_params</var> of\n                    the <var>queue</var>'s <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-3\">unconsumed launch params</a>:",
+              "html": "<a data-link-type=\"dfn\" data-link-for=\"list\" data-xref-for=\"list\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"list-iterate\" href=\"https://infra.spec.whatwg.org/#list-iterate\">For each</a> <var data-type=\"LaunchParams\">launch_params</var> of\n                    the <var>queue</var>'s <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-3\">unconsumed launch params</a>:",
               "rationale": "invoke",
               "steps": [
                 {
@@ -189,7 +189,7 @@
               ]
             },
             {
-              "html": "Set <var>queue</var>'s <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-4\">unconsumed launch params</a> to the empty\n                    list."
+              "html": "Set <var>queue</var>'s <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-unconsumed-launch-params-4\">unconsumed launch params</a> to the empty\n                    list."
             }
           ]
         }
@@ -200,10 +200,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Set the <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-assigned-launch-consumer\" class=\"internalDFN\" id=\"ref-for-dfn-assigned-launch-consumer-4\">assigned launch consumer</a> to <var>consumer</var>."
+          "html": "Set the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-assigned-launch-consumer\" class=\"internalDFN\" id=\"ref-for-dfn-assigned-launch-consumer-4\">assigned launch consumer</a> to <var>consumer</var>."
         },
         {
-          "html": "Run the steps to <a data-link-type=\"dfn|abstract-op\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-process-unconsumed-launch-params-2\">process unconsumed launch params</a>."
+          "html": "Run the steps to <a data-link-type=\"dfn|abstract-op|event\" href=\"https://wicg.github.io/web-app-launch/#dfn-process-unconsumed-launch-params\" class=\"internalDFN\" id=\"ref-for-dfn-process-unconsumed-launch-params-2\">process unconsumed launch params</a>."
         }
       ]
     }

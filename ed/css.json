@@ -20172,8 +20172,10 @@
     {
       "name": "keyframe-selector",
       "href": "https://drafts.csswg.org/css-animations-1/#typedef-keyframe-selector",
-      "syntax": "from | to | <percentage [0,100]>",
-      "extended": []
+      "syntax": "from | to | <percentage [0,100]> | <timeline-range-name> <percentage>",
+      "extended": [
+        "https://drafts.csswg.org/scroll-animations-1/"
+      ]
     },
     {
       "name": "keyframes-name",
@@ -21010,8 +21012,10 @@
     {
       "name": "query-in-parens",
       "href": "https://drafts.csswg.org/css-conditional-5/#typedef-query-in-parens",
-      "syntax": "( <container-query> ) | ( <size-feature> ) | style( <style-query> ) | scroll-state( <scroll-state-query> ) | <general-enclosed>",
-      "extended": []
+      "syntax": "... | anchored( <anchored-query> )",
+      "extended": [
+        "https://drafts.csswg.org/css-anchor-position-2/"
+      ]
     },
     {
       "name": "quirky-color",
@@ -21052,8 +21056,10 @@
     {
       "name": "radial-size",
       "href": "https://drafts.csswg.org/css-images-3/#typedef-radial-size",
-      "syntax": "<radial-extent> | <length [0,∞]> | <length-percentage [0,∞]>{2}",
-      "extended": []
+      "syntax": "<radial-extent>{1,2} | <length-percentage [0,∞]>{1,2}",
+      "extended": [
+        "https://drafts.csswg.org/css-images-4/"
+      ]
     },
     {
       "name": "random-cache-key",

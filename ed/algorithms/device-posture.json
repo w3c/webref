@@ -17,7 +17,7 @@
           "html": "If <var>topLevelTraversable</var>. <a data-link-for=\"top-level traversable\" href=\"https://w3c.github.io/device-posture/#dfn-postureoverride\" class=\"internalDFN\" data-link-type=\"idl\" id=\"ref-for-dfn-postureoverride-1\">[[PostureOverride]]</a> is non-null, return\n          it."
         },
         {
-          "html": "Return a <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"DevicePostureType\" href=\"https://w3c.github.io/device-posture/#dom-deviceposturetype\" class=\"internalDFN\" id=\"ref-for-dom-deviceposturetype-3\"><code>DevicePostureType</code></a> value determined in an\n          <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"implementation-defined\" href=\"https://infra.spec.whatwg.org/#implementation-defined\">implementation-defined</a> way based on the current hinge angle\n          value, current <a data-cite=\"SCREEN-ORIENTATION#dfn-screen-orientations\" href=\"https://www.w3.org/TR/screen-orientation/#dfn-screen-orientations\">screen orientation</a>,\n          as well as potential implementation-specific signals, according to\n          the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-posture-values-table\" class=\"internalDFN\" id=\"ref-for-dfn-posture-values-table-1\">posture values table</a>."
+          "html": "Return a <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"DevicePostureType\" href=\"https://w3c.github.io/device-posture/#dom-deviceposturetype\" class=\"internalDFN\" id=\"ref-for-dom-deviceposturetype-3\"><code>DevicePostureType</code></a> value determined in an\n          <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"implementation-defined\" href=\"https://infra.spec.whatwg.org/#implementation-defined\">implementation-defined</a> way based on the current hinge angle\n          value, current <a data-cite=\"SCREEN-ORIENTATION#dfn-screen-orientations\" href=\"https://www.w3.org/TR/screen-orientation/#dfn-screen-orientations\">screen orientation</a>,\n          as well as potential implementation-specific signals, according to\n          the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-posture-values-table\" class=\"internalDFN\" id=\"ref-for-dfn-posture-values-table-1\">posture values table</a>."
         }
       ]
     },
@@ -31,7 +31,7 @@
           "html": "If <var data-type=\"Document\">document</var>'s <a data-link-type=\"dfn\" data-link-for=\"Document\" data-xref-for=\"Document\" data-cite=\"html\" data-cite-path=\"/interaction.html\" data-cite-frag=\"visibility-state\" href=\"https://html.spec.whatwg.org/multipage/interaction.html#visibility-state\">visibility state</a> is\n          \"hidden\", then abort these steps."
         },
         {
-          "html": "Let <var>posture</var> be the result of invoking <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-calculate-the-device-posture-information\" class=\"internalDFN\" id=\"ref-for-dfn-calculate-the-device-posture-information-1\">calculate the device posture information</a> with <var data-type=\"Document\">document</var>."
+          "html": "Let <var>posture</var> be the result of invoking <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-calculate-the-device-posture-information\" class=\"internalDFN\" id=\"ref-for-dfn-calculate-the-device-posture-information-1\">calculate the device posture information</a> with <var data-type=\"Document\">document</var>."
         },
         {
           "html": "If <var>posture</var> is equal to\n          <var data-type=\"Document\">document</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"Document\" data-xref-for=\"Document\" data-lt=\"[[CurrentPosture]]\" href=\"https://w3c.github.io/device-posture/#dfn-currentposture\" class=\"internalDFN\" id=\"ref-for-dfn-currentposture-3\"><code>[[CurrentPosture]]</code></a>, abort these steps."
@@ -56,7 +56,7 @@
           "rationale": "run",
           "steps": [
             {
-              "html": "Run the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-3\">device posture change steps</a> with <a data-link-type=\"dfn|abstract-op\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-document\" class=\"internalDFN\" id=\"ref-for-dfn-document-2\">document</a> set to <var>descendantNavigable</var>'s\n              <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a> and <a data-link-type=\"dfn|abstract-op\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-disallowrecursion\" class=\"internalDFN\" id=\"ref-for-dfn-disallowrecursion-2\">disallowRecursion</a> set to true."
+              "html": "Run the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-3\">device posture change steps</a> with <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-document\" class=\"internalDFN\" id=\"ref-for-dfn-document-2\">document</a> set to <var>descendantNavigable</var>'s\n              <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a> and <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-disallowrecursion\" class=\"internalDFN\" id=\"ref-for-dfn-disallowrecursion-2\">disallowRecursion</a> set to true."
             }
           ]
         }
@@ -67,7 +67,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "Run the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-4\">device posture change steps</a> on <var data-type=\"Document\">document</var> and\n          <a data-link-type=\"dfn|abstract-op\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-disallowrecursion\" class=\"internalDFN\" id=\"ref-for-dfn-disallowrecursion-3\">disallowRecursion</a> set to false to\n          initialize it."
+          "html": "Run the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-4\">device posture change steps</a> on <var data-type=\"Document\">document</var> and\n          <a data-link-type=\"dfn|abstract-op|event\" data-link-for=\"device posture change steps\" data-xref-for=\"device posture change steps\" href=\"https://w3c.github.io/device-posture/#dfn-disallowrecursion\" class=\"internalDFN\" id=\"ref-for-dfn-disallowrecursion-3\">disallowRecursion</a> set to false to\n          initialize it."
         }
       ]
     },
@@ -94,7 +94,7 @@
           "html": "Let <var>document</var> be <var>topLevelTraversable</var>'s <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a>."
         },
         {
-          "html": "Invoke <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-6\">device posture change steps</a> with <var>document</var>."
+          "html": "Invoke <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-6\">device posture change steps</a> with <var>document</var>."
         },
         {
           "html": "Return <a data-link-type=\"dfn\" data-cite=\"webdriver2\" data-cite-path=\"\" data-cite-frag=\"dfn-success\" href=\"https://www.w3.org/TR/webdriver2/#dfn-success\">success</a> with data <code>null</code>."
@@ -118,7 +118,7 @@
           "html": "Let <var>document</var> be <var>topLevelTraversable</var>'s <a data-link-type=\"dfn\" data-link-for=\"navigable\" data-xref-for=\"navigable\" data-cite=\"html\" data-cite-path=\"/document-sequences.html\" data-cite-frag=\"nav-document\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\">active document</a>."
         },
         {
-          "html": "Invoke <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-7\">device posture change steps</a> with <var>document</var>."
+          "html": "Invoke <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-device-posture-change-steps\" class=\"internalDFN\" id=\"ref-for-dfn-device-posture-change-steps-7\">device posture change steps</a> with <var>document</var>."
         },
         {
           "html": "Return <a data-link-type=\"dfn\" data-cite=\"infra\" data-cite-path=\"\" data-cite-frag=\"success\" href=\"https://infra.spec.whatwg.org/#success\">success</a> with data <code>null</code>."
