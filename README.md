@@ -54,6 +54,24 @@ This repository uses [Reffy](https://github.com/w3c/reffy), a Web spec explorati
 Raw WebIDL extracts are used in [web-platform-tests](https://github.com/web-platform-tests/wpt), please see their [interfaces/README.md](https://github.com/web-platform-tests/wpt/blob/master/interfaces/README.md) for details.
 
 
+## Links and references extracts
+
+### Links
+
+A [links extract](https://github.com/w3c/reffy/blob/main/schemas/files/extracts/links.json) describes outgoing hyperlinks found in a specification. Its `links` object contains two maps:
+
+- `rawlinks` contains links not marked by the authoring tool as automatically generated cross-references.
+- `autolinks` contains generated cross-references identified by `data-link-type` or `data-xref-type` on the link.
+
+The keys in each map are target page URLs without fragments. Each value may have an `anchors` array of distinct non-empty fragments (without the leading `#`) and a `specShortname` if Reffy matched the URL to a known specification. A target without either field is represented by `{}`. A page can occur in both maps, with a separate set of fragments in each. For example, the [Ambient Light Sensor links extract](ed/links/ambient-light.json) lists `tracking-vector` as a raw link to Infra and `boolean` as an autolink to the same page.
+
+### References
+
+A [refs extract](https://github.com/w3c/reffy/blob/main/schemas/files/extracts/refs.json) describes bibliography entries from a specification's References section, not every document linked from its text. Its `refs` object contains two arrays: `normative` for references classified as normative, and `informative` for references classified as informative. Either array may be empty.
+
+Each entry has a `name` from the bibliography and a `url` when the entry supplies one that Reffy extracts. For example, the [Ambient Light Sensor refs extract](ed/refs/ambient-light.json) lists `INFRA` as normative and `MEDIAQUERIES-5` as informative. The [CSS2 refs extract](ed/refs/CSS2.json) contains a normative `YACC` entry without a URL.
+
+
 ## Curation guarantees
 
 Data curation brings the following guarantees.
