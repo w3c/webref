@@ -162,6 +162,10 @@ async function dropCSSPropertyDuplicates(folder) {
       continue;
     }
     for (const dfn of spec.css.values) {
+      if (dfn.value && !dfn.href) {
+        // Extension of a base definition, does not count as duplicate
+        continue;
+      }
       if (!values[dfn.name]) {
         values[dfn.name] = [];
       }
