@@ -261,7 +261,7 @@
               "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥②\">this</a>’s <a data-link-type=\"dfn\" href=\"https://xhr.spec.whatwg.org/#concept-xmlhttprequest-state\" id=\"ref-for-concept-xmlhttprequest-state①①\">state</a> is not <i>opened</i> or <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥③\">this</a>’s\n   <a data-link-type=\"dfn\" href=\"https://xhr.spec.whatwg.org/#send-flag\" id=\"ref-for-send-flag⑨\"><code>send()</code> invoked</a> is false, then return.\n\n   </p>"
             },
             {
-              "html": "Let <var>processRequestBodyChunkLength</var>, given a <var>bytesLength</var>, be these steps:",
+              "html": "Let <var>processRequestBodyChunkLength</var>, given <var>bytesLength</var>, be these steps:",
               "rationale": "increase",
               "steps": [
                 {
@@ -297,7 +297,7 @@
               ]
             },
             {
-              "html": "Let <var>processResponse</var>, given a <var>response</var>, be these steps:",
+              "html": "Let <var>processResponse</var>, given <var>response</var>, be these steps:",
               "rationale": "set",
               "steps": [
                 {
@@ -396,7 +396,7 @@
               "html": "<p>Let <var>processedResponse</var> be false.\n\n   </p>"
             },
             {
-              "html": "Let <var>processResponseConsumeBody</var>, given a <var>response</var> and\n    <var>nullOrFailureOrBytes</var>, be these steps:",
+              "html": "Let <var>processResponseConsumeBody</var>, given <var>response</var> and\n    <var>nullOrFailureOrBytes</var>, be these steps:",
               "rationale": "if",
               "steps": [
                 {
@@ -435,7 +435,7 @@
     {
       "name": "handle response end-of-body",
       "href": "https://xhr.spec.whatwg.org/#handle-response-end-of-body",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-response-end-of-body\">handle response end-of-body</dfn> for an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①③\">XMLHttpRequest</a></code> object <var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-response-end-of-body\">handle response end-of-body</dfn> for <var>xhr</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①③\">XMLHttpRequest</a></code> object):",
       "rationale": "handle",
       "steps": [
         {
@@ -476,7 +476,7 @@
     {
       "name": "handle errors",
       "href": "https://xhr.spec.whatwg.org/#handle-errors",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-errors\">handle errors</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①④\">XMLHttpRequest</a></code> object <var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-errors\">handle errors</dfn> for <var>xhr</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①④\">XMLHttpRequest</a></code> object):",
       "rationale": "if",
       "steps": [
         {
@@ -496,7 +496,7 @@
     {
       "name": "request error steps",
       "href": "https://xhr.spec.whatwg.org/#request-error-steps",
-      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"request-error-steps\">request error steps</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑤\">XMLHttpRequest</a></code> object <var>xhr</var>,\n<var>event</var>, and optionally <var>exception</var> are:",
+      "html": "The <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"request-error-steps\">request error steps</dfn> for <var>xhr</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑤\">XMLHttpRequest</a></code> object),\n<var>event</var>, and an optional <var>exception</var> are:",
       "rationale": "set",
       "steps": [
         {
@@ -603,7 +603,7 @@
     {
       "name": "get a response MIME type",
       "href": "https://xhr.spec.whatwg.org/#response-mime-type",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"response-mime-type\">get a response MIME type</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑥\">XMLHttpRequest</a></code> object\n<var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"response-mime-type\">get a response MIME type</dfn> for <var>xhr</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑥\">XMLHttpRequest</a></code> object):",
       "rationale": "let",
       "steps": [
         {
@@ -620,7 +620,7 @@
     {
       "name": "get a final MIME type",
       "href": "https://xhr.spec.whatwg.org/#final-mime-type",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"final-mime-type\">get a final MIME type</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑦\">XMLHttpRequest</a></code> object\n<var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"final-mime-type\">get a final MIME type</dfn> for <var>xhr</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑦\">XMLHttpRequest</a></code> object):",
       "rationale": "if",
       "steps": [
         {
@@ -634,7 +634,7 @@
     {
       "name": "get a final encoding",
       "href": "https://xhr.spec.whatwg.org/#final-charset",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"final-charset\">get a final encoding</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑧\">XMLHttpRequest</a></code> object\n<var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"final-charset\">get a final encoding</dfn> for <var>xhr</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑧\">XMLHttpRequest</a></code> object):",
       "rationale": "let",
       "steps": [
         {
@@ -666,7 +666,7 @@
     {
       "name": "set a document response",
       "href": "https://xhr.spec.whatwg.org/#document-response",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"document-response\">set a document response</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑨\">XMLHttpRequest</a></code> object\n<var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"document-response\">set a document response</dfn> for <var>xhr</var> (an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest①⑨\">XMLHttpRequest</a></code> object):",
       "rationale": "if",
       "steps": [
         {
@@ -728,7 +728,7 @@
     {
       "name": "getting a text response",
       "href": "https://xhr.spec.whatwg.org/#text-response",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"getting a text response\" data-noexport=\"\" id=\"text-response\">get a text response</dfn> for an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest②⓪\">XMLHttpRequest</a></code> object <var>xhr</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"getting a text response\" data-noexport=\"\" id=\"text-response\">get a text response</dfn> for\n<var>xhr</var> (an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://xhr.spec.whatwg.org/#xmlhttprequest\" id=\"ref-for-xmlhttprequest②⓪\">XMLHttpRequest</a></code> object):",
       "rationale": "if",
       "steps": [
         {

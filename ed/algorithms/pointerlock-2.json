@@ -9,13 +9,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "The system mouse cursor must be displayed again and positioned at\n          <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-1\">cursor position</a>."
+          "html": "The system mouse cursor must be displayed again and positioned at\n          <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-1\">cursor position</a>."
         },
         {
           "html": "<a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-an-element-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"user-interaction-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#user-interaction-task-source\">user interaction task source</a>\n          to <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-event-fire\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\">fire an event</a> named <a data-xref-type=\"_IDL_\" data-link-type=\"idl\" data-lt=\"pointerlockchange\" href=\"https://w3c.github.io/pointerlock/#dfn-pointerlockchange\" class=\"internalDFN\" id=\"ref-for-dfn-pointerlockchange-2\"><code>pointerlockchange</code></a> at the given\n          <var data-type=\"Element\">element</var>'s <a data-link-type=\"dfn\" data-link-for=\"Node\" data-xref-for=\"Node\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\">node document</a>."
         },
         {
-          "html": "Exit the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-state\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-state-6\">pointer lock state</a> by setting <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-3\">pointer-lock target</a>, <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-2\">pointer-lock options</a>, and <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-2\">cursor position</a> to null."
+          "html": "Exit the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-state\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-state-6\">pointer lock state</a> by setting <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-3\">pointer-lock target</a>, <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-2\">pointer-lock options</a>, and <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-2\">cursor position</a> to null."
         }
       ]
     },
@@ -113,11 +113,11 @@
           ]
         },
         {
-          "html": "Enqueue the following steps to the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-lock-requests-queue\" class=\"internalDFN\" id=\"ref-for-dfn-lock-requests-queue-1\">lock requests queue</a>:",
+          "html": "Enqueue the following steps to the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-lock-requests-queue\" class=\"internalDFN\" id=\"ref-for-dfn-lock-requests-queue-1\">lock requests queue</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "If the user agent's <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-4\">pointer-lock target</a> is an element\n                whose <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> is not equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a>, then:",
+              "html": "If the user agent's <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-4\">pointer-lock target</a> is an element\n                whose <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> is not equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a>, then:",
               "rationale": "queue",
               "steps": [
                 {
@@ -135,11 +135,11 @@
               ]
             },
             {
-              "html": "If the user agent's <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-5\">pointer-lock target</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> is equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> and options are equivalent to the\n                current <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-3\">pointer-lock options</a>, then:",
+              "html": "If the user agent's <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-5\">pointer-lock target</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> is equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s\n                <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a> and options are equivalent to the\n                current <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-3\">pointer-lock options</a>, then:",
               "rationale": "set",
               "steps": [
                 {
-                  "html": "Set <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-6\">pointer-lock target</a> to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>."
+                  "html": "Set <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-6\">pointer-lock target</a> to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>."
                 },
                 {
                   "html": "<a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-an-element-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-an-element-task\">Queue an element task</a> on the <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"user-interaction-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#user-interaction-task-source\">user interaction task source</a>, given <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>, to perform the following\n                    steps:",
@@ -156,7 +156,7 @@
               ]
             },
             {
-              "html": "If <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-7\">pointer-lock target</a> is null, or options is not\n                equivalent to the current <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-4\">pointer-lock options</a>, process the\n                lock request and handle response upon fulfillment:",
+              "html": "If <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-7\">pointer-lock target</a> is null, or options is not\n                equivalent to the current <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-4\">pointer-lock options</a>, process the\n                lock request and handle response upon fulfillment:",
               "rationale": "if",
               "steps": [
                 {
@@ -182,17 +182,17 @@
                   "rationale": "set",
                   "steps": [
                     {
-                      "html": "Enter <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-state\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-state-7\">pointer lock state</a> by performing the\n                        following:",
+                      "html": "Enter <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-state\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-state-7\">pointer lock state</a> by performing the\n                        following:",
                       "rationale": "set",
                       "steps": [
                         {
-                          "html": "Set the user agent's <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-8\">pointer-lock target</a> to\n                            <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>."
+                          "html": "Set the user agent's <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-8\">pointer-lock target</a> to\n                            <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>."
                         },
                         {
-                          "html": "Set the user agent's <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-3\">cursor position</a> to the\n                            current system mouse location."
+                          "html": "Set the user agent's <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-cursor-position\" class=\"internalDFN\" id=\"ref-for-dfn-cursor-position-3\">cursor position</a> to the\n                            current system mouse location."
                         },
                         {
-                          "html": "Set the <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-5\">pointer-lock options</a> to options."
+                          "html": "Set the <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-options\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-options-5\">pointer-lock options</a> to options."
                         }
                       ]
                     },
@@ -229,10 +229,10 @@
           "html": "If the user agent's pointer-lock target is null, then return."
         },
         {
-          "html": "If <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-9\">pointer-lock target</a>'s <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a>is not\n            equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s <a data-link-type=\"dfn\" data-link-for=\"Node\" data-xref-for=\"Node\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\">node document</a>, return."
+          "html": "If <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-9\">pointer-lock target</a>'s <a data-link-type=\"dfn\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-shadow-including-root\" href=\"https://dom.spec.whatwg.org/#concept-shadow-including-root\">shadow-including root</a>is not\n            equal to <a data-link-type=\"dfn\" data-cite=\"webidl\" data-cite-path=\"\" data-cite-frag=\"this\" href=\"https://webidl.spec.whatwg.org/#this\">this</a>'s <a data-link-type=\"dfn\" data-link-for=\"Node\" data-xref-for=\"Node\" data-cite=\"dom\" data-cite-path=\"\" data-cite-frag=\"concept-node-document\" href=\"https://dom.spec.whatwg.org/#concept-node-document\">node document</a>, return."
         },
         {
-          "html": "<a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-exit-pointer-lock\" class=\"internalDFN\" id=\"ref-for-dfn-exit-pointer-lock-1\">Exit pointer lock</a> with the user agent's <a data-link-type=\"dfn|abstract-op\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-10\">pointer-lock target</a>."
+          "html": "<a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-exit-pointer-lock\" class=\"internalDFN\" id=\"ref-for-dfn-exit-pointer-lock-1\">Exit pointer lock</a> with the user agent's <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/pointerlock/#dfn-pointer-lock-target\" class=\"internalDFN\" id=\"ref-for-dfn-pointer-lock-target-10\">pointer-lock target</a>."
         }
       ]
     }
