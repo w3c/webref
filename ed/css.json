@@ -3679,6 +3679,23 @@
       "extended": []
     },
     {
+      "name": "animation-easing",
+      "href": "https://drafts.csswg.org/css-animations-2/#propdef-animation-easing",
+      "initial": "auto",
+      "appliesTo": "all elements",
+      "inherited": "no",
+      "percentages": "N/A",
+      "computedValue": "list, each item either a computed <easing-function> or the keyword auto",
+      "canonicalOrder": "per grammar",
+      "animationType": "not animatable",
+      "styleDeclaration": [
+        "animation-easing",
+        "animationEasing"
+      ],
+      "syntax": "[ auto | <easing-function> ]#",
+      "extended": []
+    },
+    {
       "name": "animation-fill-mode",
       "href": "https://drafts.csswg.org/css-animations-1/#propdef-animation-fill-mode",
       "initial": "none",
@@ -3837,8 +3854,8 @@
     },
     {
       "name": "animation-timing-function",
-      "href": "https://drafts.csswg.org/css-animations-1/#propdef-animation-timing-function",
-      "initial": "ease",
+      "href": "https://drafts.csswg.org/css-animations-2/#propdef-animation-timing-function",
+      "initial": "auto",
       "appliesTo": "all elements",
       "inherited": "no",
       "percentages": "N/A",
@@ -3849,7 +3866,7 @@
         "animation-timing-function",
         "animationTimingFunction"
       ],
-      "syntax": "<easing-function>#",
+      "syntax": "[ auto | <easing-function> ]#",
       "extended": []
     },
     {
@@ -12130,7 +12147,7 @@
       "name": "overflow-block",
       "href": "https://drafts.csswg.org/css-overflow-3/#propdef-overflow-block",
       "initial": "visible",
-      "appliesTo": "block containers [CSS2], flex containers [CSS-FLEXBOX-1], grid containers [CSS-GRID-1], and table grid boxes [CSS-TABLES-3]",
+      "appliesTo": "block containers [CSS2], flex containers [CSS3-FLEXBOX], grid containers [CSS3-GRID-LAYOUT], and table grid boxes [CSS-TABLES-3]",
       "inherited": "no",
       "percentages": "N/A",
       "computedValue": "usually specified value, but see text",
@@ -12357,7 +12374,7 @@
       "name": "overflow-inline",
       "href": "https://drafts.csswg.org/css-overflow-3/#propdef-overflow-inline",
       "initial": "visible",
-      "appliesTo": "block containers [CSS2], flex containers [CSS-FLEXBOX-1], grid containers [CSS-GRID-1], and table grid boxes [CSS-TABLES-3]",
+      "appliesTo": "block containers [CSS2], flex containers [CSS3-FLEXBOX], grid containers [CSS3-GRID-LAYOUT], and table grid boxes [CSS-TABLES-3]",
       "inherited": "no",
       "percentages": "N/A",
       "computedValue": "usually specified value, but see text",
@@ -12392,7 +12409,7 @@
       "name": "overflow-x",
       "href": "https://drafts.csswg.org/css-overflow-3/#propdef-overflow-x",
       "initial": "visible",
-      "appliesTo": "block containers [CSS2], flex containers [CSS-FLEXBOX-1], grid containers [CSS-GRID-1], and table grid boxes [CSS-TABLES-3]",
+      "appliesTo": "block containers [CSS2], flex containers [CSS3-FLEXBOX], grid containers [CSS3-GRID-LAYOUT], and table grid boxes [CSS-TABLES-3]",
       "inherited": "no",
       "percentages": "N/A",
       "computedValue": "usually specified value, but see text",
@@ -12410,7 +12427,7 @@
       "name": "overflow-y",
       "href": "https://drafts.csswg.org/css-overflow-3/#propdef-overflow-y",
       "initial": "visible",
-      "appliesTo": "block containers [CSS2], flex containers [CSS-FLEXBOX-1], grid containers [CSS-GRID-1], and table grid boxes [CSS-TABLES-3]",
+      "appliesTo": "block containers [CSS2], flex containers [CSS3-FLEXBOX], grid containers [CSS3-GRID-LAYOUT], and table grid boxes [CSS-TABLES-3]",
       "inherited": "no",
       "percentages": "N/A",
       "computedValue": "usually specified value, but see text",
