@@ -1,0 +1,30 @@
+From 3800d7629465bdf30dd7fb335369a8ae393aaa2e Mon Sep 17 00:00:00 2001
+From: Francois Daoust <fd@tidoust.net>
+Date: Fri, 18 Dec 2026 19:06:35 +0100
+Subject: [PATCH] Complete syntax of `<query-in-parens>` extension
+
+Extended types typically override the syntax of the base definition. But
+`<query-in-parens>` uses `... |` to signal that it extends the base syntax,
+which our consolidation logic does not currently support. If more specs start
+following the same convention, the consolidation logic could perhaps be
+adjusted to support this mechanism.
+---
+ ed/css/css-anchor-position-2.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/ed/css/css-anchor-position-2.json b/ed/css/css-anchor-position-2.json
+index 5675371c58..91ec5b9fdc 100644
+--- a/ed/css/css-anchor-position-2.json
++++ b/ed/css/css-anchor-position-2.json
+@@ -409,7 +409,7 @@
+     {
+       "name": "<query-in-parens>",
+       "type": "type",
+-      "value": "... | anchored( <anchored-query> )"
++      "value": "( <container-query> ) | ( <size-feature> ) | style( <style-query> ) | scroll-state( <scroll-state-query> ) | <general-enclosed> | anchored( <anchored-query> )"
+     }
+   ],
+   "warnings": [
+-- 
+2.56.1
+
