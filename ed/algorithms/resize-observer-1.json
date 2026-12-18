@@ -298,10 +298,10 @@
       "name": "deliver resize loop error notification",
       "href": "https://drafts.csswg.org/resize-observer-1/#deliver-resize-loop-error-notification",
       "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"deliver-resize-loop-error-notification\">deliver resize loop error notification</dfn> run these steps:",
-      "rationale": "create",
+      "rationale": "let",
       "steps": [
         {
-          "html": "<p>Create a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#errorevent\" id=\"ref-for-errorevent\">ErrorEvent</a></code>.</p>"
+          "html": "<p>Let <var>event</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#errorevent\" id=\"ref-for-errorevent\">ErrorEvent</a></code>.</p>"
         },
         {
           "html": "<p>Initialize <var>event</var>’s message slot to \"ResizeObserver loop completed with undelivered notifications.\".</p>"
