@@ -19,6 +19,9 @@
       "https://url.spec.whatwg.org/": {
         "specShortname": "url"
       },
+      "https://w3c.github.io/container-timing/": {
+        "specShortname": "container-timing"
+      },
       "https://w3c.github.io/element-timing/": {
         "specShortname": "element-timing"
       },
@@ -245,8 +248,8 @@
           "list-clone",
           "list-empty",
           "list-iterate",
-          "assert",
-          "list-append"
+          "list-append",
+          "assert"
         ],
         "specShortname": "infra"
       },
@@ -256,6 +259,12 @@
         ],
         "specShortname": "url"
       },
+      "https://w3c.github.io/container-timing/": {
+        "anchors": [
+          "flush-container-timing-entries"
+        ],
+        "specShortname": "container-timing"
+      },
       "https://w3c.github.io/element-timing/": {
         "anchors": [
           "performanceelementtiming",
@@ -263,10 +272,22 @@
         ],
         "specShortname": "element-timing"
       },
+      "https://w3c.github.io/event-timing/": {
+        "anchors": [
+          "flush-event-timing-entries"
+        ],
+        "specShortname": "event-timing"
+      },
+      "https://w3c.github.io/long-animation-frames/": {
+        "anchors": [
+          "flush-long-animation-frame-entries"
+        ],
+        "specShortname": "long-animation-frames"
+      },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
-          "dfn-current-navigation-id",
-          "dfn-navigation-id"
+          "dfn-navigation-id",
+          "dfn-current-navigation-id"
         ],
         "specShortname": "performance-timeline"
       },
@@ -404,8 +425,8 @@
           "dom-performanceentry-duration",
           "dom-performanceobserver-supportedentrytypes",
           "dom-performanceentry-navigationid",
-          "dfn-queue-a-performanceentry",
           "dfn-performance-timeline-task-source",
+          "dfn-queue-a-performanceentry",
           "dom-performanceobserver"
         ],
         "specShortname": "performance-timeline"
