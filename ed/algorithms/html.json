@@ -10244,7 +10244,7 @@
                           "html": "<p>Let <var>enable</var> be <i>unknown</i>.</p>"
                         },
                         {
-                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-9\">media resource</a> or the <a id=\"loading-the-media-resource:url\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of the <var>current\n        media resource</var> indicate a particular set of audio tracks to enable, or if the user\n        agent has information that would facilitate the selection of specific audio tracks to\n        improve the user's experience: if this audio track is one of the ones to enable, then\n        set <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var>\n        to <i>false</i>.</p>"
+                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-9\">media resource</a> or the <a id=\"loading-the-media-resource:url\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of\n        <var>currentMediaResource</var> indicate a particular set of audio tracks to enable, or if\n        the user agent has information that would facilitate the selection of specific audio tracks\n        to improve the user's experience: if this audio track is one of the ones to enable, then set\n        <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var> to <i>false</i>.</p>"
                         },
                         {
                           "html": "<p>If <var>enable</var> is still <i>unknown</i>, then, if the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-element\" id=\"loading-the-media-resource:media-element-63\">media\n       element</a> does not yet have an <a href=\"https://html.spec.whatwg.org/multipage/media.html#dom-audiotrack-enabled\" id=\"loading-the-media-resource:dom-audiotrack-enabled\">enabled</a>\n       audio track, then set <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var> to <i>false</i>.</p>"
@@ -10272,7 +10272,7 @@
                           "html": "<p>Let <var>enable</var> be <i>unknown</i>.</p>"
                         },
                         {
-                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-11\">media resource</a> or the <a id=\"loading-the-media-resource:url-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of the <var>current\n        media resource</var> indicate a particular set of video tracks to enable, or if the user\n        agent has information that would facilitate the selection of specific video tracks to\n        improve the user's experience: if this video track is the first such video track, then\n        set <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var>\n        to <i>false</i>.</p>"
+                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-11\">media resource</a> or the <a id=\"loading-the-media-resource:url-2\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of\n        <var>currentMediaResource</var> indicate a particular set of video tracks to enable, or if\n        the user agent has information that would facilitate the selection of specific video tracks\n        to improve the user's experience: if this video track is the first such video track, then\n        set <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var> to <i>false</i>.</p>"
                         },
                         {
                           "html": "<p>If <var>enable</var> is still <i>unknown</i>, then, if the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-element\" id=\"loading-the-media-resource:media-element-65\">media\n       element</a> does not yet have a <a href=\"https://html.spec.whatwg.org/multipage/media.html#dom-videotrack-selected\" id=\"loading-the-media-resource:dom-videotrack-selected\">selected</a>\n       video track, then set <var>enable</var> to <i>true</i>, otherwise, set <var>enable</var> to <i>false</i>.</p>"
@@ -10321,7 +10321,7 @@
                           "html": "<p>Let the <var>initial playback position</var> be 0.</p>"
                         },
                         {
-                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-14\">media resource</a> or the <a id=\"loading-the-media-resource:url-3\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of the <var>current\n        media resource</var> indicate a particular start time, then set the <var>initial playback\n        position</var> to that time and, if <var>jumped</var> is still false, <a href=\"https://html.spec.whatwg.org/multipage/media.html#dom-media-seek\" id=\"loading-the-media-resource:dom-media-seek-2\">seek</a> to that time.</p>"
+                          "html": "<p>If either the <a href=\"https://html.spec.whatwg.org/multipage/media.html#media-resource\" id=\"loading-the-media-resource:media-resource-14\">media resource</a> or the <a id=\"loading-the-media-resource:url-3\" href=\"https://url.spec.whatwg.org/#concept-url\" data-x-internal=\"url\">URL</a> of\n        <var>currentMediaResource</var> indicate a particular start time, then set the <var>initial\n        playback position</var> to that time and, if <var>jumped</var> is still false, <a href=\"https://html.spec.whatwg.org/multipage/media.html#dom-media-seek\" id=\"loading-the-media-resource:dom-media-seek-2\">seek</a> to that time.</p>"
                         },
                         {
                           "html": "<p>If there is no <a href=\"https://html.spec.whatwg.org/multipage/media.html#dom-audiotrack-enabled\" id=\"loading-the-media-resource:dom-audiotrack-enabled-2\">enabled</a> audio track, then\n       enable an audio track. This <a href=\"https://html.spec.whatwg.org/multipage/media.html#toggle-audio-track\">will cause a <code>change</code> event to be fired</a>.</p>"
@@ -43756,6 +43756,9 @@
           "html": "<p>Set <var>worker global scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-workerglobalscope-name\" id=\"worker-processing-model:concept-workerglobalscope-name\">name</a> to <var>options</var>[\"<code id=\"worker-processing-model:dom-workeroptions-name\"><a href=\"https://html.spec.whatwg.org/multipage/workers.html#dom-workeroptions-name\">name</a></code>\"].</p>"
         },
         {
+          "html": "<p>Set <var>worker global scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-workerglobalscope-type\" id=\"worker-processing-model:concept-workerglobalscope-type\">type</a> to <var>options</var>[\"<code id=\"worker-processing-model:dom-workeroptions-type\"><a href=\"https://html.spec.whatwg.org/multipage/workers.html#dom-workeroptions-type\">type</a></code>\"].</p>"
+        },
+        {
           "html": "<p><a href=\"https://infra.spec.whatwg.org/#set-append\" id=\"worker-processing-model:set-append\" data-x-internal=\"set-append\">Append</a> <var>owner</var> to <var>worker global\n   scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-WorkerGlobalScope-owner-set\" id=\"worker-processing-model:concept-WorkerGlobalScope-owner-set\">owner set</a>.</p>"
         },
         {
@@ -43767,9 +43770,6 @@
             },
             {
               "html": "<p>Set <var>worker global scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-sharedworkerglobalscope-constructor-url\" id=\"worker-processing-model:concept-sharedworkerglobalscope-constructor-url\">constructor URL</a> to\n     <var>url</var>.</p>"
-            },
-            {
-              "html": "<p>Set <var>worker global scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-workerglobalscope-type\" id=\"worker-processing-model:concept-workerglobalscope-type\">type</a> to <var>options</var>[\"<code id=\"worker-processing-model:dom-workeroptions-type\"><a href=\"https://html.spec.whatwg.org/multipage/workers.html#dom-workeroptions-type\">type</a></code>\"].</p>"
             },
             {
               "html": "<p>Set <var>worker global scope</var>'s <a href=\"https://html.spec.whatwg.org/multipage/workers.html#concept-sharedworkerglobalscope-credentials\" id=\"worker-processing-model:concept-sharedworkerglobalscope-credentials\">credentials</a> to\n     <var>options</var>[\"<code id=\"worker-processing-model:dom-workeroptions-credentials\"><a href=\"https://html.spec.whatwg.org/multipage/workers.html#dom-workeroptions-credentials\">credentials</a></code>\"].</p>"
