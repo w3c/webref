@@ -1,0 +1,30 @@
+From 78868ca79e2c35ec3fe28eebbff4be52e4663ff5 Mon Sep 17 00:00:00 2001
+From: Francois Daoust <fd@tidoust.net>
+Date: Fri, 18 Dec 2026 18:51:51 +0100
+Subject: [PATCH] Drop `<boolean-expr-group>` type
+
+Pending the creation of a real definition:
+https://github.com/w3c/csswg-drafts/issues/14707
+---
+ ed/css/css-values-5.json | 5 -----
+ 1 file changed, 5 deletions(-)
+
+diff --git a/ed/css/css-values-5.json b/ed/css/css-values-5.json
+index 33e206ef84..6291da0c48 100644
+--- a/ed/css/css-values-5.json
++++ b/ed/css/css-values-5.json
+@@ -758,11 +758,6 @@
+       "prose": "The sibling-index() functional notation represents, as an <integer>, the index of the element on which the notation is used among its inclusive siblings. Like :nth-child(), sibling-index() is 1-indexed.",
+       "href": "https://drafts.csswg.org/css-values-5/#funcdef-sibling-index",
+       "type": "function"
+-    },
+-    {
+-      "name": "<boolean-expr-group>",
+-      "type": "type",
+-      "value": "<test> | ( <boolean-expr[ <test> ]> ) | <general-enclosed>"
+     }
+   ],
+   "warnings": [
+-- 
+2.56.1
+
