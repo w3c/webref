@@ -106,7 +106,9 @@
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
-          "map-iterate"
+          "map-iterate",
+          "list",
+          "list-iterate"
         ],
         "specShortname": "infra"
       },
@@ -122,6 +124,12 @@
           "calculate-intersection-rect-algo"
         ],
         "specShortname": "intersection-observer"
+      },
+      "https://w3c.github.io/element-timing/": {
+        "anchors": [
+          "report-element-timing"
+        ],
+        "specShortname": "element-timing"
       },
       "https://w3c.github.io/hr-time/": {
         "anchors": [
@@ -146,9 +154,12 @@
           "painttimingmixin",
           "dom-painttimingmixin-rendertime",
           "exposed-for-paint-timing",
-          "paint-timing-info",
+          "mark-paint-timing",
           "pending-image-record",
+          "flush-paint-timings",
+          "paint-timing-info",
           "set-of-owned-text-nodes",
+          "queue-a-paint-timed-performanceentry",
           "painttimingmixin-paint-timing-info",
           "pending-image-record-request",
           "pending-image-record-loadtime"
