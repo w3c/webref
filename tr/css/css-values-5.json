@@ -589,19 +589,29 @@
       "prose": "The <intrinsic-size-keyword> production matches any intrinsic size keywords allowed in the context. For example, in width, it matches auto, min-content, stretch, etc.",
       "href": "https://www.w3.org/TR/css-values-5/#typedef-intrinsic-size-keyword",
       "type": "type"
-    }
-  ],
-  "warnings": [
+    },
     {
-      "msg": "Missing definition",
       "name": "<boolean-expr>",
+      "type": "type",
       "value": "not <boolean-expr-group> | <boolean-expr-group> [ [ and <boolean-expr-group> ]* | [ or <boolean-expr-group> ]* ]"
     },
     {
-      "msg": "Missing definition",
       "name": "<boolean-expr-group>",
+      "type": "type",
       "value": "<test> | ( <boolean-expr[ <test> ]> ) | <general-enclosed>"
     },
+    {
+      "name": "color-mix()",
+      "type": "function",
+      "value": "color-mix( [ <progress> && <color-interpolation-method>? ] , <color>, <color> ) | color-mix( <color-interpolation-method>, [<color> && <percentage [0,100]>?]#{2} )"
+    },
+    {
+      "name": "cross-fade()",
+      "type": "function",
+      "value": "cross-fade( <progress>, [ <image> | <color> ], [ <image> | <color> ] ) | cross-fade( <cf-image># )"
+    }
+  ],
+  "warnings": [
     {
       "msg": "Missing definition",
       "name": "progress-function()",
@@ -611,16 +621,6 @@
       "msg": "Missing definition",
       "name": "mix-function()",
       "value": "mix-function( <progress>,"
-    },
-    {
-      "msg": "Missing definition",
-      "name": "<color-mix()>",
-      "value": "color-mix( [ <progress> && <color-interpolation-method>? ] , <color>, <color> ) | color-mix( <color-interpolation-method>, [<color> && <percentage [0,100]>?]#{2} )"
-    },
-    {
-      "msg": "Missing definition",
-      "name": "<cross-fade()>",
-      "value": "cross-fade( <progress>, [ <image> | <color> ], [ <image> | <color> ] ) | cross-fade( <cf-image># )"
     }
   ]
 }
