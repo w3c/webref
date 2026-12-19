@@ -7,7 +7,7 @@
     {
       "name": "minimize a supported MIME type",
       "href": "https://mimesniff.spec.whatwg.org/#minimize-a-supported-mime-type",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"minimize-a-supported-mime-type\">minimize a supported MIME type</dfn> given a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type⑧\">MIME type</a> <var>mimeType</var>,\nrun these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string③\">ASCII string</a>.",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"minimize-a-supported-mime-type\">minimize a supported MIME type</dfn> given <var>mimeType</var> (a\n<a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type⑧\">MIME type</a>), run these steps. They return an <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ascii-string\" id=\"ref-for-ascii-string③\">ASCII string</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -33,7 +33,7 @@
     {
       "name": "parse a MIME type",
       "href": "https://mimesniff.spec.whatwg.org/#parse-a-mime-type",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-mime-type\">parse a MIME type</dfn>, given a string <var>input</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-mime-type\">parse a MIME type</dfn>, given <var>input</var> (a string):",
       "rationale": "remove",
       "steps": [
         {
@@ -140,7 +140,7 @@
     {
       "name": "parse a MIME type from bytes",
       "href": "https://mimesniff.spec.whatwg.org/#parse-a-mime-type-from-bytes",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-mime-type-from-bytes\">parse a MIME type from bytes</dfn>, given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence\">byte sequence</a> <var>input</var>,\nrun these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"parse-a-mime-type-from-bytes\">parse a MIME type from bytes</dfn>, given <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence\">byte sequence</a>):",
       "rationale": "let",
       "steps": [
         {
@@ -154,7 +154,7 @@
     {
       "name": "serialize a MIME type",
       "href": "https://mimesniff.spec.whatwg.org/#serialize-a-mime-type",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-mime-type\">serialize a MIME type</dfn>, given a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type①①\">MIME type</a> <var>mimeType</var>, run\nthese steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-mime-type\">serialize a MIME type</dfn>, given <var>mimeType</var> (a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type①①\">MIME type</a>):",
       "rationale": "let",
       "steps": [
         {
@@ -201,7 +201,7 @@
     {
       "name": "serialize a MIME type to bytes",
       "href": "https://mimesniff.spec.whatwg.org/#serialize-a-mime-type-to-bytes",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-mime-type-to-bytes\">serialize a MIME type to bytes</dfn>, given a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type①②\">MIME type</a>\n<var>mimeType</var>, run these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"serialize-a-mime-type-to-bytes\">serialize a MIME type to bytes</dfn>, given <var>mimeType</var> (a\n<a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type①②\">MIME type</a>):",
       "rationale": "let",
       "steps": [
         {
@@ -256,7 +256,7 @@
     {
       "name": "read the resource header",
       "href": "https://mimesniff.spec.whatwg.org/#read-the-resource-header",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"read-the-resource-header\">read the resource header</dfn>, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"read-the-resource-header\">read the resource header</dfn>:",
       "rationale": "let",
       "steps": [
         {
@@ -273,7 +273,7 @@
     {
       "name": "pattern matching algorithm",
       "href": "https://mimesniff.spec.whatwg.org/#pattern-matching-algorithm",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑤\">byte sequence</a> matches a particular <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern①\">byte pattern</a>, use the\nfollowing <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"pattern-matching-algorithm\">pattern matching algorithm</dfn>. It is given a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑥\">byte sequence</a>\n<var>input</var>, a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern②\">byte pattern</a> <var>pattern</var>, a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#pattern-mask\" id=\"ref-for-pattern-mask①\">pattern mask</a> <var>mask</var>,\nand a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set\">set</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①⑤\">bytes</a> to be ignored <var>ignored</var>, and returns true or false.",
+      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑤\">byte sequence</a> matches a particular <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern①\">byte pattern</a>, use the\nfollowing <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"pattern-matching-algorithm\">pattern matching algorithm</dfn>. It is given <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑥\">byte sequence</a>), <var>pattern</var> (a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern②\">byte pattern</a>), <var>mask</var> (a\n<a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#pattern-mask\" id=\"ref-for-pattern-mask①\">pattern mask</a>), and <var>ignored</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set\">set</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte①⑤\">bytes</a>), and returns true\nor false.",
       "rationale": "assert",
       "steps": [
         {
@@ -326,7 +326,7 @@
     {
       "name": "image type pattern matching algorithm",
       "href": "https://mimesniff.spec.whatwg.org/#image-type-pattern-matching-algorithm",
-      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-mime-type\" id=\"ref-for-image-mime-type\">image MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern③\">byte pattern</a> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑦\">byte sequence</a>\n<var>input</var> matches, if any, use the following\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"image-type-pattern-matching-algorithm\">image type pattern matching algorithm</dfn>:",
+      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-mime-type\" id=\"ref-for-image-mime-type\">image MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern③\">byte pattern</a> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑦\">byte sequence</a>) matches, if any, use the following\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"image-type-pattern-matching-algorithm\">image type pattern matching algorithm</dfn>:",
       "rationale": "execute",
       "steps": [
         {
@@ -349,7 +349,7 @@
     {
       "name": "audio or video type pattern matching algorithm",
       "href": "https://mimesniff.spec.whatwg.org/#audio-or-video-type-pattern-matching-algorithm",
-      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-mime-type\" id=\"ref-for-audio-or-video-mime-type\">audio or video MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑤\">byte pattern</a> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑧\">byte sequence</a>\n<var>input</var> matches, if any, use the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"audio or video type pattern matching algorithm\" id=\"audio-or-video-type-pattern-matching-algorithm\">audio or video type pattern matching\nalgorithm</dfn>:",
+      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-mime-type\" id=\"ref-for-audio-or-video-mime-type\">audio or video MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑤\">byte pattern</a> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑧\">byte sequence</a>) matches, if any, use the following\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"audio-or-video-type-pattern-matching-algorithm\">audio or video type pattern matching algorithm</dfn>:",
       "rationale": "execute",
       "steps": [
         {
@@ -381,11 +381,11 @@
     {
       "name": "matches the signature for MP4",
       "href": "https://mimesniff.spec.whatwg.org/#matches-the-signature-for-mp4",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑨\">byte sequence</a> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for MP4\" data-noexport=\"\" id=\"matches-the-signature-for-mp4\">matches the signature\n for MP4</dfn>, use the following steps:",
+      "html": "To determine whether <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence⑨\">byte sequence</a>) <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for MP4\" data-noexport=\"\" id=\"matches-the-signature-for-mp4\">matches the signature\n for MP4</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "Let <var>sequence</var> be the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⓪\">byte sequence</a> to be matched,\n   where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte②⑤\">byte</a> <var>s</var>\n   in <var>sequence</var> and <var>sequence</var>[0] is the first\n   <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte②⑥\">byte</a> in <var>sequence</var>."
+          "html": "Let <var>sequence</var> be <var>input</var>,\n   where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte②⑤\">byte</a> <var>s</var>\n   in <var>sequence</var> and <var>sequence</var>[0] is the first\n   <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte②⑥\">byte</a> in <var>sequence</var>."
         },
         {
           "html": "Let <var>length</var> be the number of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte②⑦\">bytes</a> in\n   <var>sequence</var>."
@@ -428,11 +428,11 @@
     {
       "name": "matches the signature for WebM",
       "href": "https://mimesniff.spec.whatwg.org/#matches-the-signature-for-webm",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①①\">byte sequence</a> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for WebM\" data-noexport=\"\" id=\"matches-the-signature-for-webm\">matches the signature\n for WebM</dfn>, use the following steps:",
+      "html": "To determine whether <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⓪\">byte sequence</a>) <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for WebM\" data-noexport=\"\" id=\"matches-the-signature-for-webm\">matches the signature\n for WebM</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "Let <var>sequence</var> be the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①②\">byte sequence</a> to be matched,\n   where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③③\">byte</a> <var>s</var>\n   in <var>sequence</var> and <var>sequence</var>[0] is the first\n   <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③④\">byte</a> in <var>sequence</var>."
+          "html": "Let <var>sequence</var> be <var>input</var>,\n   where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③③\">byte</a> <var>s</var>\n   in <var>sequence</var> and <var>sequence</var>[0] is the first\n   <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③④\">byte</a> in <var>sequence</var>."
         },
         {
           "html": "Let <var>length</var> be the number of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑤\">bytes</a> in\n   <var>sequence</var>."
@@ -490,7 +490,7 @@
     {
       "name": "parse a vint",
       "href": "https://mimesniff.spec.whatwg.org/#parse-a-vint",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parse-a-vint\">parse a <code>vint</code></dfn> on a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①③\">byte sequence</a>\n<var>sequence</var> of size <var>length</var>, starting at index <var>iter</var>\nuse the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parse-a-vint\">parse a <code>vint</code></dfn> on <var>sequence</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①①\">byte sequence</a>)\nof size <var>length</var>, starting at index <var>iter</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -558,11 +558,11 @@
     {
       "name": "matches the signature for MP3 without ID3",
       "href": "https://mimesniff.spec.whatwg.org/#matches-the-signature-for-mp3-without-id3",
-      "html": "To determine whether a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①④\">byte sequence</a> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for MP3 without ID3\" data-noexport=\"\" id=\"matches-the-signature-for-mp3-without-id3\">matches the signature\nfor MP3 without ID3</dfn>, use the following steps:",
+      "html": "To determine whether <var>input</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①②\">byte sequence</a>) <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the signature for MP3 without ID3\" data-noexport=\"\" id=\"matches-the-signature-for-mp3-without-id3\">matches the signature\nfor MP3 without ID3</dfn>:",
       "rationale": "let",
       "steps": [
         {
-          "html": "Let <var>sequence</var> be the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑤\">byte sequence</a> to be matched,\n  where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑦\">byte</a> <var>s</var> in\n  <var>sequence</var> and <var>sequence</var>[0] is the first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑧\">byte</a>\n  in <var>sequence</var>."
+          "html": "Let <var>sequence</var> be <var>input</var>,\n  where <var>sequence</var>[<var>s</var>] is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑦\">byte</a> <var>s</var> in\n  <var>sequence</var> and <var>sequence</var>[0] is the first <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑧\">byte</a>\n  in <var>sequence</var>."
         },
         {
           "html": "Let <var>length</var> be the number of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte\" id=\"ref-for-byte③⑨\">bytes</a> in\n  <var>sequence</var>."
@@ -593,7 +593,7 @@
     {
       "name": "match an mp3 header",
       "href": "https://mimesniff.spec.whatwg.org/#match-an-mp3-header",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"match-an-mp3-header\">match an mp3 header</dfn>, using a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑥\">byte sequence</a>\n<var>sequence</var> of length <var>length</var> at offset <var>s</var>\nexecute these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"match-an-mp3-header\">match an mp3 header</dfn>, given <var>sequence</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①③\">byte sequence</a>)\nof length <var>length</var> at offset <var>s</var>:",
       "rationale": "if",
       "steps": [
         {
@@ -637,7 +637,7 @@
     {
       "name": "compute an mp3 frame size",
       "href": "https://mimesniff.spec.whatwg.org/#compute-an-mp3-frame-size",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"compute-an-mp3-frame-size\">compute an mp3 frame size</dfn>, execute these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"compute-an-mp3-frame-size\">compute an mp3 frame size</dfn>:",
       "rationale": "if",
       "steps": [
         {
@@ -657,7 +657,7 @@
     {
       "name": "parse an mp3 frame",
       "href": "https://mimesniff.spec.whatwg.org/#parse-an-mp3-frame",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parse-an-mp3-frame\">parse an mp3 frame</dfn>, execute these steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parse-an-mp3-frame\">parse an mp3 frame</dfn>:",
       "rationale": "let",
       "steps": [
         {
@@ -692,7 +692,7 @@
     {
       "name": "font type pattern matching algorithm",
       "href": "https://mimesniff.spec.whatwg.org/#font-type-pattern-matching-algorithm",
-      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#font-mime-type\" id=\"ref-for-font-mime-type\">font MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑦\">byte pattern</a> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑦\">byte sequence</a>\n<var>input</var> matches, if any, use the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"font-type-pattern-matching-algorithm\">font type pattern matching algorithm</dfn>:",
+      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#font-mime-type\" id=\"ref-for-font-mime-type\">font MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑦\">byte pattern</a> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①④\">byte sequence</a>) matches, if any, use the following\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"font-type-pattern-matching-algorithm\">font type pattern matching algorithm</dfn>:",
       "rationale": "execute",
       "steps": [
         {
@@ -715,7 +715,7 @@
     {
       "name": "archive type pattern matching algorithm",
       "href": "https://mimesniff.spec.whatwg.org/#archive-type-pattern-matching-algorithm",
-      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#archive-mime-type\" id=\"ref-for-archive-mime-type\">archive MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑨\">byte pattern</a> a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑧\">byte sequence</a>\n<var>input</var> matches, if any, use the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"archive type pattern matching algorithm\" data-noexport=\"\" id=\"archive-type-pattern-matching-algorithm\">archive type pattern matching\nalgorithm</dfn>:",
+      "html": "To determine which <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#archive-mime-type\" id=\"ref-for-archive-mime-type\">archive MIME type</a> <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#byte-pattern\" id=\"ref-for-byte-pattern⑨\">byte pattern</a> <var>input</var> (a\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑤\">byte sequence</a>) matches, if any, use the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"archive type pattern matching algorithm\" data-noexport=\"\" id=\"archive-type-pattern-matching-algorithm\">archive type pattern matching\nalgorithm</dfn>:",
       "rationale": "execute",
       "steps": [
         {
@@ -754,13 +754,13 @@
           "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#check-for-apache-bug-flag\" id=\"ref-for-check-for-apache-bug-flag①\">check-for-apache-bug flag</a> is set, execute the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#rules-for-text-or-binary\" id=\"ref-for-rules-for-text-or-binary\">rules for distinguishing if a resource is text or binary</a> and\n   abort these steps."
         },
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⓪\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-mime-type\" id=\"ref-for-image-mime-type②\">image MIME type</a>\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supported-by-the-user-agent\" id=\"ref-for-supported-by-the-user-agent①\">supported by the user agent</a>, let <var>matched-type</var> be\n   the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-type-pattern-matching-algorithm\" id=\"ref-for-image-type-pattern-matching-algorithm\">image type pattern matching\n   algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header②\">resource header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑨\">byte\n   sequence</a> to be matched."
+          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⓪\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-mime-type\" id=\"ref-for-image-mime-type②\">image MIME type</a>\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supported-by-the-user-agent\" id=\"ref-for-supported-by-the-user-agent①\">supported by the user agent</a>, let <var>matched-type</var> be\n   the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-type-pattern-matching-algorithm\" id=\"ref-for-image-type-pattern-matching-algorithm\">image type pattern matching\n   algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header②\">resource header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑥\">byte\n   sequence</a> to be matched."
         },
         {
           "html": "If <var>matched-type</var> is not undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type③\">computed MIME\n   type</a> is <var>matched-type</var>.\n\n\n     <p>Abort these steps.</p>"
         },
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①①\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-mime-type\" id=\"ref-for-audio-or-video-mime-type②\">audio or video MIME type</a>\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supported-by-the-user-agent\" id=\"ref-for-supported-by-the-user-agent②\">supported by the user agent</a>, let\n   <var>matched-type</var> be the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-type-pattern-matching-algorithm\" id=\"ref-for-audio-or-video-type-pattern-matching-algorithm\">audio or video\n   type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header③\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②⓪\">byte sequence</a> to be matched."
+          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①①\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-mime-type\" id=\"ref-for-audio-or-video-mime-type②\">audio or video MIME type</a>\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supported-by-the-user-agent\" id=\"ref-for-supported-by-the-user-agent②\">supported by the user agent</a>, let\n   <var>matched-type</var> be the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-type-pattern-matching-algorithm\" id=\"ref-for-audio-or-video-type-pattern-matching-algorithm\">audio or video\n   type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header③\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑦\">byte sequence</a> to be matched."
         },
         {
           "html": "If <var>matched-type</var> is not undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type④\">computed MIME\n   type</a> is <var>matched-type</var>.\n\n\n     <p>Abort these steps.</p>"
@@ -773,7 +773,7 @@
     {
       "name": "rules for identifying an unknown MIME type",
       "href": "https://mimesniff.spec.whatwg.org/#rules-for-identifying-an-unknown-mime-type",
-      "html": "To determine the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type⑥\">computed MIME type</a> of a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource\" id=\"ref-for-resource②⓪\">resource</a> <var>resource</var> with an\nunknown <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type②⑨\">MIME type</a>, execute the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"rules for identifying an unknown MIME type\" data-noexport=\"\" id=\"rules-for-identifying-an-unknown-mime-type\">rules for identifying an unknown MIME\ntype</dfn>:",
+      "html": "To determine the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type⑥\">computed MIME type</a> of <var>resource</var> (a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource\" id=\"ref-for-resource②⓪\">resource</a> with an\nunknown <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type②⑨\">MIME type</a>), execute the following <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"rules for identifying an unknown MIME type\" data-noexport=\"\" id=\"rules-for-identifying-an-unknown-mime-type\">rules for identifying an unknown MIME\ntype</dfn>:",
       "rationale": "if",
       "steps": [
         {
@@ -859,7 +859,7 @@
           "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①③\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#xml-mime-type\" id=\"ref-for-xml-mime-type④\">XML MIME type</a>, the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type①⑧\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①④\">supplied MIME type</a>.\n\n\n     <p>Abort these steps.</p>"
         },
         {
-          "html": "Let <var>image-type-matched</var> be the result of executing the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-type-pattern-matching-algorithm\" id=\"ref-for-image-type-pattern-matching-algorithm②\">image type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①④\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②①\">byte sequence</a> to be matched."
+          "html": "Let <var>image-type-matched</var> be the result of executing the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#image-type-pattern-matching-algorithm\" id=\"ref-for-image-type-pattern-matching-algorithm②\">image type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①④\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑧\">byte sequence</a> to be matched."
         },
         {
           "html": "If <var>image-type-matched</var> is not undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type①⑨\">computed MIME\n   type</a> is <var>image-type-matched</var>.\n\n\n     <p>Abort these steps.</p>"
@@ -879,7 +879,7 @@
           "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⑥\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#xml-mime-type\" id=\"ref-for-xml-mime-type⑤\">XML MIME type</a>, the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②②\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⑦\">supplied MIME type</a>.\n\n\n     <p>Abort these steps.</p>"
         },
         {
-          "html": "Let <var>audio-or-video-type-matched</var> be the result of executing the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-type-pattern-matching-algorithm\" id=\"ref-for-audio-or-video-type-pattern-matching-algorithm②\">audio or video type pattern matching algorithm</a> with the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①⑤\">resource header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②②\">byte sequence</a> to be\n   matched."
+          "html": "Let <var>audio-or-video-type-matched</var> be the result of executing the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#audio-or-video-type-pattern-matching-algorithm\" id=\"ref-for-audio-or-video-type-pattern-matching-algorithm②\">audio or video type pattern matching algorithm</a> with the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①⑤\">resource header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence①⑨\">byte sequence</a> to be\n   matched."
         },
         {
           "html": "If <var>audio-or-video-type-matched</var> is not undefined, the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②③\">computed MIME type</a> is <var>audio-or-video-type-matched</var>.\n\n\n     <p>Abort these steps.</p>"
@@ -896,7 +896,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⑨\">supplied MIME type</a> is undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②⑥\">computed\n   MIME type</a> is \"<code>application/octet-stream</code>\"."
+          "html": "<a class=\"self-link\" href=\"https://mimesniff.spec.whatwg.org/#issue-3d9a37d6\"></a>\n   If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type①⑨\">supplied MIME type</a> is undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②⑥\">computed\n   MIME type</a> is \"<code>application/octet-stream</code>\"."
         },
         {
           "html": "The <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②⑦\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②⓪\">supplied MIME type</a>."
@@ -910,7 +910,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②①\">supplied MIME type</a> is undefined, …."
+          "html": "<a class=\"self-link\" href=\"https://mimesniff.spec.whatwg.org/#issue-7d29e6b7\"></a>\n   If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②①\">supplied MIME type</a> is undefined, …."
         },
         {
           "html": "The <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type②⑨\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②②\">supplied MIME type</a>."
@@ -924,7 +924,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②③\">supplied MIME type</a> is undefined, …."
+          "html": "<a class=\"self-link\" href=\"https://mimesniff.spec.whatwg.org/#issue-7d29e6b7%E2%91%A0\"></a>\n   If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②③\">supplied MIME type</a> is undefined, …."
         },
         {
           "html": "The <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type③①\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②④\">supplied MIME type</a>."
@@ -941,7 +941,7 @@
           "html": "If the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②⑤\">supplied MIME type</a> is an <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#xml-mime-type\" id=\"ref-for-xml-mime-type⑥\">XML MIME type</a>, the\n   <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type③③\">computed MIME type</a> is the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#supplied-mime-type\" id=\"ref-for-supplied-mime-type②⑥\">supplied MIME type</a>.\n\n\n     <p>Abort these steps.</p>"
         },
         {
-          "html": "Let <var>font-type-matched</var> be the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#font-type-pattern-matching-algorithm\" id=\"ref-for-font-type-pattern-matching-algorithm\">font\n   type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①⑥\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②③\">byte sequence</a> to be matched."
+          "html": "Let <var>font-type-matched</var> be the result of executing the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#font-type-pattern-matching-algorithm\" id=\"ref-for-font-type-pattern-matching-algorithm\">font\n   type pattern matching algorithm</a> with the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#resource-header\" id=\"ref-for-resource-header①⑥\">resource\n   header</a> as the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence②⓪\">byte sequence</a> to be matched."
         },
         {
           "html": "If <var>font-type-matched</var> is not undefined, the <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#computed-mime-type\" id=\"ref-for-computed-mime-type③④\">computed MIME\n   type</a> is <var>font-type-matched</var>.\n\n\n     <p>Abort these steps.</p>"
