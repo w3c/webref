@@ -57,17 +57,12 @@ dictionary ToolManagerRegisterToolOptions {
 [Exposed=Window, SecureContext]
 interface ModelContext : EventTarget {
   Promise<sequence<Tool>> getTools(optional ModelContextGetToolOptions options = {});
-  Promise<DOMString> executeTool(Tool tool, optional object inputObject, optional ModelContextExecuteToolOptions options = {});
 
   attribute EventHandler ontoolchange;
 };
 
 dictionary ModelContextGetToolOptions {
   sequence<USVString> fromOrigins;
-};
-
-dictionary ModelContextExecuteToolOptions {
-  AbortSignal signal;
 };
 
 [Exposed=Window, SecureContext]
@@ -83,6 +78,12 @@ interface Tool {
   readonly attribute WindowProxy? source;
   readonly attribute USVString origin;
   readonly attribute object? annotations;
+
+  Promise<DOMString> execute(optional object inputObject, optional ToolExecuteOptions options = {});
+};
+
+dictionary ToolExecuteOptions {
+  AbortSignal signal;
 };
 
 [Exposed=Window, SecureContext]

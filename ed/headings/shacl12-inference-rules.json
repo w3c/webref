@@ -139,8 +139,8 @@
       "number": "3.3"
     },
     {
-      "id": "deactivated-rules",
-      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#deactivated-rules",
+      "id": "deactivated",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#deactivated",
       "level": 3,
       "title": "Deactivated Rules (sh:deactivated)",
       "alternateIds": [
@@ -149,8 +149,8 @@
       "number": "3.4"
     },
     {
-      "id": "rule-layers",
-      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#rule-layers",
+      "id": "layer",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#layer",
       "level": 3,
       "title": "Grouping of Rules into Layers (sh:layer)",
       "alternateIds": [
@@ -159,8 +159,8 @@
       "number": "3.5"
     },
     {
-      "id": "rule-order",
-      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#rule-order",
+      "id": "order",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#order",
       "level": 3,
       "title": "Ordering of Rules within a Layer (sh:order)",
       "alternateIds": [
@@ -169,8 +169,8 @@
       "number": "3.6"
     },
     {
-      "id": "run-once",
-      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#run-once",
+      "id": "runOnce",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#runOnce",
       "level": 3,
       "title": "Run-once Rules (sh:runOnce)",
       "alternateIds": [
@@ -322,14 +322,104 @@
       "title": "Appendix"
     },
     {
+      "id": "srl-mapping",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-mapping",
+      "level": 2,
+      "title": "Using SPARQL-RL with SHACL Inference Rules",
+      "alternateIds": [
+        "a-using-sparql-rl-with-shacl-inference-rules"
+      ],
+      "number": "A"
+    },
+    {
+      "id": "translate-sparql-srl",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#translate-sparql-srl",
+      "level": 3,
+      "title": "Translation of SHACL SPARQL Rules to SRL Rules",
+      "alternateIds": [
+        "a-1-translation-of-shacl-sparql-rules-to-srl-rules"
+      ],
+      "number": "A.1"
+    },
+    {
+      "id": "srl-bind",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-bind",
+      "level": 4,
+      "title": "Translation of BIND",
+      "alternateIds": [
+        "a-1-1-translation-of-bind"
+      ],
+      "number": "A.1.1"
+    },
+    {
+      "id": "srl-aggregation",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-aggregation",
+      "level": 4,
+      "title": "Translation of Aggregations",
+      "alternateIds": [
+        "a-1-2-translation-of-aggregations"
+      ],
+      "number": "A.1.2"
+    },
+    {
+      "id": "translation-of-global-rules",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#translation-of-global-rules",
+      "level": 4,
+      "title": "Translation of Global Rules",
+      "alternateIds": [
+        "a-1-3-translation-of-global-rules"
+      ],
+      "number": "A.1.3"
+    },
+    {
+      "id": "srl-shape-rules",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-shape-rules",
+      "level": 4,
+      "title": "SRL with Shape Rules",
+      "alternateIds": [
+        "a-1-4-srl-with-shape-rules"
+      ],
+      "number": "A.1.4"
+    },
+    {
+      "id": "srl-to-shacl",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-to-shacl",
+      "level": 3,
+      "title": "Representing SRL Rule Sets in SHACL",
+      "alternateIds": [
+        "a-2-representing-srl-rule-sets-in-shacl"
+      ],
+      "number": "A.2"
+    },
+    {
+      "id": "srl-shacl-profile",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#srl-shacl-profile",
+      "level": 3,
+      "title": "SHACL Profile that can be translated to SRL",
+      "alternateIds": [
+        "a-3-shacl-profile-that-can-be-translated-to-srl"
+      ],
+      "number": "A.3"
+    },
+    {
+      "id": "shacl-rule-processors-for-srl",
+      "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#shacl-rule-processors-for-srl",
+      "level": 3,
+      "title": "SHACL Rule Processors for SRL",
+      "alternateIds": [
+        "a-4-shacl-rule-processors-for-srl"
+      ],
+      "number": "A.4"
+    },
+    {
       "id": "syntax-rules",
       "href": "https://w3c.github.io/data-shapes/shacl12-inference-rules/#syntax-rules",
       "level": 2,
       "title": "Summary of Syntax Rules",
       "alternateIds": [
-        "a-summary-of-syntax-rules"
+        "b-summary-of-syntax-rules"
       ],
-      "number": "A"
+      "number": "B"
     },
     {
       "id": "security",
@@ -337,9 +427,9 @@
       "level": 2,
       "title": "Security and Privacy Considerations",
       "alternateIds": [
-        "b-security-and-privacy-considerations"
+        "c-security-and-privacy-considerations"
       ],
-      "number": "B"
+      "number": "C"
     },
     {
       "id": "ack",
@@ -347,9 +437,9 @@
       "level": 2,
       "title": "Acknowledgements",
       "alternateIds": [
-        "c-acknowledgements"
+        "d-acknowledgements"
       ],
-      "number": "C"
+      "number": "D"
     },
     {
       "id": "references",
@@ -357,9 +447,9 @@
       "level": 2,
       "title": "References",
       "alternateIds": [
-        "d-references"
+        "e-references"
       ],
-      "number": "D"
+      "number": "E"
     },
     {
       "id": "normative-references",
@@ -367,9 +457,9 @@
       "level": 3,
       "title": "Normative references",
       "alternateIds": [
-        "d-1-normative-references"
+        "e-1-normative-references"
       ],
-      "number": "D.1"
+      "number": "E.1"
     },
     {
       "id": "informative-references",
@@ -377,9 +467,9 @@
       "level": 3,
       "title": "Informative references",
       "alternateIds": [
-        "d-2-informative-references"
+        "e-2-informative-references"
       ],
-      "number": "D.2"
+      "number": "E.2"
     }
   ]
 }
