@@ -197,7 +197,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>accepts options</var> be a empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#tuple\" id=\"ref-for-tuple\">tuples</a>\n consisting of a description and a filter.</p>"
+          "html": "<p>Let <var>accepts options</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list\">list</a> of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#tuple\" id=\"ref-for-tuple\">tuples</a>\n consisting of a description and a filter.</p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>type</var> of <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/file-system-access/#dom-filepickeroptions-types\" id=\"ref-for-dom-filepickeroptions-types③\">types</a></code>\"]:",
@@ -237,16 +237,16 @@
               ]
             },
             {
-              "html": "Let <var>filter</var> be these steps, given a <var>filename</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a>) and a <var>type</var> (a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type\">MIME type</a>):",
+              "html": "Let <var>filter</var> be these steps, given a <var>filename</var> (a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#string\" id=\"ref-for-string\">string</a>) and a <var>mimeType</var> (a <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type\" id=\"ref-for-mime-type\">MIME type</a>):",
               "rationale": "for",
               "steps": [
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate①\">For each</a> <var>typeString</var> → <var>suffixes</var> of\n <var>type</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/file-system-access/#dom-filepickeraccepttype-accept\" id=\"ref-for-dom-filepickeraccepttype-accept④\">accept</a></code>\"]:</p>"
-                },
-                {
-                  "html": "Let <var>parsedType</var> be the result of <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#parse-a-mime-type\" id=\"ref-for-parse-a-mime-type①\">parse a MIME type</a> with <var>typeString</var>.",
-                  "rationale": "if",
+                  "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-iterate\" id=\"ref-for-map-iterate①\">For each</a> <var>typeString</var> → <var>suffixes</var> of\n <var>type</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/file-system-access/#dom-filepickeraccepttype-accept\" id=\"ref-for-dom-filepickeraccepttype-accept④\">accept</a></code>\"]:",
+                  "rationale": "let",
                   "steps": [
+                    {
+                      "html": "<p>Let <var>parsedType</var> be the result of <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#parse-a-mime-type\" id=\"ref-for-parse-a-mime-type①\">parse a MIME type</a> with <var>typeString</var>.</p>"
+                    },
                     {
                       "html": "If <var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#subtype\" id=\"ref-for-subtype\">subtype</a> is \"*\":",
                       "rationale": "if",
@@ -255,12 +255,12 @@
                           "html": "<p>If <var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#type\" id=\"ref-for-type\">type</a> is \"*\", return <code>true</code>.</p>"
                         },
                         {
-                          "html": "<p>If <var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#type\" id=\"ref-for-type①\">type</a> is <var>type</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#type\" id=\"ref-for-type②\">type</a>, return <code>true</code>.</p>"
+                          "html": "<p>If <var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#type\" id=\"ref-for-type①\">type</a> is <var>mimeType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#type\" id=\"ref-for-type②\">type</a>, return <code>true</code>.</p>"
                         }
                       ]
                     },
                     {
-                      "html": "<p><var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type-essence\" id=\"ref-for-mime-type-essence\">essence</a> is <var>type</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type-essence\" id=\"ref-for-mime-type-essence①\">essence</a>, return <code>true</code>.</p>"
+                      "html": "<p>If <var>parsedType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type-essence\" id=\"ref-for-mime-type-essence\">essence</a> is <var>mimeType</var>’s <a data-link-type=\"dfn\" href=\"https://mimesniff.spec.whatwg.org/#mime-type-essence\" id=\"ref-for-mime-type-essence①\">essence</a>, return <code>true</code>.</p>"
                     },
                     {
                       "html": "<p>If <var>suffixes</var> is a string, set <var>suffixes</var> to « <var>suffixes</var> ».</p>"
@@ -293,25 +293,22 @@
           ]
         },
         {
-          "html": "If either <var>accepts options</var> is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty\">empty</a>,\nor <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/file-system-access/#dom-filepickeroptions-excludeacceptalloption\" id=\"ref-for-dom-filepickeroptions-excludeacceptalloption②\">excludeAcceptAllOption</a></code>\"] is <code>false</code>:",
+          "html": "If <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://wicg.github.io/file-system-access/#dom-filepickeroptions-excludeacceptalloption\" id=\"ref-for-dom-filepickeroptions-excludeacceptalloption②\">excludeAcceptAllOption</a></code>\"] is <code>false</code>:",
           "rationale": "let",
           "steps": [
             {
-              "html": "Let <var>description</var> be a user understandable string describing \"all files\".",
-              "rationale": "let",
-              "steps": [
-                {
-                  "html": "<p>Let <var>filter</var> be an algorithm that returns <code>true</code>.</p>"
-                },
-                {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">Append</a> (<var>description</var>, <var>filter</var>) to <var>accepts options</var>.</p>"
-                }
-              ]
+              "html": "<p>Let <var>description</var> be a user understandable string describing \"all files\".</p>"
+            },
+            {
+              "html": "<p>Let <var>filter</var> be an algorithm that returns <code>true</code>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">Append</a> (<var>description</var>, <var>filter</var>) to <var>accepts options</var>.</p>"
             }
           ]
         },
         {
-          "html": "<p>If <var>accepts options</var> is empty, then <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\" id=\"ref-for-dfn-throw⑥\">throw</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code>.</p>"
+          "html": "<p>If <var>accepts options</var> is <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-throw\" id=\"ref-for-dfn-throw⑥\">throw</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code>.</p>"
         },
         {
           "html": "<p>Return <var>accepts options</var>.</p>"
