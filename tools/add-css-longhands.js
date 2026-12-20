@@ -490,7 +490,7 @@ function isShorthand(prop, propertiesByName, visited = new Set()) {
  * Returns an array of longhand names, or null if no longhands could be determined.
  * The `all` property is skipped (returns 'SKIP') as consumers need dedicated logic for it.
  */
-function getLonghands(prop, allProperties, propertiesByName, visited = new Set()) {
+function getLonghands(prop, propertiesByName, visited = new Set()) {
   const name = prop.name;
   if (visited.has(name)) {
     return null;
@@ -511,7 +511,7 @@ function getLonghands(prop, allProperties, propertiesByName, visited = new Set()
   // Legacy aliases inherit longhands from the target property.
   const aliasTarget = getAliasTarget(prop, propertiesByName);
   if (aliasTarget) {
-    const aliasLonghands = getLonghands(aliasTarget, allProperties, propertiesByName, nextVisited);
+    const aliasLonghands = getLonghands(aliasTarget, propertiesByName, nextVisited);
     if (aliasLonghands === 'SKIP') {
       return 'SKIP';
     }
@@ -537,14 +537,7 @@ function getLonghands(prop, allProperties, propertiesByName, visited = new Set()
 
   // Try to extract from syntax
   const syntaxRefs = extractPropertyRefs(prop.value);
-  if (syntaxRefs.length > 0) {
-    const validRefs = syntaxRefs.filter(ref => allProperties.has(ref));
-    if (validRefs.length > 0) {
-      return validRefs;
-    }
-  }
-
-  return null;
+  return syntaxRefs.length > 0 ? syntaxRefs : null;
 }
 
 
@@ -552,7 +545,7 @@ function getLonghands(prop, allProperties, propertiesByName, visited = new Set()
  * Get reset-only sub-properties for a shorthand property.
  * Returns an array of longhand names, or null if no longhands could be determined.
  */
-function getResetLonghands(prop, allProperties, propertiesByName, visited = new Set()) {
+function getResetLonghands(prop, propertiesByName, visited = new Set()) {
   const name = prop.name;
   if (visited.has(name)) {
     return null;
@@ -568,7 +561,7 @@ function getResetLonghands(prop, allProperties, propertiesByName, visited = new 
   // Legacy aliases inherit reset-only sub-properties from the target property.
   const aliasTarget = getAliasTarget(prop, propertiesByName);
   if (aliasTarget) {
-    const aliasReset = getResetLonghands(aliasTarget, allProperties, propertiesByName, nextVisited);
+    const aliasReset = getResetLonghands(aliasTarget, propertiesByName, nextVisited);
     if (aliasReset && aliasReset.length > 0) {
       return aliasReset;
     }
@@ -595,7 +588,6 @@ async function addCssLonghands(folder) {
   console.log(`Found ${files.length} CSS spec files`);
 
   // First pass: collect all property names
-  const allProperties = new Set();
   const propertiesByName = new Map();
   const specData = new Map();
 
@@ -607,8 +599,6 @@ async function addCssLonghands(folder) {
 
     if (data.properties) {
       for (const prop of data.properties) {
-        allProperties.add(prop.name);
-
         // Keep the richest definition when the same property appears in
         // multiple specs so shorthand and alias detection has enough context.
         const knownProp = propertiesByName.get(prop.name);
@@ -619,7 +609,7 @@ async function addCssLonghands(folder) {
     }
   }
 
-  console.log(`Found ${allProperties.size} unique properties`);
+  console.log(`Found ${propertiesByName.size} unique properties`);
 
   // Second pass: add longhands to shorthands
   let shorthands = 0;
@@ -647,35 +637,34 @@ async function addCssLonghands(folder) {
 
       shorthands++;
 
-      const longhands = getLonghands(prop, allProperties, propertiesByName);
+      const longhands = getLonghands(prop, propertiesByName);
       if (longhands === 'SKIP') {
         // Special case (e.g., `all` property) - skip without error
         skipped++;
         continue;
       }
-      else if (longhands && longhands.length > 0) {
-        const validLonghands = longhands.filter(lh => allProperties.has(lh));
-        if (validLonghands.length > 0) {
-          prop.longhands = validLonghands;
-          modified = true;
-          withLonghands++;
+
+      const resetLonghands = getResetLonghands(prop, propertiesByName);
+      for (const [key, names] of Object.entries({ longhands, resetLonghands })) {
+        const unknown = names?.filter(name => !propertiesByName.has(name));
+        if (unknown?.length) {
+          throw new Error(`Unknown ${key} for "${prop.name}": ${unknown.join(', ')}`);
         }
-        else {
-          withoutLonghands.push(prop.name);
-        }
+      }
+
+      if (longhands && longhands.length > 0) {
+        prop.longhands = longhands;
+        modified = true;
+        withLonghands++;
       }
       else {
         withoutLonghands.push(prop.name);
       }
 
-      const resetLonghands = getResetLonghands(prop, allProperties, propertiesByName);
       if (resetLonghands && resetLonghands.length > 0) {
-        const validResetLonghands = resetLonghands.filter(lh => allProperties.has(lh));
-        if (validResetLonghands.length > 0) {
-          prop.resetLonghands = validResetLonghands;
-          modified = true;
-          withResetLonghands++;
-        }
+        prop.resetLonghands = resetLonghands;
+        modified = true;
+        withResetLonghands++;
       }
     }
 
