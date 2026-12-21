@@ -29710,10 +29710,22 @@
           "html": "<p>Set <var>container</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#content-navigable\" id=\"garbage-collection-and-browsing-contexts:content-navigable-2\">content navigable</a> to null.</p>"
         },
         {
-          "html": "<p><a id=\"garbage-collection-and-browsing-contexts:inform-the-navigation-api-about-child-navigable-destruction\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#inform-the-navigation-api-about-child-navigable-destruction\">Inform the navigation API about child navigable destruction</a> given\n   <var>navigable</var>.</p>"
+          "html": "<a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"garbage-collection-and-browsing-contexts:list-iterate\" data-x-internal=\"list-iterate\">For each</a> <var>descendantNavigable</var> of\n    <var>navigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document\">active document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#inclusive-descendant-navigables\" id=\"garbage-collection-and-browsing-contexts:inclusive-descendant-navigables\">inclusive\n    descendant navigables</a>:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>descendantDocument</var> be <var>descendantNavigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-2\">active document</a>.</p>"
+            },
+            {
+              "html": "<p>If <var>descendantDocument</var>'s <a id=\"garbage-collection-and-browsing-contexts:relevant-agent\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-agent\">relevant agent</a> is <var>container</var>'s\n     <a id=\"garbage-collection-and-browsing-contexts:relevant-agent-2\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-agent\">relevant agent</a>, then <a id=\"garbage-collection-and-browsing-contexts:mark-a-document-as-destroyed\" href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#mark-a-document-as-destroyed\">mark a document as destroyed</a> given\n     <var>descendantDocument</var>.</p>"
+            }
+          ]
         },
         {
-          "html": "<p><a id=\"garbage-collection-and-browsing-contexts:destroy-a-document-and-its-descendants\" href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#destroy-a-document-and-its-descendants\">Destroy a document and its descendants</a> given <var>navigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document\">active document</a>.</p>"
+          "html": "<p><a id=\"garbage-collection-and-browsing-contexts:inform-the-navigation-api-about-child-navigable-destruction-2\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#inform-the-navigation-api-about-child-navigable-destruction\">Inform the navigation API about child navigable destruction</a> given\n   <var>navigable</var>.</p>"
+        },
+        {
+          "html": "<p><a id=\"garbage-collection-and-browsing-contexts:destroy-a-document-and-its-descendants\" href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#destroy-a-document-and-its-descendants\">Destroy a document and its descendants</a> given <var>navigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-3\">active document</a>.</p>"
         },
         {
           "html": "<p>Let <var>parentDocState</var> be <var>container</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\" id=\"garbage-collection-and-browsing-contexts:node-navigable\">node navigable</a>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-active-history-entry\" id=\"garbage-collection-and-browsing-contexts:nav-active-history-entry\">active session history entry</a>'s <a href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#she-document-state\" id=\"garbage-collection-and-browsing-contexts:she-document-state\">document state</a>.</p>"
@@ -29748,7 +29760,7 @@
           "html": "<p>Let <var>browsingContext</var> be <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-bc\" id=\"garbage-collection-and-browsing-contexts:nav-bc\">active browsing context</a>.</p>"
         },
         {
-          "html": "<a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"garbage-collection-and-browsing-contexts:list-iterate\" data-x-internal=\"list-iterate\">For each</a> <var>historyEntry</var> in\n    <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#tn-session-history-entries\" id=\"garbage-collection-and-browsing-contexts:tn-session-history-entries\">session history\n    entries</a> <span class=\"XXX\">in what order?</span>:",
+          "html": "<a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"garbage-collection-and-browsing-contexts:list-iterate-2\" data-x-internal=\"list-iterate\">For each</a> <var>historyEntry</var> in\n    <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#tn-session-history-entries\" id=\"garbage-collection-and-browsing-contexts:tn-session-history-entries\">session history\n    entries</a> <span class=\"XXX\">in what order?</span>:",
           "rationale": "let",
           "steps": [
             {
@@ -29794,7 +29806,7 @@
       "rationale": "let",
       "steps": [
         {
-          "html": "<p>Let <var>toUnload</var> be <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-2\">active\n   document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#inclusive-descendant-navigables\" id=\"garbage-collection-and-browsing-contexts:inclusive-descendant-navigables\">inclusive descendant navigables</a>.</p>"
+          "html": "<p>Let <var>toUnload</var> be <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-4\">active\n   document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#inclusive-descendant-navigables\" id=\"garbage-collection-and-browsing-contexts:inclusive-descendant-navigables-2\">inclusive descendant navigables</a>.</p>"
         },
         {
           "html": "<p>If the result of <a id=\"garbage-collection-and-browsing-contexts:checking-if-unloading-is-canceled\" href=\"https://html.spec.whatwg.org/multipage/browsing-the-web.html#checking-if-unloading-is-canceled\">checking if unloading is canceled</a> for <var>toUnload</var> is\n   not \"<code>continue</code>\", then return.</p>"
@@ -29807,7 +29819,7 @@
               "html": "<p>Let <var>afterAllUnloads</var> be an algorithm step which <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#destroy-a-top-level-traversable\" id=\"garbage-collection-and-browsing-contexts:destroy-a-top-level-traversable-2\">destroys</a> <var>traversable</var>.</p>"
             },
             {
-              "html": "<p><a id=\"garbage-collection-and-browsing-contexts:unload-a-document-and-its-descendants\" href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#unload-a-document-and-its-descendants\">Unload a document and its descendants</a> given <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-3\">active document</a>, null, and <var>afterAllUnloads</var>.</p>"
+              "html": "<p><a id=\"garbage-collection-and-browsing-contexts:unload-a-document-and-its-descendants\" href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#unload-a-document-and-its-descendants\">Unload a document and its descendants</a> given <var>traversable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-document\" id=\"garbage-collection-and-browsing-contexts:nav-document-5\">active document</a>, null, and <var>afterAllUnloads</var>.</p>"
             }
           ]
         }
@@ -33976,6 +33988,9 @@
           "html": "<p><a id=\"destroying-documents:assert\" href=\"https://infra.spec.whatwg.org/#assert\" data-x-internal=\"assert\">Assert</a>: this is running as part of a <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-task\" id=\"destroying-documents:concept-task\">task</a>\n   queued on <var>document</var>'s <a id=\"destroying-documents:relevant-agent\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#relevant-agent\">relevant agent</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-agent-event-loop\" id=\"destroying-documents:concept-agent-event-loop\">event loop</a>.</p>"
         },
         {
+          "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#mark-a-document-as-destroyed\" id=\"destroying-documents:mark-a-document-as-destroyed\">Mark a document as destroyed</a> given <var>document</var>.</p>"
+        },
+        {
           "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/document-lifecycle.html#abort-a-document\" id=\"destroying-documents:abort-a-document\">Abort</a> <var>document</var>.</p>"
         },
         {
@@ -34002,9 +34017,23 @@
       ]
     },
     {
+      "name": "mark a document as destroyed",
+      "href": "https://html.spec.whatwg.org/multipage/document-lifecycle.html#mark-a-document-as-destroyed",
+      "html": "To <dfn id=\"mark-a-document-as-destroyed\">mark a document as destroyed</dfn> given <var>document</var> (a\n  <code id=\"destroying-documents:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>):",
+      "rationale": "set",
+      "steps": [
+        {
+          "html": "<p>Set <var>document</var>'s <a href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-destroyed\" id=\"destroying-documents:concept-document-destroyed\">destroyed</a> to\n   true.</p>"
+        },
+        {
+          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"destroying-documents:list-iterate-2\" data-x-internal=\"list-iterate\">For each</a> <var>parser</var> of a <a href=\"https://infra.spec.whatwg.org/#list-clone\" id=\"destroying-documents:list-clone\" data-x-internal=\"list-clone\">clone</a> of <var>document</var>'s <a id=\"destroying-documents:active-streaming-html-parsers\" href=\"https://html.spec.whatwg.org/multipage/dom.html#active-streaming-html-parsers\">active streaming HTML parsers</a>: if\n   <var>parser</var>'s <a id=\"destroying-documents:document-destroyed-steps\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#document-destroyed-steps\">document destroyed steps</a> are non-null, then run them.</p>"
+        }
+      ]
+    },
+    {
       "name": "destroy a document and its descendants",
       "href": "https://html.spec.whatwg.org/multipage/document-lifecycle.html#destroy-a-document-and-its-descendants",
-      "html": "To <dfn id=\"destroy-a-document-and-its-descendants\">destroy a document and its descendants</dfn> given <var>document</var> (a\n  <code id=\"destroying-documents:document-3\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) and an optional <var>afterAllDestruction</var> (a set of steps), perform\n  the following steps <a id=\"destroying-documents:in-parallel\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\">in parallel</a>:",
+      "html": "To <dfn id=\"destroy-a-document-and-its-descendants\">destroy a document and its descendants</dfn> given <var>document</var> (a\n  <code id=\"destroying-documents:document-4\"><a href=\"https://html.spec.whatwg.org/multipage/dom.html#document\">Document</a></code>) and an optional <var>afterAllDestruction</var> (a set of steps), perform\n  the following steps <a id=\"destroying-documents:in-parallel\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\">in parallel</a>:",
       "rationale": "if",
       "steps": [
         {
@@ -34029,7 +34058,7 @@
           "html": "<p>Let <var>numberDestroyed</var> be 0.</p>"
         },
         {
-          "html": "<a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"destroying-documents:list-iterate-2\" data-x-internal=\"list-iterate\">For each</a> <var>childNavigable</var> of\n    <var>childNavigables</var> <span class=\"XXX\">in what order?</span>, <a id=\"destroying-documents:queue-a-global-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\">queue a\n    global task</a> on the <a id=\"destroying-documents:navigation-and-traversal-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#navigation-and-traversal-task-source\">navigation and traversal task source</a> given\n    <var>childNavigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-window\" id=\"destroying-documents:nav-window\">active window</a> to perform the\n    following steps:",
+          "html": "<a href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"destroying-documents:list-iterate-3\" data-x-internal=\"list-iterate\">For each</a> <var>childNavigable</var> of\n    <var>childNavigables</var> <span class=\"XXX\">in what order?</span>, <a id=\"destroying-documents:queue-a-global-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\">queue a\n    global task</a> on the <a id=\"destroying-documents:navigation-and-traversal-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#navigation-and-traversal-task-source\">navigation and traversal task source</a> given\n    <var>childNavigable</var>'s <a href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-window\" id=\"destroying-documents:nav-window\">active window</a> to perform the\n    following steps:",
           "rationale": "let",
           "steps": [
             {
@@ -39522,7 +39551,7 @@
           "html": "<p>Let <var>target</var> be the <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#target-for-html-insertion\" id=\"html-streaming-methods:target-for-html-insertion-2\">target for HTML insertion</a> given\n   <a id=\"html-streaming-methods:this-3\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
         },
         {
-          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-11\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-21\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-33\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-11\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-21\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-35\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of running <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#stream-html\" id=\"html-streaming-methods:stream-html-2\">stream HTML</a> given <var>target</var>, null,\n   <var>options</var>, <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#fragment-parser-mode-safe\" id=\"html-streaming-methods:fragment-parser-mode-safe-2\">Safe</a>, and <a id=\"html-streaming-methods:this-4\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"html-streaming-methods:concept-relevant-realm-2\">relevant realm</a>.</p>"
@@ -39539,7 +39568,7 @@
           "html": "<p>Let <var>target</var> be the <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#target-for-html-insertion\" id=\"html-streaming-methods:target-for-html-insertion-3\">target for HTML insertion</a> given\n   <a id=\"html-streaming-methods:this-5\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
         },
         {
-          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-12\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-22\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-34\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-12\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-22\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-36\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of running <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#stream-html\" id=\"html-streaming-methods:stream-html-3\">stream HTML</a> given <var>target</var>,\n   <var>target</var>'s <a id=\"html-streaming-methods:first-child-7\" href=\"https://dom.spec.whatwg.org/#concept-tree-first-child\" data-x-internal=\"first-child\">first child</a>, <var>options</var>, <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#fragment-parser-mode-safe\" id=\"html-streaming-methods:fragment-parser-mode-safe-3\">Safe</a>, and <a id=\"html-streaming-methods:this-6\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"html-streaming-methods:concept-relevant-realm-3\">relevant realm</a>.</p>"
@@ -39582,7 +39611,7 @@
           "html": "<p>Let <var>target</var> be the <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#target-for-html-insertion\" id=\"html-streaming-methods:target-for-html-insertion-5\">target for HTML insertion</a> given\n   <a id=\"html-streaming-methods:this-11\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
         },
         {
-          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-23\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-35\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-13\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-23\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-37\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of running <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#stream-html\" id=\"html-streaming-methods:stream-html-5\">stream HTML</a> given <var>target</var>, null,\n   <var>compliantOptions</var>, <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#fragment-parser-mode-unsafe\" id=\"html-streaming-methods:fragment-parser-mode-unsafe-2\">Unsafe</a>, and\n   <a id=\"html-streaming-methods:this-12\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"html-streaming-methods:concept-relevant-realm-5\">relevant realm</a>.</p>"
@@ -39602,7 +39631,7 @@
           "html": "<p>Let <var>target</var> be the <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#target-for-html-insertion\" id=\"html-streaming-methods:target-for-html-insertion-6\">target for HTML insertion</a> given\n   <a id=\"html-streaming-methods:this-14\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>.</p>"
         },
         {
-          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-24\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-36\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>target</var> is an <code id=\"html-streaming-methods:the-html-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-24\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-38\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of running <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#stream-html\" id=\"html-streaming-methods:stream-html-6\">stream HTML</a> given <var>target</var>,\n   <var>target</var>'s <a id=\"html-streaming-methods:first-child-8\" href=\"https://dom.spec.whatwg.org/#concept-tree-first-child\" data-x-internal=\"first-child\">first child</a>, <var>compliantOptions</var>, <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#fragment-parser-mode-unsafe\" id=\"html-streaming-methods:fragment-parser-mode-unsafe-3\">Unsafe</a>, and <a id=\"html-streaming-methods:this-15\" href=\"https://webidl.spec.whatwg.org/#this\" data-x-internal=\"this\">this</a>'s <a href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"html-streaming-methods:concept-relevant-realm-6\">relevant realm</a>.</p>"
@@ -39789,7 +39818,7 @@
           "html": "<p>Let <var>parent</var> be the <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#parent-for-html-insertion\" id=\"html-streaming-methods:parent-for-html-insertion\">parent for HTML insertion</a> given\n   <var>node</var>.</p>"
         },
         {
-          "html": "<p>If <var>parent</var> is null or an <code id=\"html-streaming-methods:the-html-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-25\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-37\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>parent</var> is null or an <code id=\"html-streaming-methods:the-html-element-15\"><a href=\"https://html.spec.whatwg.org/multipage/semantics.html#the-html-element\">html</a></code> element, then throw a\n   <a id=\"html-streaming-methods:hierarchyrequesterror-25\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-39\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return <var>parent</var>.</p>"
@@ -39806,7 +39835,10 @@
           "html": "<p>Let <var>context</var> be the <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#determine-the-parser-context-element\" id=\"html-streaming-methods:determine-the-parser-context-element\">parser\n   context element</a> given <var>target</var>.</p>"
         },
         {
-          "html": "<p>If <var>context</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-local-name\" id=\"html-streaming-methods:concept-element-local-name\" data-x-internal=\"concept-element-local-name\">local name</a> is\n   \"<code id=\"html-streaming-methods:the-script-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-script-element\">script</a></code>\" and <var>context</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"html-streaming-methods:concept-element-namespace\" data-x-internal=\"concept-element-namespace\">namespace</a> is the <a id=\"html-streaming-methods:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a> or the\n   <a id=\"html-streaming-methods:svg-namespace\" href=\"https://infra.spec.whatwg.org/#svg-namespace\" data-x-internal=\"svg-namespace\">SVG namespace</a>, then throw a <a id=\"html-streaming-methods:notsupportederror-13\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" data-x-internal=\"notsupportederror\">\"<code>NotSupportedError</code>\"</a>\n   <code id=\"html-streaming-methods:domexception-38\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>context</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-local-name\" id=\"html-streaming-methods:concept-element-local-name\" data-x-internal=\"concept-element-local-name\">local name</a> is\n   \"<code id=\"html-streaming-methods:the-script-element-14\"><a href=\"https://html.spec.whatwg.org/multipage/scripting.html#the-script-element\">script</a></code>\" and <var>context</var>'s <a href=\"https://dom.spec.whatwg.org/#concept-element-namespace\" id=\"html-streaming-methods:concept-element-namespace\" data-x-internal=\"concept-element-namespace\">namespace</a> is the <a id=\"html-streaming-methods:html-namespace-2\" href=\"https://infra.spec.whatwg.org/#html-namespace\" data-x-internal=\"html-namespace-2\">HTML namespace</a> or the\n   <a id=\"html-streaming-methods:svg-namespace\" href=\"https://infra.spec.whatwg.org/#svg-namespace\" data-x-internal=\"svg-namespace\">SVG namespace</a>, then throw a <a id=\"html-streaming-methods:notsupportederror-13\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" data-x-internal=\"notsupportederror\">\"<code>NotSupportedError</code>\"</a>\n   <code id=\"html-streaming-methods:domexception-40\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
+        },
+        {
+          "html": "<p>If <var>context</var>'s <a id=\"html-streaming-methods:node-document-2\" href=\"https://dom.spec.whatwg.org/#concept-node-document\" data-x-internal=\"node-document\">node document</a>'s <a href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-destroyed\" id=\"html-streaming-methods:concept-document-destroyed-2\">destroyed</a> is true, then throw an\n   <a id=\"html-streaming-methods:invalidstateerror-3\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" data-x-internal=\"invalidstateerror\">\"<code>InvalidStateError</code>\"</a> <code id=\"html-streaming-methods:domexception-41\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Let <var>safe</var> be true if <var>mode</var> is <a href=\"https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#fragment-parser-mode-safe\" id=\"html-streaming-methods:fragment-parser-mode-safe-10\">Safe</a>; otherwise false.</p>"
@@ -39833,17 +39865,14 @@
           "html": "<p>Let <var>writeError</var> be null.</p>"
         },
         {
-          "html": "If <var>referenceChild</var> is non-null, then set <var>parser</var>'s <a id=\"html-streaming-methods:invalid-reference-child-steps\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#invalid-reference-child-steps\">invalid\n    reference child steps</a> to the following steps given <var>child</var> (a\n    node):",
-          "rationale": "if",
+          "html": "Let <var>errorStream</var> be the following steps given <var>error</var> (a\n    <code id=\"html-streaming-methods:domexception-42\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code>):",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>If <var>child</var> is not <var>referenceChild</var>, or <var>referenceChild</var>'s\n     <a id=\"html-streaming-methods:parent-23\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is <var>target</var>, then return.</p>"
+              "html": "<p>Set <var>parser</var>'s <a id=\"html-streaming-methods:invalid-reference-child-steps\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#invalid-reference-child-steps\">invalid reference child steps</a> to null.</p>"
             },
             {
-              "html": "<p>Set <var>parser</var>'s <a id=\"html-streaming-methods:invalid-reference-child-steps-2\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#invalid-reference-child-steps\">invalid reference child steps</a> to null.</p>"
-            },
-            {
-              "html": "<p>Let <var>error</var> be a <a id=\"html-streaming-methods:new-2\" href=\"https://webidl.spec.whatwg.org/#new\" data-x-internal=\"new\">new</a>\n     <a id=\"html-streaming-methods:hierarchyrequesterror-26\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-39\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code> created in\n     <var>realm</var>.</p>"
+              "html": "<p>Set <var>parser</var>'s <a id=\"html-streaming-methods:document-destroyed-steps\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#document-destroyed-steps\">document destroyed steps</a> to null.</p>"
             },
             {
               "html": "<p>Set <var>writeError</var> to <var>error</var>.</p>"
@@ -39858,6 +39887,30 @@
               "html": "<p><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#abort-a-fragment-parser\" id=\"html-streaming-methods:abort-a-fragment-parser\">Abort</a> <var>parser</var>.</p>"
             }
           ]
+        },
+        {
+          "html": "If <var>referenceChild</var> is non-null, then set <var>parser</var>'s <a id=\"html-streaming-methods:invalid-reference-child-steps-2\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#invalid-reference-child-steps\">invalid\n    reference child steps</a> to the following steps given <var>child</var> (a node):",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>child</var> is not <var>referenceChild</var>, or <var>referenceChild</var>'s\n     <a id=\"html-streaming-methods:parent-23\" href=\"https://dom.spec.whatwg.org/#concept-tree-parent\" data-x-internal=\"parent\">parent</a> is <var>target</var>, then return.</p>"
+            },
+            {
+              "html": "<p>Run <var>errorStream</var> given a <a id=\"html-streaming-methods:new-2\" href=\"https://webidl.spec.whatwg.org/#new\" data-x-internal=\"new\">new</a>\n     <a id=\"html-streaming-methods:hierarchyrequesterror-26\" href=\"https://webidl.spec.whatwg.org/#hierarchyrequesterror\" data-x-internal=\"hierarchyrequesterror\">\"<code>HierarchyRequestError</code>\"</a> <code id=\"html-streaming-methods:domexception-43\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code> created in\n     <var>realm</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "Set <var>parser</var>'s <a id=\"html-streaming-methods:document-destroyed-steps-2\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#document-destroyed-steps\">document destroyed steps</a> to the following steps:",
+          "rationale": "run",
+          "steps": [
+            {
+              "html": "<p>Run <var>errorStream</var> given a <a id=\"html-streaming-methods:new-3\" href=\"https://webidl.spec.whatwg.org/#new\" data-x-internal=\"new\">new</a>\n     <a id=\"html-streaming-methods:invalidstateerror-4\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" data-x-internal=\"invalidstateerror\">\"<code>InvalidStateError</code>\"</a> <code id=\"html-streaming-methods:domexception-44\"><a data-x-internal=\"domexception\" href=\"https://webidl.spec.whatwg.org/#dfn-DOMException\">DOMException</a></code> created in\n     <var>realm</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p><a href=\"https://infra.spec.whatwg.org/#set-append\" id=\"html-streaming-methods:set-append\" data-x-internal=\"set-append\">Append</a> <var>parser</var> to <var>parser</var>'s\n   <a id=\"html-streaming-methods:fragment-context-document\" href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-document\">fragment context document</a>'s <a id=\"html-streaming-methods:active-streaming-html-parsers\" href=\"https://html.spec.whatwg.org/multipage/dom.html#active-streaming-html-parsers\">active streaming HTML parsers</a>.</p>"
         },
         {
           "html": "Let <var>writeAlgorithm</var> be the following steps given <var>chunk</var>:",
@@ -51443,8 +51496,14 @@
         },
         {
           "html": "If the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-element\" id=\"the-end:fragment-context-element\">fragment context element</a> is non-null (<a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-case\" id=\"the-end:fragment-case\">fragment\n    case</a>):",
-          "rationale": "if",
+          "rationale": "set",
           "steps": [
+            {
+              "html": "<p>Set the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#document-destroyed-steps\" id=\"the-end:document-destroyed-steps\">document destroyed steps</a> to null.</p>"
+            },
+            {
+              "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"the-end:list-remove\" data-x-internal=\"list-remove\">Remove</a> the parser from the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-document\" id=\"the-end:fragment-context-document\">fragment\n     context document</a>'s <a id=\"the-end:active-streaming-html-parsers\" href=\"https://html.spec.whatwg.org/multipage/dom.html#active-streaming-html-parsers\">active streaming HTML parsers</a>.</p>"
+            },
             {
               "html": "<p>If the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-parser-close-promise\" id=\"the-end:fragment-parser-close-promise\">fragment parser close promise</a> is non-null, then resolve\n     the parser's <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-parser-close-promise\" id=\"the-end:fragment-parser-close-promise-2\">fragment parser close promise</a> with undefined and set the parser's\n     <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-parser-close-promise\" id=\"the-end:fragment-parser-close-promise-3\">fragment parser close promise</a> to null.</p>"
             },
@@ -51698,8 +51757,14 @@
       "name": "abort a fragment parser",
       "href": "https://html.spec.whatwg.org/multipage/parsing.html#abort-a-fragment-parser",
       "html": "To <dfn id=\"abort-a-fragment-parser\">abort a fragment parser</dfn> given <var>parser</var> (an\n  <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#html-parser\" id=\"the-end:html-parser-3\">HTML parser</a>):",
-      "rationale": "if",
+      "rationale": "set",
       "steps": [
+        {
+          "html": "<p>Set <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#document-destroyed-steps\" id=\"the-end:document-destroyed-steps-2\">document destroyed steps</a> to null.</p>"
+        },
+        {
+          "html": "<p><a href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"the-end:list-remove-2\" data-x-internal=\"list-remove\">Remove</a> <var>parser</var> from <var>parser</var>'s\n   <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-document\" id=\"the-end:fragment-context-document-2\">fragment context document</a>'s <a id=\"the-end:active-streaming-html-parsers-2\" href=\"https://html.spec.whatwg.org/multipage/dom.html#active-streaming-html-parsers\">active streaming HTML parsers</a>.</p>"
+        },
         {
           "html": "<p>If <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#parser-aborted\" id=\"the-end:parser-aborted-5\">aborted</a> is true, then\n   return.</p>"
         },
@@ -52042,6 +52107,9 @@
         },
         {
           "html": "<p>Set <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-element\" id=\"parsing-html-fragments:fragment-context-element\">fragment context element</a> to <var id=\"parsing-html-fragments:concept-frag-parse-context-2\"><a href=\"https://html.spec.whatwg.org/multipage/parsing.html#concept-frag-parse-context\">contextElement</a></var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#fragment-context-document\" id=\"parsing-html-fragments:fragment-context-document\">fragment context document</a> to\n   <var>contextDocument</var>.</p>"
         },
         {
           "html": "<p>Set <var>parser</var>'s <a href=\"https://html.spec.whatwg.org/multipage/parsing.html#allow-declarative-shadow-roots\" id=\"parsing-html-fragments:allow-declarative-shadow-roots\">allow declarative shadow roots</a> to\n   <var>allowDeclarativeShadowRoots</var>.</p>"
