@@ -28,7 +28,8 @@ const supersededBy = {
   'CSS': '*',
 
   // Definition of <position> in CSS Values supersedes that in CSS Backgrounds
-  'css-backgrounds': 'css-values',
+  // (css-backgrounds is also superseded by css-borders, see below)
+  'css-backgrounds': ['css-values', 'css-borders'],
 
   // See note in https://drafts.csswg.org/css-align/#placement
   // "The property definitions here supersede those in [CSS-FLEXBOX-1]"
@@ -67,8 +68,8 @@ const supersededBy = {
 
   // css-backgrounds-3 was split into css-backgrounds-4 and css-borders-4.
   // This override can be dropped once css-backgrounds-4 becomes the current
-  // specification in the css-backgrounds series.
-  'css-backgrounds': 'css-borders',
+  // specification in the css-backgrounds series. The entry is merged with
+  // the css-values one at the top of this object.
 
   // css-forms-1 took over the `::file-selector-button`` pseudo-element from
   // css-pseudo-4, see initial commit at:
