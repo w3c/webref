@@ -5,18 +5,34 @@
   },
   "algorithms": [
     {
+      "name": "PerformanceEventTiming duration",
+      "html": "",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>endTime</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③\">this</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/paint-timing/#dom-painttimingmixin-rendertime\" id=\"ref-for-dom-painttimingmixin-rendertime\">renderTime</a></code> if <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info\">paint timing info</a> is not null; otherwise <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time\">fallback render time</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>endTime</var> is null, return 0.</p>"
+        },
+        {
+          "html": "<p>Return the maximum of 0 and <var>endTime</var> minus <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥\">this</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-starttime\" id=\"ref-for-dom-performanceentry-starttime②\">startTime</a></code>, rounded to the nearest 8ms.</p>"
+        }
+      ]
+    },
+    {
       "name": "PerformanceEventTiming target",
       "html": "",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget\">eventTarget</a> is null, return null.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget\">eventTarget</a> is null, return null.</p>"
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget①\">eventTarget</a> is not <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#exposed-for-paint-timing\" id=\"ref-for-exposed-for-paint-timing\">exposed for paint timing</a> given null, return null.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget①\">eventTarget</a> is not <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#exposed-for-paint-timing\" id=\"ref-for-exposed-for-paint-timing\">exposed for paint timing</a> given null, return null.</p>"
         },
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget②\">eventTarget</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①②\">this</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget②\">eventTarget</a>.</p>"
         }
       ]
     },
@@ -43,51 +59,295 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>interactionId</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#compute-interactionid\" id=\"ref-for-compute-interactionid\">computing interactionId</a> given <var>event</var>.</p>"
-        },
-        {
-          "html": "<p>Let <var>timingEntry</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#initialize-event-timing\" id=\"ref-for-initialize-event-timing\">initializing event timing</a> given <var>event</var>, the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time\">current high resolution time</a>, and <var>interactionId</var>.</p>"
+          "html": "<p>Let <var>timingEntry</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#initialize-and-record-event-timing-processing-start\" id=\"ref-for-initialize-and-record-event-timing-processing-start\">initializing and recording event timing processing start</a> given <var>event</var> and the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time\">current high resolution time</a>.</p>"
         }
       ]
     },
     {
-      "name": "additions to event dispatch",
-      "html": "Right before the returning step of that algorithm, add the following step:",
-      "rationale": "finalize",
-      "steps": [
-        {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#finalize-event-timing\" id=\"ref-for-finalize-event-timing\">Finalize event timing</a> passing <var>timingEntry</var>, <var>event</var>, <em>target</em>, and the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time①\">current high resolution time</a> as inputs.</p>"
-        }
-      ]
-    },
-    {
-      "name": "additions to update rendering",
-      "html": "In the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#update-the-rendering\" id=\"ref-for-update-the-rendering\">update the rendering</a> step within the <a data-cite=\"html#event-loop-processing-model\" data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/#event-loop-processing-model\" id=\"ref-for-event-loop-processing-model\">event loop processing model</a>, add a step right after the step that calls <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#mark-paint-timing\" id=\"ref-for-mark-paint-timing\">mark paint timing</a>:",
+      "name": "additions to event loop",
+      "html": "In the <a data-cite=\"html#event-loop-processing-model\" data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/#event-loop-processing-model\" id=\"ref-for-event-loop-processing-model\">event loop processing model</a>, after performing a microtask checkpoint and setting <var>taskEndTime</var> for a task whose <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-task-document\" id=\"ref-for-concept-task-document\">document</a> <var>doc</var> is not null:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>For each <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\" id=\"ref-for-fully-active\">fully active</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code> in <em>docs</em>, invoke the algorithm to <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#dispatch-pending-event-timing-entries\" id=\"ref-for-dispatch-pending-event-timing-entries\">dispatch pending Event Timing entries</a> for that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code>.</p>"
+          "html": "If the user agent believes that updating the rendering of <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\" id=\"ref-for-node-navigable\">node navigable</a> would have no visible effect and <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html#list-of-animation-frame-callbacks\" id=\"ref-for-list-of-animation-frame-callbacks\">map of animation frame callbacks</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-is-empty\" id=\"ref-for-map-is-empty\">is empty</a>, run the following steps:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>fallbackTime</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-relative-high-resolution-time\" id=\"ref-for-dfn-relative-high-resolution-time\">relative high resolution time</a> given <var>taskEndTime</var> and <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#record-event-timing-fallback-render-time\" id=\"ref-for-record-event-timing-fallback-render-time\">Record event timing fallback render time</a> given <var>doc</var> and <var>fallbackTime</var>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries①\">Flush Event Timing entries</a> given <var>doc</var> and « ».</p>"
+            }
+          ]
         }
       ]
     },
     {
-      "name": "increase interaction count",
-      "href": "https://w3c.github.io/event-timing/#increase-interaction-count",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"increase-interaction-count\">increase interaction count</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window④\">Window</a></code> <var>window</var> object, perform the following steps:",
+      "name": "additions to visibility change",
+      "html": "Whenever a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code> <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/interaction.html#visibility-state\" id=\"ref-for-visibility-state\">visibility state</a> becomes \"<code>hidden</code>\" or <var>doc</var> ceases to be <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\" id=\"ref-for-fully-active\">fully active</a>, run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Increment <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-interactioncount\" id=\"ref-for-window-interactioncount①\">interactionCount</a> by 1.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#record-event-timing-fallback-render-time\" id=\"ref-for-record-event-timing-fallback-render-time①\">Record event timing fallback render time</a> given <var>doc</var> and the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a> given <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑤\">relevant global object</a>.</p>"
         },
         {
-          "html": "<p>Increase <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value①\">user interaction value</a> value by a small number chosen by the user agent.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries②\">Flush Event Timing entries</a> given <var>doc</var> and « ».</p>"
         }
       ]
     },
     {
-      "name": "computing interactionId",
+      "name": "initialize and record event timing processing start",
+      "href": "https://w3c.github.io/event-timing/#initialize-and-record-event-timing-processing-start",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"initialize-and-record-event-timing-processing-start\">initialize and record event timing processing start</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event④\">Event</a></code> <var>event</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#idl-def-domhighrestimestamp\" id=\"ref-for-idl-def-domhighrestimestamp③\">DOMHighResTimeStamp</a></code> <var>processingStartTimestamp</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>event</var> should not be <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#considered-for-event-timing\" id=\"ref-for-considered-for-event-timing①\">considered for Event Timing</a>, return null.</p>"
+        },
+        {
+          "html": "<p>Let <var>window</var> be <var>event</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑥\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p>If <var>window</var> does not <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements\">implement</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑤\">Window</a></code>, return null.</p>"
+        },
+        {
+          "html": "<p>Let <var>timingEntry</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①④\">PerformanceEventTiming</a></code> object with <var>event</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm\">relevant realm</a>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event③\">associated event</a> to <var>event</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-entry-type\" id=\"ref-for-performanceeventtiming-entry-type①\">entry type</a> to \"<code>event</code>\".</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-processing-start-timestamp\" id=\"ref-for-performanceeventtiming-processing-start-timestamp①\">processing start timestamp</a> to <var>processingStartTimestamp</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①⓪\">interactionId</a> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#compute-interactionid\" id=\"ref-for-compute-interactionid②\">compute interactionId</a> given <var>event</var> and <var>timingEntry</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">Append</a> <var>timingEntry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries\">active Event Timing entries</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">Append</a> <var>timingEntry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-event-timing-entries\" id=\"ref-for-window-pending-event-timing-entries\">pending Event Timing entries</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>type</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑤\">type</a></code>.</p>"
+        },
+        {
+          "html": "<p>Let <var>eventCounts</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-event-counts\" id=\"ref-for-window-event-counts②\">event counts</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert\">Assert</a> that <var>eventCounts</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists\">contains</a> <var>type</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set\">Set</a> <var>eventCounts</var>[<var>type</var>] to <var>eventCounts</var>[<var>type</var>] + 1.</p>"
+        },
+        {
+          "html": "If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#has-dispatched-input-event\" id=\"ref-for-has-dispatched-input-event\">has dispatched input event</a> is false and <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①①\">interactionId</a> is null or not 0, run the following steps:",
+          "rationale": "set",
+          "steps": [
+            {
+              "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#has-dispatched-input-event\" id=\"ref-for-has-dispatched-input-event①\">has dispatched input event</a> to true.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Return <var>timingEntry</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "record event timing processing end",
+      "href": "https://w3c.github.io/event-timing/#record-event-timing-processing-end",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"record-event-timing-processing-end\">record event timing processing end</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑤\">PerformanceEventTiming</a></code> or null <var>timingEntry</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget\">EventTarget</a></code> <var>target</var>, and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#idl-def-domhighrestimestamp\" id=\"ref-for-idl-def-domhighrestimestamp④\">DOMHighResTimeStamp</a></code> <var>processingEndTimestamp</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>timingEntry</var> is null, then return.</p>"
+        },
+        {
+          "html": "<p>Let <var>window</var> be <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event④\">associated event</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑦\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert①\">Assert</a> that <var>window</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements①\">implements</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑥\">Window</a></code>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove\">Remove</a> <var>timingEntry</var> from <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries①\">active Event Timing entries</a>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-processing-end-timestamp\" id=\"ref-for-performanceeventtiming-processing-end-timestamp②\">processing end timestamp</a> to <var>processingEndTimestamp</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert②\">Assert</a> that <var>target</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements②\">implements</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#node\" id=\"ref-for-node②\">Node</a></code>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget③\">eventTarget</a> to <var>target</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-target-selector\" id=\"ref-for-performanceeventtiming-target-selector①\">target selector</a> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#generate-a-css-selector\" id=\"ref-for-generate-a-css-selector\">generate a CSS selector</a> given <var>target</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "report event timing",
+      "href": "https://w3c.github.io/event-timing/#report-event-timing",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"report-event-timing\">report event timing</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code> <var>doc</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>window</var> be <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑧\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>timingEntry</var> of <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-event-timing-entries\" id=\"ref-for-window-pending-event-timing-entries①\">pending Event Timing entries</a>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries②\">active Event Timing entries</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain\">contains</a> <var>timingEntry</var>, break.</p>"
+            },
+            {
+              "html": "<p>If <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info③\">paint timing info</a> is not null or <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time③\">fallback render time</a> is not null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue\">continue</a>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#queue-a-paint-timed-performanceentry\" id=\"ref-for-queue-a-paint-timed-performanceentry\">Queue a paint-timed PerformanceEntry</a> given <var>timingEntry</var>.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "record event timing fallback render time",
+      "href": "https://w3c.github.io/event-timing/#record-event-timing-fallback-render-time",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"record-event-timing-fallback-render-time\">record event timing fallback render time</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>doc</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#idl-def-domhighrestimestamp\" id=\"ref-for-idl-def-domhighrestimestamp⑤\">DOMHighResTimeStamp</a></code> <var>fallbackTimestamp</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>window</var> be <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑨\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>timingEntry</var> of <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-event-timing-entries\" id=\"ref-for-window-pending-event-timing-entries②\">pending Event Timing entries</a>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries③\">active Event Timing entries</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain①\">contains</a> <var>timingEntry</var>, break.</p>"
+            },
+            {
+              "html": "<p>If <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info④\">paint timing info</a> is not null or <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time④\">fallback render time</a> is not null, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①\">continue</a>.</p>"
+            },
+            {
+              "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time⑤\">fallback render time</a> to <var>fallbackTimestamp</var>.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Flush Event Timing entries",
+      "href": "https://w3c.github.io/event-timing/#flush-event-timing-entries",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"flush-event-timing-entries\">flush Event Timing entries</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document③\">Document</a></code> <var>doc</var> and a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③\">list</a> of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑥\">PerformanceEventTiming</a></code> objects <var>entries</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>window</var> be <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①⓪\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>pending</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-event-timing-entries\" id=\"ref-for-window-pending-event-timing-entries③\">pending Event Timing entries</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>ready</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-ready-event-timing-entries\" id=\"ref-for-window-ready-event-timing-entries\">ready Event Timing entries</a>.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>entry</var> of <var>entries</var>:",
+          "rationale": "assert",
+          "steps": [
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert③\">Assert</a>: <var>pending</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty\">empty</a> and <var>pending</var>[0] is <var>entry</var>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove①\">Remove</a> <var>entry</var> from <var>pending</var>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②\">Append</a> <var>entry</var> to <var>ready</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "While <var>pending</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty①\">empty</a> and <var>pending</var>[0]'s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time⑦\">fallback render time</a> is not null:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>timingEntry</var> be <var>pending</var>[0].</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove②\">Remove</a> <var>timingEntry</var> from <var>pending</var>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append③\">Append</a> <var>timingEntry</var> to <var>ready</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "While <var>ready</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty②\">empty</a> and <var>ready</var>[0]'s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①③\">interactionId</a> is not null:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>timingEntry</var> be <var>ready</var>[0].</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove③\">Remove</a> <var>timingEntry</var> from <var>ready</var>.</p>"
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#maybe-queue-a-first-input-entry\" id=\"ref-for-maybe-queue-a-first-input-entry\">Maybe queue a first-input entry</a> given <var>window</var> and <var>timingEntry</var>.</p>"
+            },
+            {
+              "html": "<p>If <var>timingEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-duration\" id=\"ref-for-dom-performanceentry-duration⑤\">duration</a></code> is greater than or equal to 16, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">queue</a> <var>timingEntry</var>.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "maybe queue a first-input entry",
+      "href": "https://w3c.github.io/event-timing/#maybe-queue-a-first-input-entry",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"maybe-queue-a-first-input-entry\">maybe queue a first-input entry</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑦\">Window</a></code> <var>window</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑦\">PerformanceEventTiming</a></code> <var>timingEntry</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-has-queued-first-input\" id=\"ref-for-window-has-queued-first-input\">has queued first-input</a> is true, return.</p>"
+        },
+        {
+          "html": "<p>If <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①⑤\">interactionId</a> is null or 0, return.</p>"
+        },
+        {
+          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-has-queued-first-input\" id=\"ref-for-window-has-queued-first-input①\">has queued first-input</a> to true.</p>"
+        },
+        {
+          "html": "<p>Let <var>firstInputEntry</var> be a copy of <var>timingEntry</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>firstInputEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-entry-type\" id=\"ref-for-performanceeventtiming-entry-type②\">entry type</a> to \"<code>first-input</code>\".</p>"
+        },
+        {
+          "html": "<p>Set <var>firstInputEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info⑤\">paint timing info</a> to <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#painttimingmixin-paint-timing-info\" id=\"ref-for-painttimingmixin-paint-timing-info⑥\">paint timing info</a>.</p>"
+        },
+        {
+          "html": "<p>Set <var>firstInputEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time⑧\">fallback render time</a> to <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-fallback-render-time\" id=\"ref-for-performanceeventtiming-fallback-render-time⑨\">fallback render time</a>.</p>"
+        },
+        {
+          "html": "<p>Set <var>firstInputEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-navigation-id\" id=\"ref-for-dfn-navigation-id\">navigation id</a> to <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-navigation-id\" id=\"ref-for-dfn-navigation-id①\">navigation id</a>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry①\">queue</a> <var>firstInputEntry</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "compute interactionId",
       "href": "https://w3c.github.io/event-timing/#compute-interactionid",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"compute-interactionid\">compute interactionId</dfn> with <var>event</var> as input, run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"compute-interactionid\">compute interactionId</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑤\">Event</a></code> <var>event</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑧\">PerformanceEventTiming</a></code> <var>timingEntry</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -97,262 +357,100 @@
           "html": "<p>Let <var>type</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑥\">type</a></code> attribute value.</p>"
         },
         {
-          "html": "<p>If <var>type</var> is not one among <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup①\">keyup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-compositionstart\" id=\"ref-for-event-type-compositionstart①\">compositionstart</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input①\">input</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel①\">pointercancel</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup②\">pointerup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click②\">click</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu①\">contextmenu</a></code>, return 0.</p>"
+          "html": "<p>If <var>type</var> is not one among <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keydown\" id=\"ref-for-event-type-keydown③\">keydown</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keypress\" id=\"ref-for-event-type-keypress③\">keypress</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup②\">keyup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input②\">input</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerdown\" id=\"ref-for-dfn-pointerdown⑦\">pointerdown</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel②\">pointercancel</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup④\">pointerup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click④\">click</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu③\">contextmenu</a></code>, return 0.</p>"
         },
         {
-          "html": "<p>Let <var>window</var> be <var>event</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>.</p>"
+          "html": "<p>Let <var>window</var> be <var>event</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①①\">relevant global object</a>.</p>"
         },
         {
-          "html": "<p>Let <var>pendingKeyDowns</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-key-downs\" id=\"ref-for-window-pending-key-downs\">pending key downs</a>.</p>"
+          "html": "<p>Let <var>newInteractionId</var> be null.</p>"
         },
         {
-          "html": "<p>Let <var>pointerMap</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pointer-interaction-value-map\" id=\"ref-for-window-pointer-interaction-value-map\">pointer interaction value map</a>.</p>"
-        },
-        {
-          "html": "<p>Let <var>pendingPointerDowns</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-pointer-downs\" id=\"ref-for-window-pending-pointer-downs\">pending pointer downs</a>.</p>"
-        },
-        {
-          "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup③\">keyup</a></code>:",
-          "rationale": "if",
+          "html": "If <var>event</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent\" id=\"ref-for-dom-pointerevent\">PointerEvent</a></code> and <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent-pointerid\" id=\"ref-for-dom-pointerevent-pointerid④\">pointerId</a></code> is greater than or equal to 0:",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>If <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-iscomposing\" id=\"ref-for-dom-keyboardevent-iscomposing\">isComposing</a></code> attribute value is true, return 0.</p>"
-            },
-            {
-              "html": "<p>Let <var>code</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-keycode\" id=\"ref-for-dom-keyboardevent-keycode\">keyCode</a></code> attribute value.</p>"
-            },
-            {
-              "html": "<p>If <var>pendingKeyDowns</var>[<var>code</var>] does not exist, return 0.</p>"
-            },
-            {
-              "html": "<p>Let <var>entry</var> be <var>pendingKeyDowns</var>[<var>code</var>].</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#increase-interaction-count\" id=\"ref-for-increase-interaction-count\">Increase interaction count</a> on <var>window</var>.</p>"
-            },
-            {
-              "html": "<p>Let <var>interactionId</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value⑤\">user interaction value</a> value.</p>"
-            },
-            {
-              "html": "<p>Set <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①\">interactionId</a> to <var>interactionId</var>.</p>"
-            },
-            {
-              "html": "<p>Add <var>entry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued\">entries to be queued</a>.</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove\">Remove</a> <var>pendingKeyDowns</var>[<var>code</var>].</p>"
-            },
-            {
-              "html": "<p>Return <var>interactionId</var>.</p>"
+              "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#compute-pointer-interactionid\" id=\"ref-for-compute-pointer-interactionid\">computing pointer interactionId</a> given <var>window</var>, <var>event</var>, and <var>timingEntry</var>.</p>"
             }
           ]
         },
         {
-          "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-compositionstart\" id=\"ref-for-event-type-compositionstart②\">compositionstart</a></code>:",
-          "rationale": "for",
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click⑤\">click</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu④\">contextmenu</a></code>:",
+          "rationale": "set",
           "steps": [
             {
-              "html": "For each <var>entry</var> in the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values\">values</a> of <var>pendingKeyDowns</var>:",
-              "rationale": "append",
-              "steps": [
-                {
-                  "html": "<p>Append <var>entry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued①\">entries to be queued</a>.</p>"
-                }
-              ]
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-clear\" id=\"ref-for-map-clear\">Clear</a> <var>pendingKeyDowns</var>.</p>"
-            },
-            {
-              "html": "<p>Return 0.</p>"
+              "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#compute-non-pointer-click-interactionid\" id=\"ref-for-compute-non-pointer-click-interactionid\">computing non-pointer click interactionId</a> given <var>window</var> and <var>event</var>.</p>"
             }
           ]
         },
         {
-          "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input②\">input</a></code>:",
-          "rationale": "if",
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerdown\" id=\"ref-for-dfn-pointerdown⑧\">pointerdown</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup⑤\">pointerup</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel③\">pointercancel</a></code>:",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>If <var>event</var> is not an instance of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#inputevent\" id=\"ref-for-inputevent\">InputEvent</a></code>, return 0.\nNote: This check is done to exclude <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event④\">Events</a></code> for which the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑦\">type</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input③\">input</a></code> but that are not about modified text content.</p>"
-            },
-            {
-              "html": "<p>If <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-inputevent-iscomposing\" id=\"ref-for-dom-inputevent-iscomposing\">isComposing</a></code> attribute value is false, return 0.</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#increase-interaction-count\" id=\"ref-for-increase-interaction-count①\">Increase interaction count</a> on <var>window</var>.</p>"
-            },
-            {
-              "html": "<p>Return <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value⑥\">user interaction value</a>.</p>"
+              "html": "<p>Set <var>newInteractionId</var> to 0.</p>"
             }
           ]
         },
         {
-          "html": "Otherwise (<var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel②\">pointercancel</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup④\">pointerup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click③\">click</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu②\">contextmenu</a></code>):",
-          "rationale": "let",
+          "html": "Else:",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>Let <var>pointerId</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent-pointerid\" id=\"ref-for-dom-pointerevent-pointerid\">pointerId</a></code> attribute value.</p>"
-            },
-            {
-              "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click④\">click</a></code>:",
-              "rationale": "if",
-              "steps": [
-                {
-                  "html": "<p>If <var>pointerMap</var>[<var>pointerId</var>] does not exist, return 0.</p>"
-                },
-                {
-                  "html": "<p>Let <var>value</var> be <var>pointerMap</var>[<var>pointerId</var>].</p>"
-                },
-                {
-                  "html": "<p>Remove <var>pointerMap</var>[<var>pointerId</var>].</p>"
-                },
-                {
-                  "html": "<p>Return <var>value</var>.</p>"
-                }
-              ]
-            },
-            {
-              "html": "<p>Assert that <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup⑤\">pointerup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel③\">pointercancel</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu③\">contextmenu</a></code>.</p>"
-            },
-            {
-              "html": "If <var>pendingPointerDowns</var>[<var>pointerId</var>] does not exist:",
-              "rationale": "if",
-              "steps": [
-                {
-                  "html": "<p>If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu④\">contextmenu</a></code>, return <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value⑦\">user interaction value</a>.</p>"
-                },
-                {
-                  "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup⑥\">pointerup</a></code> and <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-is-contextmenu-triggered\" id=\"ref-for-window-is-contextmenu-triggered\">is contextmenu triggered</a> flag is true:",
-                  "rationale": "set",
-                  "steps": [
-                    {
-                      "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-is-contextmenu-triggered\" id=\"ref-for-window-is-contextmenu-triggered①\">is contextmenu triggered</a> flag to false.</p>"
-                    },
-                    {
-                      "html": "<p>Return <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value⑧\">user interaction value</a>.</p>"
-                    }
-                  ]
-                },
-                {
-                  "html": "<p>Otherwise, return 0.</p>"
-                }
-              ]
-            },
-            {
-              "html": "<p>Let <var>pointerDownEntry</var> be <var>pendingPointerDowns</var>[<var>pointerId</var>].</p>"
-            },
-            {
-              "html": "<p>Assert that <var>pointerDownEntry</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①②\">PerformanceEventTiming</a></code> entry.</p>"
-            },
-            {
-              "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup⑦\">pointerup</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu⑤\">contextmenu</a></code>:",
-              "rationale": "increase",
-              "steps": [
-                {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#increase-interaction-count\" id=\"ref-for-increase-interaction-count②\">Increase interaction count</a> on <var>window</var>.</p>"
-                },
-                {
-                  "html": "<p>Set <var>pointerMap</var>[<var>pointerId</var>] to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value⑨\">user interaction value</a>.</p>"
-                },
-                {
-                  "html": "<p>Set <var>pointerDownEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid②\">interactionId</a> to <var>pointerMap</var>[<var>pointerId</var>].</p>"
-                }
-              ]
-            },
-            {
-              "html": "<p>Append <var>pointerDownEntry</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued②\">entries to be queued</a>.</p>"
-            },
-            {
-              "html": "<p>Remove <var>pendingPointerDowns</var>[<var>pointerId</var>].</p>"
-            },
-            {
-              "html": "<p>If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu⑥\">contextmenu</a></code>, set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-is-contextmenu-triggered\" id=\"ref-for-window-is-contextmenu-triggered②\">is contextmenu triggered</a> to true.</p>"
-            },
-            {
-              "html": "<p>If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel④\">pointercancel</a></code>, return 0.</p>"
-            },
-            {
-              "html": "<p>Return <var>pointerMap</var>[<var>pointerId</var>].</p>"
+              "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#compute-keyboard-interactionid\" id=\"ref-for-compute-keyboard-interactionid\">computing keyboard interactionId</a> given <var>window</var> and <var>event</var>.</p>"
             }
           ]
         }
       ]
     },
     {
-      "name": "initialize event timing",
-      "href": "https://w3c.github.io/event-timing/#initialize-event-timing",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"initialize-event-timing\">initialize event timing</dfn>, with <var>event</var>, <var>processingStart</var>, and <var>interactionId</var> as inputs, run the following steps:",
-      "rationale": ".algorithm",
+      "name": "compute interactionId",
+      "href": "https://w3c.github.io/event-timing/#compute-interactionid",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"compute-interactionid\">compute interactionId</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑤\">Event</a></code> <var>event</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑧\">PerformanceEventTiming</a></code> <var>timingEntry</var>:",
+      "rationale": "return",
       "steps": [
         {
-          "html": "<p>If <var>event</var> should not be <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#considered-for-event-timing\" id=\"ref-for-considered-for-event-timing①\">considered for Event Timing</a>, then return null.</p>"
-        },
-        {
-          "html": "<p>Let <var>timingEntry</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①③\">PerformanceEventTiming</a></code> object with <var>event</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm\">relevant realm</a>.</p>"
-        },
-        {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event③\">associated event</a> to <var>event</var>.</p>"
-        },
-        {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-entry-type\" id=\"ref-for-performanceeventtiming-entry-type①\">entry type</a> to \"<code>event</code>\".</p>"
-        },
-        {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-processing-start-timestamp\" id=\"ref-for-performanceeventtiming-processing-start-timestamp①\">processing start timestamp</a> to <var>processingStart</var>.</p>"
-        },
-        {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid③\">interactionId</a> to <var>interactionId</var>.</p>"
-        },
-        {
-          "html": "<p>Return <var>timingEntry</var>.</p>"
+          "html": "<p>Return <var>newInteractionId</var>.</p>"
         }
       ]
     },
     {
-      "name": "finalize event timing",
-      "href": "https://w3c.github.io/event-timing/#finalize-event-timing",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"finalize-event-timing\">finalize event timing</dfn>, with <var>timingEntry</var>, <var>event</var>, <var>target</var>, and <var>processingEnd</var> as inputs, run the following steps:",
+      "name": "compute pointer interactionId",
+      "href": "https://w3c.github.io/event-timing/#compute-pointer-interactionid",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"compute-pointer-interactionid\">compute pointer interactionId</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑧\">Window</a></code> <var>window</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent\" id=\"ref-for-dom-pointerevent①\">PointerEvent</a></code> <var>event</var>, and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑨\">PerformanceEventTiming</a></code> <var>timingEntry</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>timingEntry</var> is null, then return.</p>"
+          "html": "<p>If <var>event</var> in <var>window</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#is-a-nested-click-interaction\" id=\"ref-for-is-a-nested-click-interaction\">is a nested click interaction</a>, return 0.</p>"
         },
         {
-          "html": "<p>Let <var>relevantGlobal</var> be <var>target</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑤\">relevant global object</a>.</p>"
+          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid\">last keydown interactionId</a> to 0.</p>"
         },
         {
-          "html": "<p>If <var>relevantGlobal</var> does not <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements\">implement</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑥\">Window</a></code>, return.</p>"
+          "html": "<p>Let <var>type</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑦\">type</a></code> attribute value.</p>"
         },
         {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-processing-end-timestamp\" id=\"ref-for-performanceeventtiming-processing-end-timestamp①\">processing end timestamp</a> to <var>processingEnd</var>.</p>"
+          "html": "<p>Let <var>pointerId</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent-pointerid\" id=\"ref-for-dom-pointerevent-pointerid⑤\">pointerId</a></code> attribute value.</p>"
         },
         {
-          "html": "<p>Assert that <var>target</var> <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#implements\" id=\"ref-for-implements①\">implements</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#node\" id=\"ref-for-node②\">Node</a></code>.</p>"
+          "html": "<p>Let <var>activePointerInteractions</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-pointer-interaction-map\" id=\"ref-for-window-active-pointer-interaction-map\">active pointer interaction map</a>.</p>"
         },
         {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-eventtarget\" id=\"ref-for-performanceeventtiming-eventtarget③\">eventTarget</a> to <var>target</var>.</p>"
+          "html": "<p>Let <var>pendingPointerDowns</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-pointerdown-map\" id=\"ref-for-window-pending-pointerdown-map①\">pending pointerdown map</a>.</p>"
         },
         {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-target-selector\" id=\"ref-for-performanceeventtiming-target-selector①\">target selector</a> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#generate-a-css-selector\" id=\"ref-for-generate-a-css-selector\">generate a CSS selector</a> given <var>target</var>.</p>"
+          "html": "<p>Let <var>newInteractionId</var> be null.</p>"
         },
         {
-          "html": "If <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑧\">type</a></code> attribute value is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerdown\" id=\"ref-for-dfn-pointerdown⑧\">pointerdown</a></code>:",
-          "rationale": "let",
+          "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerdown\" id=\"ref-for-dfn-pointerdown①⓪\">pointerdown</a></code>:",
+          "rationale": "if",
           "steps": [
-            {
-              "html": "<p>Let <var>pendingPointerDowns</var> be <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-pointer-downs\" id=\"ref-for-window-pending-pointer-downs①\">pending pointer downs</a>.</p>"
-            },
-            {
-              "html": "<p>Let <var>pointerId</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent-pointerid\" id=\"ref-for-dom-pointerevent-pointerid①\">pointerId</a></code>.</p>"
-            },
             {
               "html": "If <var>pendingPointerDowns</var>[<var>pointerId</var>] exists:",
-              "rationale": "let",
+              "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Let <var>previousPointerDownEntry</var> be <var>pendingPointerDowns</var>[<var>pointerId</var>].</p>"
-                },
-                {
-                  "html": "<p>Add <var>previousPointerDownEntry</var> to <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued③\">entries to be queued</a>.</p>"
+                  "html": "<p>Set <var>pendingPointerDowns</var>[<var>pointerId</var>]'s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①⑥\">interactionId</a> to 0.</p>"
                 }
               ]
             },
@@ -360,173 +458,341 @@
               "html": "<p>Set <var>pendingPointerDowns</var>[<var>pointerId</var>] to <var>timingEntry</var>.</p>"
             },
             {
-              "html": "<p>Set <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-is-contextmenu-triggered\" id=\"ref-for-window-is-contextmenu-triggered③\">is contextmenu triggered</a> to false.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove\">Remove</a> <var>activePointerInteractions</var>[<var>pointerId</var>].</p>"
             }
           ]
         },
         {
-          "html": "Otherwise, if <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑨\">type</a></code> attribute value is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keydown\" id=\"ref-for-event-type-keydown④\">keydown</a></code>:",
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointerup\" id=\"ref-for-dfn-pointerup⑥\">pointerup</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu⑤\">contextmenu</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click⑥\">click</a></code>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-iscomposing\" id=\"ref-for-dom-keyboardevent-iscomposing①\">isComposing</a></code> attribute value is <code>true</code>:",
-              "rationale": "append",
+              "html": "If <var>pendingPointerDowns</var>[<var>pointerId</var>] exists:",
+              "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Append <var>timingEntry</var> to <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued④\">entries to be queued</a>.</p>"
-                },
-                {
-                  "html": "<p>Return.</p>"
+                  "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#resolve-pending-pointerdown\" id=\"ref-for-resolve-pending-pointerdown\">resolve pending pointerdown</a> given <var>window</var> and <var>pendingPointerDowns</var>[<var>pointerId</var>].</p>"
                 }
               ]
             },
             {
-              "html": "<p>Let <var>pendingKeyDowns</var> be <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-key-downs\" id=\"ref-for-window-pending-key-downs①\">pending key downs</a>.</p>"
-            },
-            {
-              "html": "<p>Let <var>code</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-keycode\" id=\"ref-for-dom-keyboardevent-keycode①\">keyCode</a></code> attribute value.</p>"
-            },
-            {
-              "html": "If <var>pendingKeyDowns</var>[<var>code</var>] exists:",
-              "rationale": "let",
+              "html": "Else if <var>activePointerInteractions</var>[<var>pointerId</var>] exists:",
+              "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Let <var>previousKeyDownEntry</var> be <var>pendingKeyDowns</var>[<var>code</var>].</p>"
+                  "html": "<p>Set <var>newInteractionId</var> to <var>activePointerInteractions</var>[<var>pointerId</var>].</p>"
                 },
                 {
-                  "html": "If <var>code</var> is not 229:",
-                  "rationale": "increase",
+                  "html": "<p>If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu⑥\">contextmenu</a></code>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove①\">remove</a> <var>activePointerInteractions</var>[<var>pointerId</var>].</p>"
+                }
+              ]
+            },
+            {
+              "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click⑦\">click</a></code>:",
+              "rationale": "remove",
+              "steps": [
+                {
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove②\">Remove</a> <var>activePointerInteractions</var>[<var>pointerId</var>].</p>"
+                },
+                {
+                  "html": "If <var>newInteractionId</var> is null:",
+                  "rationale": "set",
                   "steps": [
                     {
-                      "html": "<p>Increase <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value①⓪\">user interaction value</a> value by a small number chosen by the user agent.</p>"
-                    },
-                    {
-                      "html": "<p>Set <var>previousKeyDownEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid④\">interactionId</a> to <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-user-interaction-value\" id=\"ref-for-window-user-interaction-value①①\">user interaction value</a>.</p>"
+                      "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#get-the-next-interactionid\" id=\"ref-for-get-the-next-interactionid\">getting the next interactionId</a> given <var>window</var>.</p>"
                     }
                   ]
-                },
-                {
-                  "html": "<p>Add <var>previousKeyDownEntry</var> to <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued⑤\">entries to be queued</a>.</p>"
                 }
               ]
             },
             {
-              "html": "<p>Set <var>pendingKeyDowns</var>[<var>code</var>] to <var>timingEntry</var>.</p>"
+              "html": "Else if <var>newInteractionId</var> is null:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to 0.</p>"
+                }
+              ]
             }
           ]
         },
         {
-          "html": "Otherwise:",
-          "rationale": "append",
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-pointercancel\" id=\"ref-for-dfn-pointercancel④\">pointercancel</a></code>:",
+          "rationale": "if",
           "steps": [
             {
-              "html": "<p>Append <var>timingEntry</var> to <var>relevantGlobal</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued⑥\">entries to be queued</a>.</p>"
+              "html": "If <var>pendingPointerDowns</var>[<var>pointerId</var>] exists:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>pendingPointerDowns</var>[<var>pointerId</var>]'s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①⑧\">interactionId</a> to 0.</p>"
+                },
+                {
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove③\">Remove</a> <var>pendingPointerDowns</var>[<var>pointerId</var>].</p>"
+                }
+              ]
+            },
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove④\">Remove</a> <var>activePointerInteractions</var>[<var>pointerId</var>].</p>"
+            },
+            {
+              "html": "<p>Set <var>newInteractionId</var> to 0.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>Return <var>newInteractionId</var>.</p>"
         }
       ]
     },
     {
-      "name": "dispatch pending Event Timing entries",
-      "href": "https://w3c.github.io/event-timing/#dispatch-pending-event-timing-entries",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"dispatch-pending-event-timing-entries\">dispatch pending Event Timing entries</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>doc</var>, run the following steps:",
+      "name": "compute non-pointer click interactionId",
+      "href": "https://w3c.github.io/event-timing/#compute-non-pointer-click-interactionid",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"compute-non-pointer-click-interactionid\">compute non-pointer click interactionId</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑨\">Window</a></code> <var>window</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑥\">Event</a></code> <var>event</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>window</var> be <var>doc</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global⑥\">relevant global object</a>.</p>"
+          "html": "<p>Let <var>type</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑧\">type</a></code> attribute value.</p>"
         },
         {
-          "html": "<p>Let <var>renderingTimestamp</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/hr-time/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time②\">current high resolution time</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert④\">Assert</a> that <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click⑨\">click</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-contextmenu\" id=\"ref-for-dfn-contextmenu⑦\">contextmenu</a></code>.</p>"
         },
         {
-          "html": "For each <var>timingEntry</var> in <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued⑦\">entries to be queued</a>:",
-          "rationale": "set",
+          "html": "<p>If <var>event</var> in <var>window</var> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#is-a-nested-click-interaction\" id=\"ref-for-is-a-nested-click-interaction①\">is a nested click interaction</a>, return 0.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate③\">For each</a> <var>activeEntry</var> of <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries④\">active Event Timing entries</a>, in reverse order:",
+          "rationale": "let",
           "steps": [
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#set-event-timing-entry-duration\" id=\"ref-for-set-event-timing-entry-duration\">Set event timing entry duration</a> passing <var>timingEntry</var>, <var>window</var>, and <var>renderingTimestamp</var>.</p>"
+              "html": "<p>Let <var>activeType</var> be <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event⑤\">associated event</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type⑨\">type</a></code> attribute value.</p>"
             },
             {
-              "html": "<p>If <var>timingEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-duration\" id=\"ref-for-dom-performanceentry-duration⑤\">duration</a></code> attribute value is greater than or equal to 16, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry\">queue</a> <var>timingEntry</var>.</p>"
+              "html": "If <var>activeType</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keydown\" id=\"ref-for-event-type-keydown④\">keydown</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keypress\" id=\"ref-for-event-type-keypress④\">keypress</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup③\">keyup</a></code>, and <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid①⑨\">interactionId</a> is not null and is not 0:",
+              "rationale": "return",
+              "steps": [
+                {
+                  "html": "<p>Return <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid②⓪\">interactionId</a>.</p>"
+                }
+              ]
             }
           ]
         },
         {
-          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-entries-to-be-queued\" id=\"ref-for-window-entries-to-be-queued⑧\">entries to be queued</a> to an empty list.</p>"
+          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid①\">last keydown interactionId</a> to 0.</p>"
         },
         {
-          "html": "For each <var>pendingPointerDownEntry</var> in the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values①\">values</a> from <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-pointer-downs\" id=\"ref-for-window-pending-pointer-downs②\">pending pointer downs</a>:",
-          "rationale": "set",
-          "steps": [
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#set-event-timing-entry-duration\" id=\"ref-for-set-event-timing-entry-duration①\">Set event timing entry duration</a> passing <var>pendingPointerDownEntry</var>, <var>window</var>, and <var>renderingTimestamp</var>.</p>"
-            }
-          ]
-        },
-        {
-          "html": "For each <var>pendingKeyDownEntry</var> in the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values②\">values</a> from <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-key-downs\" id=\"ref-for-window-pending-key-downs②\">pending key downs</a>:",
-          "rationale": "set",
-          "steps": [
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#set-event-timing-entry-duration\" id=\"ref-for-set-event-timing-entry-duration②\">Set event timing entry duration</a> passing <var>pendingKeyDownEntry</var>, <var>window</var>, and <var>renderingTimestamp</var>.</p>"
-            }
-          ]
+          "html": "<p>Return the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#get-the-next-interactionid\" id=\"ref-for-get-the-next-interactionid①\">getting the next interactionId</a> given <var>window</var>.</p>"
         }
       ]
     },
     {
-      "name": "set event timing entry duration",
-      "href": "https://w3c.github.io/event-timing/#set-event-timing-entry-duration",
-      "html": "When asked to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"set-event-timing-entry-duration\">set event timing entry duration</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①④\">PerformanceEventTiming</a></code> <var>timingEntry</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window⑦\">Window</a></code> <var>window</var>, and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/hr-time/#idl-def-domhighrestimestamp\" id=\"ref-for-idl-def-domhighrestimestamp③\">DOMHighResTimeStamp</a></code> <var>renderingTimestamp</var>, perform the following steps:",
+      "name": "compute keyboard interactionId",
+      "href": "https://w3c.github.io/event-timing/#compute-keyboard-interactionid",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"compute-keyboard-interactionid\">compute keyboard interactionId</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①⓪\">Window</a></code> <var>window</var> and an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑦\">Event</a></code> <var>event</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-render-time\" id=\"ref-for-performanceeventtiming-render-time①\">render time</a> is nonzero, return.</p>"
+          "html": "<p>Let <var>type</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type①⓪\">type</a></code> attribute value.</p>"
         },
         {
-          "html": "<p>Set <var>timingEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-render-time\" id=\"ref-for-performanceeventtiming-render-time②\">render time</a> to <var>renderingTimestamp</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert⑤\">Assert</a> that <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keydown\" id=\"ref-for-event-type-keydown⑥\">keydown</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keypress\" id=\"ref-for-event-type-keypress⑥\">keypress</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup⑤\">keyup</a></code>, or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input③\">input</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>name</var> be <var>timingEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#dom-performanceentry-name\" id=\"ref-for-dom-performanceentry-name①\">name</a></code> attribute value.</p>"
+          "html": "<p>Let <var>activeKeyInteractions</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-key-interaction-map\" id=\"ref-for-window-active-key-interaction-map\">active key interaction map</a>.</p>"
         },
         {
-          "html": "Perform the following steps to update the event counts:",
-          "rationale": "let",
+          "html": "<p>Let <var>newInteractionId</var> be 0.</p>"
+        },
+        {
+          "html": "If <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keydown\" id=\"ref-for-event-type-keydown⑦\">keydown</a></code>:",
+          "rationale": "set",
           "steps": [
             {
-              "html": "<p>Let <var>eventCounts</var> be <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-eventcounts\" id=\"ref-for-window-eventcounts②\">eventCounts</a>.</p>"
+              "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#get-the-next-interactionid\" id=\"ref-for-get-the-next-interactionid②\">getting the next interactionId</a> given <var>window</var>.</p>"
             },
             {
-              "html": "<p>Assert that <var>eventCounts</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists\">contains</a> <var>name</var>.</p>"
+              "html": "<p>Let <var>keyCode</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-keycode\" id=\"ref-for-dom-keyboardevent-keycode①\">keyCode</a></code> attribute value.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set\">Set</a> <var>eventCounts</var>[<var>name</var>] to <var>eventCounts</var>[<var>name</var>] + 1.</p>"
+              "html": "<p>Set <var>activeKeyInteractions</var>[<var>keyCode</var>] to <var>newInteractionId</var>.</p>"
+            },
+            {
+              "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid②\">last keydown interactionId</a> to <var>newInteractionId</var>.</p>"
             }
           ]
         },
         {
-          "html": "If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#has-dispatched-input-event\" id=\"ref-for-has-dispatched-input-event\">has dispatched input event</a> is false, and <var>timingEntry</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#dom-performanceeventtiming-interactionid\" id=\"ref-for-dom-performanceeventtiming-interactionid⑦\">interactionId</a></code> is not 0, run the following steps:",
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keypress\" id=\"ref-for-event-type-keypress⑧\">keypress</a></code>:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>firstInputEntry</var> be a copy of <var>timingEntry</var>.</p>"
+              "html": "<p>Let <var>keyCode</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-keycode\" id=\"ref-for-dom-keyboardevent-keycode③\">keyCode</a></code> attribute value.</p>"
             },
             {
-              "html": "<p>Set <var>firstInputEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-entry-type\" id=\"ref-for-performanceeventtiming-entry-type②\">entry type</a> to \"<code>first-input</code>\".</p>"
+              "html": "If <var>keyCode</var> is not 229 and <var>activeKeyInteractions</var>[<var>keyCode</var>] exists:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to <var>activeKeyInteractions</var>[<var>keyCode</var>].</p>"
+                }
+              ]
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/performance-timeline/#dfn-queue-a-performanceentry\" id=\"ref-for-dfn-queue-a-performanceentry①\">queue</a> <var>firstInputEntry</var>.</p>"
-            },
-            {
-              "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#has-dispatched-input-event\" id=\"ref-for-has-dispatched-input-event①\">has dispatched input event</a> to true.</p>"
+              "html": "Else if <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid④\">last keydown interactionId</a> is not 0:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid⑤\">last keydown interactionId</a>.</p>"
+                }
+              ]
             }
           ]
+        },
+        {
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-keyup\" id=\"ref-for-event-type-keyup⑥\">keyup</a></code>:",
+          "rationale": "let",
+          "steps": [
+            {
+              "html": "<p>Let <var>keyCode</var> be <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#dom-keyboardevent-keycode\" id=\"ref-for-dom-keyboardevent-keycode⑤\">keyCode</a></code> attribute value.</p>"
+            },
+            {
+              "html": "If <var>activeKeyInteractions</var>[<var>keyCode</var>] exists:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to <var>activeKeyInteractions</var>[<var>keyCode</var>].</p>"
+                },
+                {
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove⑤\">Remove</a> <var>activeKeyInteractions</var>[<var>keyCode</var>].</p>"
+                }
+              ]
+            },
+            {
+              "html": "<p>If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid⑥\">last keydown interactionId</a> is <var>newInteractionId</var>, set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid⑦\">last keydown interactionId</a> to 0.</p>"
+            }
+          ]
+        },
+        {
+          "html": "Else if <var>type</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input⑤\">input</a></code>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>event</var> is not an instance of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#inputevent\" id=\"ref-for-inputevent\">InputEvent</a></code>, return 0.\nNote: This check is done to exclude <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑧\">Events</a></code> for which the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type①①\">type</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/uievents/#event-type-input\" id=\"ref-for-event-type-input⑥\">input</a></code> but that are not about modified text content.</p>"
+            },
+            {
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate④\">For each</a> <var>activeEntry</var> of <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries⑥\">active Event Timing entries</a>, in reverse order:",
+              "rationale": "if",
+              "steps": [
+                {
+                  "html": "If <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid②⑤\">interactionId</a> is not null and is not 0:",
+                  "rationale": "if",
+                  "steps": [
+                    {
+                      "html": "<p>If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid⑧\">last keydown interactionId</a> is <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid②⑥\">interactionId</a>, set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid⑨\">last keydown interactionId</a> to 0.</p>"
+                    },
+                    {
+                      "html": "<p>Return <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid②⑦\">interactionId</a>.</p>"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "html": "If <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid①⓪\">last keydown interactionId</a> is not 0:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid①①\">last keydown interactionId</a>.</p>"
+                },
+                {
+                  "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-last-keydown-interactionid\" id=\"ref-for-window-last-keydown-interactionid①②\">last keydown interactionId</a> to 0.</p>"
+                }
+              ]
+            },
+            {
+              "html": "Else:",
+              "rationale": "set",
+              "steps": [
+                {
+                  "html": "<p>Set <var>newInteractionId</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#get-the-next-interactionid\" id=\"ref-for-get-the-next-interactionid③\">getting the next interactionId</a> given <var>window</var>.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "html": "<p>Return <var>newInteractionId</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "is nested click interaction",
+      "href": "https://w3c.github.io/event-timing/#is-a-nested-click-interaction",
+      "html": "To determine if an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#event\" id=\"ref-for-event⑨\">Event</a></code> <var>event</var> in a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①①\">Window</a></code> <var>window</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"is-a-nested-click-interaction\">is a nested click interaction</dfn>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>If <var>event</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type①②\">type</a></code> is not <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click①⑦\">click</a></code>, return false.</p>"
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑤\">For each</a> <var>activeEntry</var> of <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-event-timing-entries\" id=\"ref-for-window-active-event-timing-entries⑦\">active Event Timing entries</a>:",
+          "rationale": "if",
+          "steps": [
+            {
+              "html": "<p>If <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event⑥\">associated event</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#dom-event-type\" id=\"ref-for-dom-event-type①③\">type</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dfn-click\" id=\"ref-for-dfn-click①⑧\">click</a></code> and <var>activeEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid③⓪\">interactionId</a> is not null and is not 0, return true.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<p>Return false.</p>"
+        }
+      ]
+    },
+    {
+      "name": "resolve pending pointerdown",
+      "href": "https://w3c.github.io/event-timing/#resolve-pending-pointerdown",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"resolve-pending-pointerdown\">resolve pending pointerdown</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①②\">Window</a></code> <var>window</var> and a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming②⓪\">PerformanceEventTiming</a></code> <var>pointerDownEntry</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Let <var>newInteractionId</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#get-the-next-interactionid\" id=\"ref-for-get-the-next-interactionid④\">getting the next interactionId</a> given <var>window</var>.</p>"
+        },
+        {
+          "html": "<p>Set <var>pointerDownEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-interactionid\" id=\"ref-for-performanceeventtiming-interactionid③①\">interactionId</a> to <var>newInteractionId</var>.</p>"
+        },
+        {
+          "html": "<p>Let <var>pointerId</var> be <var>pointerDownEntry</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming-associated-event\" id=\"ref-for-performanceeventtiming-associated-event⑦\">associated event</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/pointerevents/#dom-pointerevent-pointerid\" id=\"ref-for-dom-pointerevent-pointerid⑦\">pointerId</a></code>.</p>"
+        },
+        {
+          "html": "<p>Set <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-active-pointer-interaction-map\" id=\"ref-for-window-active-pointer-interaction-map②\">active pointer interaction map</a>[<var>pointerId</var>] to <var>newInteractionId</var>.</p>"
+        },
+        {
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove⑥\">Remove</a> <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-pending-pointerdown-map\" id=\"ref-for-window-pending-pointerdown-map②\">pending pointerdown map</a>[<var>pointerId</var>].</p>"
+        },
+        {
+          "html": "<p>Return <var>newInteractionId</var>.</p>"
+        }
+      ]
+    },
+    {
+      "name": "getting the next interactionId",
+      "href": "https://w3c.github.io/event-timing/#get-the-next-interactionid",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"get-the-next-interactionid\">get the next interactionId</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#window\" id=\"ref-for-window①③\">Window</a></code> <var>window</var>:",
+      "rationale": ".algorithm",
+      "steps": [
+        {
+          "html": "<p>Increment <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-interaction-count\" id=\"ref-for-window-interaction-count①\">interaction count</a> by 1.</p>"
+        },
+        {
+          "html": "<p>Return <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-initial-interactionid-value\" id=\"ref-for-window-initial-interactionid-value①\">initial interactionId value</a> plus (<var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-interaction-count\" id=\"ref-for-window-interaction-count②\">interaction count</a> times <var>window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#window-interactionid-increment\" id=\"ref-for-window-interactionid-increment①\">interactionId increment</a>).</p>"
         }
       ]
     },
     {
       "name": "should add PerformanceEventTiming",
       "href": "https://w3c.github.io/event-timing/#should-add-performanceeventtiming",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"should-add-performanceeventtiming\">should add PerformanceEventTiming</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming①⑥\">PerformanceEventTiming</a></code> <var>entry</var> and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#performanceobserverinit-dictionary\" id=\"ref-for-performanceobserverinit-dictionary②\">PerformanceObserverInit</a></code> <var>options</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"should-add-performanceeventtiming\">should add PerformanceEventTiming</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/event-timing/#performanceeventtiming\" id=\"ref-for-performanceeventtiming②②\">PerformanceEventTiming</a></code> <var>entry</var> and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/performance-timeline/#performanceobserverinit-dictionary\" id=\"ref-for-performanceobserverinit-dictionary②\">PerformanceObserverInit</a></code> <var>options</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -558,7 +824,7 @@
     {
       "name": "generate a CSS selector",
       "href": "https://w3c.github.io/event-timing/#generate-a-css-selector",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"generate-a-css-selector\">generate a CSS selector</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget\">EventTarget</a></code> <var>target</var>, run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-export=\"\" id=\"generate-a-css-selector\">generate a CSS selector</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#eventtarget\" id=\"ref-for-eventtarget①\">EventTarget</a></code> <var>target</var>, run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {

@@ -9,7 +9,15 @@
     "fragment": "[Exposed=Window]\ninterface PerformanceEventTiming : PerformanceEntry {\n    readonly attribute DOMHighResTimeStamp processingStart;\n    readonly attribute DOMHighResTimeStamp processingEnd;\n    readonly attribute boolean cancelable;\n    readonly attribute Node? target;\n    readonly attribute DOMString targetSelector;\n    readonly attribute unsigned long long interactionId;\n    [Default] object toJSON();\n};",
     "href": "https://w3c.github.io/event-timing/#performanceeventtiming"
   },
-  "extended": [],
+  "extended": [
+    {
+      "spec": {
+        "title": "Event Timing API",
+        "url": "https://www.w3.org/TR/event-timing/"
+      },
+      "fragment": "PerformanceEventTiming includes PaintTimingMixin;"
+    }
+  ],
   "inheritance": {
     "name": "PerformanceEntry",
     "type": "interface",
@@ -25,5 +33,21 @@
     "inheritance": null,
     "includes": []
   },
-  "includes": []
+  "includes": [
+    {
+      "name": "PaintTimingMixin",
+      "type": "interface mixin",
+      "defined": {
+        "spec": {
+          "title": "Paint Timing",
+          "url": "https://www.w3.org/TR/paint-timing/"
+        },
+        "fragment": "[Exposed=Window]\ninterface mixin PaintTimingMixin {\n    readonly attribute DOMHighResTimeStamp paintTime;\n    readonly attribute DOMHighResTimeStamp? presentationTime;\n    readonly attribute DOMHighResTimeStamp renderTime;\n};",
+        "href": "https://w3c.github.io/paint-timing/#painttimingmixin"
+      },
+      "extended": [],
+      "inheritance": null,
+      "includes": []
+    }
+  ]
 }
