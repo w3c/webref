@@ -235,7 +235,7 @@
           ]
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-reader-read\" id=\"ref-for-readable-stream-default-reader-read\">ReadableStreamDefaultReaderRead</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>, <var>readRequest</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-reader-read\" id=\"ref-for-readable-stream-default-reader-read\">ReadableStreamDefaultReaderRead</a>(<var>reader</var>, <var>readRequest</var>).</p>"
         },
         {
           "html": "<p>Return <var>promise</var>.</p>"
@@ -337,7 +337,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-closedpromise\" id=\"ref-for-readablestreamgenericreader-closedpromise\">[[closedPromise]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-closedpromise\" id=\"ref-for-readablestreamgenericreader-closedpromise\">[[closedPromise]]</a>.</p>"
         }
       ]
     },
@@ -348,10 +348,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream②\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑥\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream②\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑥\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-reader-generic-cancel\" id=\"ref-for-readable-stream-reader-generic-cancel①\">ReadableStreamReaderGenericCancel</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑥\">this</a>, <var>reason</var>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-reader-generic-cancel\" id=\"ref-for-readable-stream-reader-generic-cancel①\">ReadableStreamReaderGenericCancel</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑤\">this</a>, <var>reason</var>).</p>"
         }
       ]
     },
@@ -362,7 +362,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-readable-stream-default-reader\" id=\"ref-for-set-up-readable-stream-default-reader\">SetUpReadableStreamDefaultReader</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑦\">this</a>, <var>stream</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-readable-stream-default-reader\" id=\"ref-for-set-up-readable-stream-default-reader\">SetUpReadableStreamDefaultReader</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑥\">this</a>, <var>stream</var>).</p>"
         }
       ]
     },
@@ -373,7 +373,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream③\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with④\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑧\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream③\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with④\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑧\">TypeError</a></code>\n  exception.</p>"
         },
         {
           "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①\">a new promise</a>.</p>"
@@ -408,7 +408,7 @@
           ]
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-reader-read\" id=\"ref-for-readable-stream-default-reader-read①\">ReadableStreamDefaultReaderRead</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑨\">this</a>, <var>readRequest</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-reader-read\" id=\"ref-for-readable-stream-default-reader-read①\">ReadableStreamDefaultReaderRead</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑧\">this</a>, <var>readRequest</var>).</p>"
         },
         {
           "html": "<p>Return <var>promise</var>.</p>"
@@ -422,10 +422,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream④\">[[stream]]</a> is undefined, return.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream④\">[[stream]]</a> is undefined, return.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablestreamdefaultreaderrelease\" id=\"ref-for-abstract-opdef-readablestreamdefaultreaderrelease④\">ReadableStreamDefaultReaderRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②①\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablestreamdefaultreaderrelease\" id=\"ref-for-abstract-opdef-readablestreamdefaultreaderrelease④\">ReadableStreamDefaultReaderRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⓪\">this</a>).</p>"
         }
       ]
     },
@@ -436,7 +436,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-readable-stream-byob-reader\" id=\"ref-for-set-up-readable-stream-byob-reader\">SetUpReadableStreamBYOBReader</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②②\">this</a>, <var>stream</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-readable-stream-byob-reader\" id=\"ref-for-set-up-readable-stream-byob-reader\">SetUpReadableStreamBYOBReader</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②①\">this</a>, <var>stream</var>).</p>"
         }
       ]
     },
@@ -450,7 +450,7 @@
           "html": "<p>If <var>view</var>.[[ByteLength]] is 0, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑤\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⓪\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>If <var>view</var>.[[ViewedArrayBuffer]].[[ByteLength]] is 0, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑥\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①①\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <var>view</var>.[[ViewedArrayBuffer]].[[ArrayBufferByteLength]] is 0, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑥\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①①\">TypeError</a></code> exception.</p>"
         },
         {
           "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/multipage/structured-data.html#sec-isdetachedbuffer\" id=\"ref-for-sec-isdetachedbuffer\">IsDetachedBuffer</a>(<var>view</var>.[[ViewedArrayBuffer]]) is true, return\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑦\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①②\">TypeError</a></code> exception.</p>"
@@ -477,7 +477,7 @@
           ]
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream⑤\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①①\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①④\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream⑤\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①①\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①④\">TypeError</a></code> exception.</p>"
         },
         {
           "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise②\">a new promise</a>.</p>"
@@ -512,7 +512,7 @@
           ]
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-byob-reader-read\" id=\"ref-for-readable-stream-byob-reader-read\">ReadableStreamBYOBReaderRead</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②④\">this</a>, <var>view</var>, <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-readablestreambyobreaderreadoptions-min\" id=\"ref-for-dom-readablestreambyobreaderreadoptions-min⑥\">min</a></code>\"], <var>readIntoRequest</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-byob-reader-read\" id=\"ref-for-readable-stream-byob-reader-read\">ReadableStreamBYOBReaderRead</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②③\">this</a>, <var>view</var>, <var>options</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-readablestreambyobreaderreadoptions-min\" id=\"ref-for-dom-readablestreambyobreaderreadoptions-min⑥\">min</a></code>\"], <var>readIntoRequest</var>).</p>"
         },
         {
           "html": "<p>Return <var>promise</var>.</p>"
@@ -526,10 +526,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream⑥\">[[stream]]</a> is undefined, return.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamgenericreader-stream\" id=\"ref-for-readablestreamgenericreader-stream⑥\">[[stream]]</a> is undefined, return.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablestreambyobreaderrelease\" id=\"ref-for-abstract-opdef-readablestreambyobreaderrelease\">ReadableStreamBYOBReaderRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑥\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablestreambyobreaderrelease\" id=\"ref-for-abstract-opdef-readablestreambyobreaderrelease\">ReadableStreamBYOBReaderRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑤\">this</a>).</p>"
         }
       ]
     },
@@ -540,7 +540,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-get-desired-size\" id=\"ref-for-readable-stream-default-controller-get-desired-size\">ReadableStreamDefaultControllerGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑦\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-get-desired-size\" id=\"ref-for-readable-stream-default-controller-get-desired-size\">ReadableStreamDefaultControllerGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑥\">this</a>).</p>"
         }
       ]
     },
@@ -551,10 +551,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-can-close-or-enqueue\" id=\"ref-for-readable-stream-default-controller-can-close-or-enqueue\">ReadableStreamDefaultControllerCanCloseOrEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑧\">this</a>) is false, throw a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑤\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-can-close-or-enqueue\" id=\"ref-for-readable-stream-default-controller-can-close-or-enqueue\">ReadableStreamDefaultControllerCanCloseOrEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑦\">this</a>) is false, throw a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑤\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-close\" id=\"ref-for-readable-stream-default-controller-close\">ReadableStreamDefaultControllerClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑨\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-close\" id=\"ref-for-readable-stream-default-controller-close\">ReadableStreamDefaultControllerClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑧\">this</a>).</p>"
         }
       ]
     },
@@ -565,10 +565,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-can-close-or-enqueue\" id=\"ref-for-readable-stream-default-controller-can-close-or-enqueue①\">ReadableStreamDefaultControllerCanCloseOrEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⓪\">this</a>) is false, throw a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑥\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-can-close-or-enqueue\" id=\"ref-for-readable-stream-default-controller-can-close-or-enqueue①\">ReadableStreamDefaultControllerCanCloseOrEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②⑨\">this</a>) is false, throw a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑥\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-enqueue\" id=\"ref-for-readable-stream-default-controller-enqueue\">ReadableStreamDefaultControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③①\">this</a>, <var>chunk</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-enqueue\" id=\"ref-for-readable-stream-default-controller-enqueue\">ReadableStreamDefaultControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⓪\">this</a>, <var>chunk</var>).</p>"
         }
       ]
     },
@@ -579,7 +579,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-error\" id=\"ref-for-readable-stream-default-controller-error\">ReadableStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③②\">this</a>, <var>e</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-error\" id=\"ref-for-readable-stream-default-controller-error\">ReadableStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③①\">this</a>, <var>e</var>).</p>"
         }
       ]
     },
@@ -590,13 +590,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③③\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③②\">this</a>).</p>"
         },
         {
-          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-cancelalgorithm\" id=\"ref-for-readablestreamdefaultcontroller-cancelalgorithm\">[[cancelAlgorithm]]</a>, passing <var>reason</var>.</p>"
+          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-cancelalgorithm\" id=\"ref-for-readablestreamdefaultcontroller-cancelalgorithm\">[[cancelAlgorithm]]</a>, passing <var>reason</var>.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-clear-algorithms\" id=\"ref-for-readable-stream-default-controller-clear-algorithms\">ReadableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑤\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-clear-algorithms\" id=\"ref-for-readable-stream-default-controller-clear-algorithms\">ReadableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③④\">this</a>).</p>"
         },
         {
           "html": "<p>Return <var>result</var>.</p>"
@@ -610,21 +610,21 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-stream\" id=\"ref-for-readablestreamdefaultcontroller-stream\">[[stream]]</a>.</p>"
+          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-stream\" id=\"ref-for-readablestreamdefaultcontroller-stream\">[[stream]]</a>.</p>"
         },
         {
-          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-queue\" id=\"ref-for-readablestreamdefaultcontroller-queue①\">[[queue]]</a> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">empty</a>,",
+          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-queue\" id=\"ref-for-readablestreamdefaultcontroller-queue①\">[[queue]]</a> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">empty</a>,",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>chunk</var> be ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#dequeue-value\" id=\"ref-for-dequeue-value\">DequeueValue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑧\">this</a>).</p>"
+              "html": "<p>Let <var>chunk</var> be ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#dequeue-value\" id=\"ref-for-dequeue-value\">DequeueValue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑦\">this</a>).</p>"
             },
             {
-              "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-closerequested\" id=\"ref-for-readablestreamdefaultcontroller-closerequested\">[[closeRequested]]</a> is true and\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-queue\" id=\"ref-for-readablestreamdefaultcontroller-queue②\">[[queue]]</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is empty</a>,",
+              "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-closerequested\" id=\"ref-for-readablestreamdefaultcontroller-closerequested\">[[closeRequested]]</a> is true and\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultcontroller-queue\" id=\"ref-for-readablestreamdefaultcontroller-queue②\">[[queue]]</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is empty</a>,",
               "rationale": "perform",
               "steps": [
                 {
-                  "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-clear-algorithms\" id=\"ref-for-readable-stream-default-controller-clear-algorithms①\">ReadableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④①\">this</a>).</p>"
+                  "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-clear-algorithms\" id=\"ref-for-readable-stream-default-controller-clear-algorithms①\">ReadableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⓪\">this</a>).</p>"
                 },
                 {
                   "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-close\" id=\"ref-for-readable-stream-close\">ReadableStreamClose</a>(<var>stream</var>).</p>"
@@ -632,7 +632,7 @@
               ]
             },
             {
-              "html": "<p>Otherwise, perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-call-pull-if-needed\" id=\"ref-for-readable-stream-default-controller-call-pull-if-needed\">ReadableStreamDefaultControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④②\">this</a>).</p>"
+              "html": "<p>Otherwise, perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-call-pull-if-needed\" id=\"ref-for-readable-stream-default-controller-call-pull-if-needed\">ReadableStreamDefaultControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④①\">this</a>).</p>"
             },
             {
               "html": "<p>Perform <var>readRequest</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#read-request-chunk-steps\" id=\"ref-for-read-request-chunk-steps②\">chunk steps</a>, given <var>chunk</var>.</p>"
@@ -647,7 +647,7 @@
               "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-add-read-request\" id=\"ref-for-readable-stream-add-read-request\">ReadableStreamAddReadRequest</a>(<var>stream</var>, <var>readRequest</var>).</p>"
             },
             {
-              "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-call-pull-if-needed\" id=\"ref-for-readable-stream-default-controller-call-pull-if-needed①\">ReadableStreamDefaultControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④③\">this</a>).</p>"
+              "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-call-pull-if-needed\" id=\"ref-for-readable-stream-default-controller-call-pull-if-needed①\">ReadableStreamDefaultControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④②\">this</a>).</p>"
             }
           ]
         }
@@ -671,7 +671,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablebytestreamcontrollergetbyobrequest\" id=\"ref-for-abstract-opdef-readablebytestreamcontrollergetbyobrequest\">ReadableByteStreamControllerGetBYOBRequest</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④④\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablebytestreamcontrollergetbyobrequest\" id=\"ref-for-abstract-opdef-readablebytestreamcontrollergetbyobrequest\">ReadableByteStreamControllerGetBYOBRequest</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④③\">this</a>).</p>"
         }
       ]
     },
@@ -682,7 +682,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-get-desired-size\" id=\"ref-for-readable-byte-stream-controller-get-desired-size\">ReadableByteStreamControllerGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑤\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-get-desired-size\" id=\"ref-for-readable-byte-stream-controller-get-desired-size\">ReadableByteStreamControllerGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④④\">this</a>).</p>"
         }
       ]
     },
@@ -693,13 +693,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-closerequested\" id=\"ref-for-readablebytestreamcontroller-closerequested\">[[closeRequested]]</a> is true, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑧\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-closerequested\" id=\"ref-for-readablebytestreamcontroller-closerequested\">[[closeRequested]]</a> is true, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑧\">TypeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state\">[[state]]</a> is not\n  \"<code>readable</code>\", throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑨\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state\">[[state]]</a> is not\n  \"<code>readable</code>\", throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror①⑨\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-close\" id=\"ref-for-readable-byte-stream-controller-close\">ReadableByteStreamControllerClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑧\">this</a>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-close\" id=\"ref-for-readable-byte-stream-controller-close\">ReadableByteStreamControllerClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑦\">this</a>).</p>"
         }
       ]
     },
@@ -713,16 +713,16 @@
           "html": "<p>If <var>chunk</var>.[[ByteLength]] is 0, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⓪\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>If <var>chunk</var>.[[ViewedArrayBuffer]].[[ByteLength]] is 0, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②①\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <var>chunk</var>.[[ViewedArrayBuffer]].[[ArrayBufferByteLength]] is 0, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②①\">TypeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-closerequested\" id=\"ref-for-readablebytestreamcontroller-closerequested①\">[[closeRequested]]</a> is true, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②②\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-closerequested\" id=\"ref-for-readablebytestreamcontroller-closerequested①\">[[closeRequested]]</a> is true, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②②\">TypeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream①\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state①\">[[state]]</a> is not\n  \"<code>readable</code>\", throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②③\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream①\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state①\">[[state]]</a> is not\n  \"<code>readable</code>\", throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②③\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-enqueue\" id=\"ref-for-readable-byte-stream-controller-enqueue\">ReadableByteStreamControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤①\">this</a>, <var>chunk</var>).</p>"
+          "html": "<p>Return ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-enqueue\" id=\"ref-for-readable-byte-stream-controller-enqueue\">ReadableByteStreamControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⓪\">this</a>, <var>chunk</var>).</p>"
         }
       ]
     },
@@ -733,7 +733,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-error\" id=\"ref-for-readable-byte-stream-controller-error\">ReadableByteStreamControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤②\">this</a>, <var>e</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-error\" id=\"ref-for-readable-byte-stream-controller-error\">ReadableByteStreamControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤①\">this</a>, <var>e</var>).</p>"
         }
       ]
     },
@@ -744,16 +744,16 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-clear-pending-pull-intos\" id=\"ref-for-readable-byte-stream-controller-clear-pending-pull-intos\">ReadableByteStreamControllerClearPendingPullIntos</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤③\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-clear-pending-pull-intos\" id=\"ref-for-readable-byte-stream-controller-clear-pending-pull-intos\">ReadableByteStreamControllerClearPendingPullIntos</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤②\">this</a>).</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue①\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤④\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue①\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤③\">this</a>).</p>"
         },
         {
-          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-cancelalgorithm\" id=\"ref-for-readablebytestreamcontroller-cancelalgorithm\">[[cancelAlgorithm]]</a>, passing in <var>reason</var>.</p>"
+          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-cancelalgorithm\" id=\"ref-for-readablebytestreamcontroller-cancelalgorithm\">[[cancelAlgorithm]]</a>, passing in <var>reason</var>.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-clear-algorithms\" id=\"ref-for-readable-byte-stream-controller-clear-algorithms\">ReadableByteStreamControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑥\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-clear-algorithms\" id=\"ref-for-readable-byte-stream-controller-clear-algorithms\">ReadableByteStreamControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑤\">this</a>).</p>"
         },
         {
           "html": "<p>Return <var>result</var>.</p>"
@@ -767,20 +767,20 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream②\">[[stream]]</a>.</p>"
+          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream②\">[[stream]]</a>.</p>"
         },
         {
           "html": "<p class=\"assertion\">Assert: ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-has-default-reader\" id=\"ref-for-readable-stream-has-default-reader\">ReadableStreamHasDefaultReader</a>(<var>stream</var>) is true.</p>"
         },
         {
-          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queuetotalsize\" id=\"ref-for-readablebytestreamcontroller-queuetotalsize①\">[[queueTotalSize]]</a> &gt; 0,",
+          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queuetotalsize\" id=\"ref-for-readablebytestreamcontroller-queuetotalsize①\">[[queueTotalSize]]</a> &gt; 0,",
           "rationale": "assert",
           "steps": [
             {
               "html": "<p class=\"assertion\">Assert: ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-get-num-read-requests\" id=\"ref-for-readable-stream-get-num-read-requests\">ReadableStreamGetNumReadRequests</a>(<var>stream</var>) is 0.</p>"
             },
             {
-              "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablebytestreamcontrollerfillreadrequestfromqueue\" id=\"ref-for-abstract-opdef-readablebytestreamcontrollerfillreadrequestfromqueue\">ReadableByteStreamControllerFillReadRequestFromQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑨\">this</a>, <var>readRequest</var>).</p>"
+              "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-readablebytestreamcontrollerfillreadrequestfromqueue\" id=\"ref-for-abstract-opdef-readablebytestreamcontrollerfillreadrequestfromqueue\">ReadableByteStreamControllerFillReadRequestFromQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑧\">this</a>, <var>readRequest</var>).</p>"
             },
             {
               "html": "<p>Return.</p>"
@@ -788,7 +788,7 @@
           ]
         },
         {
-          "html": "<p>Let <var>autoAllocateChunkSize</var> be\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-autoallocatechunksize\" id=\"ref-for-readablebytestreamcontroller-autoallocatechunksize\">[[autoAllocateChunkSize]]</a>.</p>"
+          "html": "<p>Let <var>autoAllocateChunkSize</var> be\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-autoallocatechunksize\" id=\"ref-for-readablebytestreamcontroller-autoallocatechunksize\">[[autoAllocateChunkSize]]</a>.</p>"
         },
         {
           "html": "If <var>autoAllocateChunkSize</var> is not undefined,",
@@ -813,7 +813,7 @@
               "html": "<p>Let <var>pullIntoDescriptor</var> be a new <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor\" id=\"ref-for-pull-into-descriptor①\">pull-into descriptor</a> with</p>\n        <dl class=\"props\">\n         <dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-buffer\" id=\"ref-for-pull-into-descriptor-buffer⑦\">buffer</a>\n   \n         </dt><dd><var>buffer</var>.[[Value]]\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-buffer-byte-length\" id=\"ref-for-pull-into-descriptor-buffer-byte-length\">buffer byte length</a>\n   \n         </dt><dd><var>autoAllocateChunkSize</var>\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-byte-offset\" id=\"ref-for-pull-into-descriptor-byte-offset\">byte offset</a>\n   \n         </dt><dd>0\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-byte-length\" id=\"ref-for-pull-into-descriptor-byte-length\">byte length</a>\n   \n         </dt><dd><var>autoAllocateChunkSize</var>\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled\">bytes filled</a>\n   \n         </dt><dd>0\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-minimum-fill\" id=\"ref-for-pull-into-descriptor-minimum-fill\">minimum fill</a>\n   \n         </dt><dd>1\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-element-size\" id=\"ref-for-pull-into-descriptor-element-size①\">element size</a>\n   \n         </dt><dd>1\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-view-constructor\" id=\"ref-for-pull-into-descriptor-view-constructor①\">view constructor</a>\n   \n         </dt><dd><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/multipage/indexed-collections.html#sec-typedarray-objects\" id=\"ref-for-sec-typedarray-objects②\">%Uint8Array%</a></code>\n\n   \n         </dd><dt><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-reader-type\" id=\"ref-for-pull-into-descriptor-reader-type\">reader type</a>\n   \n         </dt><dd>\"<code>default</code>\"\n  \n        </dd></dl>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">Append</a> <var>pullIntoDescriptor</var> to\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos\">[[pendingPullIntos]]</a>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">Append</a> <var>pullIntoDescriptor</var> to\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos\">[[pendingPullIntos]]</a>.</p>"
             }
           ]
         },
@@ -821,7 +821,7 @@
           "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-add-read-request\" id=\"ref-for-readable-stream-add-read-request①\">ReadableStreamAddReadRequest</a>(<var>stream</var>, <var>readRequest</var>).</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-call-pull-if-needed\" id=\"ref-for-readable-byte-stream-controller-call-pull-if-needed\">ReadableByteStreamControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥②\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-call-pull-if-needed\" id=\"ref-for-readable-byte-stream-controller-call-pull-if-needed\">ReadableByteStreamControllerCallPullIfNeeded</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥①\">this</a>).</p>"
         }
       ]
     },
@@ -832,17 +832,17 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos①\">[[pendingPullIntos]]</a> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty③\">empty</a>,",
+          "html": "If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos①\">[[pendingPullIntos]]</a> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty③\">empty</a>,",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>firstPendingPullInto</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②\">[[pendingPullIntos]]</a>[0].</p>"
+              "html": "<p>Let <var>firstPendingPullInto</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②\">[[pendingPullIntos]]</a>[0].</p>"
             },
             {
               "html": "<p>Set <var>firstPendingPullInto</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-reader-type\" id=\"ref-for-pull-into-descriptor-reader-type①\">reader type</a> to \"<code>none</code>\".</p>"
             },
             {
-              "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos③\">[[pendingPullIntos]]</a> to the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤\">list</a>\n  « <var>firstPendingPullInto</var> ».</p>"
+              "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos③\">[[pendingPullIntos]]</a> to the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑤\">list</a>\n  « <var>firstPendingPullInto</var> ».</p>"
             }
           ]
         }
@@ -855,7 +855,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view\">[[view]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view\">[[view]]</a>.</p>"
         }
       ]
     },
@@ -866,19 +866,19 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller\">[[controller]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②④\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller\">[[controller]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②④\">TypeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/multipage/structured-data.html#sec-isdetachedbuffer\" id=\"ref-for-sec-isdetachedbuffer①\">IsDetachedBuffer</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view①\">[[view]]</a>.[[ArrayBuffer]])\n  is true, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⑤\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/multipage/structured-data.html#sec-isdetachedbuffer\" id=\"ref-for-sec-isdetachedbuffer①\">IsDetachedBuffer</a>(\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view①\">[[view]]</a>.[[ViewedArrayBuffer]]) is true, throw a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⑤\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p class=\"assertion\">Assert: <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view②\">[[view]]</a>.[[ByteLength]] &gt; 0.</p>"
+          "html": "<p class=\"assertion\">Assert: <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view②\">[[view]]</a>.[[ByteLength]] &gt; 0.</p>"
         },
         {
-          "html": "<p class=\"assertion\">Assert: <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view③\">[[view]]</a>.[[ViewedArrayBuffer]].[[ByteLength]]\n  &gt; 0.</p>"
+          "html": "<p class=\"assertion\">Assert:\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-view\" id=\"ref-for-readablestreambyobrequest-view③\">[[view]]</a>.[[ViewedArrayBuffer]].[[ArrayBufferByteLength]]\n  &gt; 0.</p>"
         },
         {
-          "html": "<p>Perform ?\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-respond\" id=\"ref-for-readable-byte-stream-controller-respond\">ReadableByteStreamControllerRespond</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller①\">[[controller]]</a>,\n  <var>bytesWritten</var>).</p>"
+          "html": "<p>Perform ?\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-respond\" id=\"ref-for-readable-byte-stream-controller-respond\">ReadableByteStreamControllerRespond</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller①\">[[controller]]</a>,\n  <var>bytesWritten</var>).</p>"
         }
       ]
     },
@@ -889,13 +889,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller②\">[[controller]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⑥\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller②\">[[controller]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⑥\">TypeError</a></code>\n  exception.</p>"
         },
         {
           "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/multipage/structured-data.html#sec-isdetachedbuffer\" id=\"ref-for-sec-isdetachedbuffer②\">IsDetachedBuffer</a>(<var>view</var>.[[ViewedArrayBuffer]]) is true,\n  throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror②⑦\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ?\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-respond-with-new-view\" id=\"ref-for-readable-byte-stream-controller-respond-with-new-view\">ReadableByteStreamControllerRespondWithNewView</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller③\">[[controller]]</a>,\n  <var>view</var>).</p>"
+          "html": "<p>Return ?\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-respond-with-new-view\" id=\"ref-for-readable-byte-stream-controller-respond-with-new-view\">ReadableByteStreamControllerRespondWithNewView</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobrequest-controller\" id=\"ref-for-readablestreambyobrequest-controller③\">[[controller]]</a>,\n  <var>view</var>).</p>"
         }
       ]
     },
@@ -936,7 +936,7 @@
     {
       "name": "CreateReadableStream",
       "href": "https://streams.spec.whatwg.org/#create-readable-stream",
-      "html": "<dfn class=\"dfn-paneled\" data-dfn-type=\"abstract-op\" data-lt=\"CreateReadableStream\" data-noexport=\"\" id=\"create-readable-stream\">CreateReadableStream(<var>startAlgorithm</var>, <var>pullAlgorithm</var>,\n <var>cancelAlgorithm</var>[, <var>highWaterMark</var>, [, <var>sizeAlgorithm</var>]])</dfn> performs the following steps:",
+      "html": "<dfn class=\"dfn-paneled\" data-dfn-type=\"abstract-op\" data-lt=\"CreateReadableStream\" data-noexport=\"\" id=\"create-readable-stream\">CreateReadableStream(<var>startAlgorithm</var>, <var>pullAlgorithm</var>,\n <var>cancelAlgorithm</var>[, <var>highWaterMark</var>[, <var>sizeAlgorithm</var>]])</dfn> performs the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -3191,7 +3191,7 @@
           "html": "<p class=\"assertion\">Assert: <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state②⑥\">[[state]]</a> is not \"<code>errored</code>\".</p>"
         },
         {
-          "html": "<p class=\"assertion\">Assert: <var>pullIntoDescriptor</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-reader-type\" id=\"ref-for-pull-into-descriptor-reader-type②\">reader type</a> is not \"<code>none</code>\".</p>"
+          "html": "<p class=\"assertion\">Assert: <var>pullIntoDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-reader-type\" id=\"ref-for-pull-into-descriptor-reader-type②\">reader type</a> is not \"<code>none</code>\".</p>"
         },
         {
           "html": "<p>Let <var>done</var> be false.</p>"
@@ -3490,7 +3490,7 @@
           "html": "<p class=\"assertion\">Assert: <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-byobrequest\" id=\"ref-for-readablebytestreamcontroller-byobrequest\">[[byobRequest]]</a> is null.</p>"
         },
         {
-          "html": "<p>Set <var>pullIntoDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled⑥\">bytes filled</a> to <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled⑦\">bytes filled</a> + <var>size</var>.</p>"
+          "html": "<p>Set <var>pullIntoDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled⑥\">bytes filled</a> to <var>pullIntoDescriptor</var>’s\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled⑦\">bytes filled</a> + <var>size</var>.</p>"
         }
       ]
     },
@@ -4235,10 +4235,10 @@
           ]
         },
         {
-          "html": "<p>If <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-byte-offset\" id=\"ref-for-pull-into-descriptor-byte-offset⑧\">byte offset</a> + <var>firstDescriptor</var>’ <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled②⑥\">bytes filled</a> is not <var>view</var>.[[ByteOffset]], throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror④\">RangeError</a></code> exception.</p>"
+          "html": "<p>If <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-byte-offset\" id=\"ref-for-pull-into-descriptor-byte-offset⑧\">byte offset</a> + <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled②⑥\">bytes filled</a> is not <var>view</var>.[[ByteOffset]], throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror④\">RangeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>If <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-buffer-byte-length\" id=\"ref-for-pull-into-descriptor-buffer-byte-length②\">buffer byte length</a> is not\n  <var>view</var>.[[ViewedArrayBuffer]].[[ByteLength]], throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror⑤\">RangeError</a></code> exception.</p>"
+          "html": "<p>If <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-buffer-byte-length\" id=\"ref-for-pull-into-descriptor-buffer-byte-length②\">buffer byte length</a> is not\n  <var>view</var>.[[ViewedArrayBuffer]].[[ArrayBufferByteLength]], throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror⑤\">RangeError</a></code> exception.</p>"
         },
         {
           "html": "<p>If <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-bytes-filled\" id=\"ref-for-pull-into-descriptor-bytes-filled②⑦\">bytes filled</a> + <var>view</var>.[[ByteLength]] &gt;\n  <var>firstDescriptor</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#pull-into-descriptor-byte-length\" id=\"ref-for-pull-into-descriptor-byte-length⑦\">byte length</a>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror⑥\">RangeError</a></code> exception.</p>"
@@ -4325,9 +4325,6 @@
           "html": "If <var>autoAllocateChunkSize</var> is not undefined,",
           "rationale": "assert",
           "steps": [
-            {
-              "html": "<p class=\"assertion\">Assert: ! <a data-link-type=\"abstract-op\" href=\"https://tc39.es/ecma262/#sec-isinteger\" id=\"ref-for-sec-isinteger\">IsInteger</a>(<var>autoAllocateChunkSize</var>) is true.</p>"
-            },
             {
               "html": "<p class=\"assertion\">Assert: <var>autoAllocateChunkSize</var> is positive.</p>"
             }
@@ -4455,7 +4452,7 @@
           "html": "<p>If <var>underlyingSinkDict</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-underlyingsink-type\" id=\"ref-for-dom-underlyingsink-type①\">type</a></code>\"] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②\">exists</a>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror⑦\">RangeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#initialize-writable-stream\" id=\"ref-for-initialize-writable-stream\">InitializeWritableStream</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦④\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#initialize-writable-stream\" id=\"ref-for-initialize-writable-stream\">InitializeWritableStream</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦③\">this</a>).</p>"
         },
         {
           "html": "<p>Let <var>sizeAlgorithm</var> be ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#make-size-algorithm-from-size-function\" id=\"ref-for-make-size-algorithm-from-size-function①\">ExtractSizeAlgorithm</a>(<var>strategy</var>).</p>"
@@ -4464,7 +4461,7 @@
           "html": "<p>Let <var>highWaterMark</var> be ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#validate-and-normalize-high-water-mark\" id=\"ref-for-validate-and-normalize-high-water-mark②\">ExtractHighWaterMark</a>(<var>strategy</var>, 1).</p>"
         },
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-writable-stream-default-controller-from-underlying-sink\" id=\"ref-for-set-up-writable-stream-default-controller-from-underlying-sink\">SetUpWritableStreamDefaultControllerFromUnderlyingSink</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑤\">this</a>, <var>underlyingSink</var>,\n  <var>underlyingSinkDict</var>, <var>highWaterMark</var>, <var>sizeAlgorithm</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-writable-stream-default-controller-from-underlying-sink\" id=\"ref-for-set-up-writable-stream-default-controller-from-underlying-sink\">SetUpWritableStreamDefaultControllerFromUnderlyingSink</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦④\">this</a>, <var>underlyingSink</var>,\n  <var>underlyingSinkDict</var>, <var>highWaterMark</var>, <var>sizeAlgorithm</var>).</p>"
         }
       ]
     },
@@ -4475,7 +4472,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked③\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑥\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked③\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑤\">this</a>).</p>"
         }
       ]
     },
@@ -4486,10 +4483,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked④\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑦\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑤\">a promise rejected with</a> a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror④⑧\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked④\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑥\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑤\">a promise rejected with</a> a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror④⑧\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-abort\" id=\"ref-for-writable-stream-abort⑤\">WritableStreamAbort</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑧\">this</a>, <var>reason</var>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-abort\" id=\"ref-for-writable-stream-abort⑤\">WritableStreamAbort</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑦\">this</a>, <var>reason</var>).</p>"
         }
       ]
     },
@@ -4500,13 +4497,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked⑤\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑨\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑥\">a promise rejected with</a> a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror④⑨\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#is-writable-stream-locked\" id=\"ref-for-is-writable-stream-locked⑤\">IsWritableStreamLocked</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑧\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑥\">a promise rejected with</a> a\n  <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror④⑨\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-close-queued-or-in-flight\" id=\"ref-for-writable-stream-close-queued-or-in-flight③\">WritableStreamCloseQueuedOrInFlight</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⓪\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑦\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤⓪\">TypeError</a></code> exception.</p>"
+          "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-close-queued-or-in-flight\" id=\"ref-for-writable-stream-close-queued-or-in-flight③\">WritableStreamCloseQueuedOrInFlight</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⑨\">this</a>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑦\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤⓪\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-close\" id=\"ref-for-writable-stream-close\">WritableStreamClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧①\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-close\" id=\"ref-for-writable-stream-close\">WritableStreamClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⓪\">this</a>).</p>"
         }
       ]
     },
@@ -4517,7 +4514,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#acquire-writable-stream-default-writer\" id=\"ref-for-acquire-writable-stream-default-writer①\">AcquireWritableStreamDefaultWriter</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧②\">this</a>).</p>"
+          "html": "<p>Return ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#acquire-writable-stream-default-writer\" id=\"ref-for-acquire-writable-stream-default-writer①\">AcquireWritableStreamDefaultWriter</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧①\">this</a>).</p>"
         }
       ]
     },
@@ -4578,7 +4575,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-writable-stream-default-writer\" id=\"ref-for-set-up-writable-stream-default-writer\">SetUpWritableStreamDefaultWriter</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧③\">this</a>, <var>stream</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-writable-stream-default-writer\" id=\"ref-for-set-up-writable-stream-default-writer\">SetUpWritableStreamDefaultWriter</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧②\">this</a>, <var>stream</var>).</p>"
         }
       ]
     },
@@ -4589,7 +4586,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-closedpromise\" id=\"ref-for-writablestreamdefaultwriter-closedpromise\">[[closedPromise]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-closedpromise\" id=\"ref-for-writablestreamdefaultwriter-closedpromise\">[[closedPromise]]</a>.</p>"
         }
       ]
     },
@@ -4600,10 +4597,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream\">[[stream]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤①\">TypeError</a></code>\n  exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream\">[[stream]]</a> is undefined, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤①\">TypeError</a></code>\n  exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-get-desired-size\" id=\"ref-for-writable-stream-default-writer-get-desired-size②\">WritableStreamDefaultWriterGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑥\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-get-desired-size\" id=\"ref-for-writable-stream-default-writer-get-desired-size②\">WritableStreamDefaultWriterGetDesiredSize</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑤\">this</a>).</p>"
         }
       ]
     },
@@ -4614,7 +4611,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-readypromise\" id=\"ref-for-writablestreamdefaultwriter-readypromise\">[[readyPromise]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-readypromise\" id=\"ref-for-writablestreamdefaultwriter-readypromise\">[[readyPromise]]</a>.</p>"
         }
       ]
     },
@@ -4625,10 +4622,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream①\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑧\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤②\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream①\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑧\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤②\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-abort\" id=\"ref-for-writable-stream-default-writer-abort\">WritableStreamDefaultWriterAbort</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑨\">this</a>, <var>reason</var>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-abort\" id=\"ref-for-writable-stream-default-writer-abort\">WritableStreamDefaultWriterAbort</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑧\">this</a>, <var>reason</var>).</p>"
         }
       ]
     },
@@ -4639,7 +4636,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream②\">[[stream]]</a>.</p>"
+          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream②\">[[stream]]</a>.</p>"
         },
         {
           "html": "<p>If <var>stream</var> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑨\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤③\">TypeError</a></code> exception.</p>"
@@ -4648,7 +4645,7 @@
           "html": "<p>If ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-close-queued-or-in-flight\" id=\"ref-for-writable-stream-close-queued-or-in-flight④\">WritableStreamCloseQueuedOrInFlight</a>(<var>stream</var>) is true, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⓪\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤④\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-close\" id=\"ref-for-writable-stream-default-writer-close\">WritableStreamDefaultWriterClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨①\">this</a>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-close\" id=\"ref-for-writable-stream-default-writer-close\">WritableStreamDefaultWriterClose</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⓪\">this</a>).</p>"
         }
       ]
     },
@@ -4659,7 +4656,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream③\">[[stream]]</a>.</p>"
+          "html": "<p>Let <var>stream</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream③\">[[stream]]</a>.</p>"
         },
         {
           "html": "<p>If <var>stream</var> is undefined, return.</p>"
@@ -4668,7 +4665,7 @@
           "html": "<p class=\"assertion\">Assert: <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writer\" id=\"ref-for-writablestream-writer\">[[writer]]</a> is not undefined.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-release\" id=\"ref-for-writable-stream-default-writer-release①\">WritableStreamDefaultWriterRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨③\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-release\" id=\"ref-for-writable-stream-default-writer-release①\">WritableStreamDefaultWriterRelease</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨②\">this</a>).</p>"
         }
       ]
     },
@@ -4679,10 +4676,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream④\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②①\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤⑤\">TypeError</a></code> exception.</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultwriter-stream\" id=\"ref-for-writablestreamdefaultwriter-stream④\">[[stream]]</a> is undefined, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②①\">a promise rejected with</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-native-error-types-used-in-this-standard-typeerror\" id=\"ref-for-sec-native-error-types-used-in-this-standard-typeerror⑤⑤\">TypeError</a></code> exception.</p>"
         },
         {
-          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-write\" id=\"ref-for-writable-stream-default-writer-write\">WritableStreamDefaultWriterWrite</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑤\">this</a>, <var>chunk</var>).</p>"
+          "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-writer-write\" id=\"ref-for-writable-stream-default-writer-write\">WritableStreamDefaultWriterWrite</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨④\">this</a>, <var>chunk</var>).</p>"
         }
       ]
     },
@@ -4693,7 +4690,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-abortcontroller\" id=\"ref-for-writablestreamdefaultcontroller-abortcontroller\">[[abortController]]</a>’s\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortcontroller-signal\" id=\"ref-for-abortcontroller-signal\">signal</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-abortcontroller\" id=\"ref-for-writablestreamdefaultcontroller-abortcontroller\">[[abortController]]</a>’s\n  <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortcontroller-signal\" id=\"ref-for-abortcontroller-signal\">signal</a>.</p>"
         }
       ]
     },
@@ -4704,13 +4701,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>state</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-stream\" id=\"ref-for-writablestreamdefaultcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-state\" id=\"ref-for-writablestream-state⑤\">[[state]]</a>.</p>"
+          "html": "<p>Let <var>state</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-stream\" id=\"ref-for-writablestreamdefaultcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-state\" id=\"ref-for-writablestream-state⑤\">[[state]]</a>.</p>"
         },
         {
           "html": "<p>If <var>state</var> is not \"<code>writable</code>\", return.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-controller-error\" id=\"ref-for-writable-stream-default-controller-error\">WritableStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑧\">this</a>, <var>e</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-controller-error\" id=\"ref-for-writable-stream-default-controller-error\">WritableStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑦\">this</a>, <var>e</var>).</p>"
         }
       ]
     },
@@ -4721,10 +4718,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑨\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-abortalgorithm\" id=\"ref-for-writablestreamdefaultcontroller-abortalgorithm\">[[abortAlgorithm]]</a>, passing <var>reason</var>.</p>"
+          "html": "<p>Let <var>result</var> be the result of performing\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑧\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller-abortalgorithm\" id=\"ref-for-writablestreamdefaultcontroller-abortalgorithm\">[[abortAlgorithm]]</a>, passing <var>reason</var>.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-controller-clear-algorithms\" id=\"ref-for-writable-stream-default-controller-clear-algorithms\">WritableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⓪\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#writable-stream-default-controller-clear-algorithms\" id=\"ref-for-writable-stream-default-controller-clear-algorithms\">WritableStreamDefaultControllerClearAlgorithms</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑨\">this</a>).</p>"
         },
         {
           "html": "<p>Return <var>result</var>.</p>"
@@ -4738,7 +4735,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue⑥\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪①\">this</a>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#reset-queue\" id=\"ref-for-reset-queue⑥\">ResetQueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⓪\">this</a>).</p>"
         }
       ]
     },
@@ -6144,13 +6141,13 @@
           "html": "<p>Let <var>startPromise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①④\">a new promise</a>.</p>"
         },
         {
-          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#initialize-transform-stream\" id=\"ref-for-initialize-transform-stream\">InitializeTransformStream</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪②\">this</a>, <var>startPromise</var>, <var>writableHighWaterMark</var>,\n  <var>writableSizeAlgorithm</var>, <var>readableHighWaterMark</var>, <var>readableSizeAlgorithm</var>).</p>"
+          "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#initialize-transform-stream\" id=\"ref-for-initialize-transform-stream\">InitializeTransformStream</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪①\">this</a>, <var>startPromise</var>, <var>writableHighWaterMark</var>,\n  <var>writableSizeAlgorithm</var>, <var>readableHighWaterMark</var>, <var>readableSizeAlgorithm</var>).</p>"
         },
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-transform-stream-default-controller-from-transformer\" id=\"ref-for-set-up-transform-stream-default-controller-from-transformer\">SetUpTransformStreamDefaultControllerFromTransformer</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪③\">this</a>, <var>transformer</var>,\n  <var>transformerDict</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#set-up-transform-stream-default-controller-from-transformer\" id=\"ref-for-set-up-transform-stream-default-controller-from-transformer\">SetUpTransformStreamDefaultControllerFromTransformer</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪②\">this</a>, <var>transformer</var>,\n  <var>transformerDict</var>).</p>"
         },
         {
-          "html": "<p>If <var>transformerDict</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-transformer-start\" id=\"ref-for-dom-transformer-start③\">start</a></code>\"] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①⑨\">exists</a>, then <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve②⑦\">resolve</a> <var>startPromise</var>\n  with the result of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#invoke-a-callback-function\" id=\"ref-for-invoke-a-callback-function①③\">invoking</a> <var>transformerDict</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-transformer-start\" id=\"ref-for-dom-transformer-start④\">start</a></code>\"] with argument list\n  «&nbsp;<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-controller\" id=\"ref-for-transformstream-controller\">[[controller]]</a>&nbsp;» and <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-callback-this-value\" id=\"ref-for-dfn-callback-this-value①⓪\">callback this value</a>\n  <var>transformer</var>.</p>"
+          "html": "<p>If <var>transformerDict</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-transformer-start\" id=\"ref-for-dom-transformer-start③\">start</a></code>\"] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①⑨\">exists</a>, then <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve②⑦\">resolve</a> <var>startPromise</var>\n  with the result of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#invoke-a-callback-function\" id=\"ref-for-invoke-a-callback-function①③\">invoking</a> <var>transformerDict</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-transformer-start\" id=\"ref-for-dom-transformer-start④\">start</a></code>\"] with argument list\n  «&nbsp;<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-controller\" id=\"ref-for-transformstream-controller\">[[controller]]</a>&nbsp;» and <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-callback-this-value\" id=\"ref-for-dfn-callback-this-value①⓪\">callback this value</a>\n  <var>transformer</var>.</p>"
         },
         {
           "html": "<p>Otherwise, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve②⑧\">resolve</a> <var>startPromise</var> with undefined.</p>"
@@ -6164,7 +6161,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable②\">[[readable]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable②\">[[readable]]</a>.</p>"
         }
       ]
     },
@@ -6175,7 +6172,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-writable\" id=\"ref-for-transformstream-writable①\">[[writable]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-writable\" id=\"ref-for-transformstream-writable①\">[[writable]]</a>.</p>"
         }
       ]
     },
@@ -6233,7 +6230,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>readableController</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑦\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-stream\" id=\"ref-for-transformstreamdefaultcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable⑤\">[[readable]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-controller\" id=\"ref-for-readablestream-controller④⑦\">[[controller]]</a>.</p>"
+          "html": "<p>Let <var>readableController</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑥\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-stream\" id=\"ref-for-transformstreamdefaultcontroller-stream\">[[stream]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable⑤\">[[readable]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-controller\" id=\"ref-for-readablestream-controller④⑦\">[[controller]]</a>.</p>"
         },
         {
           "html": "<p>Return ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-default-controller-get-desired-size\" id=\"ref-for-readable-stream-default-controller-get-desired-size②\">ReadableStreamDefaultControllerGetDesiredSize</a>(<var>readableController</var>).</p>"
@@ -6247,7 +6244,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-enqueue\" id=\"ref-for-transform-stream-default-controller-enqueue\">TransformStreamDefaultControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑧\">this</a>, <var>chunk</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-enqueue\" id=\"ref-for-transform-stream-default-controller-enqueue\">TransformStreamDefaultControllerEnqueue</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑦\">this</a>, <var>chunk</var>).</p>"
         }
       ]
     },
@@ -6258,7 +6255,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-error\" id=\"ref-for-transform-stream-default-controller-error\">TransformStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑨\">this</a>, <var>e</var>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-error\" id=\"ref-for-transform-stream-default-controller-error\">TransformStreamDefaultControllerError</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑧\">this</a>, <var>e</var>).</p>"
         }
       ]
     },
@@ -6269,7 +6266,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-terminate\" id=\"ref-for-transform-stream-default-controller-terminate\">TransformStreamDefaultControllerTerminate</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①⓪\">this</a>).</p>"
+          "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#transform-stream-default-controller-terminate\" id=\"ref-for-transform-stream-default-controller-terminate\">TransformStreamDefaultControllerTerminate</a>(<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪⑨\">this</a>).</p>"
         }
       ]
     },
@@ -6385,7 +6382,7 @@
           "html": "<p class=\"assertion\">Assert: <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressure\" id=\"ref-for-transformstream-backpressure⑥\">[[backpressure]]</a> is not <var>backpressure</var>.</p>"
         },
         {
-          "html": "<p>If <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressurechangepromise\" id=\"ref-for-transformstream-backpressurechangepromise③\">[[backpressureChangePromise]]</a> is not undefined, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve②⑨\">resolve</a>\n  stream.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressurechangepromise\" id=\"ref-for-transformstream-backpressurechangepromise④\">[[backpressureChangePromise]]</a> with undefined.</p>"
+          "html": "<p>If <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressurechangepromise\" id=\"ref-for-transformstream-backpressurechangepromise③\">[[backpressureChangePromise]]</a> is not undefined, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve②⑨\">resolve</a>\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressurechangepromise\" id=\"ref-for-transformstream-backpressurechangepromise④\">[[backpressureChangePromise]]</a> with undefined.</p>"
         },
         {
           "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-backpressurechangepromise\" id=\"ref-for-transformstream-backpressurechangepromise⑤\">[[backpressureChangePromise]]</a> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑤\">a new promise</a>.</p>"
@@ -6666,7 +6663,7 @@
           "html": "<p>Let <var>readable</var> be <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable①①\">[[readable]]</a>.</p>"
         },
         {
-          "html": "<p>Let <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise②\">[[finishPromise]]</a> be a new promise.</p>"
+          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise②\">[[finishPromise]]</a> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑥\">a new promise</a>.</p>"
         },
         {
           "html": "<p>Let <var>cancelPromise</var> be the result of performing\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-cancelalgorithm\" id=\"ref-for-transformstreamdefaultcontroller-cancelalgorithm③\">[[cancelAlgorithm]]</a>, passing <var>reason</var>.</p>"
@@ -6734,7 +6731,7 @@
           "html": "<p>Let <var>readable</var> be <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-readable\" id=\"ref-for-transformstream-readable①②\">[[readable]]</a>.</p>"
         },
         {
-          "html": "<p>Let <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise⑨\">[[finishPromise]]</a> be a new promise.</p>"
+          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise⑨\">[[finishPromise]]</a> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑦\">a new promise</a>.</p>"
         },
         {
           "html": "<p>Let <var>flushPromise</var> be the result of performing\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-flushalgorithm\" id=\"ref-for-transformstreamdefaultcontroller-flushalgorithm③\">[[flushAlgorithm]]</a>.</p>"
@@ -6802,7 +6799,7 @@
           "html": "<p>Let <var>writable</var> be <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstream-writable\" id=\"ref-for-transformstream-writable⑧\">[[writable]]</a>.</p>"
         },
         {
-          "html": "<p>Let <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise①⑥\">[[finishPromise]]</a> be a new promise.</p>"
+          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-finishpromise\" id=\"ref-for-transformstreamdefaultcontroller-finishpromise①⑥\">[[finishPromise]]</a> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑧\">a new promise</a>.</p>"
         },
         {
           "html": "<p>Let <var>cancelPromise</var> be the result of performing\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#transformstreamdefaultcontroller-cancelalgorithm\" id=\"ref-for-transformstreamdefaultcontroller-cancelalgorithm④\">[[cancelAlgorithm]]</a>, passing <var>reason</var>.</p>"
@@ -6910,7 +6907,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#bytelengthqueuingstrategy-highwatermark\" id=\"ref-for-bytelengthqueuingstrategy-highwatermark\">[[highWaterMark]]</a> to\n  <var>init</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-queuingstrategyinit-highwatermark\" id=\"ref-for-dom-queuingstrategyinit-highwatermark①\">highWaterMark</a></code>\"].</p>"
+          "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①⓪\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#bytelengthqueuingstrategy-highwatermark\" id=\"ref-for-bytelengthqueuingstrategy-highwatermark\">[[highWaterMark]]</a> to\n  <var>init</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-queuingstrategyinit-highwatermark\" id=\"ref-for-dom-queuingstrategyinit-highwatermark①\">highWaterMark</a></code>\"].</p>"
         }
       ]
     },
@@ -6921,7 +6918,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①②\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#bytelengthqueuingstrategy-highwatermark\" id=\"ref-for-bytelengthqueuingstrategy-highwatermark①\">[[highWaterMark]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①①\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#bytelengthqueuingstrategy-highwatermark\" id=\"ref-for-bytelengthqueuingstrategy-highwatermark①\">[[highWaterMark]]</a>.</p>"
         }
       ]
     },
@@ -6932,7 +6929,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①③\">this</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#byte-length-queuing-strategy-size-function\" id=\"ref-for-byte-length-queuing-strategy-size-function①\">byte length queuing strategy size function</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①②\">this</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#byte-length-queuing-strategy-size-function\" id=\"ref-for-byte-length-queuing-strategy-size-function①\">byte length queuing strategy size function</a>.</p>"
         }
       ]
     },
@@ -6966,7 +6963,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#countqueuingstrategy-highwatermark\" id=\"ref-for-countqueuingstrategy-highwatermark\">[[highWaterMark]]</a> to\n  <var>init</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-queuingstrategyinit-highwatermark\" id=\"ref-for-dom-queuingstrategyinit-highwatermark③\">highWaterMark</a></code>\"].</p>"
+          "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①③\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#countqueuingstrategy-highwatermark\" id=\"ref-for-countqueuingstrategy-highwatermark\">[[highWaterMark]]</a> to\n  <var>init</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#dom-queuingstrategyinit-highwatermark\" id=\"ref-for-dom-queuingstrategyinit-highwatermark③\">highWaterMark</a></code>\"].</p>"
         }
       ]
     },
@@ -6977,7 +6974,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①⑤\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#countqueuingstrategy-highwatermark\" id=\"ref-for-countqueuingstrategy-highwatermark①\">[[highWaterMark]]</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①④\">this</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#countqueuingstrategy-highwatermark\" id=\"ref-for-countqueuingstrategy-highwatermark①\">[[highWaterMark]]</a>.</p>"
         }
       ]
     },
@@ -6988,7 +6985,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①⑥\">this</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#count-queuing-strategy-size-function\" id=\"ref-for-count-queuing-strategy-size-function①\">count queuing strategy size function</a>.</p>"
+          "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①⑤\">this</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#count-queuing-strategy-size-function\" id=\"ref-for-count-queuing-strategy-size-function①\">count queuing strategy size function</a>.</p>"
         }
       ]
     },
@@ -7322,7 +7319,7 @@
           "html": "<p>Let <var>controller</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new②①\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#writablestreamdefaultcontroller\" id=\"ref-for-writablestreamdefaultcontroller①⑤\">WritableStreamDefaultController</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>backpressurePromise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑥\">a new promise</a>.</p>"
+          "html": "<p>Let <var>backpressurePromise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑨\">a new promise</a>.</p>"
         },
         {
           "html": "Add a handler for <var>port</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/indices.html#event-message\" id=\"ref-for-event-message①\">message</a></code> event with the following steps:",
@@ -7420,7 +7417,7 @@
               "rationale": "set",
               "steps": [
                 {
-                  "html": "<p>Set <var>backpressurePromise</var> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑦\">a new promise</a>.</p>"
+                  "html": "<p>Set <var>backpressurePromise</var> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise②⓪\">a new promise</a>.</p>"
                 },
                 {
                   "html": "<p>Let <var>result</var> be <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#abstract-opdef-packandpostmessagehandlingerror\" id=\"ref-for-abstract-opdef-packandpostmessagehandlingerror①\">PackAndPostMessageHandlingError</a>(<var>port</var>, \"<code>chunk</code>\", <var>chunk</var>).</p>"
