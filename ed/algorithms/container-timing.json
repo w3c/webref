@@ -14,11 +14,11 @@
       ]
     },
     {
-      "html": "Right after the step that runs <a data-link-type=\"dfn\" href=\"https://w3c.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">report element timing</a>, we add the following steps:",
+      "html": "Right after the step that runs <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#report-largest-contentful-paint\" id=\"ref-for-report-largest-contentful-paint\">report largest contentful paint</a>, we add the following steps:",
       "rationale": "for",
       "steps": [
         {
-          "html": "<p>For each element painted in this rendering update, run <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#handle-element-painted-for-container-timing\" id=\"ref-for-handle-element-painted-for-container-timing\">handle element painted for container timing</a> given <var>document</var>, <var>paintTimingInfo</var>, the element, its intersection rectangle, and its <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record\">pending image record</a>, or null if it painted text.</p>"
+          "html": "<p>For each <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#contentful\" id=\"ref-for-contentful\">contentful</a> element that painted in this rendering update, and for each image, text or other contentful content of the element that painted, run <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#handle-element-painted-for-container-timing\" id=\"ref-for-handle-element-painted-for-container-timing\">handle element painted for container timing</a> given <var>document</var>, <var>paintTimingInfo</var>, the element, its intersection rectangle, the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record\">pending image record</a> of the image, or null if the content is not an image, and true if the content is an image whose <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record①\">pending image record</a> is in <var>paintedImages</var> or the text of an element in <var>paintedTextNodes</var>, and false otherwise.</p>"
         },
         {
           "html": "<p>Run <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#dfn-emit-container-timing-entries\" id=\"ref-for-dfn-emit-container-timing-entries\">emit container timing entries</a> given <var>document</var>.</p>"
@@ -97,7 +97,7 @@
     {
       "name": "handle element painted for container timing",
       "href": "https://w3c.github.io/container-timing/#handle-element-painted-for-container-timing",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-element-painted-for-container-timing\">handle element painted for container timing</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①④\">HTMLElement</a></code> <var>element</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly\">DOMRectReadOnly</a></code> <var>intersectionRect</var>, and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record②\">pending image record</a> or null <var>imageRecord</var> (null when <var>element</var> painted text), perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"handle-element-painted-for-container-timing\">handle element painted for container timing</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②\">Document</a></code> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element③\">Element</a></code> <var>element</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly\">DOMRectReadOnly</a></code> <var>intersectionRect</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record③\">pending image record</a> or null <var>imageRecord</var> (null when <var>element</var> did not paint an image), and a boolean <var>isLargestContentfulPaintCandidate</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -116,7 +116,7 @@
           "html": "<p>Let <var>enclosingRect</var> be the smallest enclosing rectangle of <var>intersectionRect</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#update-the-container-timing-record\" id=\"ref-for-update-the-container-timing-record\">Update the Container Timing Record</a> <var>record</var> given <var>document</var>, <var>containerRoot</var>, <var>element</var>, <var>enclosingRect</var>, <var>imageRecord</var>, and <var>paintTimingInfo</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#update-the-container-timing-record\" id=\"ref-for-update-the-container-timing-record\">Update the Container Timing Record</a> <var>record</var> given <var>document</var>, <var>containerRoot</var>, <var>element</var>, <var>enclosingRect</var>, <var>imageRecord</var>, <var>isLargestContentfulPaintCandidate</var>, and <var>paintTimingInfo</var>.</p>"
         },
         {
           "html": "<p>Mark the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document③\">Document</a></code> as having pending container timing changes.</p>"
@@ -176,7 +176,7 @@
     {
       "name": "get the parent container root element",
       "href": "https://w3c.github.io/container-timing/#get-the-parent-container-root-element",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-parent-container-root-element\">get the parent container root element</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑤\">HTMLElement</a></code> <var>element</var>, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-parent-container-root-element\">get the parent container root element</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①④\">HTMLElement</a></code> <var>element</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -193,17 +193,17 @@
     {
       "name": "get the container root element",
       "href": "https://w3c.github.io/container-timing/#get-the-container-root-element",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-container-root-element\">get the container root element</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑥\">HTMLElement</a></code> <var>element</var>, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"get-the-container-root-element\">get the container root element</dfn> given an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element④\">Element</a></code> <var>element</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>If <var>element</var> is null, return null.</p>"
         },
         {
-          "html": "<p>If <var>element</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/container-timing/#dom-htmlelement-containertiming\" id=\"ref-for-dom-htmlelement-containertiming①②\">containerTiming</a></code> content attribute is present, return <var>element</var>.</p>"
+          "html": "<p>If <var>element</var> is an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑤\">HTMLElement</a></code> and its <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/container-timing/#dom-htmlelement-containertiming\" id=\"ref-for-dom-htmlelement-containertiming①②\">containerTiming</a></code> content attribute is present, return <var>element</var>.</p>"
         },
         {
-          "html": "<p>If <var>element</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/container-timing/#dom-htmlelement-containertimingignore\" id=\"ref-for-dom-htmlelement-containertimingignore④\">containerTimingIgnore</a></code> content attribute is present, return null.</p>"
+          "html": "<p>If <var>element</var> is an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑥\">HTMLElement</a></code> and its <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/container-timing/#dom-htmlelement-containertimingignore\" id=\"ref-for-dom-htmlelement-containertimingignore④\">containerTimingIgnore</a></code> content attribute is present, return null.</p>"
         },
         {
           "html": "<p>If <var>element</var>’s parentElement is not null, return the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#get-the-container-root-element\" id=\"ref-for-get-the-container-root-element②\">get the container root element</a> given <var>element</var>’s parentElement.</p>"
@@ -216,7 +216,7 @@
     {
       "name": "update the container timing record",
       "href": "https://w3c.github.io/container-timing/#update-the-container-timing-record",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-container-timing-record\">update the Container Timing Record</dfn> <var>record</var> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑥\">Document</a></code> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root\" id=\"ref-for-container-root①⑧\">container root</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑦\">HTMLElement</a></code> <var>containerRoot</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑧\">HTMLElement</a></code> <var>element</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly①\">DOMRectReadOnly</a></code> <var>enclosingRect</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record③\">pending image record</a> or null <var>imageRecord</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info④\">paint timing info</a> <var>paintTimingInfo</var>, and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/largest-contentful-paint/#largestcontentfulpaint\" id=\"ref-for-largestcontentfulpaint④\">LargestContentfulPaint</a></code> <var>largestContentfulPaint</var> (default null), perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-container-timing-record\">update the Container Timing Record</dfn> <var>record</var> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑥\">Document</a></code> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root\" id=\"ref-for-container-root②⓪\">container root</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑦\">HTMLElement</a></code> <var>containerRoot</var>, an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#element\" id=\"ref-for-element⑥\">Element</a></code> <var>element</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly①\">DOMRectReadOnly</a></code> <var>enclosingRect</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#pending-image-record\" id=\"ref-for-pending-image-record④\">pending image record</a> or null <var>imageRecord</var>, a boolean <var>isLargestContentfulPaintCandidate</var>, a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info④\">paint timing info</a> <var>paintTimingInfo</var>, and an optional <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/largest-contentful-paint/#largestcontentfulpaint\" id=\"ref-for-largestcontentfulpaint④\">LargestContentfulPaint</a></code> <var>largestContentfulPaint</var> (default null), perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -224,13 +224,22 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>paintedImages</var> be « <var>imageRecord</var> » if <var>imageRecord</var> is not null, and « » otherwise.</p>"
+              "html": "<p>Let <var>newCandidate</var> be null.</p>"
             },
             {
-              "html": "<p>Let <var>paintedTextNodes</var> be « <var>element</var> » if <var>imageRecord</var> is null, and « » otherwise.</p>"
-            },
-            {
-              "html": "<p>Let <var>newCandidate</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#compute-a-new-largest-contentful-paint-candidate\" id=\"ref-for-compute-a-new-largest-contentful-paint-candidate\">computing a new largest contentful paint candidate</a> given <var>document</var>, <var>paintedImages</var>, <var>paintedTextNodes</var>, and <var>record</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-timing-record-largestcontentfulpaintcandidate\" id=\"ref-for-container-timing-record-largestcontentfulpaintcandidate\">largestContentfulPaintCandidate</a>.</p>"
+              "html": "If <var>isLargestContentfulPaintCandidate</var> is true:",
+              "rationale": "let",
+              "steps": [
+                {
+                  "html": "<p>Let <var>paintedImages</var> be « <var>imageRecord</var> » if <var>imageRecord</var> is not null, and « » otherwise.</p>"
+                },
+                {
+                  "html": "<p>Let <var>paintedTextNodes</var> be « <var>element</var> » if <var>imageRecord</var> is null, and « » otherwise.</p>"
+                },
+                {
+                  "html": "<p>Set <var>newCandidate</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/largest-contentful-paint/#compute-a-new-largest-contentful-paint-candidate\" id=\"ref-for-compute-a-new-largest-contentful-paint-candidate\">computing a new largest contentful paint candidate</a> given <var>document</var>, <var>paintedImages</var>, <var>paintedTextNodes</var>, and <var>record</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-timing-record-largestcontentfulpaintcandidate\" id=\"ref-for-container-timing-record-largestcontentfulpaintcandidate\">largestContentfulPaintCandidate</a>.</p>"
+                }
+              ]
             },
             {
               "html": "If <var>newCandidate</var> is not null:",
@@ -304,14 +313,14 @@
           "html": "<p>Let <var>parentRecord</var> be the entry in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root-records-map\" id=\"ref-for-container-root-records-map⑧\">container root records map</a> for <var>parentContainerRoot</var>. If no such entry exists, set <var>parentRecord</var> to the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#create-a-container-timing-record\" id=\"ref-for-create-a-container-timing-record①\">create a Container Timing Record</a> given <var>document</var>, <var>paintTimingInfo</var> and the value of <var>parentContainerRoot</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/container-timing/#dom-htmlelement-containertiming\" id=\"ref-for-dom-htmlelement-containertiming①③\">containerTiming</a></code> content attribute; then add (<var>parentContainerRoot</var> → <var>parentRecord</var>) to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root-records-map\" id=\"ref-for-container-root-records-map⑨\">container root records map</a>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#update-the-container-timing-record\" id=\"ref-for-update-the-container-timing-record①\">Update the Container Timing Record</a> <var>parentRecord</var> given <var>document</var>, <var>parentContainerRoot</var>, <var>element</var>, <var>enclosingRect</var>, <var>imageRecord</var>, <var>paintTimingInfo</var>, and <var>largestContentfulPaint</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#update-the-container-timing-record\" id=\"ref-for-update-the-container-timing-record①\">Update the Container Timing Record</a> <var>parentRecord</var> given <var>document</var>, <var>parentContainerRoot</var>, <var>element</var>, <var>enclosingRect</var>, <var>imageRecord</var>, <var>isLargestContentfulPaintCandidate</var>, <var>paintTimingInfo</var>, and <var>largestContentfulPaint</var>.</p>"
         }
       ]
     },
     {
       "name": "create a container timing entry",
       "href": "https://w3c.github.io/container-timing/#create-a-container-timing-entry",
-      "html": "In order to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-container-timing-entry\">create a Container Timing entry</dfn> given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-timing-record-container-timing-record\" id=\"ref-for-container-timing-record-container-timing-record⑧\">Container Timing Record</a> <var>record</var> and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root\" id=\"ref-for-container-root②②\">container root</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑨\">HTMLElement</a></code> <var>containerRoot</var>, the user agent must perform the following steps:",
+      "html": "In order to <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-container-timing-entry\">create a Container Timing entry</dfn> given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-timing-record-container-timing-record\" id=\"ref-for-container-timing-record-container-timing-record⑧\">Container Timing Record</a> <var>record</var> and a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#container-root\" id=\"ref-for-container-root②④\">container root</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/dom.html#htmlelement\" id=\"ref-for-htmlelement①⑧\">HTMLElement</a></code> <var>containerRoot</var>, the user agent must perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
