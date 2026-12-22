@@ -18,9 +18,6 @@
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
       },
-      "https://streams.spec.whatwg.org/": {
-        "specShortname": "streams"
-      },
       "https://w3c.github.io/element-timing/": {
         "anchors": [
           "sec-security"
@@ -48,6 +45,9 @@
       },
       "https://www.w3.org/TR/css-text-decor-4/": {
         "specShortname": "css-text-decor-4"
+      },
+      "https://www.w3.org/TR/css-transforms-1/": {
+        "specShortname": "css-transforms-1"
       },
       "https://www.w3.org/TR/css-values-4/": {
         "specShortname": "css-values-4"
@@ -111,12 +111,6 @@
         ],
         "specShortname": "dom"
       },
-      "https://drafts.csswg.org/css-color-3/": {
-        "anchors": [
-          "transparent"
-        ],
-        "specShortname": "css-color-3"
-      },
       "https://drafts.csswg.org/css-viewport/": {
         "anchors": [
           "visual-viewport"
@@ -128,7 +122,7 @@
           "concept-request",
           "request",
           "concept-response",
-          "dom-request-url"
+          "concept-request-url"
         ],
         "specShortname": "fetch"
       },
@@ -158,21 +152,8 @@
         ],
         "specShortname": "infra"
       },
-      "https://streams.spec.whatwg.org/": {
-        "anchors": [
-          "generictransformstream-transform"
-        ],
-        "specShortname": "streams"
-      },
-      "https://w3c.github.io/hr-time": {
-        "anchors": [
-          "dom-domhighrestimestamp"
-        ],
-        "specShortname": "hr-time-3"
-      },
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
-          "dom-painttimingmixin-rendertime",
           "pending-image-record",
           "pending-image-record-element",
           "pending-image-record-request",
@@ -180,17 +161,6 @@
           "set-of-owned-text-nodes"
         ],
         "specShortname": "paint-timing"
-      },
-      "https://w3c.github.io/performance-timeline/": {
-        "anchors": [
-          "supportedentrytypes-attribute",
-          "the-performanceentry-interface",
-          "dom-performanceentry-entrytype",
-          "dom-performanceentry-name",
-          "dom-performanceentry-starttime",
-          "dom-performanceentry-duration"
-        ],
-        "specShortname": "performance-timeline"
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
@@ -202,11 +172,6 @@
           "this"
         ],
         "specShortname": "webidl"
-      },
-      "https://wicg.github.io/event-timing": {
-        "anchors": [
-          "has-dispatched-input-event"
-        ]
       },
       "https://www.w3.org/TR/css-backgrounds-3/": {
         "anchors": [
@@ -223,7 +188,8 @@
       },
       "https://www.w3.org/TR/css-color-3/": {
         "anchors": [
-          "opacity"
+          "opacity",
+          "transparent-def"
         ],
         "specShortname": "css-color-3"
       },
@@ -248,6 +214,12 @@
         ],
         "specShortname": "css-text-decor-4"
       },
+      "https://www.w3.org/TR/css-transforms-1/": {
+        "anchors": [
+          "propdef-transform"
+        ],
+        "specShortname": "css-transforms-1"
+      },
       "https://www.w3.org/TR/css-values-4/": {
         "anchors": [
           "number"
@@ -259,6 +231,12 @@
           "eventdef-document-scroll"
         ],
         "specShortname": "cssom-view-1"
+      },
+      "https://www.w3.org/TR/event-timing/": {
+        "anchors": [
+          "has-dispatched-input-event"
+        ],
+        "specShortname": "event-timing"
       },
       "https://www.w3.org/TR/fill-stroke-3/": {
         "anchors": [
@@ -275,10 +253,17 @@
         ],
         "specShortname": "geometry-1"
       },
+      "https://www.w3.org/TR/hr-time-3/": {
+        "anchors": [
+          "typedefdef-domhighrestimestamp"
+        ],
+        "specShortname": "hr-time-3"
+      },
       "https://www.w3.org/TR/paint-timing/": {
         "anchors": [
           "timing-eligible",
           "painttimingmixin",
+          "dom-painttimingmixin-rendertime",
           "exposed-for-paint-timing",
           "paint-timing-info",
           "mark-paint-timing",
@@ -288,6 +273,17 @@
           "dom-painttimingmixin-presentationtime"
         ],
         "specShortname": "paint-timing"
+      },
+      "https://www.w3.org/TR/performance-timeline/": {
+        "anchors": [
+          "dom-performanceobserver-supportedentrytypes",
+          "dom-performanceentry",
+          "dom-performanceentry-entrytype",
+          "dom-performanceentry-name",
+          "dom-performanceentry-starttime",
+          "dom-performanceentry-duration"
+        ],
+        "specShortname": "performance-timeline"
       }
     }
   }
