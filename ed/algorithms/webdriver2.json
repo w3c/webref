@@ -265,7 +265,7 @@
               "html": "<p>If <var>required capabilities</var> is <a href=\"https://w3c.github.io/webdriver/#dfn-undefined\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-undefined-3\">undefined</a>,\n    set the value to an empty JSON <a href=\"https://w3c.github.io/webdriver/#dfn-object\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-object-14\">Object</a>.\n\n   </p>"
             },
             {
-              "html": "<p>Let <var>required capabilities</var> be the result\n    of <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-1\">trying</a> to <a href=\"https://w3c.github.io/webdriver/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-1\">validate capabilities</a> with\n    arguments <var>required capabilities</var> and <var>flag</var>.\n  </p>"
+              "html": "<p>Let <var>required capabilities</var> be the result\n    of <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-1\">trying</a> to <a href=\"https://w3c.github.io/webdriver/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-1\">validate capabilities</a> with\n    argument <var>required capabilities</var>.\n  </p>"
             }
           ]
         },
@@ -289,7 +289,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>validated capabilities</var> be the result\n    of <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-2\">trying</a> to <a href=\"https://w3c.github.io/webdriver/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-2\">validate capabilities</a> with arguments\n    <var>first match capabilities</var> and <var>flags</var>.\n\n   </p>"
+              "html": "<p>Let <var>validated capabilities</var> be the result\n    of <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-2\">trying</a> to <a href=\"https://w3c.github.io/webdriver/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-2\">validate capabilities</a> with argument\n    <var>first match capabilities</var>.\n\n   </p>"
             },
             {
               "html": "<p>Append <var>validated capabilities</var> to\n    <var>validated first match capabilities</var>.\n  </p>"
@@ -316,7 +316,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>matched capabilities</var> be the result of\n     <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-4\">trying</a> to <a data-lt=\"matching capabilities\" href=\"https://w3c.github.io/webdriver/#dfn-matching-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-matching-capabilities-1\">match\n     capabilities</a> with <var>capabilities</var> as an\n     argument.\n\n    </p>"
+              "html": "<p>Let <var>matched capabilities</var> be the result of\n     <a href=\"https://w3c.github.io/webdriver/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-4\">trying</a> to <a data-lt=\"matching capabilities\" href=\"https://w3c.github.io/webdriver/#dfn-matching-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-matching-capabilities-1\">match\n     capabilities</a> with <var>capabilities</var> and\n     <var>flags</var>.\n\n    </p>"
             },
             {
               "html": "<p>If <var>matched capabilities</var> is not <a href=\"https://w3c.github.io/webdriver/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-4\"><code>null</code></a>,\n     return <a href=\"https://w3c.github.io/webdriver/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-6\">success</a> with data <var>matched capabilities</var>.\n  </p>"
@@ -550,7 +550,7 @@
     {
       "name": "create a session",
       "href": "https://w3c.github.io/webdriver/#dfn-create-a-session",
-      "html": "To <dfn id=\"dfn-create-a-session\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a session</dfn>, given a JSON\nObject <var>capabilites</var>, and <a href=\"https://w3c.github.io/webdriver/#dfn-session-configuration-flags\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-session-configuration-flags-4\">session configuration\nflags</a> <var>flags</var>:",
+      "html": "To <dfn id=\"dfn-create-a-session\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a session</dfn>, given a JSON\nObject <var>capabilities</var>, and <a href=\"https://w3c.github.io/webdriver/#dfn-session-configuration-flags\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-session-configuration-flags-4\">session configuration\nflags</a> <var>flags</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -579,7 +579,7 @@
           ]
         },
         {
-          "html": "<p>If <var>capabilites</var> has a property named\n  \"<code>acceptInsecureCerts</code>\", set the <a href=\"https://w3c.github.io/webdriver/#dfn-endpoint-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-endpoint-node-18\">endpoint\n  node</a>'s <a href=\"https://w3c.github.io/webdriver/#dfn-accept-insecure-tls\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-accept-insecure-tls-2\">accept insecure TLS</a> flag to the result\n  of <a href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-getting-properties-10\">getting a property</a> named\n  \"<code>acceptInsecureCerts</code>\" from <var>capabilities</var>.\n\n  </p>"
+          "html": "<p>If <var>capabilities</var> has a property named\n  \"<code>acceptInsecureCerts</code>\", set the <a href=\"https://w3c.github.io/webdriver/#dfn-endpoint-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-endpoint-node-18\">endpoint\n  node</a>'s <a href=\"https://w3c.github.io/webdriver/#dfn-accept-insecure-tls\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-accept-insecure-tls-2\">accept insecure TLS</a> flag to the result\n  of <a href=\"https://w3c.github.io/webdriver/#dfn-getting-properties\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-getting-properties-10\">getting a property</a> named\n  \"<code>acceptInsecureCerts</code>\" from <var>capabilities</var>.\n\n  </p>"
         },
         {
           "html": "<p>Let <var>user prompt handler capability</var> be the result of getting property\n  \"<code>unhandledPromptBehavior</code>\" from <var>capabilities</var>.\n\n  </p>"
@@ -594,7 +594,7 @@
           "html": "<p>Set a property on <var>capabilities</var> with the name\n   \"<code>unhandledPromptBehavior</code>\", and the value <var>serialized\n   user prompt handler</var>.\n\n  </p>"
         },
         {
-          "html": "If <var>flags</var> <var>contains</var> \"<code>http</code>\":",
+          "html": "If <var>flags</var> contains \"<code>http</code>\":",
           "rationale": "let",
           "steps": [
             {
@@ -2963,9 +2963,6 @@
                       "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-add-an-input-source\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-add-an-input-source-1\">Add an input source</a> with <var>input\n     state</var>, <var>input id</var> and <var>source</var>.\n\n     </p>"
                     },
                     {
-                      "html": "<p>Let <var>click point</var> be\n      the <var>element</var>'s <a href=\"https://w3c.github.io/webdriver/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-9\">in-view center point</a>.\n\n     </p>"
-                    },
-                    {
                       "html": "<p>Let <var>pointer move action</var> be an <a href=\"https://w3c.github.io/webdriver/#dfn-action-object\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-action-object-1\">action\n      object</a> constructed with arguments <var>input id</var>,\n      \"<code>pointer</code>\", and \"<code>pointerMove</code>\".\n\n     </p>"
                     },
                     {
@@ -4368,7 +4365,7 @@
                   "html": "<p>If <var>element</var> is null, return <a href=\"https://w3c.github.io/webdriver/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-196\">error</a> with <a href=\"https://w3c.github.io/webdriver/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-182\">error\n     code</a> <a href=\"https://w3c.github.io/webdriver/#dfn-no-such-element\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-no-such-element-9\">no such element</a>.\n\n     </p>"
                 },
                 {
-                  "html": "<p>Let <var>x element</var> and <var>y element</var> be the\n     result of calculating the <a href=\"https://w3c.github.io/webdriver/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-10\">in-view center point</a>\n     of <var>element</var>.\n\n     </p>"
+                  "html": "<p>Let <var>x element</var> and <var>y element</var> be the\n     result of calculating the <a href=\"https://w3c.github.io/webdriver/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-9\">in-view center point</a>\n     of <var>element</var>.\n\n     </p>"
                 },
                 {
                   "html": "<p>Let <var>x</var> equal <var>x element</var> +\n     <var>x offset</var>, and <var>y</var> equal\n     <var>y element</var> + <var>y offset</var>.\n    </p>"
