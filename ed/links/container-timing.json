@@ -27,16 +27,13 @@
       "https://w3c.github.io/IntersectionObserver/": {
         "specShortname": "intersection-observer"
       },
-      "https://w3c.github.io/element-timing/": {
-        "anchors": [
-          "sec-security"
-        ],
-        "specShortname": "element-timing"
-      },
       "https://w3c.github.io/hr-time/": {
         "specShortname": "hr-time-3"
       },
       "https://w3c.github.io/largest-contentful-paint/": {
+        "anchors": [
+          "sec-security"
+        ],
         "specShortname": "largest-contentful-paint"
       },
       "https://w3c.github.io/paint-timing/": {
@@ -63,6 +60,7 @@
           "dom-event-istrusted",
           "dom-event-type",
           "concept-node-document",
+          "concept-element",
           "dom-parentnode-movebefore",
           "concept-id"
         ],
@@ -108,7 +106,12 @@
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
+          "ordered-set",
           "map-iterate",
+          "ordered-map",
+          "list-empty",
+          "map-exists",
+          "set-append",
           "list",
           "list-iterate"
         ],
@@ -140,6 +143,8 @@
           "largest-contentful-paint-candidate",
           "report-largest-contentful-paint",
           "compute-a-new-largest-contentful-paint-candidate",
+          "largest-contentful-paint-candidate-element",
+          "largest-contentful-paint-candidate-request",
           "create-a-largestcontentfulpaint-entry",
           "dom-largestcontentfulpaint-url"
         ],
