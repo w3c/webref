@@ -232,7 +232,7 @@
           "html": "<p>Let <var>parsed header</var> be the result of executing <a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-header-list-get-structured-header\" id=\"ref-for-concept-header-list-get-structured-header\">get a structured\nfield value</a> given <var>header name</var> and \"dictionary\" from <var>response</var>’s\n<a data-link-type=\"dfn\" href=\"https://fetch.spec.whatwg.org/#concept-response-header-list\" id=\"ref-for-concept-response-header-list\">header list</a>.</p>"
         },
         {
-          "html": "<p>If <var>parsed header</var> is null, return an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑦\">ordered map</a>.</p>"
+          "html": "<p>If <var>parsed header</var> is null, set <var>parsed header</var> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map⑦\">ordered map</a>.</p>"
         },
         {
           "html": "<p>Let <var>policy</var> be the result of executing <a data-link-type=\"abstract-op\" href=\"https://w3c.github.io/webappsec-permissions-policy/#construct-policy\" id=\"ref-for-construct-policy\">Construct policy from\ndictionary and origin</a> on <var>parsed header</var> and <var>origin</var>.</p>"
@@ -264,27 +264,27 @@
               "html": "<p>Let <var>feature</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②①\">policy-controlled feature</a> identified by\n<var>feature-name</var>.</p>"
             },
             {
-              "html": "<p>If <var>params</var>[\"report-to\"] exists, and is a <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc8941#token\" id=\"ref-for-token⑤\">token</a>, then set\n<var>reporting-config</var>[<var>feature</var>] to <var>params</var>[\"report-to\"].</p>"
+              "html": "<p>If <var>params</var>[\"report-to\"] exists, and is a <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc9651#token\" id=\"ref-for-token⑤\">token</a>, then set\n<var>reporting-config</var>[<var>feature</var>] to <var>params</var>[\"report-to\"].</p>"
             },
             {
               "html": "<p>Let <var>allowlist</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#allowlist\" id=\"ref-for-allowlist①⑦\">allowlist</a>.</p>"
             },
             {
-              "html": "<p>If <var>value</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc8941#token\" id=\"ref-for-token⑥\">token</a> <code>*</code>, or if <var>value</var> is a list which contains\nthe <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc8941#token\" id=\"ref-for-token⑦\">token</a> <code>*</code>, set <var>allowlist</var> to <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#the-special-value\" id=\"ref-for-the-special-value①\">the special value\n<code>*</code></a>.</p>"
+              "html": "<p>If <var>value</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc9651#token\" id=\"ref-for-token⑥\">token</a> <code>*</code>, or if <var>value</var> is a list which contains\nthe <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc9651#token\" id=\"ref-for-token⑦\">token</a> <code>*</code>, set <var>allowlist</var> to <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#the-special-value\" id=\"ref-for-the-special-value①\">the special value\n<code>*</code></a>.</p>"
             },
             {
               "html": "Otherwise:",
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>value</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc8941#token\" id=\"ref-for-token⑧\">token</a> <code>self</code>, let <var>allowlist</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#self-origin\" id=\"ref-for-self-origin②\">self-origin</a> be <var>origin</var>.</p>"
+                  "html": "<p>If <var>value</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc9651#token\" id=\"ref-for-token⑧\">token</a> <code>self</code>, let <var>allowlist</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#self-origin\" id=\"ref-for-self-origin②\">self-origin</a> be <var>origin</var>.</p>"
                 },
                 {
                   "html": "Otherwise if <var>value</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list\">list</a>, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">for each</a>\n <var>element</var> in <var>value</var>:",
                   "rationale": "if",
                   "steps": [
                     {
-                      "html": "<p>If <var>element</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc8941#token\" id=\"ref-for-token⑨\">token</a> <code>self</code>, let <var>allowlist</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#self-origin\" id=\"ref-for-self-origin③\">self-origin</a> be <var>origin</var>.</p>"
+                      "html": "<p>If <var>element</var> is the <a data-link-type=\"dfn\" href=\"https://datatracker.ietf.org/doc/html/rfc9651#token\" id=\"ref-for-token⑨\">token</a> <code>self</code>, let <var>allowlist</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#self-origin\" id=\"ref-for-self-origin③\">self-origin</a> be <var>origin</var>.</p>"
                     },
                     {
                       "html": "<p>If <var>element</var> is a valid <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-source-expression\" id=\"ref-for-permissions-source-expression④\">permissions-source-expression</a>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">append</a> <var>element</var> to <var>allowlist</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#expressions\" id=\"ref-for-expressions②\">expressions</a>.</p>"
@@ -299,7 +299,7 @@
           ]
         },
         {
-          "html": "<p>Return «<var>declarations</var>, <var>reporting-config</var>».</p>"
+          "html": "<p>Return a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy\" id=\"ref-for-declared-policy④\">declared policy</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations③\">declarations</a>\n <var>declarations</var> and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration②\">reporting configuration</a> <var>reporting-config</var>.</p>"
         }
       ]
     },
@@ -455,7 +455,10 @@
           ]
         },
         {
-          "html": "<p>Let <var>policy</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy\" id=\"ref-for-permissions-policy⑨\">permissions policy</a>, with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑤\">inherited policy</a> <var>inherited policy</var> and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑤\">declared policy</a> «[], []».</p>"
+          "html": "<p>Let <var>declared policy</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy\" id=\"ref-for-declared-policy⑤\">declared policy</a> whose\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations④\">declarations</a> and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration③\">reporting configuration</a>\n are both new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①③\">ordered maps</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>policy</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy\" id=\"ref-for-permissions-policy⑨\">permissions policy</a> with\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑤\">inherited policy</a> <var>inherited policy</var> and\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑤\">declared policy</a> <var>declared policy</var>.</p>"
         },
         {
           "html": "<p>Return <var>policy</var>.</p>"
@@ -474,16 +477,16 @@
           "html": "<p>Let <var>d</var> be the result of running <a data-link-type=\"abstract-op\" href=\"https://w3c.github.io/webappsec-permissions-policy/#process-response-policy\" id=\"ref-for-process-response-policy\">Process response\npolicy</a> given <var>response</var>, <var>origin</var> and <var>report-only</var>.</p>"
         },
         {
-          "html": "For each <var>feature</var> → <var>allowlist</var> of <var>d</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations③\">declarations</a>:",
+          "html": "For each <var>feature</var> → <var>allowlist</var> of <var>d</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑤\">declarations</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑥\">inherited\n policy</a>[<var>feature</var>] is true, then set <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑥\">declared policy</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations④\">declarations</a>[<var>feature</var>] to <var>allowlist</var>.</p>"
+              "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑥\">inherited policy</a>[<var>feature</var>]\n is \"<code>Enabled</code>\", then set <var>policy</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑥\">declared policy</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑥\">declarations</a>[<var>feature</var>] to <var>allowlist</var>.</p>"
             }
           ]
         },
         {
-          "html": "<p>Set <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑦\">declared\n policy</a>[<var>feature</var>]'s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration②\">reporting configuration</a> to\n <var>d</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration③\">reporting configuration</a>.</p>"
+          "html": "<p>Set <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑦\">declared policy</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration④\">reporting configuration</a> to\n <var>d</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration⑤\">reporting configuration</a>.</p>"
         },
         {
           "html": "<p>Return <var>policy</var>.</p>"
@@ -492,7 +495,7 @@
     },
     {
       "name": "define-inherited-policy-in-container",
-      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑤\">feature</a> (<var>feature</var>), null or a <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable-container\" id=\"ref-for-navigable-container④\">navigable container</a>\n    (<var>container</var>), an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document-origin\" id=\"ref-for-concept-document-origin②\">origin</a> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①⑧\">Document</a></code> in\n    that container (<var>origin</var>), and an optional boolean (<var>report-only</var>), with\n    a default value of False, this algorithm returns the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#inherited-policy-for-a-feature\" id=\"ref-for-inherited-policy-for-a-feature\">inherited policy value</a> for <var>feature</var>.",
+      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑤\">feature</a> (<var>feature</var>), null or a <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable-container\" id=\"ref-for-navigable-container④\">navigable container</a>\n    (<var>container</var>), an <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document-origin\" id=\"ref-for-concept-document-origin②\">origin</a> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①⑨\">Document</a></code> in\n    that container (<var>origin</var>), and an optional boolean (<var>report-only</var>), with\n    a default value of False, this algorithm returns the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#inherited-policy-for-a-feature\" id=\"ref-for-inherited-policy-for-a-feature\">inherited policy value</a> for <var>feature</var>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -532,7 +535,7 @@
     },
     {
       "name": "get-feature-value-for-origin",
-      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑥\">feature</a> (<var>feature</var>), a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①⑨\">Document</a></code> object\n    (<var>document</var>), an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①②\">origin</a> (<var>origin</var>), and a boolean (<var>report-only</var>),\n    this algorithm returns \"<code>Disabled</code>\" if <var>feature</var> should be\n    considered disabled, and \"<code>Enabled</code>\" otherwise.",
+      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑥\">feature</a> (<var>feature</var>), a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②⓪\">Document</a></code> object\n    (<var>document</var>), an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①②\">origin</a> (<var>origin</var>), and a boolean (<var>report-only</var>),\n    this algorithm returns \"<code>Disabled</code>\" if <var>feature</var> should be\n    considered disabled, and \"<code>Enabled</code>\" otherwise.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -542,11 +545,14 @@
           "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑦\">inherited policy</a> for\n <var>feature</var> is \"<code>Disabled</code>\", return \"<code>Disabled</code>\".</p>"
         },
         {
-          "html": "If <var>feature</var> is present in <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑧\">declared\n policy</a>:",
+          "html": "<p>Let <var>declarations</var> be <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑧\">declared policy</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑦\">declarations</a>.</p>"
+        },
+        {
+          "html": "If <var>declarations</var>[<var>feature</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists③\">exists</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑨\">declared\n policy</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑤\">declarations</a>[<var>feature</var>]\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#matches\" id=\"ref-for-matches①\">matches</a> <var>origin</var>, then return \"<code>Enabled</code>\".</p>"
+              "html": "<p>If <var>declarations</var>[<var>feature</var>] <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#matches\" id=\"ref-for-matches①\">matches</a> <var>origin</var>,\n then return \"<code>Enabled</code>\".</p>"
             },
             {
               "html": "<p>Otherwise return \"<code>Disabled</code>\".</p>"
@@ -567,11 +573,14 @@
           "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-inherited-policy\" id=\"ref-for-permissions-policy-inherited-policy⑧\">inherited policy</a> for\n <var>feature</var> is \"<code>Disabled</code>\", return \"<code>Disabled</code>\".</p>"
         },
         {
-          "html": "If <var>feature</var> is present in <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy①⓪\">declared policy</a>:",
+          "html": "<p>Let <var>declarations</var> be <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy⑨\">declared policy</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑧\">declarations</a>.</p>"
+        },
+        {
+          "html": "If <var>declarations</var>[<var>feature</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists④\">exists</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy①①\">declared\n policy</a>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-declarations\" id=\"ref-for-declared-policy-declarations⑥\">declarations</a>[<var>feature</var>]\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#matches\" id=\"ref-for-matches②\">matches</a> <var>origin</var>, then return \"<code>Enabled</code>\".</p>"
+              "html": "<p>If <var>declarations</var>[<var>feature</var>] <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#matches\" id=\"ref-for-matches②\">matches</a> <var>origin</var>,\n then return \"<code>Enabled</code>\".</p>"
             },
             {
               "html": "<p>Otherwise return \"<code>Disabled</code>\".</p>"
@@ -591,7 +600,7 @@
     },
     {
       "name": "is-feature-enabled",
-      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑧\">feature</a> (<var>feature</var>), a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②⓪\">Document</a></code> object\n    (<var>document</var>), an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①⑤\">origin</a> (<var>origin</var>), and an optional boolean (<var>report</var>),\n    with a default value of True, this algorithm returns \"<code>Disabled</code>\"\n    if <var>feature</var> should be considered disabled, and \"<code>Enabled</code>\"\n    otherwise. If <var>report</var> is True, then it will also <a data-link-type=\"dfn\" href=\"https://w3c.github.io/reporting/#generate-and-queue-a-report\" id=\"ref-for-generate-and-queue-a-report\">generate and queue a report</a> if the feature is not enabled in either <var>document</var>’s\n    <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-permissions-policy\" id=\"ref-for-concept-document-permissions-policy①\">permissions policy</a> or <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#document-report-only-permissions-policy\" id=\"ref-for-document-report-only-permissions-policy①\">report-only permissions policy</a>.",
+      "html": "Given a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②⑧\">feature</a> (<var>feature</var>), a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document②①\">Document</a></code> object\n    (<var>document</var>), an <a data-link-type=\"dfn\" href=\"https://url.spec.whatwg.org/#concept-url-origin\" id=\"ref-for-concept-url-origin①⑤\">origin</a> (<var>origin</var>), and an optional boolean (<var>report</var>),\n    with a default value of True, this algorithm returns \"<code>Disabled</code>\"\n    if <var>feature</var> should be considered disabled, and \"<code>Enabled</code>\"\n    otherwise. If <var>report</var> is True, then it will also <a data-link-type=\"dfn\" href=\"https://w3c.github.io/reporting/#generate-and-queue-a-report\" id=\"ref-for-generate-and-queue-a-report\">generate and queue a report</a> if the feature is not enabled in either <var>document</var>’s\n    <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/dom.html#concept-document-permissions-policy\" id=\"ref-for-concept-document-permissions-policy①\">permissions policy</a> or <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#document-report-only-permissions-policy\" id=\"ref-for-document-report-only-permissions-policy①\">report-only permissions policy</a>.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -650,7 +659,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>config</var> be <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy①②\">declared policy</a>’s\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration④\">reporting configuration</a>.</p>"
+          "html": "<p>Let <var>config</var> be <var>policy</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#permissions-policy-declared-policy\" id=\"ref-for-permissions-policy-declared-policy①⓪\">declared policy</a>’s\n  <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#declared-policy-reporting-configuration\" id=\"ref-for-declared-policy-reporting-configuration⑥\">reporting configuration</a>.</p>"
         },
         {
           "html": "<p>If <var>config</var>[<var>feature</var>] exists, return <var>config</var>[<var>feature</var>].</p>"
