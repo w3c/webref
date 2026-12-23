@@ -4647,7 +4647,7 @@
           "html": "<p>\nIf <var>origin</var> is <a href=\"https://w3c.github.io/webdriver/#dfn-undefined\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-undefined-33\">undefined</a> let\n<var>origin</var> equal \"<code>viewport</code>\".\n\n</p>"
         },
         {
-          "html": "<p>\nIf <var>origin</var> is not equal to \"<code>viewport</code>\",\nor <var>actions options</var>' <a href=\"https://w3c.github.io/webdriver/#dfn-is-element-origin\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-is-element-origin-4\">is element origin</a> steps given\n<var>origin</var> return false, return <a href=\"https://w3c.github.io/webdriver/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-217\">error</a> with\n<a href=\"https://w3c.github.io/webdriver/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-197\">error code</a> <a href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-invalid-argument-74\">invalid argument</a>.\n\n</p>"
+          "html": "<p>\nIf <var>origin</var> is not equal to \"<code>viewport</code>\"\nand <var>actions options</var>' <a href=\"https://w3c.github.io/webdriver/#dfn-is-element-origin\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-is-element-origin-4\">is element origin</a> steps given\n<var>origin</var> return false, return <a href=\"https://w3c.github.io/webdriver/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-217\">error</a> with\n<a href=\"https://w3c.github.io/webdriver/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-197\">error code</a> <a href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-invalid-argument-74\">invalid argument</a>.\n\n</p>"
         },
         {
           "html": "<p>\nSet the <code>origin</code> property of <var>action</var>\nto <var>origin</var>.\n\n</p>"
@@ -5560,7 +5560,7 @@
           "html": "<p>If <var>duration</var> is greater than 0 and inside any\n  implementation-defined bounds, <a href=\"https://w3c.github.io/webdriver/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-4\">asynchronously wait</a> for an\n  implementation defined amount of time to pass.\n\n  </p>"
         },
         {
-          "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-1\">Perform a scroll</a> with arguments\n  <var>global key state</var>, <var>duration</var>,\n  <var>x</var>, <var>y</var>, <var>delta x</var>, <var>delta y</var>,\n  <var>0</var>, <var>0</var>.\n\n </p>"
+          "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-1\">Perform a scroll</a> with arguments\n  <var>browsing context</var>, <var>global key state</var>, <var>duration</var>,\n  <var>x</var>, <var>y</var>, <var>delta x</var>, <var>delta y</var>,\n  <var>0</var>, <var>0</var>.\n\n </p>"
         },
         {
           "html": "<p>Return <a href=\"https://w3c.github.io/webdriver/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-116\">success</a> with data <a href=\"https://w3c.github.io/webdriver/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-74\"><code>null</code></a>.\n</p>"
@@ -5570,7 +5570,7 @@
     {
       "name": "perform a scroll",
       "href": "https://w3c.github.io/webdriver/#dfn-perform-a-scroll",
-      "html": "To <dfn id=\"dfn-perform-a-scroll\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a scroll</dfn> given\n <var>duration</var>, <var>x</var>, <var>y</var>,\n <var>target delta x</var>, <var>target delta y</var>,\n <var>current delta x</var> and <var>current delta y</var>:",
+      "html": "To <dfn id=\"dfn-perform-a-scroll\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a scroll</dfn> given\n <var>browsing context</var>, <var>global key state</var>,\n <var>duration</var>, <var>x</var>, <var>y</var>,\n <var>target delta x</var>, <var>target delta y</var>,\n <var>current delta x</var> and <var>current delta y</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5593,7 +5593,7 @@
               "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-8\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to wheel scroll at\n    viewport x coordinate <var>x</var>, viewport y\n    coordinate <var>y</var>, deltaX value <var>delta x</var>, deltaY\n    value <var>delta y</var>, in accordance with the requirements of\n    [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/webdriver/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>]. The generated events must\n    set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.\n\n   </p>"
             },
             {
-              "html": "<p>Let <code>current delta x</code> property\n    equal <var>delta x</var>  + <var>current delta x</var> and\n    <code>current delta y</code> property equal\n    <var>delta y</var>  + <var>current delta y</var>.\n  </p>"
+              "html": "<p>Set <var>current delta x</var> to\n    <var>current delta x</var> + <var>delta x</var> and\n    <var>current delta y</var> to\n    <var>current delta y</var> + <var>delta y</var>.\n  </p>"
             }
           ]
         },
@@ -5608,7 +5608,7 @@
               "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-5\">Asynchronously wait</a> for an implementation defined\n    amount of time to pass.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-2\">Perform a scroll</a> with arguments\n    <var>duration</var>, <var>x</var>, <var>y</var>,\n    <var>target delta x</var>, <var>target delta y</var>,\n    <var>current delta x</var>, <var>current delta y</var>.\n </p>"
+              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-2\">Perform a scroll</a> with arguments\n    <var>browsing context</var>, <var>global key state</var>,\n    <var>duration</var>, <var>x</var>, <var>y</var>,\n    <var>target delta x</var>, <var>target delta y</var>,\n    <var>current delta x</var>, <var>current delta y</var>.\n </p>"
             }
           ]
         }
