@@ -309,10 +309,10 @@
       "links": []
     },
     {
-      "id": "performanceeventtiming-render-time",
-      "href": "https://www.w3.org/TR/event-timing/#performanceeventtiming-render-time",
+      "id": "performanceeventtiming-fallback-render-time",
+      "href": "https://www.w3.org/TR/event-timing/#performanceeventtiming-fallback-render-time",
       "linkingText": [
-        "render time"
+        "fallback render time"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -459,10 +459,54 @@
       "links": []
     },
     {
-      "id": "window-entries-to-be-queued",
-      "href": "https://www.w3.org/TR/event-timing/#window-entries-to-be-queued",
+      "id": "window-active-event-timing-entries",
+      "href": "https://www.w3.org/TR/event-timing/#window-active-event-timing-entries",
       "linkingText": [
-        "entries to be queued"
+        "active Event Timing entries"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "Window"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-modifications-HTML",
+        "href": "https://www.w3.org/TR/event-timing/#sec-modifications-HTML",
+        "title": "Modifications to the HTML specification",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "window-pending-event-timing-entries",
+      "href": "https://www.w3.org/TR/event-timing/#window-pending-event-timing-entries",
+      "linkingText": [
+        "pending Event Timing entries"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "Window"
+      ],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-modifications-HTML",
+        "href": "https://www.w3.org/TR/event-timing/#sec-modifications-HTML",
+        "title": "Modifications to the HTML specification",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "window-ready-event-timing-entries",
+      "href": "https://www.w3.org/TR/event-timing/#window-ready-event-timing-entries",
+      "linkingText": [
+        "ready Event Timing entries"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -503,10 +547,10 @@
       "links": []
     },
     {
-      "id": "window-user-interaction-value",
-      "href": "https://www.w3.org/TR/event-timing/#window-user-interaction-value",
+      "id": "window-has-queued-first-input",
+      "href": "https://www.w3.org/TR/event-timing/#window-has-queued-first-input",
       "linkingText": [
-        "user interaction value"
+        "has queued first-input"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -525,10 +569,54 @@
       "links": []
     },
     {
-      "id": "window-pending-key-downs",
-      "href": "https://www.w3.org/TR/event-timing/#window-pending-key-downs",
+      "id": "window-initial-interactionid-value",
+      "href": "https://www.w3.org/TR/event-timing/#window-initial-interactionid-value",
       "linkingText": [
-        "pending key downs"
+        "initial interactionId value"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "Window"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-modifications-HTML",
+        "href": "https://www.w3.org/TR/event-timing/#sec-modifications-HTML",
+        "title": "Modifications to the HTML specification",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "window-interactionid-increment",
+      "href": "https://www.w3.org/TR/event-timing/#window-interactionid-increment",
+      "linkingText": [
+        "interactionId increment"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [
+        "Window"
+      ],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-modifications-HTML",
+        "href": "https://www.w3.org/TR/event-timing/#sec-modifications-HTML",
+        "title": "Modifications to the HTML specification",
+        "number": "3.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "window-active-pointer-interaction-map",
+      "href": "https://www.w3.org/TR/event-timing/#window-active-pointer-interaction-map",
+      "linkingText": [
+        "active pointer interaction map"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -547,10 +635,10 @@
       "links": []
     },
     {
-      "id": "window-pointer-interaction-value-map",
-      "href": "https://www.w3.org/TR/event-timing/#window-pointer-interaction-value-map",
+      "id": "window-pending-pointerdown-map",
+      "href": "https://www.w3.org/TR/event-timing/#window-pending-pointerdown-map",
       "linkingText": [
-        "pointer interaction value map"
+        "pending pointerdown map"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -569,10 +657,10 @@
       "links": []
     },
     {
-      "id": "window-pending-pointer-downs",
-      "href": "https://www.w3.org/TR/event-timing/#window-pending-pointer-downs",
+      "id": "window-active-key-interaction-map",
+      "href": "https://www.w3.org/TR/event-timing/#window-active-key-interaction-map",
       "linkingText": [
-        "pending pointer downs"
+        "active key interaction map"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -591,10 +679,10 @@
       "links": []
     },
     {
-      "id": "window-is-contextmenu-triggered",
-      "href": "https://www.w3.org/TR/event-timing/#window-is-contextmenu-triggered",
+      "id": "window-last-keydown-interactionid",
+      "href": "https://www.w3.org/TR/event-timing/#window-last-keydown-interactionid",
       "linkingText": [
-        "is contextmenu triggered"
+        "last keydown interactionId"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -613,10 +701,10 @@
       "links": []
     },
     {
-      "id": "window-eventcounts",
-      "href": "https://www.w3.org/TR/event-timing/#window-eventcounts",
+      "id": "window-event-counts",
+      "href": "https://www.w3.org/TR/event-timing/#window-event-counts",
       "linkingText": [
-        "eventCounts"
+        "event counts"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -635,17 +723,17 @@
       "links": []
     },
     {
-      "id": "window-interactioncount",
-      "href": "https://www.w3.org/TR/event-timing/#window-interactioncount",
+      "id": "window-interaction-count",
+      "href": "https://www.w3.org/TR/event-timing/#window-interaction-count",
       "linkingText": [
-        "interactionCount"
+        "interaction count"
       ],
       "localLinkingText": [],
       "type": "dfn",
       "for": [
         "Window"
       ],
-      "access": "private",
+      "access": "public",
       "informative": false,
       "heading": {
         "id": "sec-modifications-HTML",
@@ -679,10 +767,110 @@
       "links": []
     },
     {
-      "id": "increase-interaction-count",
-      "href": "https://www.w3.org/TR/event-timing/#increase-interaction-count",
+      "id": "initialize-and-record-event-timing-processing-start",
+      "href": "https://www.w3.org/TR/event-timing/#initialize-and-record-event-timing-processing-start",
       "linkingText": [
-        "increase interaction count"
+        "initialize and record event timing processing start"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-init-event-timing",
+        "href": "https://www.w3.org/TR/event-timing/#sec-init-event-timing",
+        "title": "Initialize and record event timing processing start",
+        "number": "4.1"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "record-event-timing-processing-end",
+      "href": "https://www.w3.org/TR/event-timing/#record-event-timing-processing-end",
+      "linkingText": [
+        "record event timing processing end"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-record-processing-end",
+        "href": "https://www.w3.org/TR/event-timing/#sec-record-processing-end",
+        "title": "Record event timing processing end",
+        "number": "4.2"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "report-event-timing",
+      "href": "https://www.w3.org/TR/event-timing/#report-event-timing",
+      "linkingText": [
+        "report event timing"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-report-event-timing",
+        "href": "https://www.w3.org/TR/event-timing/#sec-report-event-timing",
+        "title": "Report event timing",
+        "number": "4.3"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "record-event-timing-fallback-render-time",
+      "href": "https://www.w3.org/TR/event-timing/#record-event-timing-fallback-render-time",
+      "linkingText": [
+        "record event timing fallback render time"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-record-render-time",
+        "href": "https://www.w3.org/TR/event-timing/#sec-record-render-time",
+        "title": "Record event timing fallback render time",
+        "number": "4.4"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "flush-event-timing-entries",
+      "href": "https://www.w3.org/TR/event-timing/#flush-event-timing-entries",
+      "linkingText": [
+        "flush Event Timing entries"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-flush-entries",
+        "href": "https://www.w3.org/TR/event-timing/#sec-flush-entries",
+        "title": "Flush Event Timing entries",
+        "number": "4.5"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "maybe-queue-a-first-input-entry",
+      "href": "https://www.w3.org/TR/event-timing/#maybe-queue-a-first-input-entry",
+      "linkingText": [
+        "maybe queue a first-input entry"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -690,10 +878,10 @@
       "access": "private",
       "informative": false,
       "heading": {
-        "id": "sec-increasing-interaction-count",
-        "href": "https://www.w3.org/TR/event-timing/#sec-increasing-interaction-count",
-        "title": "Increasing interaction count",
-        "number": "4.1"
+        "id": "sec-flush-entries",
+        "href": "https://www.w3.org/TR/event-timing/#sec-flush-entries",
+        "title": "Flush Event Timing entries",
+        "number": "4.5"
       },
       "definedIn": "prose",
       "links": []
@@ -710,79 +898,19 @@
       "access": "public",
       "informative": false,
       "heading": {
-        "id": "sec-computing-interactionid",
-        "href": "https://www.w3.org/TR/event-timing/#sec-computing-interactionid",
-        "title": "Computing interactionId",
-        "number": "4.2"
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
       },
       "definedIn": "prose",
       "links": []
     },
     {
-      "id": "initialize-event-timing",
-      "href": "https://www.w3.org/TR/event-timing/#initialize-event-timing",
+      "id": "compute-pointer-interactionid",
+      "href": "https://www.w3.org/TR/event-timing/#compute-pointer-interactionid",
       "linkingText": [
-        "initialize event timing"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "sec-init-event-timing",
-        "href": "https://www.w3.org/TR/event-timing/#sec-init-event-timing",
-        "title": "Initialize event timing",
-        "number": "4.3"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "finalize-event-timing",
-      "href": "https://www.w3.org/TR/event-timing/#finalize-event-timing",
-      "linkingText": [
-        "finalize event timing"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "sec-fin-event-timing",
-        "href": "https://www.w3.org/TR/event-timing/#sec-fin-event-timing",
-        "title": "Finalize event timing",
-        "number": "4.4"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "dispatch-pending-event-timing-entries",
-      "href": "https://www.w3.org/TR/event-timing/#dispatch-pending-event-timing-entries",
-      "linkingText": [
-        "dispatch pending Event Timing entries"
-      ],
-      "localLinkingText": [],
-      "type": "dfn",
-      "for": [],
-      "access": "public",
-      "informative": false,
-      "heading": {
-        "id": "sec-dispatch-pending",
-        "href": "https://www.w3.org/TR/event-timing/#sec-dispatch-pending",
-        "title": "Dispatch pending Event Timing entries",
-        "number": "4.5"
-      },
-      "definedIn": "prose",
-      "links": []
-    },
-    {
-      "id": "set-event-timing-entry-duration",
-      "href": "https://www.w3.org/TR/event-timing/#set-event-timing-entry-duration",
-      "linkingText": [
-        "set event timing entry duration"
+        "compute pointer interactionId"
       ],
       "localLinkingText": [],
       "type": "dfn",
@@ -790,10 +918,110 @@
       "access": "private",
       "informative": false,
       "heading": {
-        "id": "sec-dispatch-pending",
-        "href": "https://www.w3.org/TR/event-timing/#sec-dispatch-pending",
-        "title": "Dispatch pending Event Timing entries",
-        "number": "4.5"
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "compute-non-pointer-click-interactionid",
+      "href": "https://www.w3.org/TR/event-timing/#compute-non-pointer-click-interactionid",
+      "linkingText": [
+        "compute non-pointer click interactionId"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "compute-keyboard-interactionid",
+      "href": "https://www.w3.org/TR/event-timing/#compute-keyboard-interactionid",
+      "linkingText": [
+        "compute keyboard interactionId"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "is-a-nested-click-interaction",
+      "href": "https://www.w3.org/TR/event-timing/#is-a-nested-click-interaction",
+      "linkingText": [
+        "is a nested click interaction"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "resolve-pending-pointerdown",
+      "href": "https://www.w3.org/TR/event-timing/#resolve-pending-pointerdown",
+      "linkingText": [
+        "resolve pending pointerdown"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "private",
+      "informative": false,
+      "heading": {
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
+      },
+      "definedIn": "prose",
+      "links": []
+    },
+    {
+      "id": "get-the-next-interactionid",
+      "href": "https://www.w3.org/TR/event-timing/#get-the-next-interactionid",
+      "linkingText": [
+        "get the next interactionId"
+      ],
+      "localLinkingText": [],
+      "type": "dfn",
+      "for": [],
+      "access": "public",
+      "informative": false,
+      "heading": {
+        "id": "sec-compute-interaction-id",
+        "href": "https://www.w3.org/TR/event-timing/#sec-compute-interaction-id",
+        "title": "Compute interactionId",
+        "number": "4.6"
       },
       "definedIn": "prose",
       "links": []
@@ -813,7 +1041,7 @@
         "id": "sec-should-add-performanceeventtiming",
         "href": "https://www.w3.org/TR/event-timing/#sec-should-add-performanceeventtiming",
         "title": "Should add PerformanceEventTiming",
-        "number": "4.6"
+        "number": "4.7"
       },
       "definedIn": "prose",
       "links": []
@@ -833,7 +1061,7 @@
         "id": "sec-target-selectors",
         "href": "https://www.w3.org/TR/event-timing/#sec-target-selectors",
         "title": "Target Selectors",
-        "number": "4.7"
+        "number": "4.8"
       },
       "definedIn": "prose",
       "links": []
