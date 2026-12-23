@@ -11,10 +11,14 @@
       "https://dom.spec.whatwg.org/": {
         "specShortname": "dom"
       },
-      "https://github.com/WICG/event-timing/issues": {},
       "https://github.com/w3c/event-timing/blob/main/inp-explainer.md": {},
+      "https://github.com/w3c/event-timing/issues": {},
       "https://github.com/w3c/event-timing/issues/129": {},
+      "https://github.com/w3c/event-timing/issues/168": {},
       "https://github.com/w3c/event-timing/issues/169": {},
+      "https://github.com/w3c/event-timing/issues/190": {},
+      "https://github.com/w3c/event-timing/issues/201": {},
+      "https://github.com/w3c/largest-contentful-paint/issues/105": {},
       "https://github.com/w3c/long-animation-frames/issues/32": {},
       "https://github.com/w3c/paint-timing/issues/147": {},
       "https://html.spec.whatwg.org/multipage/": {},
@@ -25,6 +29,9 @@
         "specShortname": "hr-time-3"
       },
       "https://w3c.github.io/paint-timing/": {
+        "anchors": [
+          "sec-security"
+        ],
         "specShortname": "paint-timing"
       },
       "https://w3c.github.io/performance-timeline/": {
@@ -70,8 +77,13 @@
           "concept-event-dispatch",
           "document",
           "eventtarget",
+          "concept-tree-root",
+          "shadowroot",
           "dom-node-nodename",
-          "element"
+          "element",
+          "concept-element-attributes-get-value",
+          "concept-shadow-tree",
+          "retarget"
         ],
         "specShortname": "dom"
       },
@@ -89,8 +101,8 @@
       },
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
-          "node-navigable",
-          "fully-active"
+          "fully-active",
+          "node-navigable"
         ]
       },
       "https://html.spec.whatwg.org/multipage/forms.html": {
@@ -117,24 +129,29 @@
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
           "concept-relevant-global",
-          "concept-task-document",
-          "concept-relevant-realm"
+          "concept-relevant-realm",
+          "relevant-agent",
+          "concept-agent-event-loop",
+          "event-loop",
+          "pause",
+          "concept-settings-object-cross-origin-isolated-capability"
         ]
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
           "list",
           "ordered-map",
+          "list-empty",
           "map-is-empty",
           "list-append",
           "assert",
           "map-exists",
           "map-set",
           "list-remove",
+          "list-is-empty",
           "list-iterate",
-          "list-contain",
           "iteration-continue",
-          "list-empty",
+          "list-contain",
           "map-remove",
           "string-concatenate"
         ],
@@ -160,11 +177,11 @@
       "https://w3c.github.io/paint-timing/": {
         "anchors": [
           "painttimingmixin",
+          "dom-painttimingmixin-painttime",
+          "dom-painttimingmixin-presentationtime",
           "dom-painttimingmixin-rendertime",
           "painttimingmixin-paint-timing-info",
           "exposed-for-paint-timing",
-          "dom-painttimingmixin-painttime",
-          "dom-painttimingmixin-presentationtime",
           "mark-paint-timing",
           "paint-timing-eligible",
           "queue-a-paint-timed-performanceentry",
@@ -253,6 +270,7 @@
           "idl-object",
           "this",
           "dfn-maplike",
+          "dfn-map-entries",
           "SameObject",
           "implements"
         ],
