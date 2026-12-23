@@ -15,7 +15,8 @@
         "Window": [
           "ToolManager",
           "ModelContext",
-          "Tool"
+          "Tool",
+          "ToolExecutionError"
         ]
       }
     },
@@ -691,7 +692,7 @@
         "href": "https://webmachinelearning.github.io/webmcp/#dictdef-modelcontextgettooloptions"
       },
       "Tool": {
-        "fragment": "[Exposed=Window, SecureContext]\ninterface Tool {\n  readonly attribute DOMString name;\n  // `title` can be exposed as a `DOMString` since it was taken in by a\n  // `USVString`, meaning all unmatched surrogate processing has already been\n  // done, and there's no need to do it again on tool exposure.\n  readonly attribute DOMString title;\n  readonly attribute DOMString description;\n  readonly attribute object? inputSchema;\n  readonly attribute object? outputSchema;\n  readonly attribute WindowProxy? source;\n  readonly attribute USVString origin;\n  readonly attribute object? annotations;\n\n  Promise<DOMString> execute(optional object inputObject, optional ToolExecuteOptions options = {});\n};",
+        "fragment": "[Exposed=Window, SecureContext]\ninterface Tool {\n  readonly attribute DOMString name;\n  // `title` can be exposed as a `DOMString` since it was taken in by a\n  // `USVString`, meaning all unmatched surrogate processing has already been\n  // done, and there's no need to do it again on tool exposure.\n  readonly attribute DOMString title;\n  readonly attribute DOMString description;\n  readonly attribute object? inputSchema;\n  readonly attribute object? outputSchema;\n  readonly attribute WindowProxy? source;\n  readonly attribute USVString origin;\n  readonly attribute object? annotations;\n\n  Promise<any> execute(optional object inputObject, optional ToolExecuteOptions options = {});\n};",
         "type": "interface",
         "name": "Tool",
         "inheritance": null,
@@ -840,7 +841,7 @@
                   "generic": "",
                   "nullable": false,
                   "union": false,
-                  "idlType": "DOMString"
+                  "idlType": "any"
                 }
               ]
             },
@@ -931,6 +932,55 @@
         "extAttrs": [],
         "partial": false,
         "href": "https://webmachinelearning.github.io/webmcp/#dictdef-toolexecuteoptions"
+      },
+      "ToolExecutionError": {
+        "fragment": "[Exposed=Window, SecureContext, Serializable]\ninterface ToolExecutionError : DOMException {\n  readonly attribute any cause;\n};",
+        "type": "interface",
+        "name": "ToolExecutionError",
+        "inheritance": "DOMException",
+        "members": [
+          {
+            "type": "attribute",
+            "name": "cause",
+            "idlType": {
+              "type": "attribute-type",
+              "extAttrs": [],
+              "generic": "",
+              "nullable": false,
+              "union": false,
+              "idlType": "any"
+            },
+            "extAttrs": [],
+            "special": "",
+            "readonly": true,
+            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolexecutionerror-cause"
+          }
+        ],
+        "extAttrs": [
+          {
+            "type": "extended-attribute",
+            "name": "Exposed",
+            "rhs": {
+              "type": "identifier",
+              "value": "Window"
+            },
+            "arguments": []
+          },
+          {
+            "type": "extended-attribute",
+            "name": "SecureContext",
+            "rhs": null,
+            "arguments": []
+          },
+          {
+            "type": "extended-attribute",
+            "name": "Serializable",
+            "rhs": null,
+            "arguments": []
+          }
+        ],
+        "partial": false,
+        "href": "https://webmachinelearning.github.io/webmcp/#toolexecutionerror"
       },
       "ToolActivatedEvent": {
         "fragment": "[Exposed=Window, SecureContext]\ninterface ToolActivatedEvent : Event {\n  constructor(DOMString type, optional ToolActivatedEventInit eventInitDict = {});\n  readonly attribute DOMString toolName;\n};",
@@ -1245,6 +1295,7 @@
         "ToolManager",
         "ModelContext",
         "Tool",
+        "ToolExecutionError",
         "ToolActivatedEvent",
         "ToolCancelEvent"
       ]
@@ -1290,6 +1341,9 @@
       "ToolExecuteOptions": [
         "AbortSignal"
       ],
+      "ToolExecutionError": [
+        "DOMException"
+      ],
       "ToolActivatedEvent": [
         "Event",
         "ToolActivatedEventInit"
@@ -1312,6 +1366,7 @@
       "EventHandler",
       "AbortSignal",
       "WindowProxy",
+      "DOMException",
       "Event",
       "EventInit"
     ],

@@ -76,6 +76,7 @@
           "dom-event-istrusted",
           "concept-event-dispatch",
           "document",
+          "concept-node-document",
           "eventtarget",
           "concept-tree-root",
           "shadowroot",
@@ -102,12 +103,19 @@
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
           "fully-active",
-          "node-navigable"
+          "node-navigable",
+          "top-level-traversable",
+          "nav-top"
         ]
       },
       "https://html.spec.whatwg.org/multipage/forms.html": {
         "anchors": [
           "the-label-element"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/iframe-embed-object.html": {
+        "anchors": [
+          "the-iframe-element"
         ]
       },
       "https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html": {
@@ -117,7 +125,12 @@
       },
       "https://html.spec.whatwg.org/multipage/interaction.html": {
         "anchors": [
-          "visibility-state"
+          "system-focus",
+          "visibility-state",
+          "currently-focused-area-of-a-top-level-traversable",
+          "focusable-area",
+          "dom-anchor",
+          "focus-update-steps"
         ]
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
@@ -153,6 +166,8 @@
           "iteration-continue",
           "list-contain",
           "map-remove",
+          "map-clear",
+          "map-getting-the-values",
           "string-concatenate"
         ],
         "specShortname": "infra"

@@ -47,6 +47,10 @@ interface LanguageModel : EventTarget {
 
   readonly attribute LanguageModelSamplingMode? samplingMode;
 
+  // The resolved baseline thinking effort for the session.
+  // **EXPERIMENTAL**: Only available in experimental contexts.
+  readonly attribute LanguageModelThinkingEffort thinkingEffort;
+
   Promise<LanguageModel> clone(optional LanguageModelCloneOptions options = {});
 };
 

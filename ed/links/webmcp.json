@@ -12,10 +12,17 @@
       "https://console.spec.whatwg.org/": {
         "specShortname": "console"
       },
+      "https://crbug.com/599870740": {},
       "https://developer.chrome.com/docs/agents/security": {},
       "https://developer.chrome.com/docs/ai/webmcp/secure-tools": {},
       "https://dom.spec.whatwg.org/": {
         "specShortname": "dom"
+      },
+      "https://fs.spec.whatwg.org/": {
+        "anchors": [
+          "filesystemhandle"
+        ],
+        "specShortname": "fs"
       },
       "https://github.com/webmachinelearning/webmcp/issues/106": {},
       "https://github.com/webmachinelearning/webmcp/issues/224": {},
@@ -23,6 +30,7 @@
       "https://github.com/webmachinelearning/webmcp/issues/328": {},
       "https://github.com/webmachinelearning/webmcp/issues/349": {},
       "https://github.com/webmachinelearning/webmcp/issues/374": {},
+      "https://github.com/webmachinelearning/webmcp/issues/432": {},
       "https://github.com/webmachinelearning/webmcp/issues/73": {},
       "https://html.spec.whatwg.org/multipage/": {},
       "https://infra.spec.whatwg.org/": {
@@ -35,6 +43,9 @@
       },
       "https://url.spec.whatwg.org/": {
         "specShortname": "url"
+      },
+      "https://w3c.github.io/FileAPI/": {
+        "specShortname": "FileAPI"
       },
       "https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html": {},
       "https://w3c.github.io/webappsec-permissions-policy/": {
@@ -76,8 +87,15 @@
         ],
         "specShortname": "dom"
       },
+      "https://fs.spec.whatwg.org/": {
+        "anchors": [
+          "filesystemhandle"
+        ],
+        "specShortname": "fs"
+      },
       "https://html.spec.whatwg.org/C": {
         "anchors": [
+          "structuredserializeinternal",
           "active-window",
           "browsing-context-group"
         ]
@@ -135,9 +153,27 @@
           "window-bc"
         ]
       },
+      "https://html.spec.whatwg.org/multipage/structured-data.html": {
+        "anchors": [
+          "structuredserialize",
+          "structureddeserialize",
+          "serializable-objects",
+          "transferable-objects",
+          "serializable",
+          "serialization-steps",
+          "sub-serialization",
+          "deserialization-steps",
+          "sub-deserialization"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/system-state.html": {
         "anchors": [
           "dom-navigator-language"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/web-messaging.html": {
+        "anchors": [
+          "messageport"
         ]
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
@@ -188,12 +224,36 @@
       },
       "https://tc39.es/ecma262/": {
         "anchors": [
-          "sec-object-type"
+          "sec-object-type",
+          "sec-completion-ao",
+          "sec-completion-record-specification-type",
+          "sec-agent-clusters",
+          "sec-code-realms"
         ]
+      },
+      "https://tc39.es/ecma262/multipage/abstract-operations.html": {
+        "anchors": [
+          "sec-get-o-p",
+          "sec-tostring"
+        ],
+        "specShortname": "ecmascript"
       },
       "https://tc39.es/ecma262/multipage/fundamental-objects.html": {
         "anchors": [
+          "sec-error-objects",
           "sec-properties-of-the-object-prototype-object"
+        ],
+        "specShortname": "ecmascript"
+      },
+      "https://tc39.es/ecma262/multipage/keyed-collections.html": {
+        "anchors": [
+          "sec-map-objects"
+        ],
+        "specShortname": "ecmascript"
+      },
+      "https://tc39.es/ecma262/multipage/numbers-and-dates.html": {
+        "anchors": [
+          "sec-date-objects"
         ],
         "specShortname": "ecmascript"
       },
@@ -209,6 +269,12 @@
           "concept-url-origin"
         ],
         "specShortname": "url"
+      },
+      "https://w3c.github.io/FileAPI/": {
+        "anchors": [
+          "dfn-Blob"
+        ],
+        "specShortname": "FileAPI"
       },
       "https://w3c.github.io/webappsec-permissions-policy/": {
         "anchors": [
@@ -226,18 +292,22 @@
       },
       "https://webidl.spec.whatwg.org/": {
         "anchors": [
+          "idl-record",
           "notfounderror",
+          "datacloneerror",
           "idl-promise",
           "operationerror",
           "aborterror",
           "idl-DOMException",
+          "dom-domexception-message",
           "dfn-object-type",
+          "idl-SharedArrayBuffer",
+          "idl-object",
           "new",
           "invoke-a-callback-function",
           "dfn-perform-steps-once-promise-is-settled",
-          "idl-object",
-          "dfn-throw",
           "exceptiondef-typeerror",
+          "dfn-throw",
           "SecureContext",
           "SameObject",
           "this",
@@ -256,7 +326,10 @@
           "idl-boolean",
           "idl-sequence",
           "dfn-convert-idl-to-javascript-value",
-          "notsupportederror"
+          "notsupportederror",
+          "idl-ArrayBuffer",
+          "domexception-name",
+          "domexception-message"
         ],
         "specShortname": "webidl"
       }

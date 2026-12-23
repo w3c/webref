@@ -6,7 +6,7 @@
       "title": "Prompt API",
       "url": "https://webmachinelearning.github.io/prompt-api/"
     },
-    "fragment": "dictionary LanguageModelPromptOptions {\n  object responseConstraint;\n  boolean omitResponseConstraintInput = false;\n  AbortSignal signal;\n};",
+    "fragment": "dictionary LanguageModelPromptOptions {\n  object responseConstraint;\n  boolean omitResponseConstraintInput = false;\n\n  // Optional per-prompt thinking effort override.\n  // **EXPERIMENTAL**: Only available in experimental contexts.\n  LanguageModelThinkingEffort thinkingEffort;\n\n  AbortSignal signal;\n};",
     "href": "https://webmachinelearning.github.io/prompt-api/#dictdef-languagemodelpromptoptions"
   },
   "extended": [],

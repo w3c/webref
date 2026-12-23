@@ -5446,7 +5446,16 @@
           "html": "<p>Let <var>azimuthAngle</var> be equal to <var>action object</var>'s\n  <code>azimuthAngle</code> property.\n\n </p>"
         },
         {
-          "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-1\">Perform a pointer move</a> with arguments\n  <var>source</var>, <var>global key state</var>, <var>duration</var>,\n  <var>start x</var>, <var>start y</var>, <var>x</var>, <var>y</var>,\n  <var>width</var>, <var>height</var>, <var>pressure</var>,\n  <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n  <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n\n </p>"
+          "html": "<p>Let <var>start x</var> be equal to <var>source</var>'s\n  <code>x</code> property.\n\n </p>"
+        },
+        {
+          "html": "<p>Let <var>start y</var> be equal to <var>source</var>'s\n  <code>y</code> property.\n\n </p>"
+        },
+        {
+          "html": "<p>Let <var>pointerType</var> be the <code>pointerType</code>\n  property of <var>action object</var>.\n\n </p>"
+        },
+        {
+          "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-1\">Perform a pointer move</a> with arguments\n  <var>source</var>, <var>global key state</var>, <var>browsing context</var>,\n  <var>pointerType</var>, <var>duration</var>,\n  <var>start x</var>, <var>start y</var>, <var>x</var>, <var>y</var>,\n  <var>width</var>, <var>height</var>, <var>pressure</var>,\n  <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n  <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n\n </p>"
         },
         {
           "html": "<p>Return <a href=\"https://w3c.github.io/webdriver/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-114\">success</a> with data <a href=\"https://w3c.github.io/webdriver/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-72\"><code>null</code></a>.\n</p>"
@@ -5456,7 +5465,7 @@
     {
       "name": "perform a pointer move",
       "href": "https://w3c.github.io/webdriver/#dfn-perform-a-pointer-move",
-      "html": "To <dfn id=\"dfn-perform-a-pointer-move\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a pointer move</dfn> given <var>source</var>,\n<var>global key state</var>, <var>duration</var>, <var>start x</var>,\n<var>start y</var>, <var>target x</var>, <var>target y</var>, <var>width</var>,\n<var>height</var>, <var>pressure</var>, <var>tangentialPressure</var>,\n<var>tiltX</var>, <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\nand <var>azimuthAngle</var>:",
+      "html": "To <dfn id=\"dfn-perform-a-pointer-move\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a pointer move</dfn> given <var>source</var>,\n<var>global key state</var>, <var>browsing context</var>,\n<var>pointerType</var>, <var>duration</var>, <var>start x</var>,\n<var>start y</var>, <var>target x</var>, <var>target y</var>, <var>width</var>,\n<var>height</var>, <var>pressure</var>, <var>tangentialPressure</var>,\n<var>tiltX</var>, <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\nand <var>azimuthAngle</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5472,23 +5481,23 @@
           "html": "<p>If <var>last</var> is true, let <var>x</var> equal\n  <var>target x</var> and <var>y</var> equal <var>target y</var>.\n\n  </p><p>Otherwise let <var>x</var> equal an approximation\n   to <var>duration ratio</var> × (<var>target x</var>\n   - <var>start x</var>) + <var>start x</var>, and <var>y</var> equal\n   an approximation to <var>duration ratio</var> ×\n   (<var>target y</var> - <var>start y</var>) + <var>start y</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>current x</var> equal the <code>x</code> property\n  of <var>input state</var>.\n\n </p>"
+          "html": "<p>Let <var>current x</var> equal the <code>x</code> property\n  of <var>source</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>current y</var> equal the <code>y</code> property\n  of <var>input state</var>.\n\n </p>"
+          "html": "<p>Let <var>current y</var> equal the <code>y</code> property\n  of <var>source</var>.\n\n </p>"
         },
         {
           "html": "If <var>x</var> is not equal to <var>current x</var>\n  or <var>y</var> is not equal to <var>current y</var>, run the\n  following steps:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>buttons</var> be equal to input\n    state's <code>buttons</code> property.\n\n   </p>"
+              "html": "<p>Let <var>buttons</var> be equal to\n    <var>source</var>'s <code>pressed</code> property.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-6\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to moving the pointer\n    with pointerId equal to <var>input source</var>'s pointerId,\n    having type <var>pointerType</var> from viewport x\n    coordinate <var>current x</var>, viewport y\n    coordinate <var>current y</var> to viewport x\n    coordinate <var>x</var> and viewport y\n    coordinate <var>y</var>, <var>width</var>, <var>height</var>,\n    <var>pressure</var>, <var>tangentialPressure</var>, <var>tiltX</var>,\n    <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\n    <var>azimuthAngle</var>, with\n    buttons <var>buttons</var> depressed, in accordance with the\n    requirements of [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/webdriver/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>] and [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/webdriver/#bib-pointer-events\" title=\"Pointer Events\">POINTER-EVENTS</a></cite>]. The generated\n    events must set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.  Type specific\n    properties for the pointer that are not exposed through the\n    WebDriver API must be set to the default value specified for\n    hardware that doesn't support that property. In the case where\n    the <var>pointerType</var> is \"<code>pen</code>\" or\n    \"<code>touch</code>\", and <var>buttons</var> is empty, this may be\n    a no-op. For a pointer of type \"<code>mouse</code>\" this will\n    always produce events including at least\n    a <code>pointerMove</code> event.\n\n   </p>"
+              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-6\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to moving the pointer\n    with pointerId equal to <var>source</var>'s pointerId,\n    having type <var>pointerType</var> from viewport x\n    coordinate <var>current x</var>, viewport y\n    coordinate <var>current y</var> to viewport x\n    coordinate <var>x</var> and viewport y\n    coordinate <var>y</var>, <var>width</var>, <var>height</var>,\n    <var>pressure</var>, <var>tangentialPressure</var>, <var>tiltX</var>,\n    <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\n    <var>azimuthAngle</var>, with\n    buttons <var>buttons</var> depressed, in accordance with the\n    requirements of [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/webdriver/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>] and [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://w3c.github.io/webdriver/#bib-pointer-events\" title=\"Pointer Events\">POINTER-EVENTS</a></cite>]. The generated\n    events must set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.  Type specific\n    properties for the pointer that are not exposed through the\n    WebDriver API must be set to the default value specified for\n    hardware that doesn't support that property. In the case where\n    the <var>pointerType</var> is \"<code>pen</code>\" or\n    \"<code>touch</code>\", and <var>buttons</var> is empty, this may be\n    a no-op. For a pointer of type \"<code>mouse</code>\" this will\n    always produce events including at least\n    a <code>pointerMove</code> event.\n\n   </p>"
             },
             {
-              "html": "<p>Let <var>input state</var>'s <code>x</code> property\n    equal <var>x</var> and <code>y</code> property\n    equal <var>y</var>.\n  </p>"
+              "html": "<p>Set <var>source</var>'s <code>x</code> property to\n    <var>x</var> and its <code>y</code> property to <var>y</var>.\n  </p>"
             }
           ]
         },
@@ -5503,7 +5512,7 @@
               "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-3\">Asynchronously wait</a> for an implementation defined\n    amount of time to pass.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-2\">Perform a pointer move</a> with arguments\n    <var>input state</var>, <var>duration</var>,\n    <var>start x</var>, <var>start y</var>, <var>target x</var>,\n    <var>target y</var>.\n </p>"
+              "html": "<p><a href=\"https://w3c.github.io/webdriver/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-2\">Perform a pointer move</a> with arguments\n    <var>source</var>, <var>global key state</var>, <var>browsing context</var>,\n    <var>pointerType</var>, <var>duration</var>,\n    <var>start x</var>, <var>start y</var>, <var>target x</var>,\n    <var>target y</var>, <var>width</var>, <var>height</var>, <var>pressure</var>,\n    <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n    <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n </p>"
             }
           ]
         }

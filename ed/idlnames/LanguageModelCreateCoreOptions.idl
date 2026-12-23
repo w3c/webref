@@ -9,6 +9,10 @@ dictionary LanguageModelCreateCoreOptions {
 
   LanguageModelSamplingMode samplingMode;
 
+  // The requested baseline thinking effort for this session.
+  // **EXPERIMENTAL**: Only available in experimental contexts.
+  LanguageModelThinkingEffort thinkingEffort = "none";
+
   // The expected types and languages for the session.
   sequence<LanguageModelExpected> expectedInputs;
   sequence<LanguageModelExpected> expectedOutputs;

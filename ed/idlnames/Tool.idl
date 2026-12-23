@@ -13,5 +13,5 @@ interface Tool {
   readonly attribute USVString origin;
   readonly attribute object? annotations;
 
-  Promise<DOMString> execute(optional object inputObject, optional ToolExecuteOptions options = {});
+  Promise<any> execute(optional object inputObject, optional ToolExecuteOptions options = {});
 };

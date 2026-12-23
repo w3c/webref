@@ -2,5 +2,10 @@
 dictionary LanguageModelPromptOptions {
   object responseConstraint;
   boolean omitResponseConstraintInput = false;
+
+  // Optional per-prompt thinking effort override.
+  // **EXPERIMENTAL**: Only available in experimental contexts.
+  LanguageModelThinkingEffort thinkingEffort;
+
   AbortSignal signal;
 };
