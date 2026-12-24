@@ -1,13 +1,13 @@
 {
-  "name": "ModelContext",
+  "name": "ToolSource",
   "type": "interface",
   "defined": {
     "spec": {
       "title": "WebMCP",
       "url": "https://webmachinelearning.github.io/webmcp/"
     },
-    "fragment": "[Exposed=Window, SecureContext]\ninterface ModelContext : EventTarget {\n  Promise<sequence<Tool>> getTools(optional ModelContextGetToolOptions options = {});\n\n  attribute EventHandler ontoolchange;\n};",
-    "href": "https://webmachinelearning.github.io/webmcp/#modelcontext"
+    "fragment": "[Exposed=Window, SecureContext]\ninterface ToolSource : EventTarget {\n  constructor(WindowProxy source, optional ToolSourceOptions options = {});\n\n  readonly attribute WindowProxy source;\n  readonly attribute FrozenArray<Tool> tools;\n\n  attribute EventHandler onchange;\n};",
+    "href": "https://webmachinelearning.github.io/webmcp/#toolsource"
   },
   "extended": [],
   "inheritance": {

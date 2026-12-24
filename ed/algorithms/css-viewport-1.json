@@ -21,13 +21,13 @@
     },
     {
       "html": "The <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/css-viewport/#dom-viewport-segments\" id=\"ref-for-dom-viewport-segments④\">segments</a></code> attribute getter steps are:",
-      "rationale": "if",
+      "rationale": "let",
       "steps": [
         {
-          "html": "<p>If the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/css-viewport/#viewport\" id=\"ref-for-viewport②\">Viewport</a></code>’s associated <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code> is not <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\" id=\"ref-for-fully-active\">fully active</a>, return null.</p>"
+          "html": "<p>Let <var>document</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/css-viewport/#viewport\" id=\"ref-for-viewport②\">Viewport</a></code>’s associated <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document\">Document</a></code>. If <var>document</var> is not <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#fully-active\" id=\"ref-for-fully-active\">fully active</a>, return null.</p>"
         },
         {
-          "html": "<p>Let <var>topLevelTraversable</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global\">relevant global object</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#navigable\" id=\"ref-for-navigable\">navigable</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#bc-traversable\" id=\"ref-for-bc-traversable\">top-level traversable</a>.</p>"
+          "html": "<p>Let <var>topLevelTraversable</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\" id=\"ref-for-node-navigable\">node navigable</a>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-top\" id=\"ref-for-nav-top\">top-level traversable</a>.</p>"
         },
         {
           "html": "<p>If <var>topLevelTraversable</var>.<a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-viewport/#top-level-traversable-displayfeaturesoverride\" id=\"ref-for-top-level-traversable-displayfeaturesoverride\">[[DisplayFeaturesOverride]]</a> is non-null, return <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/css-viewport/#viewport\" id=\"ref-for-viewport③\">Viewport</a></code>’s <a href=\"https://drafts.csswg.org/css-env-1/#viewport-segments\">segments</a> array calculated from <var>topLevelTraversable</var>.<span id=\"ref-for-top-level-traversable-displayfeaturesoverride①\">[[DisplayFeaturesOverride]]</span>.</p>"
@@ -105,7 +105,7 @@
           ]
         },
         {
-          "html": "Let <var>topLevelTraversable</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-current-browsing-context\" id=\"ref-for-dfn-current-browsing-context①\">current browsing context</a>’s\n\t<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#bc-traversable\" id=\"ref-for-bc-traversable②\">top-level traversable</a>."
+          "html": "Let <var>topLevelTraversable</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-current-browsing-context\" id=\"ref-for-dfn-current-browsing-context①\">current browsing context</a>’s\n\t<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#bc-traversable\" id=\"ref-for-bc-traversable①\">top-level traversable</a>."
         },
         {
           "html": "Set <var>topLevelTraversable</var>.<a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-viewport/#top-level-traversable-displayfeaturesoverride\" id=\"ref-for-top-level-traversable-displayfeaturesoverride③\">[[DisplayFeaturesOverride]]</a> to <var>parsedFeatures</var>."
@@ -120,7 +120,7 @@
       "rationale": "let",
       "steps": [
         {
-          "html": "Let <var>topLevelTraversable</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-current-browsing-context\" id=\"ref-for-dfn-current-browsing-context②\">current browsing context</a>’s \n\t<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#bc-traversable\" id=\"ref-for-bc-traversable③\">top-level traversable</a>."
+          "html": "Let <var>topLevelTraversable</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-current-browsing-context\" id=\"ref-for-dfn-current-browsing-context②\">current browsing context</a>’s \n\t<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#bc-traversable\" id=\"ref-for-bc-traversable②\">top-level traversable</a>."
         },
         {
           "html": "Set <var>topLevelTraversable</var>. <a data-link-type=\"dfn\" href=\"https://drafts.csswg.org/css-viewport/#top-level-traversable-displayfeaturesoverride\" id=\"ref-for-top-level-traversable-displayfeaturesoverride④\">[[DisplayFeaturesOverride]]</a> to <code>null</code>."

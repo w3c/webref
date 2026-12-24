@@ -1,7 +1,6 @@
 // Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
 dictionary ToolAnnotations {
-  boolean readOnlyHint = false;
-  boolean untrustedContentHint = false;
-  boolean consequentialHint = false;
-  boolean debugging = false;
+  ToolEffect effectHint = "unknown";
+  ToolOutputTrust outputTrustHint = "unknown";
+  ToolAudience audienceHint = "unknown";
 };

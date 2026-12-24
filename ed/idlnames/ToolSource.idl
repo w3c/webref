@@ -1,0 +1,10 @@
+// Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
+[Exposed=Window, SecureContext]
+interface ToolSource : EventTarget {
+  constructor(WindowProxy source, optional ToolSourceOptions options = {});
+
+  readonly attribute WindowProxy source;
+  readonly attribute FrozenArray<Tool> tools;
+
+  attribute EventHandler onchange;
+};

@@ -158,11 +158,6 @@ partial interface Document {
   Promise<undefined> requestStorageAccess();
 };
 
-// Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
-partial interface Document {
-  [SecureContext, SameObject] readonly attribute ModelContext modelContext;
-};
-
 // Source: Prerendering Revamped (https://wicg.github.io/nav-speculation/prerendering.html)
 partial interface Document {
     readonly attribute boolean prerendering;

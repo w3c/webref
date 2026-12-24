@@ -53,11 +53,18 @@
       "number": "3"
     },
     {
+      "id": "parallel-queue",
+      "href": "https://webmachinelearning.github.io/webmcp/#parallel-queue",
+      "level": 3,
+      "title": "The WebMCP parallel queue",
+      "number": "3.1"
+    },
+    {
       "id": "pending-tool-executions",
       "href": "https://webmachinelearning.github.io/webmcp/#pending-tool-executions",
       "level": 3,
       "title": "Pending tool executions",
-      "number": "3.1"
+      "number": "3.2"
     },
     {
       "id": "api",
@@ -109,18 +116,11 @@
       "number": "4.3.3"
     },
     {
-      "id": "model-context-container",
-      "href": "https://webmachinelearning.github.io/webmcp/#model-context-container",
+      "id": "tool-source-interface",
+      "href": "https://webmachinelearning.github.io/webmcp/#tool-source-interface",
       "level": 3,
-      "title": "ModelContext Interface",
+      "title": "ToolSource Interface",
       "number": "4.4"
-    },
-    {
-      "id": "model-context-get-tool-options",
-      "href": "https://webmachinelearning.github.io/webmcp/#model-context-get-tool-options",
-      "level": 4,
-      "title": "ModelContextGetToolOptions Dictionary",
-      "number": "4.4.1"
     },
     {
       "id": "tool-interface",
@@ -151,20 +151,6 @@
       "number": "4.6"
     },
     {
-      "id": "tool-activated-event",
-      "href": "https://webmachinelearning.github.io/webmcp/#tool-activated-event",
-      "level": 4,
-      "title": "ToolActivatedEvent Interface",
-      "number": "4.6.1"
-    },
-    {
-      "id": "tool-cancel-event",
-      "href": "https://webmachinelearning.github.io/webmcp/#tool-cancel-event",
-      "level": 4,
-      "title": "ToolCancelEvent Interface",
-      "number": "4.6.2"
-    },
-    {
       "id": "permissions-policy",
       "href": "https://webmachinelearning.github.io/webmcp/#permissions-policy",
       "level": 3,
@@ -186,11 +172,18 @@
       "number": "5.1"
     },
     {
+      "id": "browser-agent-exposure",
+      "href": "https://webmachinelearning.github.io/webmcp/#browser-agent-exposure",
+      "level": 3,
+      "title": "Exposure to the browser agent",
+      "number": "5.2"
+    },
+    {
       "id": "observations",
       "href": "https://webmachinelearning.github.io/webmcp/#observations",
       "level": 3,
       "title": "Page observations",
-      "number": "5.2"
+      "number": "5.3"
     },
     {
       "id": "security-privacy",
@@ -326,11 +319,18 @@
       "number": "6.3.4.1"
     },
     {
+      "id": "browser-agent-cross-origin-composition",
+      "href": "https://webmachinelearning.github.io/webmcp/#browser-agent-cross-origin-composition",
+      "level": 5,
+      "title": "Composing Cross-Origin Tools for the Browser Agent",
+      "number": "6.3.4.2"
+    },
+    {
       "id": "same-origin-residual-risks",
       "href": "https://webmachinelearning.github.io/webmcp/#same-origin-residual-risks",
       "level": 5,
       "title": "Residual Risks",
-      "number": "6.3.4.2"
+      "number": "6.3.4.3"
     },
     {
       "id": "interaction-with-private-browsing",
@@ -350,43 +350,50 @@
       "id": "mitigation-disable-permissions-policy",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-disable-permissions-policy",
       "level": 4,
-      "title": "Disabling WebMCP with Permissions Policy",
+      "title": "Limiting Exposure to the Browser Agent with Permissions Policy",
       "number": "6.4.1"
+    },
+    {
+      "id": "mitigation-embedded-document-opt-in",
+      "href": "https://webmachinelearning.github.io/webmcp/#mitigation-embedded-document-opt-in",
+      "level": 4,
+      "title": "Limiting Exposure to the Browser Agent with Embedded Document Opt-In",
+      "number": "6.4.2"
     },
     {
       "id": "mitigation-restrict-input-lengths",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-restrict-input-lengths",
       "level": 4,
       "title": "Restricting maximum input lengths",
-      "number": "6.4.2"
+      "number": "6.4.3"
     },
     {
       "id": "mitigation-shared-attack-evals",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-shared-attack-evals",
       "level": 4,
       "title": "Supporting interoperable probabilistic defense structures through shared attack eval datasets",
-      "number": "6.4.3"
+      "number": "6.4.4"
     },
     {
       "id": "mitigation-untrusted-annotation",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-untrusted-annotation",
       "level": 4,
       "title": "Untrusted Annotation for Tool Responses",
-      "number": "6.4.4"
+      "number": "6.4.5"
     },
     {
       "id": "mitigation-consequential-annotation",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-consequential-annotation",
       "level": 4,
       "title": "Consequential Annotation for Tool Executions",
-      "number": "6.4.5"
+      "number": "6.4.6"
     },
     {
       "id": "mitigation-agent-level-guardrails",
       "href": "https://webmachinelearning.github.io/webmcp/#mitigation-agent-level-guardrails",
       "level": 4,
       "title": "Agent-Level Guardrails and Best Practices",
-      "number": "6.4.6"
+      "number": "6.4.7"
     },
     {
       "id": "accessibility",

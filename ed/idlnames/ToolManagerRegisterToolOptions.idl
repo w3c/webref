@@ -1,5 +1,6 @@
 // Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
 dictionary ToolManagerRegisterToolOptions {
-  sequence<USVString> exposedTo = [];
+  sequence<USVString> exposedToOrigins = [];
+  sequence<USVString> composedUnderAncestorOrigins = [];
   AbortSignal signal;
 };

@@ -6,7 +6,7 @@
       "title": "WebMCP",
       "url": "https://webmachinelearning.github.io/webmcp/"
     },
-    "fragment": "dictionary ToolManagerRegisterToolOptions {\n  sequence<USVString> exposedTo = [];\n  AbortSignal signal;\n};",
+    "fragment": "dictionary ToolManagerRegisterToolOptions {\n  sequence<USVString> exposedToOrigins = [];\n  sequence<USVString> composedUnderAncestorOrigins = [];\n  AbortSignal signal;\n};",
     "href": "https://webmachinelearning.github.io/webmcp/#dictdef-toolmanagerregistertooloptions"
   },
   "extended": [],

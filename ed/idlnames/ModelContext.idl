@@ -1,7 +1,0 @@
-// Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
-[Exposed=Window, SecureContext]
-interface ModelContext : EventTarget {
-  Promise<sequence<Tool>> getTools(optional ModelContextGetToolOptions options = {});
-
-  attribute EventHandler ontoolchange;
-};

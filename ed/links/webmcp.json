@@ -29,9 +29,8 @@
       "https://github.com/webmachinelearning/webmcp/issues/227": {},
       "https://github.com/webmachinelearning/webmcp/issues/328": {},
       "https://github.com/webmachinelearning/webmcp/issues/349": {},
-      "https://github.com/webmachinelearning/webmcp/issues/374": {},
+      "https://github.com/webmachinelearning/webmcp/issues/406": {},
       "https://github.com/webmachinelearning/webmcp/issues/432": {},
-      "https://github.com/webmachinelearning/webmcp/issues/73": {},
       "https://html.spec.whatwg.org/multipage/": {},
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
@@ -74,15 +73,14 @@
           "abortcontroller",
           "abortsignal-abort-reason",
           "abortcontroller-signal-abort",
-          "concept-event-fire",
           "concept-document-origin",
           "abortcontroller-signal",
           "abortsignal",
-          "eventtarget",
           "abortsignal-aborted",
           "abortsignal-add",
-          "event",
-          "dictdef-eventinit",
+          "eventtarget",
+          "concept-event-fire",
+          "eventdef-abortsignal-abort",
           "concept-document"
         ],
         "specShortname": "dom"
@@ -96,8 +94,11 @@
       "https://html.spec.whatwg.org/C": {
         "anchors": [
           "structuredserializeinternal",
+          "concept-document-salvageable",
+          "make-active",
+          "browsing-context-group",
           "active-window",
-          "browsing-context-group"
+          "mark-a-document-as-destroyed"
         ]
       },
       "https://html.spec.whatwg.org/multipage/browsers.html": {
@@ -113,6 +114,11 @@
           "unique-internal-value"
         ]
       },
+      "https://html.spec.whatwg.org/multipage/comms.html": {
+        "anchors": [
+          "dom-messageevent-source"
+        ]
+      },
       "https://html.spec.whatwg.org/multipage/document-lifecycle.html": {
         "anchors": [
           "unloading-document-cleanup-steps"
@@ -123,34 +129,39 @@
           "traversable-navigable",
           "node-navigable",
           "nav-traversable",
-          "nav-document",
-          "inclusive-descendant-navigables",
+          "concept-document-bc",
           "fully-active",
+          "browsing-context",
           "navigable",
+          "ancestor-navigables",
+          "nav-document",
           "top-level-traversable",
+          "inclusive-descendant-navigables",
           "top-level-browsing-context",
           "browsing-context-group-set"
         ]
       },
       "https://html.spec.whatwg.org/multipage/iframe-embed-object.html": {
         "anchors": [
+          "the-iframe-element",
           "allowed-to-use",
-          "the-iframe-element"
+          "attr-iframe-allow"
         ]
       },
       "https://html.spec.whatwg.org/multipage/infrastructure.html": {
         "anchors": [
-          "in-parallel",
           "starting-a-new-parallel-queue",
+          "in-parallel",
           "enqueue-the-following-steps"
         ]
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
         "anchors": [
-          "window",
-          "concept-document-window",
           "windowproxy",
-          "window-bc"
+          "concept-document-window",
+          "window",
+          "window-bc",
+          "dom-window-closed"
         ]
       },
       "https://html.spec.whatwg.org/multipage/structured-data.html": {
@@ -178,6 +189,7 @@
       },
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
+          "event-loop",
           "queue-a-global-task",
           "concept-relevant-global",
           "relevant-agent",
@@ -187,8 +199,7 @@
           "dom-origin",
           "event-handlers",
           "event-handler-event-type",
-          "event-handler-idl-attributes",
-          "event-loop"
+          "event-handler-idl-attributes"
         ]
       },
       "https://infra.spec.whatwg.org/": {
@@ -204,21 +215,26 @@
           "code-point",
           "list",
           "list-empty",
-          "boolean",
+          "user-agent",
           "assert",
           "map-exists",
           "map-remove",
+          "list-iterate",
+          "list-remove",
+          "list-item",
           "map-iterate",
           "list-append",
-          "list-iterate",
-          "iteration-continue",
+          "ordered-set",
           "parse-a-json-string-to-a-javascript-value",
           "serialize-a-javascript-value-to-a-json-string",
+          "boolean",
           "list-contain",
           "implementation-defined",
-          "user-agent",
+          "set-append",
           "list-sort-in-ascending-order",
-          "code-unit-less-than"
+          "code-unit-less-than",
+          "list-size",
+          "iteration-continue"
         ],
         "specShortname": "infra"
       },
@@ -309,22 +325,21 @@
           "exceptiondef-typeerror",
           "dfn-throw",
           "SecureContext",
-          "SameObject",
           "this",
           "Exposed",
           "idl-undefined",
           "idl-any",
           "a-promise-rejected-with",
           "invalidstateerror",
-          "notallowederror",
           "securityerror",
           "a-new-promise",
           "reject",
           "resolve",
           "idl-DOMString",
           "idl-USVString",
-          "idl-boolean",
           "idl-sequence",
+          "idl-frozen-array",
+          "dfn-create-frozen-array",
           "dfn-convert-idl-to-javascript-value",
           "notsupportederror",
           "idl-ArrayBuffer",
