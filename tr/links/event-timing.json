@@ -11,15 +11,25 @@
       "https://dom.spec.whatwg.org/": {
         "specShortname": "dom"
       },
-      "https://github.com/WICG/event-timing/issues": {},
       "https://github.com/w3c/event-timing/blob/main/inp-explainer.md": {},
+      "https://github.com/w3c/event-timing/issues": {},
       "https://github.com/w3c/event-timing/issues/129": {},
+      "https://github.com/w3c/event-timing/issues/168": {},
       "https://github.com/w3c/event-timing/issues/169": {},
+      "https://github.com/w3c/event-timing/issues/190": {},
+      "https://github.com/w3c/event-timing/issues/201": {},
+      "https://github.com/w3c/largest-contentful-paint/issues/105": {},
       "https://github.com/w3c/long-animation-frames/issues/32": {},
       "https://github.com/w3c/paint-timing/issues/147": {},
       "https://html.spec.whatwg.org/multipage/": {},
       "https://infra.spec.whatwg.org/": {
         "specShortname": "infra"
+      },
+      "https://w3c.github.io/paint-timing/": {
+        "anchors": [
+          "sec-security"
+        ],
+        "specShortname": "paint-timing"
       },
       "https://w3c.github.io/performance-timeline/": {
         "anchors": [
@@ -87,9 +97,15 @@
           "dom-event-istrusted",
           "concept-event-dispatch",
           "document",
+          "concept-node-document",
           "eventtarget",
+          "concept-tree-root",
+          "shadowroot",
           "dom-node-nodename",
-          "element"
+          "element",
+          "concept-element-attributes-get-value",
+          "concept-shadow-tree",
+          "retarget"
         ],
         "specShortname": "dom"
       },
@@ -107,13 +123,20 @@
       },
       "https://html.spec.whatwg.org/multipage/document-sequences.html": {
         "anchors": [
+          "fully-active",
           "node-navigable",
-          "fully-active"
+          "top-level-traversable",
+          "nav-top"
         ]
       },
       "https://html.spec.whatwg.org/multipage/forms.html": {
         "anchors": [
           "the-label-element"
+        ]
+      },
+      "https://html.spec.whatwg.org/multipage/iframe-embed-object.html": {
+        "anchors": [
+          "the-iframe-element"
         ]
       },
       "https://html.spec.whatwg.org/multipage/imagebitmap-and-animations.html": {
@@ -123,7 +146,12 @@
       },
       "https://html.spec.whatwg.org/multipage/interaction.html": {
         "anchors": [
-          "visibility-state"
+          "system-focus",
+          "visibility-state",
+          "currently-focused-area-of-a-top-level-traversable",
+          "focusable-area",
+          "dom-anchor",
+          "focus-update-steps"
         ]
       },
       "https://html.spec.whatwg.org/multipage/nav-history-apis.html": {
@@ -135,25 +163,32 @@
       "https://html.spec.whatwg.org/multipage/webappapis.html": {
         "anchors": [
           "concept-relevant-global",
-          "concept-task-document",
-          "concept-relevant-realm"
+          "concept-relevant-realm",
+          "relevant-agent",
+          "concept-agent-event-loop",
+          "event-loop",
+          "pause",
+          "concept-settings-object-cross-origin-isolated-capability"
         ]
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
           "list",
           "ordered-map",
+          "list-empty",
           "map-is-empty",
           "list-append",
           "assert",
           "map-exists",
           "map-set",
           "list-remove",
+          "list-is-empty",
           "list-iterate",
-          "list-contain",
           "iteration-continue",
-          "list-empty",
+          "list-contain",
           "map-remove",
+          "map-clear",
+          "map-getting-the-values",
           "string-concatenate"
         ],
         "specShortname": "infra"
@@ -236,6 +271,7 @@
           "idl-object",
           "this",
           "dfn-maplike",
+          "dfn-map-entries",
           "SameObject",
           "implements"
         ],
@@ -251,10 +287,10 @@
       "https://www.w3.org/TR/paint-timing/": {
         "anchors": [
           "painttimingmixin",
-          "dom-painttimingmixin-rendertime",
-          "painttimingmixin-paint-timing-info",
           "dom-painttimingmixin-painttime",
           "dom-painttimingmixin-presentationtime",
+          "dom-painttimingmixin-rendertime",
+          "painttimingmixin-paint-timing-info",
           "queue-a-paint-timed-performanceentry"
         ],
         "specShortname": "paint-timing"

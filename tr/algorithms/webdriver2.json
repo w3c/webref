@@ -265,7 +265,7 @@
               "html": "<p>If <var>required capabilities</var> is <a href=\"https://www.w3.org/TR/webdriver2/#dfn-undefined\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-undefined-3\">undefined</a>,\n    set the value to an empty JSON <a href=\"https://www.w3.org/TR/webdriver2/#dfn-object\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-object-14\">Object</a>.\n\n   </p>"
             },
             {
-              "html": "<p>Let <var>required capabilities</var> be the result\n    of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-1\">trying</a> to <a href=\"https://www.w3.org/TR/webdriver2/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-1\">validate capabilities</a> with\n    arguments <var>required capabilities</var> and <var>flag</var>.\n  </p>"
+              "html": "<p>Let <var>required capabilities</var> be the result\n    of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-1\">trying</a> to <a href=\"https://www.w3.org/TR/webdriver2/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-1\">validate capabilities</a> with\n    argument <var>required capabilities</var>.\n  </p>"
             }
           ]
         },
@@ -289,7 +289,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>validated capabilities</var> be the result\n    of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-2\">trying</a> to <a href=\"https://www.w3.org/TR/webdriver2/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-2\">validate capabilities</a> with arguments\n    <var>first match capabilities</var> and <var>flags</var>.\n\n   </p>"
+              "html": "<p>Let <var>validated capabilities</var> be the result\n    of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-2\">trying</a> to <a href=\"https://www.w3.org/TR/webdriver2/#dfn-validate-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-validate-capabilities-2\">validate capabilities</a> with argument\n    <var>first match capabilities</var>.\n\n   </p>"
             },
             {
               "html": "<p>Append <var>validated capabilities</var> to\n    <var>validated first match capabilities</var>.\n  </p>"
@@ -316,7 +316,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>matched capabilities</var> be the result of\n     <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-4\">trying</a> to <a data-lt=\"matching capabilities\" href=\"https://www.w3.org/TR/webdriver2/#dfn-matching-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-matching-capabilities-1\">match\n     capabilities</a> with <var>capabilities</var> as an\n     argument.\n\n    </p>"
+              "html": "<p>Let <var>matched capabilities</var> be the result of\n     <a href=\"https://www.w3.org/TR/webdriver2/#dfn-try\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-try-4\">trying</a> to <a data-lt=\"matching capabilities\" href=\"https://www.w3.org/TR/webdriver2/#dfn-matching-capabilities\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-matching-capabilities-1\">match\n     capabilities</a> with <var>capabilities</var> and\n     <var>flags</var>.\n\n    </p>"
             },
             {
               "html": "<p>If <var>matched capabilities</var> is not <a href=\"https://www.w3.org/TR/webdriver2/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-4\"><code>null</code></a>,\n     return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-6\">success</a> with data <var>matched capabilities</var>.\n  </p>"
@@ -550,7 +550,7 @@
     {
       "name": "create a session",
       "href": "https://www.w3.org/TR/webdriver2/#dfn-create-a-session",
-      "html": "To <dfn id=\"dfn-create-a-session\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a session</dfn>, given a JSON\nObject <var>capabilites</var>, and <a href=\"https://www.w3.org/TR/webdriver2/#dfn-session-configuration-flags\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-session-configuration-flags-4\">session configuration\nflags</a> <var>flags</var>:",
+      "html": "To <dfn id=\"dfn-create-a-session\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">create a session</dfn>, given a JSON\nObject <var>capabilities</var>, and <a href=\"https://www.w3.org/TR/webdriver2/#dfn-session-configuration-flags\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-session-configuration-flags-4\">session configuration\nflags</a> <var>flags</var>:",
       "rationale": "let",
       "steps": [
         {
@@ -579,7 +579,7 @@
           ]
         },
         {
-          "html": "<p>If <var>capabilites</var> has a property named\n  \"<code>acceptInsecureCerts</code>\", set the <a href=\"https://www.w3.org/TR/webdriver2/#dfn-endpoint-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-endpoint-node-18\">endpoint\n  node</a>'s <a href=\"https://www.w3.org/TR/webdriver2/#dfn-accept-insecure-tls\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-accept-insecure-tls-2\">accept insecure TLS</a> flag to the result\n  of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-getting-properties\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-getting-properties-10\">getting a property</a> named\n  \"<code>acceptInsecureCerts</code>\" from <var>capabilities</var>.\n\n  </p>"
+          "html": "<p>If <var>capabilities</var> has a property named\n  \"<code>acceptInsecureCerts</code>\", set the <a href=\"https://www.w3.org/TR/webdriver2/#dfn-endpoint-node\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-endpoint-node-18\">endpoint\n  node</a>'s <a href=\"https://www.w3.org/TR/webdriver2/#dfn-accept-insecure-tls\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-accept-insecure-tls-2\">accept insecure TLS</a> flag to the result\n  of <a href=\"https://www.w3.org/TR/webdriver2/#dfn-getting-properties\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-getting-properties-10\">getting a property</a> named\n  \"<code>acceptInsecureCerts</code>\" from <var>capabilities</var>.\n\n  </p>"
         },
         {
           "html": "<p>Let <var>user prompt handler capability</var> be the result of getting property\n  \"<code>unhandledPromptBehavior</code>\" from <var>capabilities</var>.\n\n  </p>"
@@ -594,7 +594,7 @@
           "html": "<p>Set a property on <var>capabilities</var> with the name\n   \"<code>unhandledPromptBehavior</code>\", and the value <var>serialized\n   user prompt handler</var>.\n\n  </p>"
         },
         {
-          "html": "If <var>flags</var> <var>contains</var> \"<code>http</code>\":",
+          "html": "If <var>flags</var> contains \"<code>http</code>\":",
           "rationale": "let",
           "steps": [
             {
@@ -2963,9 +2963,6 @@
                       "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-add-an-input-source\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-add-an-input-source-1\">Add an input source</a> with <var>input\n     state</var>, <var>input id</var> and <var>source</var>.\n\n     </p>"
                     },
                     {
-                      "html": "<p>Let <var>click point</var> be\n      the <var>element</var>'s <a href=\"https://www.w3.org/TR/webdriver2/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-9\">in-view center point</a>.\n\n     </p>"
-                    },
-                    {
                       "html": "<p>Let <var>pointer move action</var> be an <a href=\"https://www.w3.org/TR/webdriver2/#dfn-action-object\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-action-object-1\">action\n      object</a> constructed with arguments <var>input id</var>,\n      \"<code>pointer</code>\", and \"<code>pointerMove</code>\".\n\n     </p>"
                     },
                     {
@@ -4368,7 +4365,7 @@
                   "html": "<p>If <var>element</var> is null, return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-196\">error</a> with <a href=\"https://www.w3.org/TR/webdriver2/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-182\">error\n     code</a> <a href=\"https://www.w3.org/TR/webdriver2/#dfn-no-such-element\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-no-such-element-9\">no such element</a>.\n\n     </p>"
                 },
                 {
-                  "html": "<p>Let <var>x element</var> and <var>y element</var> be the\n     result of calculating the <a href=\"https://www.w3.org/TR/webdriver2/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-10\">in-view center point</a>\n     of <var>element</var>.\n\n     </p>"
+                  "html": "<p>Let <var>x element</var> and <var>y element</var> be the\n     result of calculating the <a href=\"https://www.w3.org/TR/webdriver2/#dfn-center-point\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-center-point-9\">in-view center point</a>\n     of <var>element</var>.\n\n     </p>"
                 },
                 {
                   "html": "<p>Let <var>x</var> equal <var>x element</var> +\n     <var>x offset</var>, and <var>y</var> equal\n     <var>y element</var> + <var>y offset</var>.\n    </p>"
@@ -4650,7 +4647,7 @@
           "html": "<p>\nIf <var>origin</var> is <a href=\"https://www.w3.org/TR/webdriver2/#dfn-undefined\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-undefined-33\">undefined</a> let\n<var>origin</var> equal \"<code>viewport</code>\".\n\n</p>"
         },
         {
-          "html": "<p>\nIf <var>origin</var> is not equal to \"<code>viewport</code>\",\nor <var>actions options</var>' <a href=\"https://www.w3.org/TR/webdriver2/#dfn-is-element-origin\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-is-element-origin-4\">is element origin</a> steps given\n<var>origin</var> return false, return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-217\">error</a> with\n<a href=\"https://www.w3.org/TR/webdriver2/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-197\">error code</a> <a href=\"https://www.w3.org/TR/webdriver2/#dfn-invalid-argument\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-invalid-argument-74\">invalid argument</a>.\n\n</p>"
+          "html": "<p>\nIf <var>origin</var> is not equal to \"<code>viewport</code>\"\nand <var>actions options</var>' <a href=\"https://www.w3.org/TR/webdriver2/#dfn-is-element-origin\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-is-element-origin-4\">is element origin</a> steps given\n<var>origin</var> return false, return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-error\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-217\">error</a> with\n<a href=\"https://www.w3.org/TR/webdriver2/#dfn-error-code\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-error-code-197\">error code</a> <a href=\"https://www.w3.org/TR/webdriver2/#dfn-invalid-argument\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-invalid-argument-74\">invalid argument</a>.\n\n</p>"
         },
         {
           "html": "<p>\nSet the <code>origin</code> property of <var>action</var>\nto <var>origin</var>.\n\n</p>"
@@ -5449,7 +5446,16 @@
           "html": "<p>Let <var>azimuthAngle</var> be equal to <var>action object</var>'s\n  <code>azimuthAngle</code> property.\n\n </p>"
         },
         {
-          "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-1\">Perform a pointer move</a> with arguments\n  <var>source</var>, <var>global key state</var>, <var>duration</var>,\n  <var>start x</var>, <var>start y</var>, <var>x</var>, <var>y</var>,\n  <var>width</var>, <var>height</var>, <var>pressure</var>,\n  <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n  <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n\n </p>"
+          "html": "<p>Let <var>start x</var> be equal to <var>source</var>'s\n  <code>x</code> property.\n\n </p>"
+        },
+        {
+          "html": "<p>Let <var>start y</var> be equal to <var>source</var>'s\n  <code>y</code> property.\n\n </p>"
+        },
+        {
+          "html": "<p>Let <var>pointerType</var> be the <code>pointerType</code>\n  property of <var>action object</var>.\n\n </p>"
+        },
+        {
+          "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-1\">Perform a pointer move</a> with arguments\n  <var>source</var>, <var>global key state</var>, <var>browsing context</var>,\n  <var>pointerType</var>, <var>duration</var>,\n  <var>start x</var>, <var>start y</var>, <var>x</var>, <var>y</var>,\n  <var>width</var>, <var>height</var>, <var>pressure</var>,\n  <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n  <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n\n </p>"
         },
         {
           "html": "<p>Return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-114\">success</a> with data <a href=\"https://www.w3.org/TR/webdriver2/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-72\"><code>null</code></a>.\n</p>"
@@ -5459,7 +5465,7 @@
     {
       "name": "perform a pointer move",
       "href": "https://www.w3.org/TR/webdriver2/#dfn-perform-a-pointer-move",
-      "html": "To <dfn id=\"dfn-perform-a-pointer-move\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a pointer move</dfn> given <var>source</var>,\n<var>global key state</var>, <var>duration</var>, <var>start x</var>,\n<var>start y</var>, <var>target x</var>, <var>target y</var>, <var>width</var>,\n<var>height</var>, <var>pressure</var>, <var>tangentialPressure</var>,\n<var>tiltX</var>, <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\nand <var>azimuthAngle</var>:",
+      "html": "To <dfn id=\"dfn-perform-a-pointer-move\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a pointer move</dfn> given <var>source</var>,\n<var>global key state</var>, <var>browsing context</var>,\n<var>pointerType</var>, <var>duration</var>, <var>start x</var>,\n<var>start y</var>, <var>target x</var>, <var>target y</var>, <var>width</var>,\n<var>height</var>, <var>pressure</var>, <var>tangentialPressure</var>,\n<var>tiltX</var>, <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\nand <var>azimuthAngle</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5475,23 +5481,23 @@
           "html": "<p>If <var>last</var> is true, let <var>x</var> equal\n  <var>target x</var> and <var>y</var> equal <var>target y</var>.\n\n  </p><p>Otherwise let <var>x</var> equal an approximation\n   to <var>duration ratio</var> × (<var>target x</var>\n   - <var>start x</var>) + <var>start x</var>, and <var>y</var> equal\n   an approximation to <var>duration ratio</var> ×\n   (<var>target y</var> - <var>start y</var>) + <var>start y</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>current x</var> equal the <code>x</code> property\n  of <var>input state</var>.\n\n </p>"
+          "html": "<p>Let <var>current x</var> equal the <code>x</code> property\n  of <var>source</var>.\n\n </p>"
         },
         {
-          "html": "<p>Let <var>current y</var> equal the <code>y</code> property\n  of <var>input state</var>.\n\n </p>"
+          "html": "<p>Let <var>current y</var> equal the <code>y</code> property\n  of <var>source</var>.\n\n </p>"
         },
         {
           "html": "If <var>x</var> is not equal to <var>current x</var>\n  or <var>y</var> is not equal to <var>current y</var>, run the\n  following steps:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>buttons</var> be equal to input\n    state's <code>buttons</code> property.\n\n   </p>"
+              "html": "<p>Let <var>buttons</var> be equal to\n    <var>source</var>'s <code>pressed</code> property.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-6\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to moving the pointer\n    with pointerId equal to <var>input source</var>'s pointerId,\n    having type <var>pointerType</var> from viewport x\n    coordinate <var>current x</var>, viewport y\n    coordinate <var>current y</var> to viewport x\n    coordinate <var>x</var> and viewport y\n    coordinate <var>y</var>, <var>width</var>, <var>height</var>,\n    <var>pressure</var>, <var>tangentialPressure</var>, <var>tiltX</var>,\n    <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\n    <var>azimuthAngle</var>, with\n    buttons <var>buttons</var> depressed, in accordance with the\n    requirements of [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/webdriver2/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>] and [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/webdriver2/#bib-pointer-events\" title=\"Pointer Events\">POINTER-EVENTS</a></cite>]. The generated\n    events must set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.  Type specific\n    properties for the pointer that are not exposed through the\n    WebDriver API must be set to the default value specified for\n    hardware that doesn't support that property. In the case where\n    the <var>pointerType</var> is \"<code>pen</code>\" or\n    \"<code>touch</code>\", and <var>buttons</var> is empty, this may be\n    a no-op. For a pointer of type \"<code>mouse</code>\" this will\n    always produce events including at least\n    a <code>pointerMove</code> event.\n\n   </p>"
+              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-6\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to moving the pointer\n    with pointerId equal to <var>source</var>'s pointerId,\n    having type <var>pointerType</var> from viewport x\n    coordinate <var>current x</var>, viewport y\n    coordinate <var>current y</var> to viewport x\n    coordinate <var>x</var> and viewport y\n    coordinate <var>y</var>, <var>width</var>, <var>height</var>,\n    <var>pressure</var>, <var>tangentialPressure</var>, <var>tiltX</var>,\n    <var>tiltY</var>, <var>twist</var>, <var>altitudeAngle</var>,\n    <var>azimuthAngle</var>, with\n    buttons <var>buttons</var> depressed, in accordance with the\n    requirements of [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/webdriver2/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>] and [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/webdriver2/#bib-pointer-events\" title=\"Pointer Events\">POINTER-EVENTS</a></cite>]. The generated\n    events must set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.  Type specific\n    properties for the pointer that are not exposed through the\n    WebDriver API must be set to the default value specified for\n    hardware that doesn't support that property. In the case where\n    the <var>pointerType</var> is \"<code>pen</code>\" or\n    \"<code>touch</code>\", and <var>buttons</var> is empty, this may be\n    a no-op. For a pointer of type \"<code>mouse</code>\" this will\n    always produce events including at least\n    a <code>pointerMove</code> event.\n\n   </p>"
             },
             {
-              "html": "<p>Let <var>input state</var>'s <code>x</code> property\n    equal <var>x</var> and <code>y</code> property\n    equal <var>y</var>.\n  </p>"
+              "html": "<p>Set <var>source</var>'s <code>x</code> property to\n    <var>x</var> and its <code>y</code> property to <var>y</var>.\n  </p>"
             }
           ]
         },
@@ -5506,7 +5512,7 @@
               "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-3\">Asynchronously wait</a> for an implementation defined\n    amount of time to pass.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-2\">Perform a pointer move</a> with arguments\n    <var>input state</var>, <var>duration</var>,\n    <var>start x</var>, <var>start y</var>, <var>target x</var>,\n    <var>target y</var>.\n </p>"
+              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-pointer-move\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-pointer-move-2\">Perform a pointer move</a> with arguments\n    <var>source</var>, <var>global key state</var>, <var>browsing context</var>,\n    <var>pointerType</var>, <var>duration</var>,\n    <var>start x</var>, <var>start y</var>, <var>target x</var>,\n    <var>target y</var>, <var>width</var>, <var>height</var>, <var>pressure</var>,\n    <var>tangentialPressure</var>, <var>tiltX</var>, <var>tiltY</var>,\n    <var>twist</var>, <var>altitudeAngle</var>, <var>azimuthAngle</var>.\n </p>"
             }
           ]
         }
@@ -5563,7 +5569,7 @@
           "html": "<p>If <var>duration</var> is greater than 0 and inside any\n  implementation-defined bounds, <a href=\"https://www.w3.org/TR/webdriver2/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-4\">asynchronously wait</a> for an\n  implementation defined amount of time to pass.\n\n  </p>"
         },
         {
-          "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-1\">Perform a scroll</a> with arguments\n  <var>global key state</var>, <var>duration</var>,\n  <var>x</var>, <var>y</var>, <var>delta x</var>, <var>delta y</var>,\n  <var>0</var>, <var>0</var>.\n\n </p>"
+          "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-1\">Perform a scroll</a> with arguments\n  <var>browsing context</var>, <var>global key state</var>, <var>duration</var>,\n  <var>x</var>, <var>y</var>, <var>delta x</var>, <var>delta y</var>,\n  <var>0</var>, <var>0</var>.\n\n </p>"
         },
         {
           "html": "<p>Return <a href=\"https://www.w3.org/TR/webdriver2/#dfn-success\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-success-116\">success</a> with data <a href=\"https://www.w3.org/TR/webdriver2/#dfn-null\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-null-74\"><code>null</code></a>.\n</p>"
@@ -5573,7 +5579,7 @@
     {
       "name": "perform a scroll",
       "href": "https://www.w3.org/TR/webdriver2/#dfn-perform-a-scroll",
-      "html": "To <dfn id=\"dfn-perform-a-scroll\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a scroll</dfn> given\n <var>duration</var>, <var>x</var>, <var>y</var>,\n <var>target delta x</var>, <var>target delta y</var>,\n <var>current delta x</var> and <var>current delta y</var>:",
+      "html": "To <dfn id=\"dfn-perform-a-scroll\" tabindex=\"0\" aria-haspopup=\"dialog\" data-dfn-type=\"dfn\">perform a scroll</dfn> given\n <var>browsing context</var>, <var>global key state</var>,\n <var>duration</var>, <var>x</var>, <var>y</var>,\n <var>target delta x</var>, <var>target delta y</var>,\n <var>current delta x</var> and <var>current delta y</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -5596,7 +5602,7 @@
               "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-implementation-specific-action-dispatch-steps\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-implementation-specific-action-dispatch-steps-8\">Perform implementation-specific action dispatch steps</a>\n    on <var>browsing context</var> equivalent to wheel scroll at\n    viewport x coordinate <var>x</var>, viewport y\n    coordinate <var>y</var>, deltaX value <var>delta x</var>, deltaY\n    value <var>delta y</var>, in accordance with the requirements of\n    [<cite><a class=\"bibref\" data-link-type=\"biblio\" href=\"https://www.w3.org/TR/webdriver2/#bib-ui-events\" title=\"UI Events\">UI-EVENTS</a></cite>]. The generated events must\n    set <code>ctrlKey</code>, <code>shiftKey</code>,\n    <code>altKey</code>, and <code>metaKey</code> equal to the\n    corresponding items in <var>global key state</var>.\n\n   </p>"
             },
             {
-              "html": "<p>Let <code>current delta x</code> property\n    equal <var>delta x</var>  + <var>current delta x</var> and\n    <code>current delta y</code> property equal\n    <var>delta y</var>  + <var>current delta y</var>.\n  </p>"
+              "html": "<p>Set <var>current delta x</var> to\n    <var>current delta x</var> + <var>delta x</var> and\n    <var>current delta y</var> to\n    <var>current delta y</var> + <var>delta y</var>.\n  </p>"
             }
           ]
         },
@@ -5611,7 +5617,7 @@
               "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-asynchronously-wait\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-asynchronously-wait-5\">Asynchronously wait</a> for an implementation defined\n    amount of time to pass.\n\n   </p>"
             },
             {
-              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-2\">Perform a scroll</a> with arguments\n    <var>duration</var>, <var>x</var>, <var>y</var>,\n    <var>target delta x</var>, <var>target delta y</var>,\n    <var>current delta x</var>, <var>current delta y</var>.\n </p>"
+              "html": "<p><a href=\"https://www.w3.org/TR/webdriver2/#dfn-perform-a-scroll\" class=\"internalDFN\" data-link-type=\"dfn\" id=\"ref-for-dfn-perform-a-scroll-2\">Perform a scroll</a> with arguments\n    <var>browsing context</var>, <var>global key state</var>,\n    <var>duration</var>, <var>x</var>, <var>y</var>,\n    <var>target delta x</var>, <var>target delta y</var>,\n    <var>current delta x</var>, <var>current delta y</var>.\n </p>"
             }
           ]
         }
