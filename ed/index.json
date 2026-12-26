@@ -1,7 +1,7 @@
 {
   "type": "crawl",
   "title": "Reffy crawl",
-  "date": "2026-12-26T06:43:23.352Z",
+  "date": "2026-12-26T12:37:32.285Z",
   "options": {
     "fallback": "ed/index.json",
     "output": "report",
@@ -808,7 +808,7 @@
   },
   "stats": {
     "crawled": 775,
-    "errors": 0
+    "errors": 1
   },
   "crawler": "reffy-22.0.0",
   "results": [
@@ -2162,7 +2162,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-extensions-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "5 November 2025",
@@ -2783,7 +2783,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-spatial-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "generator": "bikeshed",
       "date": "22 December 2026",
@@ -8038,9 +8038,9 @@
       ],
       "crawled": "https://tc39.es/ecma426/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 18 Dec 2026 07:09:39 GMT"
+        "lastModified": "Sat, 26 Dec 2026 08:04:59 GMT"
       },
-      "date": "18 December 2026",
+      "date": "26 December 2026",
       "links": "links/ecma-426.json",
       "refs": "refs/ecma-426.json",
       "dfns": "dfns/ecma-426.json",
@@ -17030,9 +17030,6 @@
         "https://www.rfc-editor.org/info/rfc3229/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc3229/",
-      "crawlCacheInfo": {
-        "lastModified": "Sat, 26 Dec 2026 06:19:23 GMT"
-      },
       "date": "26 December 2026",
       "links": "links/rfc3229.json",
       "headings": "headings/rfc3229.json",
@@ -17273,9 +17270,6 @@
         "https://www.rfc-editor.org/info/rfc6386/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6386/",
-      "crawlCacheInfo": {
-        "lastModified": "Sat, 26 Dec 2026 06:31:07 GMT"
-      },
       "date": "26 December 2026",
       "links": "links/rfc6386.json",
       "headings": "headings/rfc6386.json",
@@ -17362,9 +17356,6 @@
         "https://www.rfc-editor.org/info/rfc6455/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc6455/",
-      "crawlCacheInfo": {
-        "lastModified": "Sat, 26 Dec 2026 06:29:30 GMT"
-      },
       "date": "26 December 2026",
       "links": "links/rfc6455.json",
       "headings": "headings/rfc6455.json",
@@ -17922,9 +17913,6 @@
         "https://www.rfc-editor.org/info/rfc7932/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc7932/",
-      "crawlCacheInfo": {
-        "lastModified": "Sat, 26 Dec 2026 06:28:17 GMT"
-      },
       "date": "26 December 2026",
       "links": "links/rfc7932.json",
       "headings": "headings/rfc7932.json",
@@ -18218,9 +18206,6 @@
         "https://www.rfc-editor.org/info/rfc8878/"
       ],
       "crawled": "https://www.rfc-editor.org/info/rfc8878/",
-      "crawlCacheInfo": {
-        "lastModified": "Sat, 26 Dec 2026 06:25:55 GMT"
-      },
       "date": "26 December 2026",
       "links": "links/rfc8878.json",
       "refs": "refs/rfc8878.json",
@@ -19437,7 +19422,7 @@
       ],
       "crawled": "https://drafts.csswg.org/animation-triggers-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:01 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "generator": "bikeshed",
       "date": "11 December 2026",
@@ -20622,7 +20607,8 @@
       "dfns": "dfns/contact-picker.json",
       "headings": "headings/contact-picker.json",
       "ids": "ids/contact-picker.json",
-      "cddl": []
+      "cddl": [],
+      "error": "Error: Loading https://w3c.github.io/contact-picker/ triggered HTTP status 503 (Sat, 26 Dec 2026 12:32:07 GMT)\n    at processSpecification (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/util.js:492:19)\n    at async crawlSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:109:22)\n    at async processSpec (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:452:22)\n    at async ThrottledQueue.runThrottled (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/throttled-queue.js:78:22)\n    at async Promise.all (index 369)\n    at async crawlList (file:///home/runner/work/webref/webref/node_modules/reffy/src/lib/specs-crawler.js:473:21)"
     },
     {
       "url": "https://www.w3.org/TR/core-aam-1.2/",
@@ -20939,7 +20925,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-2022/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "21 November 2025",
@@ -21876,7 +21862,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-box-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "generator": "bikeshed",
       "date": "24 October 2025",
@@ -21943,7 +21929,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-box-4/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "6 August 2026",
@@ -22079,7 +22065,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-break-4/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "14 April 2026",
@@ -22844,7 +22830,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-conditional-4/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "generator": "bikeshed",
       "date": "10 November 2026",
@@ -24084,7 +24070,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-gcpm-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "22 December 2026",
@@ -24222,7 +24208,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-grid-2/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "23 December 2026",
@@ -24291,7 +24277,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-grid-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "19 December 2026",
@@ -25306,7 +25292,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-namespaces-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "25 October 2024",
@@ -25439,7 +25425,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-nesting-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:01 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "23 December 2026",
@@ -25646,7 +25632,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-overflow-5/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "2 December 2026",
@@ -25716,7 +25702,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-overscroll-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "30 June 2026",
@@ -25984,7 +25970,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-position-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "14 May 2026",
@@ -26053,7 +26039,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-position-4/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "25 December 2025",
@@ -26322,7 +26308,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-rhythm-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:01 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "25 December 2026",
@@ -26875,7 +26861,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-sizing-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "generator": "bikeshed",
       "date": "8 October 2026",
@@ -27215,7 +27201,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-tables-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "14 December 2026",
@@ -28049,7 +28035,7 @@
       ],
       "crawled": "https://drafts.csswg.org/css-values-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:02 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:10 GMT"
       },
       "generator": "bikeshed",
       "date": "8 October 2026",
@@ -36793,7 +36779,7 @@
       ],
       "crawled": "https://drafts.csswg.org/resize-observer-1/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:01 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
       },
       "generator": "bikeshed",
       "date": "26 October 2026",
@@ -37387,7 +37373,7 @@
       ],
       "crawled": "https://drafts.csswg.org/selectors-3/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 25 Dec 2026 18:39:08 GMT"
+        "lastModified": "Fri, 25 Dec 2026 18:39:09 GMT"
       },
       "date": "15 October 2026",
       "links": "links/selectors-3.json",
@@ -45779,10 +45765,10 @@
       ],
       "crawled": "https://w3c.github.io/yaml-ld/",
       "crawlCacheInfo": {
-        "lastModified": "Fri, 18 Dec 2026 21:07:36 GMT"
+        "lastModified": "Sat, 26 Dec 2026 12:29:23 GMT"
       },
       "generator": "respec",
-      "date": "18 December 2026",
+      "date": "26 December 2026",
       "links": "links/yaml-ld-10.json",
       "refs": "refs/yaml-ld-10.json",
       "idl": "idl/yaml-ld.idl",
