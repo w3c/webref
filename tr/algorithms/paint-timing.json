@@ -132,10 +132,10 @@
           "rationale": "return",
           "steps": [
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#record-event-timing-fallback-render-time\" id=\"ref-for-record-event-timing-fallback-render-time\">Record event timing fallback render time</a> given <var>document</var> and the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time①\">current high resolution time</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①\">relevant global object</a>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/event-timing/#record-event-timing-fallback-render-time\" id=\"ref-for-record-event-timing-fallback-render-time\">Record event timing fallback render time</a> given <var>document</var> and the <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/hr-time-3/#dfn-current-high-resolution-time\" id=\"ref-for-dfn-current-high-resolution-time①\">current high resolution time</a> given <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global①\">relevant global object</a>.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries\">Flush Event Timing entries</a> given <var>document</var> and « ».</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries\">Flush Event Timing entries</a> given <var>document</var> and « ».</p>"
             },
             {
               "html": "<p>Return.</p>"
@@ -152,20 +152,20 @@
           "html": "<p>Let <var>paintedTextNodes</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set④\">ordered set</a></p>"
         },
         {
-          "html": "For each <var>record</var> in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering①\">images pending rendering</a> list:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>record</var> of <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering①\">images pending rendering</a>:",
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>record</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#pending-image-record-request\" id=\"ref-for-pending-image-record-request①\">request</a> is <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/images.html#img-available\" id=\"ref-for-img-available②\">available</a> and ready to be painted, then run the following steps:",
-              "rationale": "append",
-              "steps": [
-                {
-                  "html": "<p>Append <var>record</var> to <var>paintedImages</var>.</p>"
-                },
-                {
-                  "html": "<p>Remove <var>record</var> from <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering②\">images pending rendering</a> list.</p>"
-                }
-              ]
+              "html": "<p>If <var>record</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#pending-image-record-request\" id=\"ref-for-pending-image-record-request①\">request</a> is <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/images.html#img-available\" id=\"ref-for-img-available③\">available</a> and ready to be painted, then <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">append</a> <var>record</var> to <var>paintedImages</var>.</p>"
+            }
+          ]
+        },
+        {
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>record</var> of <var>paintedImages</var>:",
+          "rationale": "remove",
+          "steps": [
+            {
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove\">Remove</a> <var>record</var> from <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#images-pending-rendering\" id=\"ref-for-images-pending-rendering②\">images pending rendering</a>.</p>"
             }
           ]
         },
@@ -177,13 +177,13 @@
               "html": "<p>If <var>element</var> is contained in <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text\">set of elements with rendered text</a>, continue.</p>"
             },
             {
-              "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-owned-text-nodes\" id=\"ref-for-set-of-owned-text-nodes①\">set of owned text nodes</a> is empty, continue.</p>"
+              "html": "<p>If <var>element</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-owned-text-nodes\" id=\"ref-for-set-of-owned-text-nodes②\">set of owned text nodes</a> is empty, continue.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">Append</a> <var>element</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text①\">set of elements with rendered text</a>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append②\">Append</a> <var>element</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-elements-with-rendered-text\" id=\"ref-for-set-of-elements-with-rendered-text①\">set of elements with rendered text</a>.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append②\">Append</a> <var>element</var> to <var>paintedTextNodes</var>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append③\">Append</a> <var>element</var> to <var>paintedTextNodes</var>.</p>"
             }
           ]
         },
@@ -218,7 +218,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/element-timing/#report-element-timing\" id=\"ref-for-report-element-timing\">Report element timing</a> given <var>document</var>, <var>paintTimingInfo</var>,\n<var>paintedImages</var> and <var>paintedTextNodes</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#report-event-timing\" id=\"ref-for-report-event-timing\">Report event timing</a> given <var>document</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/event-timing/#report-event-timing\" id=\"ref-for-report-event-timing\">Report event timing</a> given <var>document</var>.</p>"
         },
         {
           "html": "<p>If <var>frameTimingInfo</var> is not null, then <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/long-animation-frames/#queue-a-long-animation-frame-entry\" id=\"ref-for-queue-a-long-animation-frame-entry\">queue a long animation frame entry</a> given <var>document</var>, <var>frameTimingInfo</var>, and <var>paintTimingInfo</var>.</p>"
@@ -227,10 +227,10 @@
           "html": "<p>Let <var>pendingEntries</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-clone\" id=\"ref-for-list-clone\">clone</a> of <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries\">pending paint-timed entries</a>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty\">Empty</a> <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries①\">pending paint-timed entries</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty①\">Empty</a> <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#pending-paint-timed-entries\" id=\"ref-for-pending-paint-timed-entries①\">pending paint-timed entries</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
           "rationale": "set",
           "steps": [
             {
@@ -284,17 +284,17 @@
     },
     {
       "name": "Flush paint timings",
-      "html": "To <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#flush-paint-timings\" id=\"ref-for-flush-paint-timings③\">flush paint timings</a> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑧\">Document</a> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②\">list</a> of <code class=\"idl\" data-language=\"none\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/performance-timeline/#dom-performanceentry\" id=\"ref-for-dom-performanceentry④\">PerformanceEntry</a></code> objects <var>pendingEntries</var>, and a <code class=\"idl\" data-language=\"none\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/hr-time-3/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑥\">DOMHighResTimeStamp</a></code> or null <var>presentationTime</var>:",
+      "html": "To <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#flush-paint-timings\" id=\"ref-for-flush-paint-timings③\">flush paint timings</a> given a <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-document\" id=\"ref-for-concept-document⑧\">Document</a> <var>document</var>, a <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info\" id=\"ref-for-paint-timing-info③\">paint timing info</a> <var>paintTimingInfo</var>, a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③\">list</a> of <code class=\"idl\" data-language=\"none\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/performance-timeline/#dom-performanceentry\" id=\"ref-for-dom-performanceentry④\">PerformanceEntry</a></code> objects <var>pendingEntries</var>, and a <code class=\"idl\" data-language=\"none\"><a data-link-type=\"idl\" href=\"https://www.w3.org/TR/hr-time-3/#typedefdef-domhighrestimestamp\" id=\"ref-for-typedefdef-domhighrestimestamp⑥\">DOMHighResTimeStamp</a></code> or null <var>presentationTime</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>Set <var>paintTimingInfo</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#paint-timing-info-implementation-defined-presentation-time\" id=\"ref-for-paint-timing-info-implementation-defined-presentation-time④\">implementation-defined presentation time</a> to <var>presentationTime</var>.</p>"
         },
         {
-          "html": "<p>Let <var>containerEntries</var>, <var>eventEntries</var>, and <var>longAnimationFrameEntries</var> be new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③\">lists</a>.</p>"
+          "html": "<p>Let <var>containerEntries</var>, <var>eventEntries</var>, and <var>longAnimationFrameEntries</var> be new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list④\">lists</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate③\">For each</a> <var>entry</var> of <var>pendingEntries</var>:",
           "rationale": "switch",
           "steps": [
             {
@@ -303,13 +303,13 @@
           ]
         },
         {
-          "html": "<p>If <var>containerEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty①\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#flush-container-timing-entries\" id=\"ref-for-flush-container-timing-entries\">flush container timing entries</a> given <var>document</var> and <var>containerEntries</var>.</p>"
+          "html": "<p>If <var>containerEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty②\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/container-timing/#flush-container-timing-entries\" id=\"ref-for-flush-container-timing-entries\">flush container timing entries</a> given <var>document</var> and <var>containerEntries</var>.</p>"
         },
         {
-          "html": "<p>If <var>eventEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty②\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries①\">flush Event Timing entries</a> given <var>document</var> and <var>eventEntries</var>.</p>"
+          "html": "<p>If <var>eventEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty③\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/event-timing/#flush-event-timing-entries\" id=\"ref-for-flush-event-timing-entries①\">flush Event Timing entries</a> given <var>document</var> and <var>eventEntries</var>.</p>"
         },
         {
-          "html": "<p>If <var>longAnimationFrameEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty③\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#flush-long-animation-frame-entries\" id=\"ref-for-flush-long-animation-frame-entries\">flush long animation frame entries</a> given <var>document</var> and <var>longAnimationFrameEntries</var>.</p>"
+          "html": "<p>If <var>longAnimationFrameEntries</var> is not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-empty\" id=\"ref-for-list-empty④\">empty</a>, then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/long-animation-frames/#flush-long-animation-frame-entries\" id=\"ref-for-flush-long-animation-frame-entries\">flush long animation frame entries</a> given <var>document</var> and <var>longAnimationFrameEntries</var>.</p>"
         }
       ]
     },
@@ -356,7 +356,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#queue-a-paint-timed-performanceentry\" id=\"ref-for-queue-a-paint-timed-performanceentry①\">Queue a paint-timed PerformanceEntry</a> given <var>newEntry</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append④\">Append</a> <var>paintType</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-previously-reported-paints\" id=\"ref-for-set-of-previously-reported-paints②\">set of previously reported paints</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append④\">Append</a> <var>paintType</var> to <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://www.w3.org/TR/paint-timing/#set-of-previously-reported-paints\" id=\"ref-for-set-of-previously-reported-paints②\">set of previously reported paints</a>.</p>"
         }
       ]
     },

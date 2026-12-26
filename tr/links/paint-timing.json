@@ -239,15 +239,16 @@
       },
       "https://infra.spec.whatwg.org/": {
         "anchors": [
+          "list-empty",
           "struct",
           "struct-item",
+          "list",
           "ordered-set",
           "string",
-          "list",
           "set-append",
-          "list-clone",
-          "list-empty",
           "list-iterate",
+          "list-remove",
+          "list-clone",
           "list-append",
           "assert"
         ],
@@ -271,14 +272,6 @@
           "report-element-timing"
         ],
         "specShortname": "element-timing"
-      },
-      "https://w3c.github.io/event-timing/": {
-        "anchors": [
-          "record-event-timing-fallback-render-time",
-          "flush-event-timing-entries",
-          "report-event-timing"
-        ],
-        "specShortname": "event-timing"
       },
       "https://w3c.github.io/long-animation-frames/": {
         "anchors": [
@@ -386,7 +379,10 @@
       },
       "https://www.w3.org/TR/event-timing/": {
         "anchors": [
-          "performanceeventtiming"
+          "performanceeventtiming",
+          "record-event-timing-fallback-render-time",
+          "flush-event-timing-entries",
+          "report-event-timing"
         ],
         "specShortname": "event-timing"
       },
