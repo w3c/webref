@@ -6251,7 +6251,7 @@
     {
       "name": "TransformStreamDefaultController/error(e)",
       "href": "https://streams.spec.whatwg.org/#ts-default-controller-error",
-      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"TransformStreamDefaultController\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"error(reason)|error()|error(e)\" id=\"ts-default-controller-error\"><code>error(<var>e</var>)</code></dfn> method steps are:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"TransformStreamDefaultController\" data-dfn-type=\"method\" data-export=\"\" id=\"ts-default-controller-error\"><code>error(<var>e</var>)</code></dfn> method steps are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -7704,11 +7704,11 @@
           ]
         },
         {
-          "html": "Let <var>cancelAlgorithmWrapper</var> be an algorithm that runs these steps:",
+          "html": "Let <var>cancelAlgorithmWrapper</var> be an algorithm that runs these steps given <var>reason</var> (a\n  JavaScript value):",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>result</var> be the result of running <var>cancelAlgorithm</var>, if <var>cancelAlgorithm</var> was given, or\n  null otherwise. If this throws an exception <var>e</var>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with④⓪\">a promise rejected with</a> <var>e</var>.</p>"
+              "html": "<p>Let <var>result</var> be the result of running <var>cancelAlgorithm</var> given <var>reason</var>, if <var>cancelAlgorithm</var>\n  was given, or null otherwise. If this throws an exception <var>e</var>, return\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with④⓪\">a promise rejected with</a> <var>e</var>.</p>"
             },
             {
               "html": "<p>If <var>result</var> is a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-promise\" id=\"ref-for-idl-promise②④\">Promise</a></code>, then return <var>result</var>.</p>"
@@ -7905,10 +7905,10 @@
         },
         {
           "html": "Otherwise,",
-          "rationale": "set",
+          "rationale": "let",
           "steps": [
             {
-              "html": "<p>Set <var>view</var> to the result of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#arraybufferview-create\" id=\"ref-for-arraybufferview-create①\">creating</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-typedarray-objects\" id=\"ref-for-sec-typedarray-objects⑨\">Uint8Array</a></code> from <var>pulled</var>\n  in <var>stream</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm②\">relevant Realm</a>.</p>"
+              "html": "<p>Let <var>view</var> be the result of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#arraybufferview-create\" id=\"ref-for-arraybufferview-create①\">creating</a> a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.es/ecma262/#sec-typedarray-objects\" id=\"ref-for-sec-typedarray-objects⑨\">Uint8Array</a></code> from <var>pulled</var>\n  in <var>stream</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm②\">relevant Realm</a>.</p>"
             },
             {
               "html": "<p>Perform ? <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-enqueue\" id=\"ref-for-readable-byte-stream-controller-enqueue⑤\">ReadableByteStreamControllerEnqueue</a>(<var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-controller\" id=\"ref-for-readablestream-controller⑦⑤\">[[controller]]</a>,\n  <var>view</var>).</p>"
