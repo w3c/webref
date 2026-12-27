@@ -469,7 +469,7 @@
           "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-ended\" id=\"ref-for-xrsession-ended③\">ended</a> value is <code>true</code>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject⑨\">reject</a> <var>promise</var> with an \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror④\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑧\">DOMException</a></code> and return <var>promise</var>.</p>"
         },
         {
-          "html": "<p>If <var>rate</var> is not in <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrsession-supportedframerates\" id=\"ref-for-dom-xrsession-supportedframerates①\">supportedFrameRates</a></code>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①⓪\">reject</a> <var>promise</var> with an \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror\">TypeError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑨\">DOMException</a></code> and return <var>promise</var>.</p>"
+          "html": "<p>If <var>rate</var> is not in <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrsession-supportedframerates\" id=\"ref-for-dom-xrsession-supportedframerates①\">supportedFrameRates</a></code>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①⓪\">reject</a> <var>promise</var> with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror\">TypeError</a></code> and return <var>promise</var>.</p>"
         },
         {
           "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-internal-target-framerate\" id=\"ref-for-xrsession-internal-target-framerate\">internal target framerate</a> to <var>rate</var>.</p>"
@@ -508,8 +508,8 @@
     },
     {
       "name": "update-render-state",
-      "href": "https://immersive-web.github.io/webxr/#dom-xrsession-updaterenderstate",
-      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRSession\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"updateRenderState(state)|updateRenderState()|updateRenderState(newState)\" id=\"dom-xrsession-updaterenderstate\"><code>updateRenderState(<var>newState</var>)</code></dfn> method queues an update to the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#active-render-state\" id=\"ref-for-active-render-state①\">active render state</a> to be applied on the next frame. Unset fields of the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dictdef-xrrenderstateinit\" id=\"ref-for-dictdef-xrrenderstateinit②\">XRRenderStateInit</a></code> <var>newState</var> passed to this method will not be changed.",
+      "href": "https://immersive-web.github.io/webxr/#dom-xrsession-updaterenderstate-newstate",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"XRSession\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-xrsession-updaterenderstate-newstate\"><code>updateRenderState(<var>newState</var>)</code></dfn> method queues an update to the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#active-render-state\" id=\"ref-for-active-render-state①\">active render state</a> to be applied on the next frame. Unset fields of the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dictdef-xrrenderstateinit\" id=\"ref-for-dictdef-xrrenderstateinit②\">XRRenderStateInit</a></code> <var>newState</var> passed to this method will not be changed.",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -629,7 +629,10 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise④\">a new Promise</a> in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑤\">relevant realm</a> of this <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⓪\">XRSession</a></code>.</p>"
+          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④\">this</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise④\">a new Promise</a> in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑤\">relevant realm</a> of <var>session</var>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑥\">in parallel</a>:",
@@ -642,13 +645,16 @@
               "html": "<p>Set up any platform resources required to track reference spaces of type <var>type</var>.</p>"
             },
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task①④\">Queue a task</a> to run the following steps:</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#create-a-reference-space\" id=\"ref-for-create-a-reference-space\">Create a reference space</a>, <var>referenceSpace</var>, with <var>type</var> and <var>session</var>.</p>"
-            },
-            {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve①⓪\">Resolve</a> <var>promise</var> with <var>referenceSpace</var>.</p>"
+              "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task①④\">Queue a task</a> to run the following steps:",
+              "rationale": "create",
+              "steps": [
+                {
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#create-a-reference-space\" id=\"ref-for-create-a-reference-space\">Create a reference space</a>, <var>referenceSpace</var>, with <var>type</var> and <var>session</var>.</p>"
+                },
+                {
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve①⓪\">Resolve</a> <var>promise</var> with <var>referenceSpace</var>.</p>"
+                }
+              ]
             }
           ]
         },
@@ -660,7 +666,7 @@
     {
       "name": "on-input-source-added",
       "href": "https://immersive-web.github.io/webxr/#xrsession-add-input-source",
-      "html": "When <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-lt=\"add input source\" data-noexport=\"\" id=\"xrsession-add-input-source\">new <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source③\">XR input source</a>s become available</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑥\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
+      "html": "When <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-lt=\"add input source\" data-noexport=\"\" id=\"xrsession-add-input-source\">new <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source③\">XR input source</a>s become available</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑤\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -677,7 +683,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "Let <var>inputSource</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrinputsource\" id=\"ref-for-xrinputsource②\">XRInputSource</a></code> in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑥\">relevant realm</a> of this <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑦\">XRSession</a></code>, then perform the following step:",
+              "html": "Let <var>inputSource</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrinputsource\" id=\"ref-for-xrinputsource②\">XRInputSource</a></code> in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm⑥\">relevant realm</a> of this <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑥\">XRSession</a></code>, then perform the following step:",
               "rationale": ".switch",
               "steps": [
                 {
@@ -720,7 +726,7 @@
     {
       "name": "on-input-source-removed",
       "href": "https://immersive-web.github.io/webxr/#xrsession-remove-input-source",
-      "html": "When any previously added <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-lt=\"remove input source\" data-noexport=\"\" id=\"xrsession-remove-input-source\"><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source⑤\">XR input source</a>s are no longer available</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑧\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
+      "html": "When any previously added <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-lt=\"remove input source\" data-noexport=\"\" id=\"xrsession-remove-input-source\"><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source⑤\">XR input source</a>s are no longer available</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑦\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -780,7 +786,7 @@
     {
       "name": "on-input-source-change",
       "href": "https://immersive-web.github.io/webxr/#xrsession-change-input-source",
-      "html": "When the <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"change input source\" id=\"xrsession-change-input-source\"><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-handedness\" id=\"ref-for-dom-xrinputsource-handedness\">handedness</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-targetraymode\" id=\"ref-for-dom-xrinputsource-targetraymode\">targetRayMode</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-profiles\" id=\"ref-for-dom-xrinputsource-profiles\">profiles</a></code>, presence of a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-gripspace\" id=\"ref-for-dom-xrinputsource-gripspace\">gripSpace</a></code> or the status as a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-input-source\" id=\"ref-for-primary-input-source②\">primary input source</a> or <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#tracked-input-source\" id=\"ref-for-tracked-input-source\">tracked input source</a> for any <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source⑧\">XR input source</a>s change</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑨\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
+      "html": "When the <dfn class=\"dfn-paneled\" data-dfn-for=\"XRSession\" data-dfn-type=\"dfn\" data-export=\"\" data-lt=\"change input source\" id=\"xrsession-change-input-source\"><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-handedness\" id=\"ref-for-dom-xrinputsource-handedness\">handedness</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-targetraymode\" id=\"ref-for-dom-xrinputsource-targetraymode\">targetRayMode</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-profiles\" id=\"ref-for-dom-xrinputsource-profiles\">profiles</a></code>, presence of a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrinputsource-gripspace\" id=\"ref-for-dom-xrinputsource-gripspace\">gripSpace</a></code> or the status as a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-input-source\" id=\"ref-for-primary-input-source②\">primary input source</a> or <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#tracked-input-source\" id=\"ref-for-tracked-input-source\">tracked input source</a> for any <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source⑧\">XR input source</a>s change</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession④⑧\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -871,7 +877,7 @@
     {
       "name": "initialize-renderstate",
       "href": "https://immersive-web.github.io/webxr/#initialize-the-render-state",
-      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrrenderstate\" id=\"ref-for-xrrenderstate⑨\">XRRenderState</a></code> object is created for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦②\">XRSession</a></code> <var>session</var>, the user agent MUST <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"initialize-the-render-state\">initialize the render state</dfn> by running the following steps:",
+      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrrenderstate\" id=\"ref-for-xrrenderstate⑨\">XRRenderState</a></code> object is created for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦①\">XRSession</a></code> <var>session</var>, the user agent MUST <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"initialize-the-render-state\">initialize the render state</dfn> by running the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -917,7 +923,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④\">this</a>.</p>"
+          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤\">this</a>.</p>"
         },
         {
           "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-ended\" id=\"ref-for-xrsession-ended⑤\">ended</a> value is <code>true</code>, return <code>0</code> and abort these steps.</p>"
@@ -940,7 +946,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤\">this</a>.</p>"
+          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥\">this</a>.</p>"
         },
         {
           "html": "<p>Find the entry in <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-animation-frame-callbacks\" id=\"ref-for-list-of-animation-frame-callbacks①\">list of animation frame callbacks</a> or <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-currently-running-animation-frame-callbacks\" id=\"ref-for-list-of-currently-running-animation-frame-callbacks\">list of currently running animation frame callbacks</a> that is associated with the value <var>handle</var>.</p>"
@@ -967,7 +973,7 @@
     {
       "name": "should-be-rendered",
       "href": "https://immersive-web.github.io/webxr/#should-be-rendered",
-      "html": "To determine if a frame <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"should-be-rendered\">should be rendered</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦⑦\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
+      "html": "To determine if a frame <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"should-be-rendered\">should be rendered</dfn> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦⑥\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -984,7 +990,7 @@
     {
       "name": "run-animation-frames",
       "href": "https://immersive-web.github.io/webxr/#xr-animation-frame",
-      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦⑧\">XRSession</a></code> <var>session</var> receives updated <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#viewer\" id=\"ref-for-viewer④\">viewer</a> state for timestamp <var>frameTime</var> from the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-xr-device\" id=\"ref-for-xrsession-xr-device①⑥\">XR device</a>, it runs an <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"xr-animation-frame\">XR animation frame</dfn>, which MUST run the following steps regardless of if the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-animation-frame-callbacks\" id=\"ref-for-list-of-animation-frame-callbacks③\">list of animation frame callbacks</a> is empty or not:",
+      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑦⑦\">XRSession</a></code> <var>session</var> receives updated <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#viewer\" id=\"ref-for-viewer④\">viewer</a> state for timestamp <var>frameTime</var> from the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-xr-device\" id=\"ref-for-xrsession-xr-device①⑥\">XR device</a>, it runs an <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"xr-animation-frame\">XR animation frame</dfn>, which MUST run the following steps regardless of if the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-animation-frame-callbacks\" id=\"ref-for-list-of-animation-frame-callbacks③\">list of animation frame callbacks</a> is empty or not:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1029,13 +1035,16 @@
                   "html": "<p><a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrframe-apply-frame-updates\" id=\"ref-for-xrframe-apply-frame-updates\">Apply frame updates</a> for <var>frame</var>.</p>"
                 },
                 {
-                  "html": "<p>For each <var>entry</var> in <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-currently-running-animation-frame-callbacks\" id=\"ref-for-list-of-currently-running-animation-frame-callbacks②\">list of currently running animation frame callbacks</a>, in order:</p>"
-                },
-                {
-                  "html": "<p>If the <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrframerequestcallback-cancelled\" id=\"ref-for-xrframerequestcallback-cancelled①\">cancelled</a> boolean is <code>true</code>, continue to the next entry.</p>"
-                },
-                {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#invoke-a-callback-function\" id=\"ref-for-invoke-a-callback-function\">Invoke</a> <var>entry</var> with « <var>now</var>, <var>frame</var> » and \"<code>report</code>\".</p>"
+                  "html": "For each <var>entry</var> in <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-currently-running-animation-frame-callbacks\" id=\"ref-for-list-of-currently-running-animation-frame-callbacks②\">list of currently running animation frame callbacks</a>, in order:",
+                  "rationale": "if",
+                  "steps": [
+                    {
+                      "html": "<p>If the <var>entry</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrframerequestcallback-cancelled\" id=\"ref-for-xrframerequestcallback-cancelled①\">cancelled</a> boolean is <code>true</code>, continue to the next entry.</p>"
+                    },
+                    {
+                      "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#invoke-a-callback-function\" id=\"ref-for-invoke-a-callback-function\">Invoke</a> <var>entry</var> with « <var>now</var>, <var>frame</var> » and \"<code>report</code>\".</p>"
+                    }
+                  ]
                 },
                 {
                   "html": "<p>Set <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#list-of-currently-running-animation-frame-callbacks\" id=\"ref-for-list-of-currently-running-animation-frame-callbacks③\">list of currently running animation frame callbacks</a> to the empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑧\">list</a>.</p>"
@@ -1059,7 +1068,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>frame</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑥\">this</a>.</p>"
+          "html": "<p>Let <var>frame</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦\">this</a>.</p>"
         },
         {
           "html": "<p>Let <var>session</var> be <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#dom-xrframe-session\" id=\"ref-for-dom-xrframe-session②\">session</a></code> object.</p>"
@@ -1136,7 +1145,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>frame</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦\">this</a>.</p>"
+          "html": "<p>Let <var>frame</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧\">this</a>.</p>"
         },
         {
           "html": "<p>Let <var>pose</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new⑥\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrpose\" id=\"ref-for-xrpose②\">XRPose</a></code> object in the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-realm\" id=\"ref-for-concept-relevant-realm①②\">relevant realm</a> of <var>frame</var>.</p>"
@@ -1228,7 +1237,7 @@
     {
       "name": "create-reference-space",
       "href": "https://immersive-web.github.io/webxr/#create-a-reference-space",
-      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrreferencespace\" id=\"ref-for-xrreferencespace①⑨\">XRReferenceSpace</a></code> is requested with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#enumdef-xrreferencespacetype\" id=\"ref-for-enumdef-xrreferencespacetype④\">XRReferenceSpaceType</a></code> <var>type</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨②\">XRSession</a></code> <var>session</var>, the user agent MUST <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-reference-space\">create a reference space</dfn> by running the following steps:",
+      "html": "When an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrreferencespace\" id=\"ref-for-xrreferencespace①⑨\">XRReferenceSpace</a></code> is requested with <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#enumdef-xrreferencespacetype\" id=\"ref-for-enumdef-xrreferencespacetype④\">XRReferenceSpaceType</a></code> <var>type</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨①\">XRSession</a></code> <var>session</var>, the user agent MUST <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"create-a-reference-space\">create a reference space</dfn> by running the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1264,7 +1273,7 @@
     {
       "name": "reference-space-supported",
       "href": "https://immersive-web.github.io/webxr/#reference-space-is-supported",
-      "html": "To check if a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reference-space-is-supported\">reference space is supported</dfn> for a given reference space type <var>type</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨③\">XRSession</a></code> <var>session</var>, run the following steps:",
+      "html": "To check if a <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"reference-space-is-supported\">reference space is supported</dfn> for a given reference space type <var>type</var> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨②\">XRSession</a></code> <var>session</var>, run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1395,7 +1404,7 @@
     {
       "name": "update-the-viewports",
       "href": "https://immersive-web.github.io/webxr/#update-the-viewports",
-      "html": "When the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#view-active\" id=\"ref-for-view-active④\">active</a> flag of any <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#view\" id=\"ref-for-view②②\">view</a> in the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-list-of-views\" id=\"ref-for-xrsession-list-of-views①⓪\">list of views</a> changes, one can <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-viewports\">update the viewports</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨⑦\">XRSession</a></code> <var>session</var> by performing the following steps:",
+      "html": "When the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#view-active\" id=\"ref-for-view-active④\">active</a> flag of any <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#view\" id=\"ref-for-view②②\">view</a> in the <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-list-of-views\" id=\"ref-for-xrsession-list-of-views①⓪\">list of views</a> changes, one can <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"update-the-viewports\">update the viewports</dfn> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨⑥\">XRSession</a></code> <var>session</var> by performing the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1424,7 +1433,7 @@
     {
       "name": "obtain-scaled-viewport",
       "href": "https://immersive-web.github.io/webxr/#xrview-obtain-a-scaled-viewport",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"XRView\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"xrview-obtain-a-scaled-viewport\">obtain a scaled viewport</dfn> for a given <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrview\" id=\"ref-for-xrview①⓪\">XRView</a></code> <var>view</var> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨⑧\">XRSession</a></code> <var>session</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-for=\"XRView\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"xrview-obtain-a-scaled-viewport\">obtain a scaled viewport</dfn> for a given <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrview\" id=\"ref-for-xrview①⓪\">XRView</a></code> <var>view</var> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession⑨⑦\">XRSession</a></code> <var>session</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1586,7 +1595,7 @@
     },
     {
       "name": "on-input-start",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source①⑦\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪④\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑤\">primary action</a> the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source①⑦\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪③\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑤\">primary action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1599,7 +1608,7 @@
     },
     {
       "name": "on-input-end",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source①⑧\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑤\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑥\">primary action</a> the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source①⑧\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪④\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑥\">primary action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1621,7 +1630,7 @@
     },
     {
       "name": "on-squeeze-start",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②⓪\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑥\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action④\">primary squeeze action</a> the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②⓪\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑤\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action④\">primary squeeze action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1634,7 +1643,7 @@
     },
     {
       "name": "on-squeeze-end",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②①\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑦\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action⑤\">primary squeeze action</a> the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②①\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑥\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action⑤\">primary squeeze action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1656,7 +1665,7 @@
     },
     {
       "name": "on-input-cancelled",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②③\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑧\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑨\">primary action</a> cancelled the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②③\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑦\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-action\" id=\"ref-for-primary-action⑨\">primary action</a> cancelled the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1669,7 +1678,7 @@
     },
     {
       "name": "on-squeeze-cancelled",
-      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②④\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑨\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action⑧\">primary squeeze action</a> cancelled the UA MUST run the following steps:",
+      "html": "When an <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xr-input-source\" id=\"ref-for-xr-input-source②④\">XR input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑧\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#primary-squeeze-action\" id=\"ref-for-primary-squeeze-action⑧\">primary squeeze action</a> cancelled the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1682,7 +1691,7 @@
     },
     {
       "name": "on-transient-input-start",
-      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources②\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①①⓪\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action②\">transient action</a> the UA MUST run the following steps:",
+      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources②\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⓪⑨\">XRSession</a></code> <var>session</var> begins its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action②\">transient action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1707,7 +1716,7 @@
     },
     {
       "name": "on-transient-input-end",
-      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources③\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①①①\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action④\">transient action</a> the UA MUST run the following steps:",
+      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources③\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①①⓪\">XRSession</a></code> <var>session</var> ends its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action④\">transient action</a> the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1738,7 +1747,7 @@
     },
     {
       "name": "on-transient-input-cancelled",
-      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources④\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①①②\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action⑦\">transient action</a> cancelled the UA MUST run the following steps:",
+      "html": "When a <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-input-sources\" id=\"ref-for-transient-input-sources④\">transient input source</a> <var>source</var> for <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①①①\">XRSession</a></code> <var>session</var> has its <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#transient-action\" id=\"ref-for-transient-action⑦\">transient action</a> cancelled the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1926,7 +1935,7 @@
     },
     {
       "name": "native-webgl-framebuffer-resolution",
-      "html": "The <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#native-webgl-framebuffer-resolution\" id=\"ref-for-native-webgl-framebuffer-resolution\">native WebGL framebuffer resolution</a> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①②①\">XRSession</a></code> <var>session</var> is determined by running the following steps:",
+      "html": "The <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#native-webgl-framebuffer-resolution\" id=\"ref-for-native-webgl-framebuffer-resolution\">native WebGL framebuffer resolution</a> for an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①②⓪\">XRSession</a></code> <var>session</var> is determined by running the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1944,7 +1953,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑧\">this</a>.</p>"
+          "html": "<p>Let <var>session</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨\">this</a>.</p>"
         },
         {
           "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://immersive-web.github.io/webxr/#xrsession-ended\" id=\"ref-for-xrsession-ended⑦\">ended</a> value is <code>true</code>, return <code>0.0</code> and abort these steps.</p>"
@@ -1967,7 +1976,7 @@
           "html": "<p>If the requesting document’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/origin.html#concept-origin\" id=\"ref-for-concept-origin②\">origin</a> is not allowed to use the \"xr-spatial-tracking\" <a href=\"https://immersive-web.github.io/webxr/#permissions-policy\">permissions policy</a>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve①①\">resolve</a> <var>promise</var> and return it. </p>"
         },
         {
-          "html": "<p>Let <var>context</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨\">this</a>.</p>"
+          "html": "<p>Let <var>context</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪\">this</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑧\">in parallel</a>:",
@@ -2150,7 +2159,7 @@
     {
       "name": "poses-allowed",
       "href": "https://immersive-web.github.io/webxr/#poses-may-be-reported",
-      "html": "To determine if <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"poses-may-be-reported\">poses may be reported</dfn> to an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⑤②\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
+      "html": "To determine if <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"poses-may-be-reported\">poses may be reported</dfn> to an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://immersive-web.github.io/webxr/#xrsession\" id=\"ref-for-xrsession①⑤①\">XRSession</a></code> <var>session</var>, the user agent MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
