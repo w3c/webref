@@ -1144,7 +1144,7 @@
                   ]
                 },
                 {
-                  "html": "If <var>preventCancel</var> is false, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">append</a> the following action action to <var>actions</var>:",
+                  "html": "If <var>preventCancel</var> is false, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#set-append\" id=\"ref-for-set-append①\">append</a> the following action to <var>actions</var>:",
                   "rationale": "if",
                   "steps": [
                     {
@@ -1156,7 +1156,19 @@
                   ]
                 },
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#rs-pipeTo-shutdown-with-action\" id=\"ref-for-rs-pipeTo-shutdown-with-action\">Shutdown with an action</a> consisting of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#waiting-for-all-promise\" id=\"ref-for-waiting-for-all-promise\">getting a promise to wait for all</a> of the actions\n  in <var>actions</var>, and with <var>error</var>.</p>"
+                  "html": "<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#rs-pipeTo-shutdown-with-action\" id=\"ref-for-rs-pipeTo-shutdown-with-action\">Shutdown with an action</a> consisting of the following steps, and with <var>error</var>:",
+                  "rationale": "let",
+                  "steps": [
+                    {
+                      "html": "<p>Let <var>promises</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥\">list</a>.</p>"
+                    },
+                    {
+                      "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>action</var> of <var>actions</var>, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">append</a> the result of performing <var>action</var>\n  to <var>promises</var>.</p>"
+                    },
+                    {
+                      "html": "<p>Return the result of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#waiting-for-all-promise\" id=\"ref-for-waiting-for-all-promise\">getting a promise to wait for all</a> with <var>promises</var> and any <a data-link-type=\"dfn\" href=\"https://tc39.es/ecma262/#sec-code-realms\" id=\"ref-for-sec-code-realms\">realm</a>.</p>"
+                    }
+                  ]
                 }
               ]
             },
@@ -2094,7 +2106,7 @@
           "html": "<p class=\"assertion\">Assert: <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state⑥\">[[state]]</a> is \"<code>readable</code>\" or \"<code>closed</code>\".</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①\">Append</a> <var>readRequest</var> to\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-reader\" id=\"ref-for-readablestream-reader③\">[[reader]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests①\">[[readIntoRequests]]</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②\">Append</a> <var>readRequest</var> to\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-reader\" id=\"ref-for-readablestream-reader③\">[[reader]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests①\">[[readIntoRequests]]</a>.</p>"
         }
       ]
     },
@@ -2111,7 +2123,7 @@
           "html": "<p class=\"assertion\">Assert: <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-state\" id=\"ref-for-readablestream-state⑦\">[[state]]</a> is \"<code>readable</code>\".</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append②\">Append</a> <var>readRequest</var> to\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-reader\" id=\"ref-for-readablestream-reader⑤\">[[reader]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests②\">[[readRequests]]</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append③\">Append</a> <var>readRequest</var> to\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-reader\" id=\"ref-for-readablestream-reader⑤\">[[reader]]</a>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests②\">[[readRequests]]</a>.</p>"
         }
       ]
     },
@@ -2144,10 +2156,10 @@
               "html": "<p>Let <var>readIntoRequests</var> be <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests②\">[[readIntoRequests]]</a>.</p>"
             },
             {
-              "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests③\">[[readIntoRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑥\">list</a>.</p>"
+              "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests③\">[[readIntoRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦\">list</a>.</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate\">For each</a> <var>readIntoRequest</var> of <var>readIntoRequests</var>,",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>readIntoRequest</var> of <var>readIntoRequests</var>,",
               "rationale": "perform",
               "steps": [
                 {
@@ -2194,10 +2206,10 @@
               "html": "<p>Let <var>readRequests</var> be <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests③\">[[readRequests]]</a>.</p>"
             },
             {
-              "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests④\">[[readRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑦\">list</a>.</p>"
+              "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests④\">[[readRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a>.</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①\">For each</a> <var>readRequest</var> of <var>readRequests</var>,",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>readRequest</var> of <var>readRequests</var>,",
               "rationale": "perform",
               "steps": [
                 {
@@ -2494,10 +2506,10 @@
           "html": "<p>Let <var>readIntoRequests</var> be <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests⑧\">[[readIntoRequests]]</a>.</p>"
         },
         {
-          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests⑨\">[[readIntoRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a>.</p>"
+          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests⑨\">[[readIntoRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate②\">For each</a> <var>readIntoRequest</var> of <var>readIntoRequests</var>,",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate③\">For each</a> <var>readIntoRequest</var> of <var>readIntoRequests</var>,",
           "rationale": "perform",
           "steps": [
             {
@@ -2557,10 +2569,10 @@
           "html": "<p>Let <var>readRequests</var> be <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests⑨\">[[readRequests]]</a>.</p>"
         },
         {
-          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests①⓪\">[[readRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a>.</p>"
+          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests①⓪\">[[readRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⓪\">list</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate③\">For each</a> <var>readRequest</var> of <var>readRequests</var>,",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate④\">For each</a> <var>readRequest</var> of <var>readRequests</var>,",
           "rationale": "perform",
           "steps": [
             {
@@ -2638,7 +2650,7 @@
           "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-reader-generic-initialize\" id=\"ref-for-readable-stream-reader-generic-initialize\">ReadableStreamReaderGenericInitialize</a>(<var>reader</var>, <var>stream</var>).</p>"
         },
         {
-          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests①⓪\">[[readIntoRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⓪\">list</a>.</p>"
+          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreambyobreader-readintorequests\" id=\"ref-for-readablestreambyobreader-readintorequests①⓪\">[[readIntoRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a>.</p>"
         }
       ]
     },
@@ -2655,7 +2667,7 @@
           "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-reader-generic-initialize\" id=\"ref-for-readable-stream-reader-generic-initialize①\">ReadableStreamReaderGenericInitialize</a>(<var>reader</var>, <var>stream</var>).</p>"
         },
         {
-          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests①①\">[[readRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①①\">list</a>.</p>"
+          "html": "<p>Set <var>reader</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestreamdefaultreader-readrequests\" id=\"ref-for-readablestreamdefaultreader-readrequests①①\">[[readRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a>.</p>"
         }
       ]
     },
@@ -3121,7 +3133,7 @@
           "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-invalidate-byob-request\" id=\"ref-for-readable-byte-stream-controller-invalidate-byob-request\">ReadableByteStreamControllerInvalidateBYOBRequest</a>(<var>controller</var>).</p>"
         },
         {
-          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos⑦\">[[pendingPullIntos]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a>.</p>"
+          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos⑦\">[[pendingPullIntos]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①③\">list</a>.</p>"
         }
       ]
     },
@@ -3367,7 +3379,7 @@
               "html": "<p>Let <var>filledPullIntos</var> be the result of performing\n  ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-process-pull-into-descriptors-using-queue\" id=\"ref-for-readable-byte-stream-controller-process-pull-into-descriptors-using-queue\">ReadableByteStreamControllerProcessPullIntoDescriptorsUsingQueue</a>(<var>controller</var>).</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate④\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑤\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
               "rationale": "perform",
               "steps": [
                 {
@@ -3401,7 +3413,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append③\">Append</a> a new <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry\" id=\"ref-for-readable-byte-stream-queue-entry①\">readable byte stream queue entry</a> with <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-buffer\" id=\"ref-for-readable-byte-stream-queue-entry-buffer\">buffer</a> <var>buffer</var>, <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-byte-offset\" id=\"ref-for-readable-byte-stream-queue-entry-byte-offset\">byte offset</a> <var>byteOffset</var>, and\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-byte-length\" id=\"ref-for-readable-byte-stream-queue-entry-byte-length\">byte length</a> <var>byteLength</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queue\" id=\"ref-for-readablebytestreamcontroller-queue③\">[[queue]]</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append④\">Append</a> a new <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry\" id=\"ref-for-readable-byte-stream-queue-entry①\">readable byte stream queue entry</a> with <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-buffer\" id=\"ref-for-readable-byte-stream-queue-entry-buffer\">buffer</a> <var>buffer</var>, <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-byte-offset\" id=\"ref-for-readable-byte-stream-queue-entry-byte-offset\">byte offset</a> <var>byteOffset</var>, and\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-queue-entry-byte-length\" id=\"ref-for-readable-byte-stream-queue-entry-byte-length\">byte length</a> <var>byteLength</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queue\" id=\"ref-for-readablebytestreamcontroller-queue③\">[[queue]]</a>.</p>"
         },
         {
           "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queuetotalsize\" id=\"ref-for-readablebytestreamcontroller-queuetotalsize③\">[[queueTotalSize]]</a> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-queuetotalsize\" id=\"ref-for-readablebytestreamcontroller-queuetotalsize④\">[[queueTotalSize]]</a> + <var>byteLength</var>.</p>"
@@ -3765,7 +3777,7 @@
           "html": "<p class=\"assertion\">Assert: <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-closerequested\" id=\"ref-for-readablebytestreamcontroller-closerequested⑥\">[[closeRequested]]</a> is false.</p>"
         },
         {
-          "html": "<p>Let <var>filledPullIntos</var> be a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①③\">list</a>.</p>"
+          "html": "<p>Let <var>filledPullIntos</var> be a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①④\">list</a>.</p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-while\" id=\"ref-for-iteration-while①\">While</a> <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos①⑨\">[[pendingPullIntos]]</a> is not\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①⑧\">empty</a>,",
@@ -3785,7 +3797,7 @@
                   "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-shift-pending-pull-into\" id=\"ref-for-readable-byte-stream-controller-shift-pending-pull-into②\">ReadableByteStreamControllerShiftPendingPullInto</a>(<var>controller</var>).</p>"
                 },
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append④\">Append</a> <var>pullIntoDescriptor</var> to <var>filledPullIntos</var>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑤\">Append</a> <var>pullIntoDescriptor</var> to <var>filledPullIntos</var>.</p>"
                 }
               ]
             }
@@ -3896,7 +3908,7 @@
           "rationale": "append",
           "steps": [
             {
-              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑤\">Append</a> <var>pullIntoDescriptor</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②②\">[[pendingPullIntos]]</a>.</p>"
+              "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑥\">Append</a> <var>pullIntoDescriptor</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②②\">[[pendingPullIntos]]</a>.</p>"
             },
             {
               "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-add-read-into-request\" id=\"ref-for-readable-stream-add-read-into-request\">ReadableStreamAddReadIntoRequest</a>(<var>stream</var>, <var>readIntoRequest</var>).</p>"
@@ -3964,7 +3976,7 @@
           ]
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑥\">Append</a> <var>pullIntoDescriptor</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②③\">[[pendingPullIntos]]</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑦\">Append</a> <var>pullIntoDescriptor</var> to\n  <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos②③\">[[pendingPullIntos]]</a>.</p>"
         },
         {
           "html": "<p>Perform ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-add-read-into-request\" id=\"ref-for-readable-stream-add-read-into-request①\">ReadableStreamAddReadIntoRequest</a>(<var>stream</var>, <var>readIntoRequest</var>).</p>"
@@ -4041,7 +4053,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>filledPullIntos</var> be a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①④\">list</a>.</p>"
+              "html": "<p>Let <var>filledPullIntos</var> be a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑤\">list</a>.</p>"
             },
             {
               "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-while\" id=\"ref-for-iteration-while②\">While</a> <var>filledPullIntos</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size②\">size</a> &lt; !\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-stream-get-num-read-into-requests\" id=\"ref-for-readable-stream-get-num-read-into-requests\">ReadableStreamGetNumReadIntoRequests</a>(<var>stream</var>),",
@@ -4051,12 +4063,12 @@
                   "html": "<p>Let <var>pullIntoDescriptor</var> be !\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-shift-pending-pull-into\" id=\"ref-for-readable-byte-stream-controller-shift-pending-pull-into④\">ReadableByteStreamControllerShiftPendingPullInto</a>(<var>controller</var>).</p>"
                 },
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑦\">Append</a> <var>pullIntoDescriptor</var> to <var>filledPullIntos</var>.</p>"
+                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑧\">Append</a> <var>pullIntoDescriptor</var> to <var>filledPullIntos</var>.</p>"
                 }
               ]
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑤\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
               "rationale": "perform",
               "steps": [
                 {
@@ -4091,7 +4103,7 @@
               "html": "<p>Let <var>filledPullIntos</var> be the result of performing\n  ! <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-process-pull-into-descriptors-using-queue\" id=\"ref-for-readable-byte-stream-controller-process-pull-into-descriptors-using-queue①\">ReadableByteStreamControllerProcessPullIntoDescriptorsUsingQueue</a>(<var>controller</var>).</p>"
             },
             {
-              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑦\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
               "rationale": "perform",
               "steps": [
                 {
@@ -4135,7 +4147,7 @@
           "html": "<p>Perform !\n  <a data-link-type=\"abstract-op\" href=\"https://streams.spec.whatwg.org/#readable-byte-stream-controller-commit-pull-into-descriptor\" id=\"ref-for-readable-byte-stream-controller-commit-pull-into-descriptor③\">ReadableByteStreamControllerCommitPullIntoDescriptor</a>(<var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-stream\" id=\"ref-for-readablebytestreamcontroller-stream①④\">[[stream]]</a>,\n  <var>pullIntoDescriptor</var>).</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑦\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑧\">For each</a> <var>filledPullInto</var> of <var>filledPullIntos</var>,",
           "rationale": "perform",
           "steps": [
             {
@@ -4358,7 +4370,7 @@
           "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-autoallocatechunksize\" id=\"ref-for-readablebytestreamcontroller-autoallocatechunksize①\">[[autoAllocateChunkSize]]</a> to\n  <var>autoAllocateChunkSize</var>.</p>"
         },
         {
-          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos③①\">[[pendingPullIntos]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑤\">list</a>.</p>"
+          "html": "<p>Set <var>controller</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablebytestreamcontroller-pendingpullintos\" id=\"ref-for-readablebytestreamcontroller-pendingpullintos③①\">[[pendingPullIntos]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑥\">list</a>.</p>"
         },
         {
           "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#readablestream-controller\" id=\"ref-for-readablestream-controller④⑥\">[[controller]]</a> to <var>controller</var>.</p>"
@@ -4795,7 +4807,7 @@
           "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-storederror\" id=\"ref-for-writablestream-storederror③\">[[storedError]]</a>, <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writer\" id=\"ref-for-writablestream-writer①\">[[writer]]</a>,\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-controller\" id=\"ref-for-writablestream-controller\">[[controller]]</a>,\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-inflightwriterequest\" id=\"ref-for-writablestream-inflightwriterequest①\">[[inFlightWriteRequest]]</a>,\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-closerequest\" id=\"ref-for-writablestream-closerequest①\">[[closeRequest]]</a>,\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-inflightcloserequest\" id=\"ref-for-writablestream-inflightcloserequest①\">[[inFlightCloseRequest]]</a>, and\n  <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-pendingabortrequest\" id=\"ref-for-writablestream-pendingabortrequest\">[[pendingAbortRequest]]</a> to undefined.</p>"
         },
         {
-          "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests①\">[[writeRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑧\">list</a>.</p>"
+          "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests①\">[[writeRequests]]</a> to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑨\">list</a>.</p>"
         },
         {
           "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-backpressure\" id=\"ref-for-writablestream-backpressure\">[[backpressure]]</a> to false.</p>"
@@ -5009,7 +5021,7 @@
           "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①②\">a new promise</a>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑧\">Append</a> <var>promise</var> to <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests②\">[[writeRequests]]</a>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑨\">Append</a> <var>promise</var> to <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests②\">[[writeRequests]]</a>.</p>"
         },
         {
           "html": "<p>Return <var>promise</var>.</p>"
@@ -5081,7 +5093,7 @@
           "html": "<p>Let <var>storedError</var> be <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-storederror\" id=\"ref-for-writablestream-storederror⑥\">[[storedError]]</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑧\">For each</a> <var>writeRequest</var> of <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests③\">[[writeRequests]]</a>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑨\">For each</a> <var>writeRequest</var> of <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests③\">[[writeRequests]]</a>:",
           "rationale": "reject",
           "steps": [
             {
@@ -5090,7 +5102,7 @@
           ]
         },
         {
-          "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests④\">[[writeRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑨\">list</a>.</p>"
+          "html": "<p>Set <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-writerequests\" id=\"ref-for-writablestream-writerequests④\">[[writeRequests]]</a> to an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⓪\">list</a>.</p>"
         },
         {
           "html": "If <var>stream</var>.<a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-pendingabortrequest\" id=\"ref-for-writablestream-pendingabortrequest④\">[[pendingAbortRequest]]</a> is undefined,",
@@ -7074,7 +7086,7 @@
           "html": "<p>If <var>size</var> is +∞, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror①②\">RangeError</a></code> exception.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑨\">Append</a> a new <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size\" id=\"ref-for-value-with-size①\">value-with-size</a> with <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size-value\" id=\"ref-for-value-with-size-value①\">value</a> <var>value</var> and\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size-size\" id=\"ref-for-value-with-size-size①\">size</a> <var>size</var> to <var>container</var>.[[queue]].</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append①⓪\">Append</a> a new <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size\" id=\"ref-for-value-with-size①\">value-with-size</a> with <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size-value\" id=\"ref-for-value-with-size-value①\">value</a> <var>value</var> and\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#value-with-size-size\" id=\"ref-for-value-with-size-size①\">size</a> <var>size</var> to <var>container</var>.[[queue]].</p>"
         },
         {
           "html": "<p>Set <var>container</var>.[[queueTotalSize]] to <var>container</var>.[[queueTotalSize]] + <var>size</var>.</p>"
@@ -7111,7 +7123,7 @@
           "html": "<p class=\"assertion\">Assert: <var>container</var> has [[queue]] and [[queueTotalSize]] internal slots.</p>"
         },
         {
-          "html": "<p>Set <var>container</var>.[[queue]] to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②①\">list</a>.</p>"
+          "html": "<p>Set <var>container</var>.[[queue]] to a new empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②②\">list</a>.</p>"
         },
         {
           "html": "<p>Set <var>container</var>.[[queueTotalSize]] to 0.</p>"
