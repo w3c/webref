@@ -4332,6 +4332,9 @@
               "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-establish-tracks\" id=\"ref-for-imagedecoder-establish-tracks\">Establish Tracks</a> algorithm.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>Return <code>\"processed\"</code>.</p>"
         }
       ]
     },
@@ -4387,6 +4390,9 @@
               "html": "<p>Otherwise, run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-decode-complete-frame\" id=\"ref-for-imagedecoder-decode-complete-frame\">Decode Complete Frame</a> algorithm with\n<var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecodeoptions-frameindex\" id=\"ref-for-dom-imagedecodeoptions-frameindex①\">frameIndex</a></code> and <var>promise</var>.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>Return <code>\"processed\"</code>.</p>"
         }
       ]
     },
@@ -5011,14 +5017,14 @@
           "html": "<p>Clear <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-codec-implementation-slot\" id=\"ref-for-dom-imagedecoder-codec-implementation-slot⑨\">[[codec implementation]]</a></code> and release associated\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#system-resources\" id=\"ref-for-system-resources⑨\">system resources</a>.</p>"
         },
         {
-          "html": "If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot④\">[[ImageTrackList]]</a></code> is empty, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject⑥\">reject</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-ready-promise-slot\" id=\"ref-for-dom-imagetracklist-ready-promise-slot②\">[[ready promise]]</a></code> with <var>exception</var>. Otherwise\nperform these steps,",
+          "html": "If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot④\">[[ImageTrackList]]</a></code>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot④\">[[track list]]</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">is empty</a>, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject⑥\">reject</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot⑤\">[[ImageTrackList]]</a></code>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-ready-promise-slot\" id=\"ref-for-dom-imagetracklist-ready-promise-slot②\">[[ready promise]]</a></code>\nwith <var>exception</var>. Otherwise, perform these steps:",
           "rationale": "remove",
           "steps": [
             {
-              "html": "<p>Remove all entries from <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot⑤\">[[ImageTrackList]]</a></code>.</p>"
+              "html": "<p>Remove all entries from <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot⑥\">[[ImageTrackList]]</a></code>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑤\">[[track list]]</a></code>.</p>"
             },
             {
-              "html": "<p>Assign <code>-1</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot⑥\">[[ImageTrackList]]</a></code>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot③\">[[selected index]]</a></code>.</p>"
+              "html": "<p>Assign <code>-1</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-imagetracklist-slot\" id=\"ref-for-dom-imagedecoder-imagetracklist-slot⑦\">[[ImageTrackList]]</a></code>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot③\">[[selected index]]</a></code>.</p>"
             }
           ]
         },
@@ -5047,7 +5053,7 @@
               "html": "<p>If <var>data</var> is [<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached②\">detached</a>], return false.</p>"
             },
             {
-              "html": "<p>If <var>data</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty①\">is empty</a>, return <code>false</code>.</p>"
+              "html": "<p>If <var>data</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is empty</a>, return <code>false</code>.</p>"
             }
           ]
         },
@@ -5072,7 +5078,7 @@
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot⑤\">[[selected index]]</a></code> is <code>-1</code>, return <code>null</code>.</p>"
         },
         {
-          "html": "<p>Otherwise, return the ImageTrack from <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑥\">[[track list]]</a></code>\nat the position indicated by <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot⑥\">[[selected index]]</a></code>.</p>"
+          "html": "<p>Otherwise, return the ImageTrack from <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑧\">[[track list]]</a></code>\nat the position indicated by <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot⑥\">[[selected index]]</a></code>.</p>"
         }
       ]
     },
@@ -5105,7 +5111,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>oldSelectedTrack</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①②\">ImageTrack</a></code> in <var>parentTrackList</var>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑦\">[[track list]]</a></code> at the position of\n<var>oldSelectedIndex</var>.</p>"
+              "html": "<p>Let <var>oldSelectedTrack</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①②\">ImageTrack</a></code> in <var>parentTrackList</var>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑨\">[[track list]]</a></code> at the position of\n<var>oldSelectedIndex</var>.</p>"
             },
             {
               "html": "<p>Assign <code>false</code> to <var>oldSelectedTrack</var> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-selected-slot\" id=\"ref-for-dom-imagetrack-selected-slot⑤\">[[selected]]</a></code></p>"
@@ -5113,13 +5119,13 @@
           ]
         },
         {
-          "html": "<p>If <var>newValue</var> is <code>true</code>, let <var>selectedIndex</var> be the index of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①③\">ImageTrack</a></code> within <var>parentTrackList</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot⑧\">[[track list]]</a></code>. Otherwise, let <var>selectedIndex</var> be\n<code>-1</code>.</p>"
+          "html": "<p>If <var>newValue</var> is <code>true</code>, let <var>selectedIndex</var> be the index of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①③\">ImageTrack</a></code> within <var>parentTrackList</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot①⓪\">[[track list]]</a></code>. Otherwise, let <var>selectedIndex</var> be\n<code>-1</code>.</p>"
         },
         {
           "html": "<p>Assign <var>selectedIndex</var> to <var>parentTrackList</var>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot⑧\">[[selected index]]</a></code>.</p>"
         },
         {
-          "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-reset-imagedecoder\" id=\"ref-for-imagedecoder-reset-imagedecoder②\">Reset ImageDecoder</a> algorithm on\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot②\">[[ImageDecoder]]</a></code>.</p>"
+          "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-reset-imagedecoder\" id=\"ref-for-imagedecoder-reset-imagedecoder②\">Reset ImageDecoder</a> algorithm on\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot②\">[[ImageDecoder]]</a></code> with an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror①④\">AbortError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑤⑤\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#enqueues-a-control-message\" id=\"ref-for-enqueues-a-control-message②②\">Queue a control message</a> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot③\">[[ImageDecoder]]</a></code>’s\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#control-message-queue\" id=\"ref-for-control-message-queue①①\">control message queue</a> to update the internal selected track\nindex with <var>selectedIndex</var>.</p>"
@@ -5146,6 +5152,9 @@
               "html": "<p>Remove all entries from\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-progressive-frame-generations-slot\" id=\"ref-for-dom-imagedecoder-progressive-frame-generations-slot⑤\">[[progressive frame generations]]</a></code>.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>Return <code>\"processed\"</code>.</p>"
         }
       ]
     }
