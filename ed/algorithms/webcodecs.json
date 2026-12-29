@@ -4467,6 +4467,9 @@
                 },
                 {
                   "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve①①\">Resolve</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-completed-promise-slot\" id=\"ref-for-dom-imagedecoder-completed-promise-slot③\">[[completed promise]]</a></code>.</p>"
+                },
+                {
+                  "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot③\">[[closed]]</a></code> is <code>false</code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot③\">[[tracks established]]</a></code> is <code>false</code>, run the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-establish-tracks\" id=\"ref-for-imagedecoder-establish-tracks②\">Establish Tracks</a> algorithm.</p>"
                 }
               ]
             },
@@ -4493,7 +4496,7 @@
       "rationale": "assert",
       "steps": [
         {
-          "html": "<p>Assert <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot③\">[[tracks established]]</a></code> is <code>false</code>.</p>"
+          "html": "<p>Assert <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot④\">[[tracks established]]</a></code> is <code>false</code>.</p>"
         },
         {
           "html": "If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-encoded-data-slot\" id=\"ref-for-dom-imagedecoder-encoded-data-slot⑧\">[[encoded data]]</a></code> does not contain enough data to\ndetermine the number of tracks:",
@@ -4508,7 +4511,25 @@
           ]
         },
         {
-          "html": "<p>If the number of tracks is found to be <code>0</code>, <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task④③\">queue a task</a> to run the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-close-imagedecoder\" id=\"ref-for-imagedecoder-close-imagedecoder⑤\">Close ImageDecoder</a> algorithm and abort these steps.</p>"
+          "html": "If the number of tracks is found to be <code>0</code>:",
+          "rationale": "queue",
+          "steps": [
+            {
+              "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task④③\">Queue a task</a> to perform the following steps:",
+              "rationale": "if",
+              "steps": [
+                {
+                  "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot④\">[[closed]]</a></code> is <code>true</code>, abort these steps.</p>"
+                },
+                {
+                  "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-close-imagedecoder\" id=\"ref-for-imagedecoder-close-imagedecoder⑤\">Close ImageDecoder</a> algorithm.</p>"
+                }
+              ]
+            },
+            {
+              "html": "<p>Abort these steps.</p>"
+            }
+          ]
         },
         {
           "html": "<p>Let <var>newTrackList</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①⑨\">list</a>.</p>"
@@ -4559,7 +4580,7 @@
           "html": "<p>Assign <var>selectedTrackIndex</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-internal-selected-track-index-slot\" id=\"ref-for-dom-imagedecoder-internal-selected-track-index-slot①\">[[internal selected track index]]</a></code>.</p>"
         },
         {
-          "html": "<p>Assign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot④\">[[tracks established]]</a></code>.</p>"
+          "html": "<p>Assign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑤\">[[tracks established]]</a></code>.</p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-task\" id=\"ref-for-queue-a-task④④\">Queue a task</a> to perform the following steps:",
@@ -4617,7 +4638,7 @@
       "rationale": "assert",
       "steps": [
         {
-          "html": "<p>Assert <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑤\">[[tracks established]]</a></code> is <code>true</code>.</p>"
+          "html": "<p>Assert <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑥\">[[tracks established]]</a></code> is <code>true</code>.</p>"
         },
         {
           "html": "<p>Let <var>trackChanges</var> be a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②⓪\">list</a>.</p>"
@@ -4682,7 +4703,7 @@
       "rationale": "assert",
       "steps": [
         {
-          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑥\">[[tracks established]]</a></code> is <code>true</code>.</p>"
+          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑦\">[[tracks established]]</a></code> is <code>true</code>.</p>"
         },
         {
           "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-internal-selected-track-index-slot\" id=\"ref-for-dom-imagedecoder-internal-selected-track-index-slot②\">[[internal selected track index]]</a></code> is not\n<code>-1</code>.</p>"
@@ -4704,7 +4725,7 @@
               "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-complete\" id=\"ref-for-dom-imagedecoder-complete④\">complete</a></code> is <code>true</code>.</p>"
             },
             {
-              "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot③\">[[closed]]</a></code> is <code>true</code>.</p>"
+              "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑤\">[[closed]]</a></code> is <code>true</code>.</p>"
             }
           ]
         },
@@ -4774,7 +4795,7 @@
       "rationale": "assert",
       "steps": [
         {
-          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑦\">[[tracks established]]</a></code> is <code>true</code>.</p>"
+          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks-established-slot\" id=\"ref-for-dom-imagedecoder-tracks-established-slot⑧\">[[tracks established]]</a></code> is <code>true</code>.</p>"
         },
         {
           "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-internal-selected-track-index-slot\" id=\"ref-for-dom-imagedecoder-internal-selected-track-index-slot④\">[[internal selected track index]]</a></code> is not\n<code>-1</code>.</p>"
@@ -4802,7 +4823,7 @@
               "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-complete\" id=\"ref-for-dom-imagedecoder-complete⑤\">complete</a></code> is <code>true</code>.</p>"
             },
             {
-              "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot④\">[[closed]]</a></code> is <code>true</code>.</p>"
+              "html": "<p><code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑥\">[[closed]]</a></code> is <code>true</code>.</p>"
             }
           ]
         },
@@ -4897,7 +4918,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑤\">[[closed]]</a></code> is <code>true</code> or <var>promise</var> is not an\nelement of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot③\">[[pending decode promises]]</a></code>, abort these\nsteps.</p>"
+              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑦\">[[closed]]</a></code> is <code>true</code> or <var>promise</var> is not an\nelement of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot③\">[[pending decode promises]]</a></code>, abort these\nsteps.</p>"
             },
             {
               "html": "<p>Assert that <var>promise</var> is an element of\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot④\">[[pending decode promises]]</a></code>.</p>"
@@ -4919,7 +4940,7 @@
       "rationale": "assert",
       "steps": [
         {
-          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-complete\" id=\"ref-for-dom-imagedecoder-complete⑥\">complete</a></code> is <code>true</code> or\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑥\">[[closed]]</a></code> is <code>true</code>.</p>"
+          "html": "<p>Assert that <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-complete\" id=\"ref-for-dom-imagedecoder-complete⑥\">complete</a></code> is <code>true</code> or\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑧\">[[closed]]</a></code> is <code>true</code>.</p>"
         },
         {
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-complete\" id=\"ref-for-dom-imagedecoder-complete⑦\">complete</a></code> is <code>true</code>, let <var>exception</var> be a\n    <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-rangeerror\" id=\"ref-for-exceptiondef-rangeerror⑤\">RangeError</a></code>. Otherwise, let <var>exception</var> be an\n    <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②⑨\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑤③\">DOMException</a></code>.</p>"
@@ -4929,7 +4950,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑦\">[[closed]]</a></code> is <code>true</code> or <var>promise</var> is not an\nelement of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot⑥\">[[pending decode promises]]</a></code>, abort these\nsteps.</p>"
+              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑨\">[[closed]]</a></code> is <code>true</code> or <var>promise</var> is not an\nelement of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot⑥\">[[pending decode promises]]</a></code>, abort these\nsteps.</p>"
             },
             {
               "html": "<p>Assert that <var>promise</var> is an element of\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-pending-decode-promises-slot\" id=\"ref-for-dom-imagedecoder-pending-decode-promises-slot⑦\">[[pending decode promises]]</a></code>.</p>"
@@ -4955,7 +4976,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑧\">[[closed]]</a></code>, abort these steps.</p>"
+              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot①⓪\">[[closed]]</a></code>, abort these steps.</p>"
             },
             {
               "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-close-imagedecoder\" id=\"ref-for-imagedecoder-close-imagedecoder⑥\">Close ImageDecoder</a> algorithm with an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#encodingerror\" id=\"ref-for-encodingerror④\">EncodingError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑤④\">DOMException</a></code>.</p>"
@@ -5011,7 +5032,7 @@
           "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#imagedecoder-reset-imagedecoder\" id=\"ref-for-imagedecoder-reset-imagedecoder①\">Reset ImageDecoder</a> algorithm with <var>exception</var>.</p>"
         },
         {
-          "html": "<p>Assign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot⑨\">[[closed]]</a></code>.</p>"
+          "html": "<p>Assign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot①①\">[[closed]]</a></code>.</p>"
         },
         {
           "html": "<p>Clear <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-codec-implementation-slot\" id=\"ref-for-dom-imagedecoder-codec-implementation-slot⑨\">[[codec implementation]]</a></code> and release associated\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#system-resources\" id=\"ref-for-system-resources⑨\">system resources</a>.</p>"
@@ -5089,7 +5110,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot①\">[[ImageDecoder]]</a></code>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot①⓪\">[[closed]]</a></code> slot is\n<code>true</code>, abort these steps.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot①\">[[ImageDecoder]]</a></code>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-closed-slot\" id=\"ref-for-dom-imagedecoder-closed-slot①②\">[[closed]]</a></code> slot is\n<code>true</code>, abort these steps.</p>"
         },
         {
           "html": "<p>Let <var>newValue</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#the-given-value\" id=\"ref-for-the-given-value\">the given value</a>.</p>"
