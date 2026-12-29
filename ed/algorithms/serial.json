@@ -35,7 +35,7 @@
               ]
             },
             {
-              "html": "<p>If <var>filter</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://serial.spec.whatwg.org/#dom-serialportfilter-usbvendorid\" id=\"ref-for-dom-serialportfilter-usbvendorid①\">usbVendorId</a></code>\"] is not present,\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject④\">reject</a> <var>promise</var> with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code> and return <var>promise</var>.</p>"
+              "html": "<p>Otherwise, if <var>filter</var>[\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://serial.spec.whatwg.org/#dom-serialportfilter-usbvendorid\" id=\"ref-for-dom-serialportfilter-usbvendorid①\">usbVendorId</a></code>\"] is not\n  present, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject④\">reject</a> <var>promise</var> with a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror②\">TypeError</a></code> and return <var>promise</var>.</p>"
             }
           ]
         },
@@ -519,7 +519,7 @@
           "html": "<p>Let <var>stream</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://streams.spec.whatwg.org/#writablestream\" id=\"ref-for-writablestream③\">WritableStream</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>signal</var> be <var>stream</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-signal\" id=\"ref-for-writablestream-signal\">signal</a>.</p>"
+          "html": "<p>Let <var>signal</var> be <code>null</code>.</p>"
         },
         {
           "html": "Let <var>writeAlgorithm</var> be the following steps, given <var>chunk</var>:",
@@ -652,6 +652,9 @@
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up\" id=\"ref-for-writablestream-set-up\">Set up</a> <var>stream</var> with\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up-writealgorithm\" id=\"ref-for-writablestream-set-up-writealgorithm\">writeAlgorithm</a> set to <var>writeAlgorithm</var>,\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up-abortalgorithm\" id=\"ref-for-writablestream-set-up-abortalgorithm\">abortAlgorithm</a> set to <var>abortAlgorithm</var>,\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up-closealgorithm\" id=\"ref-for-writablestream-set-up-closealgorithm\">closeAlgorithm</a> set to <var>closeAlgorithm</var>,\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up-highwatermark\" id=\"ref-for-writablestream-set-up-highwatermark\">highWaterMark</a> set to\n  <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤②\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://serial.spec.whatwg.org/#dom-serialport-buffersize-slot\" id=\"ref-for-dom-serialport-buffersize-slot②\">[[bufferSize]]</a></code>, and\n  <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-set-up-sizealgorithm\" id=\"ref-for-writablestream-set-up-sizealgorithm\">sizeAlgorithm</a> set to a byte-counting size\n  algorithm.</p>"
+        },
+        {
+          "html": "<p>Set <var>signal</var> to <var>stream</var>’s <a data-link-type=\"dfn\" href=\"https://streams.spec.whatwg.org/#writablestream-signal\" id=\"ref-for-writablestream-signal\">signal</a>.</p>"
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-add\" id=\"ref-for-abortsignal-add\">Add</a> the following abort steps to <var>signal</var>:",
