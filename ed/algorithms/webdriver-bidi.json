@@ -1648,7 +1648,7 @@
           "html": "<p>If <var>client window</var> can receive keyboard input channeled from the operating\n system, let <var>active</var> be true, otherwise let <var>active</var> be false.</p>"
         },
         {
-          "html": "<p>Let <var>client window info</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①③\">map</a> matching the\n <code>browser.ClientWindowsInfo</code> production with the\n <code>clientWindow</code> field set to <var>client window id</var>, <code>state</code>\n field set to <var>state</var>, the <code>x</code> field set to <var>client window</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-x-coordinate\" id=\"ref-for-client-window-x-coordinate①\">x-coordinate</a>, the <code>y</code> field set to <var>client\n window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-y-coordinate\" id=\"ref-for-client-window-y-coordinate①\">y-coordinate</a>, the <code>width</code> field set to\n <var>client window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-width\" id=\"ref-for-client-window-width④\">width</a>, the <code>height</code> field\n set to <var>client window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-height\" id=\"ref-for-client-window-height④\">height</a>, and the <code>active</code>\n field set to <var>active</var>.</p>"
+          "html": "<p>Let <var>client window info</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①③\">map</a> matching the\n <code>browser.ClientWindowInfo</code> production with the\n <code>clientWindow</code> field set to <var>client window id</var>, <code>state</code>\n field set to <var>state</var>, the <code>x</code> field set to <var>client window</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-x-coordinate\" id=\"ref-for-client-window-x-coordinate①\">x-coordinate</a>, the <code>y</code> field set to <var>client\n window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-y-coordinate\" id=\"ref-for-client-window-y-coordinate①\">y-coordinate</a>, the <code>width</code> field set to\n <var>client window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-width\" id=\"ref-for-client-window-width④\">width</a>, the <code>height</code> field\n set to <var>client window</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#client-window-height\" id=\"ref-for-client-window-height④\">height</a>, and the <code>active</code>\n field set to <var>active</var>.</p>"
         },
         {
           "html": "<p>Return <var>client window info</var></p>"
@@ -5181,7 +5181,7 @@
           "html": "<p>Let <var>related navigables</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-related-navigables\" id=\"ref-for-get-related-navigables①\">get related navigables</a> with\n <var>environment settings</var>.</p>"
         },
         {
-          "html": "For each <var>navigable</var> or <var>related navigables</var>:",
+          "html": "For each <var>navigable</var> of <var>related navigables</var>:",
           "rationale": "let",
           "steps": [
             {
@@ -8182,7 +8182,7 @@
           ]
         },
         {
-          "html": "<p>If <var>navigable</var> is not null and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map①\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②②\">contains</a>\n <var>navigable</var>, return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map②\">navigable cache behavior map</a>[<var>navigable</var>].</p>"
+          "html": "<p>If <var>navigable</var> is not null and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map①\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑥\">contains</a>\n <var>navigable</var>, return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map②\">navigable cache behavior map</a>[<var>navigable</var>].</p>"
         },
         {
           "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#default-cache-behavior\" id=\"ref-for-default-cache-behavior①\">default cache behavior</a>.</p>"
@@ -8199,7 +8199,7 @@
           "html": "<p>Let <var>top-level navigable</var> be <var>navigable</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-top\" id=\"ref-for-nav-top①⑥\">top-level traversable</a>.</p>"
         },
         {
-          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map③\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑥\">contains</a> <var>top-level navigable</var>, return\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map④\">navigable cache behavior map</a>[<var>top-level navigable</var>].</p>"
+          "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map③\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑦\">contains</a> <var>top-level navigable</var>, return\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map④\">navigable cache behavior map</a>[<var>top-level navigable</var>].</p>"
         },
         {
           "html": "<p>Return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#default-cache-behavior\" id=\"ref-for-default-cache-behavior②\">default cache behavior</a>.</p>"
@@ -8215,7 +8215,7 @@
           "html": "<p>Let <var>behavior</var> be <var>command parameters</var>[\"<code>cacheBehavior</code>\"].</p>"
         },
         {
-          "html": "If <var>command parameters</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑦\">contain</a> \"<code>contexts</code>\":",
+          "html": "If <var>command parameters</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑧\">contain</a> \"<code>contexts</code>\":",
           "rationale": "set",
           "steps": [
             {
@@ -8255,7 +8255,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑥\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑧\">contains</a> <var>navigable</var>, and\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑦\">navigable cache behavior map</a>[<var>navigable</var>] is equal to <var>behavior</var> then\n continue.</p>"
+              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑥\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑨\">contains</a> <var>navigable</var>, and\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑦\">navigable cache behavior map</a>[<var>navigable</var>] is equal to <var>behavior</var> then\n continue.</p>"
             },
             {
               "html": "<p>Switch on the value of behavior:</p>\n        <dl>\n         <dt>\"<code>bypass</code>\"\n  \n         </dt><dd>Perform implementation-defined steps to disable any implementation-specific\n    resource caches for network requests originating from any browsing\n    context for which <var>navigable</var> is the <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-browsing-context\" id=\"ref-for-top-level-browsing-context①\">top-level browsing context</a>.\n  \n         </dd><dt>\"<code>default</code>\"\n  \n         </dt><dd>Perform implementation-defined steps to enable any\n    implementation-specific resource caches that are usually enabled in the\n    current <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-remote-ends\" id=\"ref-for-dfn-remote-ends⑤④\">remote end</a> configuration for network requests\n    originating from any browsing context for which <var>navigable</var> is the\n    <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#top-level-browsing-context\" id=\"ref-for-top-level-browsing-context②\">top-level browsing context</a>.\n\n        </dd></dl>"
@@ -8265,7 +8265,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑧\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①⑨\">contains</a> <var>navigable</var>,\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove①⑧\">remove</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑨\">navigable cache behavior map</a>[<var>navigable</var>].</p>"
+                  "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑧\">navigable cache behavior map</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⓪\">contains</a> <var>navigable</var>,\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-remove\" id=\"ref-for-map-remove①⑧\">remove</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#navigable-cache-behavior-map\" id=\"ref-for-navigable-cache-behavior-map⑨\">navigable cache behavior map</a>[<var>navigable</var>].</p>"
                 }
               ]
             },
@@ -8328,7 +8328,7 @@
               "html": "<p>Let <var>user context</var> be <var>navigable</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#associated-user-context\" id=\"ref-for-associated-user-context③⑥\">associated user context</a>.</p>"
             },
             {
-              "html": "<p>If <var>user context headers</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⓪\">contains</a> <var>user context</var>\n then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#update-headers\" id=\"ref-for-update-headers①\">update headers</a> with <var>request</var> and\n <var>user context headers</var>[<var>user context</var>]</p>"
+              "html": "<p>If <var>user context headers</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②①\">contains</a> <var>user context</var>\n then <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#update-headers\" id=\"ref-for-update-headers①\">update headers</a> with <var>request</var> and\n <var>user context headers</var>[<var>user context</var>]</p>"
             }
           ]
         },
@@ -8355,13 +8355,13 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②①\">contains</a> \"<code>userContexts</code>\"\n and <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②②\">contains</a> \"<code>contexts</code>\",\n return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①②⑦\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①②②\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument⑥⓪\">invalid argument</a>.</p>"
+          "html": "<p>If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②②\">contains</a> \"<code>userContexts</code>\"\n and <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②③\">contains</a> \"<code>contexts</code>\",\n return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①②⑦\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①②②\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument⑥⓪\">invalid argument</a>.</p>"
         },
         {
           "html": "<p>Let <var>headers</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-try\" id=\"ref-for-dfn-try⑦④\">trying</a> to <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#create-a-headers-list\" id=\"ref-for-create-a-headers-list①\">create a headers list</a> with\n <var>command parameters</var>[\"<code>headers</code>\"].</p>"
         },
         {
-          "html": "If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②③\">contains</a> \"<code>userContexts</code>\":",
+          "html": "If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②④\">contains</a> \"<code>userContexts</code>\":",
           "rationale": "let",
           "steps": [
             {
@@ -8400,7 +8400,7 @@
           ]
         },
         {
-          "html": "If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②④\">contains</a> \"<code>contexts</code>\":",
+          "html": "If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑤\">contains</a> \"<code>contexts</code>\":",
           "rationale": "let",
           "steps": [
             {
@@ -8457,7 +8457,7 @@
               "html": "<p>Let <var>response data</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-the-response-data\" id=\"ref-for-get-the-response-data\">get the response data</a> with <var>response</var>.</p>"
             },
             {
-              "html": "<p class=\"assertion\">Assert: <var>response data</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑤\">contains</a> \"<code>authChallenges</code>\".</p>"
+              "html": "<p class=\"assertion\">Assert: <var>response data</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑥\">contains</a> \"<code>authChallenges</code>\".</p>"
             },
             {
               "html": "<p>Set the <code>response</code> field of <var>params</var> to <var>response data</var>.</p>"
@@ -8543,7 +8543,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑤\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-navigable-network-conditions\" id=\"ref-for-emulated-network-conditions-navigable-network-conditions②\">navigable network conditions</a>\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑥\">contains</a> <var>top-level traversable</var>, return <var>session</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑥\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-navigable-network-conditions\" id=\"ref-for-emulated-network-conditions-navigable-network-conditions③\">navigable network conditions</a>[<var>top-level traversable</var>].</p>"
+                  "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑤\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-navigable-network-conditions\" id=\"ref-for-emulated-network-conditions-navigable-network-conditions②\">navigable network conditions</a>\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑦\">contains</a> <var>top-level traversable</var>, return <var>session</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑥\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-navigable-network-conditions\" id=\"ref-for-emulated-network-conditions-navigable-network-conditions③\">navigable network conditions</a>[<var>top-level traversable</var>].</p>"
                 }
               ]
             },
@@ -8552,7 +8552,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑦\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-user-context-network-conditions\" id=\"ref-for-emulated-network-conditions-user-context-network-conditions②\">user context network conditions</a>\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑦\">contains</a> <var>user context</var>, return <var>session</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑧\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-user-context-network-conditions\" id=\"ref-for-emulated-network-conditions-user-context-network-conditions③\">user context network conditions</a>[<var>user context</var>].</p>"
+                  "html": "<p>If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑦\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-user-context-network-conditions\" id=\"ref-for-emulated-network-conditions-user-context-network-conditions②\">user context network conditions</a>\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑧\">contains</a> <var>user context</var>, return <var>session</var>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#session-emulated-network-conditions\" id=\"ref-for-session-emulated-network-conditions⑧\">emulated network conditions</a>’s\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emulated-network-conditions-user-context-network-conditions\" id=\"ref-for-emulated-network-conditions-user-context-network-conditions③\">user context network conditions</a>[<var>user context</var>].</p>"
                 }
               ]
             },
@@ -8611,7 +8611,7 @@
                   "rationale": "if",
                   "steps": [
                     {
-                      "html": "If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context-to-accept-insecure-certificates-override-map\" id=\"ref-for-user-context-to-accept-insecure-certificates-override-map③\">user context to accept insecure certificates override map</a>\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑧\">contains</a> <var>user context</var>:",
+                      "html": "If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context-to-accept-insecure-certificates-override-map\" id=\"ref-for-user-context-to-accept-insecure-certificates-override-map③\">user context to accept insecure certificates override map</a>\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑨\">contains</a> <var>user context</var>:",
                       "rationale": "let",
                       "steps": [
                         {
@@ -8641,7 +8641,7 @@
                       "rationale": "if",
                       "steps": [
                         {
-                          "html": "If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context-to-proxy-configuration-map\" id=\"ref-for-user-context-to-proxy-configuration-map③\">user context to proxy configuration map</a>\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②③\">contains</a> <var>user context</var>:",
+                          "html": "If <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#user-context-to-proxy-configuration-map\" id=\"ref-for-user-context-to-proxy-configuration-map③\">user context to proxy configuration map</a>\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⓪\">contains</a> <var>user context</var>:",
                           "rationale": "let",
                           "steps": [
                             {
@@ -8942,7 +8942,7 @@
                   "rationale": "if",
                   "steps": [
                     {
-                      "html": "<p>If <var>preload script</var>’s <code>user contexts</code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②④\">contain</a> <var>user context id</var>,\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue⑤\">continue</a>.</p>"
+                      "html": "<p>If <var>preload script</var>’s <code>user contexts</code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②②\">contain</a> <var>user context id</var>,\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue⑤\">continue</a>.</p>"
                     }
                   ]
                 },
@@ -8954,7 +8954,7 @@
                       "html": "<p>Let <var>navigable id</var> be <var>navigable</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#nav-top\" id=\"ref-for-nav-top①⑨\">top-level traversable</a>’s id.</p>"
                     },
                     {
-                      "html": "<p>If <var>preload script</var>’s <code>contexts</code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②⑤\">contain</a> <var>navigable id</var>,\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue⑥\">continue</a>.</p>"
+                      "html": "<p>If <var>preload script</var>’s <code>contexts</code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain②③\">contain</a> <var>navigable id</var>,\n  <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue⑥\">continue</a>.</p>"
                     }
                   ]
                 },
@@ -10299,7 +10299,7 @@
               "html": "<p>Let <var>sandbox</var> be null.</p>"
             },
             {
-              "html": "<p>If <var>target</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②⑨\">contains</a> \"<code>sandbox</code>\", set <var>sandbox</var> to\n <var>target</var>[\"<code>sandbox</code>\"].</p>"
+              "html": "<p>If <var>target</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③①\">contains</a> \"<code>sandbox</code>\", set <var>sandbox</var> to\n <var>target</var>[\"<code>sandbox</code>\"].</p>"
             },
             {
               "html": "<p>Let <var>realm</var> be <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-a-realm-from-a-navigable\" id=\"ref-for-get-a-realm-from-a-navigable①\">get a realm from a navigable</a> with\n <var>target</var>[\"<code>context</code>\"] and <var>sandbox</var>.</p>"
@@ -10332,7 +10332,7 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⓪\">contains</a> \"<code>userContexts</code>\"\n and <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③①\">contains</a> \"<code>contexts</code>\",\n return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①④①\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①③⑥\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument⑥⑧\">invalid argument</a>.</p>"
+          "html": "<p>If <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③②\">contains</a> \"<code>userContexts</code>\"\n and <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③③\">contains</a> \"<code>contexts</code>\",\n return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①④①\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①③⑥\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-invalid-argument\" id=\"ref-for-dfn-invalid-argument⑥⑧\">invalid argument</a>.</p>"
         },
         {
           "html": "<p>Let <var>function declaration</var> be the <code>functionDeclaration</code> field of <var>command\n parameters</var>.</p>"
@@ -10371,7 +10371,7 @@
           ]
         },
         {
-          "html": "Otherwise, if <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③②\">contains</a> <code>userContexts</code>:",
+          "html": "Otherwise, if <var>command parameters</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③④\">contains</a> <code>userContexts</code>:",
           "rationale": "set",
           "steps": [
             {
@@ -10690,7 +10690,7 @@
           "html": "<p>Let <var>result</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#serialize-as-a-remote-value\" id=\"ref-for-serialize-as-a-remote-value⑨\">serialize as a remote value</a> with\n <var>evaluation status</var>.[[Value]], <var>serialization options</var>, <var>result ownership</var>,\n a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑤\">map</a> as serialization internal map, <var>realm</var> and <var>session</var>.</p>"
         },
         {
-          "html": "<p>Return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑥\">map</a> matching the <code>script.EvaluationResultSuccess</code>\n production, with the with the <code>realm</code> field set to <var>realm id</var>, and\n the <code>result</code> field set to <var>result</var>.</p>"
+          "html": "<p>Return a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑥\">map</a> matching the <code>script.EvaluationResultSuccess</code>\n production, with the <code>realm</code> field set to <var>realm id</var>, and\n the <code>result</code> field set to <var>result</var>.</p>"
         }
       ]
     },
@@ -10767,7 +10767,7 @@
           "html": "<p>Let <var>preload script map</var> be <var>session</var>’s <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#preload-script-map\" id=\"ref-for-preload-script-map②\">preload script map</a>.</p>"
         },
         {
-          "html": "<p>If <var>preload script map</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③③\">contain</a> <var>script</var>, return\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①④⑤\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①④⓪\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#errors-no-such-script\" id=\"ref-for-errors-no-such-script\">no such script</a>.</p>"
+          "html": "<p>If <var>preload script map</var> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑤\">contain</a> <var>script</var>, return\n <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#errors\" id=\"ref-for-errors①④⑤\">error</a> with <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver/#dfn-error-code\" id=\"ref-for-dfn-error-code①④⓪\">error code</a> <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#errors-no-such-script\" id=\"ref-for-errors-no-such-script\">no such script</a>.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-remove\" id=\"ref-for-list-remove①⑥\">Remove</a> <var>script</var> from <var>preload script map</var>.</p>"
@@ -10794,10 +10794,10 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>channel properties</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③④\">contains</a>\n \"<code>serializationOptions</code>\", let <var>serialization options</var> be the\n value of the <code>serializationOptions</code> field of <var>channel\n properties</var>. Otherwise let <var>serialization options</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑧\">map</a>\n matching the <code>script.SerializationOptions</code> production with the\n fields set to their default values.</p>"
+              "html": "<p>If <var>channel properties</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑥\">contains</a>\n \"<code>serializationOptions</code>\", let <var>serialization options</var> be the\n value of the <code>serializationOptions</code> field of <var>channel\n properties</var>. Otherwise let <var>serialization options</var> be a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑧\">map</a>\n matching the <code>script.SerializationOptions</code> production with the\n fields set to their default values.</p>"
             },
             {
-              "html": "<p>If <var>channel properties</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑤\">contains</a> \"<code>ownership</code>\", let\n <var>ownership type</var> be <var>channel properties</var>[\"<code>ownership</code>\"]. Otherwise let\n <var>ownership type</var> be \"<code>none</code>\".</p>"
+              "html": "<p>If <var>channel properties</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑦\">contains</a> \"<code>ownership</code>\", let\n <var>ownership type</var> be <var>channel properties</var>[\"<code>ownership</code>\"]. Otherwise let\n <var>ownership type</var> be \"<code>none</code>\".</p>"
             },
             {
               "html": "<p>Let <var>data</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#serialize-as-a-remote-value\" id=\"ref-for-serialize-as-a-remote-value①⓪\">serialize as a remote value</a> given\n <var>message</var>, <var>serialization options</var>, <var>ownership type</var>, a new <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①②⑨\">map</a> as serialization\n internal map, <var>realm</var>, and <var>session</var>.</p>"
@@ -11072,7 +11072,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>value</var> be <var>partition spec</var>[<var>name</var>] if it <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑥\">exists</a> or <var>default value</var> otherwise.</p>"
+              "html": "<p>Let <var>value</var> be <var>partition spec</var>[<var>name</var>] if it <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑧\">exists</a> or <var>default value</var> otherwise.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-set\" id=\"ref-for-map-set②③\">Set</a> <var>partition key</var>[<var>name</var>] to <var>value</var>.</p>"
@@ -11084,7 +11084,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "If <var>partition spec</var>[<var>name</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑦\">exists</a>:",
+              "html": "If <var>partition spec</var>[<var>name</var>] <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑨\">exists</a>:",
               "rationale": "set",
               "steps": [
                 {
@@ -11417,7 +11417,7 @@
               "html": "<p>Let <var>related navigables</var> be the result of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#get-related-navigables\" id=\"ref-for-get-related-navigables①③\">get related navigables</a> given <var>settings</var>.</p>"
             },
             {
-              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#event-is-enabled\" id=\"ref-for-event-is-enabled③\">event is enabled</a> with <var>session</var>, \"<code>log.entryAdded</code>\" and\n <var>related navigables</var>, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emit-an-event\" id=\"ref-for-emit-an-event②⑤\">emit an event</a> with <var>session</var> and <var>body</var>.</p>\n        <p>Otherwise, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#buffer-a-log-event\" id=\"ref-for-buffer-a-log-event\">buffer a log event</a> with <var>session</var>, <var>related browsing\n contexts</var>, and <var>body</var>.</p>"
+              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#event-is-enabled\" id=\"ref-for-event-is-enabled③\">event is enabled</a> with <var>session</var>, \"<code>log.entryAdded</code>\" and\n <var>related navigables</var>, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emit-an-event\" id=\"ref-for-emit-an-event②⑤\">emit an event</a> with <var>session</var> and <var>body</var>.</p>\n        <p>Otherwise, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#buffer-a-log-event\" id=\"ref-for-buffer-a-log-event\">buffer a log event</a> with <var>session</var>, <var>related navigables</var>,\n and <var>body</var>.</p>"
             }
           ]
         }
@@ -11457,7 +11457,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#event-is-enabled\" id=\"ref-for-event-is-enabled④\">event is enabled</a> with <var>session</var>, \"<code>log.entryAdded</code>\" and\n <var>related navigables</var>, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emit-an-event\" id=\"ref-for-emit-an-event②⑥\">emit an event</a> with <var>session</var> and <var>body</var>.</p>\n        <p>Otherwise, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#buffer-a-log-event\" id=\"ref-for-buffer-a-log-event①\">buffer a log event</a> with <var>session</var>, <var>related browsing\n contexts</var>, and <var>body</var>.</p>"
+              "html": "<p>If <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#event-is-enabled\" id=\"ref-for-event-is-enabled④\">event is enabled</a> with <var>session</var>, \"<code>log.entryAdded</code>\" and\n <var>related navigables</var>, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#emit-an-event\" id=\"ref-for-emit-an-event②⑥\">emit an event</a> with <var>session</var> and <var>body</var>.</p>\n        <p>Otherwise, <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#buffer-a-log-event\" id=\"ref-for-buffer-a-log-event①\">buffer a log event</a> with <var>session</var>, <var>related navigables</var>,\n and <var>body</var>.</p>"
             }
           ]
         }
@@ -11800,7 +11800,7 @@
               "html": "<p>Assert <var>user prompt handler</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-map\" id=\"ref-for-ordered-map①⑥⓪\">map</a>.</p>"
             },
             {
-              "html": "If <var>user prompt handler</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑧\">contains</a> \"<code>file</code>\":",
+              "html": "If <var>user prompt handler</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①④⓪\">contains</a> \"<code>file</code>\":",
               "rationale": "if",
               "steps": [
                 {
@@ -11809,7 +11809,7 @@
               ]
             },
             {
-              "html": "<p>Otherwise if <var>user prompt handler</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①③⑨\">contains</a> \"<code>default</code>\" and\n  <var>user prompt handler</var>[\"<code>default</code>\"] is not equal to\n  \"<code>ignore</code>\", set <var>dismissed</var> to true.</p>"
+              "html": "<p>Otherwise if <var>user prompt handler</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①④①\">contains</a> \"<code>default</code>\" and\n  <var>user prompt handler</var>[\"<code>default</code>\"] is not equal to\n  \"<code>ignore</code>\", set <var>dismissed</var> to true.</p>"
             }
           ]
         },
@@ -11977,7 +11977,7 @@
           "html": "<p>Let <var>navigable</var> be <var>document</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/document-sequences.html#node-navigable\" id=\"ref-for-node-navigable①③\">node navigable</a>.</p>"
         },
         {
-          "html": "<p>If <var>navigable</var> is not null and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#device-pixel-ratio-overrides\" id=\"ref-for-device-pixel-ratio-overrides②\">device pixel ratio overrides</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①④⓪\">contains</a>\n <var>navigable</var>, return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#device-pixel-ratio-overrides\" id=\"ref-for-device-pixel-ratio-overrides③\">device pixel ratio overrides</a>[<var>navigable</var>].</p>"
+          "html": "<p>If <var>navigable</var> is not null and <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#device-pixel-ratio-overrides\" id=\"ref-for-device-pixel-ratio-overrides②\">device pixel ratio overrides</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①④②\">contains</a>\n <var>navigable</var>, return <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webdriver-bidi/#device-pixel-ratio-overrides\" id=\"ref-for-device-pixel-ratio-overrides③\">device pixel ratio overrides</a>[<var>navigable</var>].</p>"
         }
       ]
     },
