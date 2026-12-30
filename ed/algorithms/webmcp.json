@@ -506,9 +506,9 @@
       ]
     },
     {
-      "name": "ToolManager/registerTool(tool, options)",
+      "name": "ToolManager/registerTool(tool)",
       "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanager-registertool",
-      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"ToolManager\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"registerTool(tool, options)|registerTool(tool)\" id=\"dom-toolmanager-registertool\"><code>registerTool(<var>tool</var>, <var>options</var>)</code></dfn> method steps\nare:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"ToolManager\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-toolmanager-registertool\"><code>registerTool(<var>tool</var>)</code></dfn> method steps are:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -563,13 +563,13 @@
           "html": "<p>If <var>tool map</var>’s <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-getting-the-values\" id=\"ref-for-map-getting-the-values④\">values</a> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-contain\" id=\"ref-for-list-contain①\">contains</a> a <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition\" id=\"ref-for-tool-definition②\">tool definition</a> whose <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition-name\" id=\"ref-for-tool-definition-name③\">name</a> is <var>tool name</var>, then return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑦\">a promise rejected with</a> an\n \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑤\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑧\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>If <var>options</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-signal\" id=\"ref-for-dom-toolmanagerregistertooloptions-signal③\">signal</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①\">exists</a> and is\n <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-aborted\" id=\"ref-for-abortsignal-aborted\">aborted</a>, then return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑧\">a promise rejected with</a> <var>options</var>’s\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-signal\" id=\"ref-for-dom-toolmanagerregistertooloptions-signal④\">signal</a></code>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-abort-reason\" id=\"ref-for-abortsignal-abort-reason①\">abort reason</a>.</p>"
+          "html": "<p>If <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-signal\" id=\"ref-for-dom-toolmanagertool-signal③\">signal</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①①\">exists</a> and is <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-aborted\" id=\"ref-for-abortsignal-aborted\">aborted</a>, then\n return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with⑧\">a promise rejected with</a> <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-signal\" id=\"ref-for-dom-toolmanagertool-signal④\">signal</a></code>’s <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-abort-reason\" id=\"ref-for-abortsignal-abort-reason①\">abort reason</a>.</p>"
         },
         {
           "html": "<p>Let <var>exposed origins</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑧\">list</a> of <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin⑦\">origins</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑤\">For each</a> <var>origin</var> of <var>options</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-exposedtoorigins\" id=\"ref-for-dom-toolmanagerregistertooloptions-exposedtoorigins\">exposedToOrigins</a></code>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑤\">For each</a> <var>origin</var> of <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-exposedtoorigins\" id=\"ref-for-dom-toolmanagertool-exposedtoorigins\">exposedToOrigins</a></code>:",
           "rationale": "let",
           "steps": [
             {
@@ -587,10 +587,10 @@
           "html": "<p>Let <var>composition under ancestors</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list⑨\">list</a> of <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/browsers.html#concept-origin\" id=\"ref-for-concept-origin⑧\">origins</a>.</p>"
         },
         {
-          "html": "<p>If <var>options</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-composedunderancestororigins\" id=\"ref-for-dom-toolmanagerregistertooloptions-composedunderancestororigins\">composedUnderAncestorOrigins</a></code> is « \"<code>*</code>\"\n », then set <var>composition under ancestors</var> to \"<code>any</code>\".</p>"
+          "html": "<p>If <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-composedunderancestororigins\" id=\"ref-for-dom-toolmanagertool-composedunderancestororigins\">composedUnderAncestorOrigins</a></code> is « \"<code>*</code>\"\n », then set <var>composition under ancestors</var> to \"<code>any</code>\".</p>"
         },
         {
-          "html": "Otherwise, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">for each</a> <var>origin</var> of <var>options</var>’s\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-composedunderancestororigins\" id=\"ref-for-dom-toolmanagerregistertooloptions-composedunderancestororigins①\">composedUnderAncestorOrigins</a></code>:",
+          "html": "Otherwise, <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑥\">for each</a> <var>origin</var> of <var>tool</var>’s\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-composedunderancestororigins\" id=\"ref-for-dom-toolmanagertool-composedunderancestororigins①\">composedUnderAncestorOrigins</a></code>:",
           "rationale": "let",
           "steps": [
             {
@@ -611,11 +611,11 @@
           "html": "<p>Let <var>tool id</var> be a new <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/common-microsyntaxes.html#unique-internal-value\" id=\"ref-for-unique-internal-value①⓪\">unique internal value</a>.</p>"
         },
         {
-          "html": "If <var>options</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-signal\" id=\"ref-for-dom-toolmanagerregistertooloptions-signal⑤\">signal</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②\">exists</a>, then:",
+          "html": "If <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-signal\" id=\"ref-for-dom-toolmanagertool-signal⑤\">signal</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①②\">exists</a>, then:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>signal</var> be <var>options</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-signal\" id=\"ref-for-dom-toolmanagerregistertooloptions-signal⑥\">signal</a></code>.</p>"
+              "html": "<p>Let <var>signal</var> be <var>tool</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-signal\" id=\"ref-for-dom-toolmanagertool-signal⑥\">signal</a></code>.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert①②\">Assert</a>: <var>signal</var> is not <a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#abortsignal-aborted\" id=\"ref-for-abortsignal-aborted①\">aborted</a>.</p>"
@@ -781,7 +781,7 @@
     {
       "name": "apply tool definitions",
       "href": "https://webmachinelearning.github.io/webmcp/#apply-tool-definitions",
-      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"apply-tool-definitions\">apply tool definitions</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#toolsource\" id=\"ref-for-toolsource②⑦\">ToolSource</a></code> <var>toolSource</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑤③\">Document</a></code>\n<var>sourceDocument</var>, and a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a> of <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition\" id=\"ref-for-tool-definition④\">tool definitions</a> <var>definitions</var>:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"apply-tool-definitions\">apply tool definitions</dfn> given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webmachinelearning.github.io/webmcp/#toolsource\" id=\"ref-for-toolsource②⑦\">ToolSource</a></code> <var>toolSource</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑤④\">Document</a></code>\n<var>sourceDocument</var>, and a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①②\">list</a> of <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition\" id=\"ref-for-tool-definition④\">tool definitions</a> <var>definitions</var>:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1123,7 +1123,7 @@
     {
       "name": "is exposed to the browser agent",
       "href": "https://webmachinelearning.github.io/webmcp/#is-exposed-to-the-browser-agent",
-      "html": "To determine if a <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition\" id=\"ref-for-tool-definition⑧\">tool definition</a> <var>tool</var> registered by a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑥①\">Document</a></code> <var>document</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"is-exposed-to-the-browser-agent\">is exposed to the browser agent</dfn>, run these steps:",
+      "html": "To determine if a <a data-link-type=\"dfn\" href=\"https://webmachinelearning.github.io/webmcp/#tool-definition\" id=\"ref-for-tool-definition⑧\">tool definition</a> <var>tool</var> registered by a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document⑥②\">Document</a></code> <var>document</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"is-exposed-to-the-browser-agent\">is exposed to the browser agent</dfn>, run these steps:",
       "rationale": ".algorithm",
       "steps": [
         {
