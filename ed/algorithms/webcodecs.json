@@ -1143,7 +1143,7 @@
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-codec-saturated-slot\" id=\"ref-for-dom-audioencoder-codec-saturated-slot①\">[[codec saturated]]</a></code> equals <code>true</code>, return <code>\"not         processed\"</code>.</p>"
         },
         {
-          "html": "<p>If encoding <var>data</var> will cause the\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-codec-implementation-slot\" id=\"ref-for-dom-audioencoder-codec-implementation-slot⑤\">[[codec implementation]]</a></code> to become <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#saturated\" id=\"ref-for-saturated④\">saturated</a>,\nassign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-codec-saturated-slot\" id=\"ref-for-dom-audioencoder-codec-saturated-slot②\">[[codec saturated]]</a></code>.</p>"
+          "html": "<p>If encoding <var>dataClone</var> will cause the\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-codec-implementation-slot\" id=\"ref-for-dom-audioencoder-codec-implementation-slot⑤\">[[codec implementation]]</a></code> to become <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#saturated\" id=\"ref-for-saturated④\">saturated</a>,\nassign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-codec-saturated-slot\" id=\"ref-for-dom-audioencoder-codec-saturated-slot②\">[[codec saturated]]</a></code>.</p>"
         },
         {
           "html": "<p>Decrement <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audioencoder-encodequeuesize-slot\" id=\"ref-for-dom-audioencoder-encodequeuesize-slot③\">[[encodeQueueSize]]</a></code> and run the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#audioencoder-schedule-dequeue-event\" id=\"ref-for-audioencoder-schedule-dequeue-event\">Schedule Dequeue Event</a> algorithm.</p>"
@@ -1635,7 +1635,7 @@
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-codec-saturated-slot\" id=\"ref-for-dom-videoencoder-codec-saturated-slot①\">[[codec saturated]]</a></code> equals <code>true</code>, return <code>\"not         processed\"</code>.</p>"
         },
         {
-          "html": "<p>If encoding <var>frame</var> will cause the\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-codec-implementation-slot\" id=\"ref-for-dom-videoencoder-codec-implementation-slot⑤\">[[codec implementation]]</a></code> to become <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#saturated\" id=\"ref-for-saturated⑥\">saturated</a>,\nassign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-codec-saturated-slot\" id=\"ref-for-dom-videoencoder-codec-saturated-slot②\">[[codec saturated]]</a></code>.</p>"
+          "html": "<p>If encoding <var>frameClone</var> will cause the\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-codec-implementation-slot\" id=\"ref-for-dom-videoencoder-codec-implementation-slot⑤\">[[codec implementation]]</a></code> to become <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#saturated\" id=\"ref-for-saturated⑥\">saturated</a>,\nassign <code>true</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-codec-saturated-slot\" id=\"ref-for-dom-videoencoder-codec-saturated-slot②\">[[codec saturated]]</a></code>.</p>"
         },
         {
           "html": "<p>Decrement <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoencoder-encodequeuesize-slot\" id=\"ref-for-dom-videoencoder-encodequeuesize-slot③\">[[encodeQueueSize]]</a></code> and run the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#videoencoder-schedule-dequeue-event\" id=\"ref-for-videoencoder-schedule-dequeue-event\">Schedule Dequeue Event</a> algorithm.</p>"
@@ -2060,6 +2060,9 @@
               "html": "<p>Otherwise, assign a copy of <code>config[m]</code> to <code>clone[m]</code>.</p>"
             }
           ]
+        },
+        {
+          "html": "<p>Return <var>clone</var>.</p>"
         }
       ]
     },
@@ -2167,7 +2170,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached③\">[[Detached]]</a></code> internal slot is <code>true</code>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①⑧\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>transferable</var> is <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached②\">detached</a>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①⑧\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -2268,7 +2271,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached④\">[[Detached]]</a></code> internal slot is <code>true</code>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror④\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⓪\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>transferable</var> is <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached③\">detached</a>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror④\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⓪\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -2372,7 +2375,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑥\">[[Detached]]</a></code> internal slot is <code>true</code>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑦\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②②\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>transferable</var> is <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached④\">detached</a>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑦\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②②\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -2381,7 +2384,7 @@
           "rationale": "assign",
           "steps": [
             {
-              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑦\">[[Detached]]</a></code>.</p>"
+              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached④\">[[Detached]]</a></code>.</p>"
             },
             {
               "html": "<p>Assign <var>init</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodatainit-format\" id=\"ref-for-dom-audiodatainit-format\">format</a></code> to\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-format-slot\" id=\"ref-for-dom-audiodata-format-slot②\">[[format]]</a></code>.</p>"
@@ -2462,7 +2465,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑨\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑥\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②③\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑥\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑥\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②③\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Let <var>copyElementCount</var> be the result of running the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#compute-copy-element-count\" id=\"ref-for-compute-copy-element-count\">Compute Copy Element Count</a> algorithm with <var>options</var>.</p>"
@@ -2488,7 +2491,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⓪\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑦\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②④\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑦\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑦\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②④\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Let <var>copyElementCount</var> be the result of running the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#compute-copy-element-count\" id=\"ref-for-compute-copy-element-count①\">Compute Copy Element Count</a> algorithm with <var>options</var>.</p>"
@@ -2523,7 +2526,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①①\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑧\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑤\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑧\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror①⑧\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑤\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#clone-audiodata\" id=\"ref-for-clone-audiodata①\">Clone AudioData</a> algorithm with\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④\">this</a>.</p>"
@@ -2603,7 +2606,7 @@
               "html": "<p>Assign <var>reference</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-resource-reference-slot\" id=\"ref-for-dom-audiodata-resource-reference-slot⑤\">[[resource reference]]</a></code>.</p>"
             },
             {
-              "html": "<p>Assign the values of <var>data</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①②\">[[Detached]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-format-slot\" id=\"ref-for-dom-audiodata-format-slot⑨\">[[format]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-sample-rate-slot\" id=\"ref-for-dom-audiodata-sample-rate-slot④\">[[sample rate]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-number-of-frames-slot\" id=\"ref-for-dom-audiodata-number-of-frames-slot④\">[[number of frames]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-number-of-channels-slot\" id=\"ref-for-dom-audiodata-number-of-channels-slot⑤\">[[number of channels]]</a></code>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-timestamp-slot\" id=\"ref-for-dom-audiodata-timestamp-slot③\">[[timestamp]]</a></code> slots to the corresponding slots in\n<var>clone</var>.</p>"
+              "html": "<p>Assign the values of <var>data</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached⑨\">[[Detached]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-format-slot\" id=\"ref-for-dom-audiodata-format-slot⑨\">[[format]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-sample-rate-slot\" id=\"ref-for-dom-audiodata-sample-rate-slot④\">[[sample rate]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-number-of-frames-slot\" id=\"ref-for-dom-audiodata-number-of-frames-slot④\">[[number of frames]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-number-of-channels-slot\" id=\"ref-for-dom-audiodata-number-of-channels-slot⑤\">[[number of channels]]</a></code>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-timestamp-slot\" id=\"ref-for-dom-audiodata-timestamp-slot③\">[[timestamp]]</a></code> slots to the corresponding slots in\n<var>clone</var>.</p>"
             }
           ]
         },
@@ -2619,7 +2622,7 @@
       "rationale": "assign",
       "steps": [
         {
-          "html": "<p>Assign <code>true</code> to <var>data</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①③\">[[Detached]]</a></code> internal slot.</p>"
+          "html": "<p>Assign <code>true</code> to <var>data</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⓪\">[[Detached]]</a></code> internal slot.</p>"
         },
         {
           "html": "<p>Assign <code>null</code> to <var>data</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-audiodata-resource-reference-slot\" id=\"ref-for-dom-audiodata-resource-reference-slot⑥\">[[resource reference]]</a></code>.</p>"
@@ -2684,7 +2687,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①④\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑧\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑦\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①①\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑧\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑦\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>For all <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#audiodata\" id=\"ref-for-audiodata③①\">AudioData</a></code> internal slots in <var>value</var>, assign the value of\neach internal slot to a field in <var>dataHolder</var> with the same name as the\ninternal slot.</p>"
@@ -2708,7 +2711,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑤\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑨\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑧\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①②\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror⑨\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑧\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If <var>forStorage</var> is <code>true</code>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①⓪\">DataCloneError</a></code>.</p>"
@@ -2840,7 +2843,7 @@
           "html": "<p>If <var>init</var> is not a <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#valid-videoframebufferinit\" id=\"ref-for-valid-videoframebufferinit\">valid VideoFrameBufferInit</a>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#exceptiondef-typeerror\" id=\"ref-for-exceptiondef-typeerror①⑤\">TypeError</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>defaultRect</var> be «[ \"x:\" → <code>0</code>, \"y\" → <code>0</code>,\n\"width\" → <var>init</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframebufferinit-codedwidth\" id=\"ref-for-dom-videoframebufferinit-codedwidth\">codedWidth</a></code>, \"height\" →\n    <var>init</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframebufferinit-codedwidth\" id=\"ref-for-dom-videoframebufferinit-codedwidth①\">codedWidth</a></code> ]».</p>"
+          "html": "<p>Let <var>defaultRect</var> be «[ \"x\" → <code>0</code>, \"y\" → <code>0</code>,\n\"width\" → <var>init</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframebufferinit-codedwidth\" id=\"ref-for-dom-videoframebufferinit-codedwidth\">codedWidth</a></code>, \"height\" →\n    <var>init</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframebufferinit-codedwidth\" id=\"ref-for-dom-videoframebufferinit-codedwidth①\">codedWidth</a></code> ]».</p>"
         },
         {
           "html": "<p>Let <var>overrideRect</var> be <code>undefined</code>.</p>"
@@ -2877,7 +2880,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑦\">[[Detached]]</a></code> internal slot is <code>true</code>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①②\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③④\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>transferable</var> is <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached⑤\">detached</a>,\n then throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①②\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③④\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -3028,7 +3031,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑨\">[[Detached]]</a></code> is <code>true</code>, return <code>null</code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑤\">[[Detached]]</a></code> is <code>true</code>, return <code>null</code>.</p>"
         },
         {
           "html": "Let <var>rect</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly④\">DOMRectReadOnly</a></code>, initialized as follows:",
@@ -3054,7 +3057,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⓪\">[[Detached]]</a></code> is <code>true</code>, return <code>null</code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑥\">[[Detached]]</a></code> is <code>true</code>, return <code>null</code>.</p>"
         },
         {
           "html": "Let <var>rect</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrectreadonly\" id=\"ref-for-domrectreadonly⑦\">DOMRectReadOnly</a></code>, initialized as follows:",
@@ -3077,7 +3080,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②①\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②②\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑤\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑦\">[[Detached]]</a></code> is <code>true</code>, throw an\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②②\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑤\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot④\">[[format]]</a></code> is <code>null</code> and <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format\">format</a></code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①⑥\">exist</a>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror①⓪\">NotSupportedError</a></code>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑥\">DOMException</a></code>.</p>"
@@ -3100,7 +3103,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②②\">[[Detached]]</a></code> is <code>true</code>, return a promise rejected\nwith a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②③\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑦\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑧\">[[Detached]]</a></code> is <code>true</code>, return a promise rejected\nwith a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②③\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑦\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot⑤\">[[format]]</a></code> is <code>null</code> and <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format②\">format</a></code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists①⑧\">exist</a>, return a promise rejected with a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror①①\">NotSupportedError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑧\">DOMException</a></code>.</p>"
@@ -3225,10 +3228,10 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If the value of <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②③\">[[Detached]]</a></code> internal slot is\n<code>true</code>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②④\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑨\">DOMException</a></code>.</p>"
+          "html": "<p>If the value of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨\">this</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached①⑨\">[[Detached]]</a></code> internal slot is\n<code>true</code>, throw an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②④\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑨\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Return the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#clone-videoframe\" id=\"ref-for-clone-videoframe①\">Clone VideoFrame</a> algorithm with\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨\">this</a>.</p>"
+          "html": "<p>Return the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#clone-videoframe\" id=\"ref-for-clone-videoframe①\">Clone VideoFrame</a> algorithm with\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①⓪\">this</a>.</p>"
         }
       ]
     },
@@ -3239,7 +3242,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②④\">[[Detached]]</a></code> is <code>true</code>,\nthrow an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②⑤\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⓪\">DOMException</a></code>.</p>"
+          "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⓪\">[[Detached]]</a></code> is <code>true</code>,\nthrow an <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror②⑤\">InvalidStateError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⓪\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>Return the result of calling <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#videoframe-copy-videoframe-metadata\" id=\"ref-for-videoframe-copy-videoframe-metadata①\">Copy VideoFrame metadata</a>\nwith <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-metadata-slot\" id=\"ref-for-dom-videoframe-metadata-slot②\">[[metadata]]</a></code>.</p>"
@@ -3257,7 +3260,7 @@
           "rationale": "assign",
           "steps": [
             {
-              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑤\">[[Detached]]</a></code>.</p>"
+              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②①\">[[Detached]]</a></code>.</p>"
             },
             {
               "html": "<p>Let <var>resource</var> be the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#media-resource\" id=\"ref-for-media-resource②⑨\">media resource</a> described by <var>output</var>.</p>"
@@ -3476,7 +3479,7 @@
           "html": "<p>Assign <var>codedWidth</var> and <var>codedHeight</var> to <var>frame</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-width-slot\" id=\"ref-for-dom-videoframe-coded-width-slot⑥\">[[coded width]]</a></code> and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-height-slot\" id=\"ref-for-dom-videoframe-coded-height-slot⑥\">[[coded height]]</a></code>\nrespectively.</p>"
         },
         {
-          "html": "<p>Let <var>defaultVisibleRect</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrect\" id=\"ref-for-domrect\">DOMRect</a></code> constructed with\n«[ \"x:\" → <code>0</code>, \"y\" → <code>0</code>, \"width\" → <var>codedWidth</var>, \"height\" → <var>codedHeight</var> ]»</p>"
+          "html": "<p>Let <var>defaultVisibleRect</var> be a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://drafts.csswg.org/geometry-1/#domrect\" id=\"ref-for-domrect\">DOMRect</a></code> constructed with\n«[ \"x\" → <code>0</code>, \"y\" → <code>0</code>, \"width\" → <var>codedWidth</var>, \"height\" → <var>codedHeight</var> ]»</p>"
         },
         {
           "html": "<p>Run the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#videoframe-initialize-visible-rect-orientation-and-display-size\" id=\"ref-for-videoframe-initialize-visible-rect-orientation-and-display-size①\">Initialize Visible Rect, Orientation, and Display Size</a>\nalgorithm with <var>init</var>, <var>frame</var>, <var>defaultVisibleRect</var>,\n<var>defaultDisplayWidth</var>, and <var>defaultDisplayHeight</var>.</p>"
@@ -3635,10 +3638,10 @@
           "html": "<p>Assign <code>null</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-resource-reference-slot\" id=\"ref-for-dom-videoframe-resource-reference-slot⑨\">[[resource reference]]</a></code>.</p>"
         },
         {
-          "html": "<p>Assign <code>true</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑥\">[[Detached]]</a></code>.</p>"
+          "html": "<p>Assign <code>true</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②②\">[[Detached]]</a></code>.</p>"
         },
         {
-          "html": "<p>Assign <code>null</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format\" id=\"ref-for-dom-videoframe-format⑤\">format</a></code>.</p>"
+          "html": "<p>Assign <code>null</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①③\">[[format]]</a></code>.</p>"
         },
         {
           "html": "<p>Assign <code>0</code> to <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-width-slot\" id=\"ref-for-dom-videoframe-coded-width-slot⑦\">[[coded width]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-height-slot\" id=\"ref-for-dom-videoframe-coded-height-slot⑦\">[[coded height]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-visible-left-slot\" id=\"ref-for-dom-videoframe-visible-left-slot⑤\">[[visible left]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-visible-top-slot\" id=\"ref-for-dom-videoframe-visible-top-slot⑤\">[[visible top]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-visible-width-slot\" id=\"ref-for-dom-videoframe-visible-width-slot⑧\">[[visible width]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-visible-height-slot\" id=\"ref-for-dom-videoframe-visible-height-slot⑧\">[[visible height]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-rotation-slot\" id=\"ref-for-dom-videoframe-rotation-slot⑨\">[[rotation]]</a></code>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-display-width-slot\" id=\"ref-for-dom-videoframe-display-width-slot⑨\">[[display width]]</a></code>, and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-display-height-slot\" id=\"ref-for-dom-videoframe-display-height-slot⑨\">[[display height]]</a></code>.</p>"
@@ -3701,7 +3704,7 @@
           "html": "<p>If <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-rect\" id=\"ref-for-dom-videoframecopytooptions-rect\">rect</a></code> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists②⑥\">exists</a>, assign the\nvalue of <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-rect\" id=\"ref-for-dom-videoframecopytooptions-rect①\">rect</a></code> to <var>overrideRect</var>.</p>"
         },
         {
-          "html": "<p>Let <var>parsedRect</var> be the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#videoframe-parse-visible-rect\" id=\"ref-for-videoframe-parse-visible-rect①\">Parse Visible Rect</a> algorithm with <var>defaultRect</var>, <var>overrideRect</var>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-width-slot\" id=\"ref-for-dom-videoframe-coded-width-slot⑧\">[[coded width]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-height-slot\" id=\"ref-for-dom-videoframe-coded-height-slot⑧\">[[coded height]]</a></code>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①③\">[[format]]</a></code>.</p>"
+          "html": "<p>Let <var>parsedRect</var> be the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#videoframe-parse-visible-rect\" id=\"ref-for-videoframe-parse-visible-rect①\">Parse Visible Rect</a> algorithm with <var>defaultRect</var>, <var>overrideRect</var>,\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-width-slot\" id=\"ref-for-dom-videoframe-coded-width-slot⑧\">[[coded width]]</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-coded-height-slot\" id=\"ref-for-dom-videoframe-coded-height-slot⑧\">[[coded height]]</a></code>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①④\">[[format]]</a></code>.</p>"
         },
         {
           "html": "<p>If <var>parsedRect</var> is an exception, return <var>parsedRect</var>.</p>"
@@ -3716,7 +3719,7 @@
           "html": "<p>Let <var>format</var> be <code>undefined</code>.</p>"
         },
         {
-          "html": "<p>If <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format⑥\">format</a></code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists②⑧\">exist</a>,\nassign <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①④\">[[format]]</a></code> to <var>format</var>.</p>"
+          "html": "<p>If <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format⑥\">format</a></code> does not <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#map-exists\" id=\"ref-for-map-exists②⑧\">exist</a>,\nassign <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①⑤\">[[format]]</a></code> to <var>format</var>.</p>"
         },
         {
           "html": "<p>Otherwise, if <var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format⑦\">format</a></code> is equal to\none of <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videopixelformat-rgba\" id=\"ref-for-dom-videopixelformat-rgba①\">RGBA</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videopixelformat-rgbx\" id=\"ref-for-dom-videopixelformat-rgbx①\">RGBX</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videopixelformat-bgra\" id=\"ref-for-dom-videopixelformat-bgra①\">BGRA</a></code>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videopixelformat-bgrx\" id=\"ref-for-dom-videopixelformat-bgrx①\">BGRX</a></code>, then assign\n<var>options</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframecopytooptions-format\" id=\"ref-for-dom-videoframecopytooptions-format⑧\">format</a></code> to <var>format</var>,\notherwise return <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notsupportederror\" id=\"ref-for-notsupportederror①②\">NotSupportedError</a></code>.</p>"
@@ -3991,10 +3994,10 @@
           "rationale": "assign",
           "steps": [
             {
-              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑦\">[[Detached]]</a></code>.</p>"
+              "html": "<p>Assign <code>false</code> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②③\">[[Detached]]</a></code>.</p>"
             },
             {
-              "html": "<p>Assign <var>format</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①⑤\">[[format]]</a></code>.</p>"
+              "html": "<p>Assign <var>format</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①⑥\">[[format]]</a></code>.</p>"
             },
             {
               "html": "<p>Let <var>width</var> be <var>frame</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-visible-width-slot\" id=\"ref-for-dom-videoframe-visible-width-slot⑨\">[[visible width]]</a></code>.</p>"
@@ -4012,7 +4015,7 @@
               "html": "<p>Assign the result of running the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#convert-predefinedcolorspace-to-videocolorspace\" id=\"ref-for-convert-predefinedcolorspace-to-videocolorspace\">Convert\nPredefinedColorSpace to VideoColorSpace</a> algorithm with\n<var>colorSpace</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-color-space-slot\" id=\"ref-for-dom-videoframe-color-space-slot⑤\">[[color space]]</a></code>.</p>"
             },
             {
-              "html": "<p>Let <var>resource</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#media-resource\" id=\"ref-for-media-resource③②\">media resource</a> containing the result of\nconversion of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#media-resource\" id=\"ref-for-media-resource③③\">media resource</a> referenced by <var>frame</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-resource-reference-slot\" id=\"ref-for-dom-videoframe-resource-reference-slot①⓪\">[[resource reference]]</a></code> into a color space and pixel\nformat specified by <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-color-space-slot\" id=\"ref-for-dom-videoframe-color-space-slot⑥\">[[color space]]</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①⑥\">[[format]]</a></code> respectively.</p>"
+              "html": "<p>Let <var>resource</var> be a new <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#media-resource\" id=\"ref-for-media-resource③②\">media resource</a> containing the result of\nconversion of <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webcodecs/#media-resource\" id=\"ref-for-media-resource③③\">media resource</a> referenced by <var>frame</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-resource-reference-slot\" id=\"ref-for-dom-videoframe-resource-reference-slot①⓪\">[[resource reference]]</a></code> into a color space and pixel\nformat specified by <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-color-space-slot\" id=\"ref-for-dom-videoframe-color-space-slot⑥\">[[color space]]</a></code> and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-format-slot\" id=\"ref-for-dom-videoframe-format-slot①⑦\">[[format]]</a></code> respectively.</p>"
             },
             {
               "html": "<p>Assign the reference to <var>resource</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-videoframe-resource-reference-slot\" id=\"ref-for-dom-videoframe-resource-reference-slot①①\">[[resource reference]]</a></code></p>"
@@ -4046,7 +4049,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑧\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①③\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④①\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②④\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①③\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④①\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>For all <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#videoframe\" id=\"ref-for-videoframe⑤⑧\">VideoFrame</a></code> internal slots in <var>value</var>, assign the value of\neach internal slot to a field in <var>dataHolder</var> with the same name as the\ninternal slot.</p>"
@@ -4070,7 +4073,7 @@
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑨\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①④\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④②\">DOMException</a></code>.</p>"
+          "html": "<p>If <var>value</var>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached②⑤\">[[Detached]]</a></code> is <code>true</code>, throw a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①④\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④②\">DOMException</a></code>.</p>"
         },
         {
           "html": "<p>If <var>forStorage</var> is <code>true</code>, throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①⑤\">DataCloneError</a></code>.</p>"
@@ -4142,7 +4145,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/structured-data.html#detached\" id=\"ref-for-detached③⓪\">[[Detached]]</a></code> internal slot is <code>true</code>,\nthen throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①⑦\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④④\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>transferable</var> is <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached⑥\">detached</a>,\nthen throw a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#datacloneerror\" id=\"ref-for-datacloneerror①⑦\">DataCloneError</a></code> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④④\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -4543,7 +4546,7 @@
               "rationale": "assign",
               "steps": [
                 {
-                  "html": "<p>Assign <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①①\">this</a> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot\">[[ImageDecoder]]</a></code>.</p>"
+                  "html": "<p>Assign <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①②\">this</a> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagedecoder-slot\" id=\"ref-for-dom-imagetrack-imagedecoder-slot\">[[ImageDecoder]]</a></code>.</p>"
                 },
                 {
                   "html": "<p>Assign <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagedecoder-tracks\" id=\"ref-for-dom-imagedecoder-tracks②\">tracks</a></code> to\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetrack-imagetracklist-slot\" id=\"ref-for-dom-imagetrack-imagetracklist-slot\">[[ImageTrackList]]</a></code>.</p>"
@@ -5071,7 +5074,7 @@
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>data</var> is [<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached②\">detached</a>], return false.</p>"
+              "html": "<p>If <var>data</var> is [<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#buffersource-detached\" id=\"ref-for-buffersource-detached⑦\">detached</a>], return false.</p>"
             },
             {
               "html": "<p>If <var>data</var> <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-is-empty\" id=\"ref-for-list-is-empty②\">is empty</a>, return <code>false</code>.</p>"
@@ -5140,7 +5143,7 @@
           ]
         },
         {
-          "html": "<p>If <var>newValue</var> is <code>true</code>, let <var>selectedIndex</var> be the index of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①③\">ImageTrack</a></code> within <var>parentTrackList</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot①⓪\">[[track list]]</a></code>. Otherwise, let <var>selectedIndex</var> be\n<code>-1</code>.</p>"
+          "html": "<p>If <var>newValue</var> is <code>true</code>, let <var>selectedIndex</var> be the index of <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①④\">this</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#imagetrack\" id=\"ref-for-imagetrack①③\">ImageTrack</a></code> within <var>parentTrackList</var>’s\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-track-list-slot\" id=\"ref-for-dom-imagetracklist-track-list-slot①⓪\">[[track list]]</a></code>. Otherwise, let <var>selectedIndex</var> be\n<code>-1</code>.</p>"
         },
         {
           "html": "<p>Assign <var>selectedIndex</var> to <var>parentTrackList</var>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://w3c.github.io/webcodecs/#dom-imagetracklist-selected-index-slot\" id=\"ref-for-dom-imagetracklist-selected-index-slot⑧\">[[selected index]]</a></code>.</p>"

@@ -20,7 +20,7 @@
     },
     "idlNames": {
       "ToolManager": {
-        "fragment": "[Exposed=Window, SecureContext]\ninterface ToolManager {\n  Promise<undefined> registerTool(ToolManagerTool tool, optional ToolManagerRegisterToolOptions options = {});\n  undefined waitForToolsUntil(Promise<any> promise);\n};",
+        "fragment": "[Exposed=Window, SecureContext]\ninterface ToolManager {\n  Promise<undefined> registerTool(ToolManagerTool tool);\n  undefined waitForToolsUntil(Promise<any> promise);\n};",
         "type": "interface",
         "name": "ToolManager",
         "inheritance": null,
@@ -60,24 +60,6 @@
                 },
                 "default": null,
                 "optional": false,
-                "variadic": false
-              },
-              {
-                "type": "argument",
-                "name": "options",
-                "extAttrs": [],
-                "idlType": {
-                  "type": "argument-type",
-                  "extAttrs": [],
-                  "generic": "",
-                  "nullable": false,
-                  "union": false,
-                  "idlType": "ToolManagerRegisterToolOptions"
-                },
-                "default": {
-                  "type": "dictionary"
-                },
-                "optional": true,
                 "variadic": false
               }
             ],
@@ -149,7 +131,7 @@
         "href": "https://webmachinelearning.github.io/webmcp/#toolmanager"
       },
       "ToolManagerTool": {
-        "fragment": "dictionary ToolManagerTool {\n  required DOMString name;\n  NaturalLanguageProperties naturalLanguageProperties;\n  required ToolExecuteCallback execute;\n};",
+        "fragment": "dictionary ToolManagerTool {\n  required DOMString name;\n  NaturalLanguageProperties naturalLanguageProperties;\n  required ToolExecuteCallback execute;\n  sequence<USVString> exposedToOrigins = [];\n  sequence<USVString> composedUnderAncestorOrigins = [];\n  AbortSignal signal;\n};",
         "type": "dictionary",
         "name": "ToolManagerTool",
         "inheritance": null,
@@ -201,6 +183,78 @@
             "default": null,
             "required": true,
             "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-execute"
+          },
+          {
+            "type": "field",
+            "name": "exposedToOrigins",
+            "extAttrs": [],
+            "idlType": {
+              "type": "dictionary-type",
+              "extAttrs": [],
+              "generic": "sequence",
+              "nullable": false,
+              "union": false,
+              "idlType": [
+                {
+                  "type": "dictionary-type",
+                  "extAttrs": [],
+                  "generic": "",
+                  "nullable": false,
+                  "union": false,
+                  "idlType": "USVString"
+                }
+              ]
+            },
+            "default": {
+              "type": "sequence",
+              "value": []
+            },
+            "required": false,
+            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-exposedtoorigins"
+          },
+          {
+            "type": "field",
+            "name": "composedUnderAncestorOrigins",
+            "extAttrs": [],
+            "idlType": {
+              "type": "dictionary-type",
+              "extAttrs": [],
+              "generic": "sequence",
+              "nullable": false,
+              "union": false,
+              "idlType": [
+                {
+                  "type": "dictionary-type",
+                  "extAttrs": [],
+                  "generic": "",
+                  "nullable": false,
+                  "union": false,
+                  "idlType": "USVString"
+                }
+              ]
+            },
+            "default": {
+              "type": "sequence",
+              "value": []
+            },
+            "required": false,
+            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-composedunderancestororigins"
+          },
+          {
+            "type": "field",
+            "name": "signal",
+            "extAttrs": [],
+            "idlType": {
+              "type": "dictionary-type",
+              "extAttrs": [],
+              "generic": "",
+              "nullable": false,
+              "union": false,
+              "idlType": "AbortSignal"
+            },
+            "default": null,
+            "required": false,
+            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagertool-signal"
           }
         ],
         "extAttrs": [],
@@ -527,89 +581,6 @@
         ],
         "extAttrs": [],
         "href": "https://webmachinelearning.github.io/webmcp/#callbackdef-toolexecutecallback"
-      },
-      "ToolManagerRegisterToolOptions": {
-        "fragment": "dictionary ToolManagerRegisterToolOptions {\n  sequence<USVString> exposedToOrigins = [];\n  sequence<USVString> composedUnderAncestorOrigins = [];\n  AbortSignal signal;\n};",
-        "type": "dictionary",
-        "name": "ToolManagerRegisterToolOptions",
-        "inheritance": null,
-        "members": [
-          {
-            "type": "field",
-            "name": "exposedToOrigins",
-            "extAttrs": [],
-            "idlType": {
-              "type": "dictionary-type",
-              "extAttrs": [],
-              "generic": "sequence",
-              "nullable": false,
-              "union": false,
-              "idlType": [
-                {
-                  "type": "dictionary-type",
-                  "extAttrs": [],
-                  "generic": "",
-                  "nullable": false,
-                  "union": false,
-                  "idlType": "USVString"
-                }
-              ]
-            },
-            "default": {
-              "type": "sequence",
-              "value": []
-            },
-            "required": false,
-            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-exposedtoorigins"
-          },
-          {
-            "type": "field",
-            "name": "composedUnderAncestorOrigins",
-            "extAttrs": [],
-            "idlType": {
-              "type": "dictionary-type",
-              "extAttrs": [],
-              "generic": "sequence",
-              "nullable": false,
-              "union": false,
-              "idlType": [
-                {
-                  "type": "dictionary-type",
-                  "extAttrs": [],
-                  "generic": "",
-                  "nullable": false,
-                  "union": false,
-                  "idlType": "USVString"
-                }
-              ]
-            },
-            "default": {
-              "type": "sequence",
-              "value": []
-            },
-            "required": false,
-            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-composedunderancestororigins"
-          },
-          {
-            "type": "field",
-            "name": "signal",
-            "extAttrs": [],
-            "idlType": {
-              "type": "dictionary-type",
-              "extAttrs": [],
-              "generic": "",
-              "nullable": false,
-              "union": false,
-              "idlType": "AbortSignal"
-            },
-            "default": null,
-            "required": false,
-            "href": "https://webmachinelearning.github.io/webmcp/#dom-toolmanagerregistertooloptions-signal"
-          }
-        ],
-        "extAttrs": [],
-        "partial": false,
-        "href": "https://webmachinelearning.github.io/webmcp/#dictdef-toolmanagerregistertooloptions"
       },
       "ToolSourceOptions": {
         "fragment": "dictionary ToolSourceOptions {\n  sequence<USVString> fromOrigins = [];\n  AbortSignal signal;\n};",
@@ -1134,12 +1105,12 @@
         "ToolManager"
       ],
       "ToolManager": [
-        "ToolManagerTool",
-        "ToolManagerRegisterToolOptions"
+        "ToolManagerTool"
       ],
       "ToolManagerTool": [
         "NaturalLanguageProperties",
-        "ToolExecuteCallback"
+        "ToolExecuteCallback",
+        "AbortSignal"
       ],
       "NaturalLanguageProperties": [
         "ToolAnnotations"
@@ -1150,9 +1121,6 @@
         "ToolAudience"
       ],
       "ToolExecuteCallbackOptions": [
-        "AbortSignal"
-      ],
-      "ToolManagerRegisterToolOptions": [
         "AbortSignal"
       ],
       "ToolSourceOptions": [

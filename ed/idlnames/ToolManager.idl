@@ -1,6 +1,6 @@
 // Source: WebMCP (https://webmachinelearning.github.io/webmcp/)
 [Exposed=Window, SecureContext]
 interface ToolManager {
-  Promise<undefined> registerTool(ToolManagerTool tool, optional ToolManagerRegisterToolOptions options = {});
+  Promise<undefined> registerTool(ToolManagerTool tool);
   undefined waitForToolsUntil(Promise<any> promise);
 };

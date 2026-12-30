@@ -3,4 +3,7 @@ dictionary ToolManagerTool {
   required DOMString name;
   NaturalLanguageProperties naturalLanguageProperties;
   required ToolExecuteCallback execute;
+  sequence<USVString> exposedToOrigins = [];
+  sequence<USVString> composedUnderAncestorOrigins = [];
+  AbortSignal signal;
 };

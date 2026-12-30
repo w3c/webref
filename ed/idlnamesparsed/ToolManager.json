@@ -6,7 +6,7 @@
       "title": "WebMCP",
       "url": "https://webmachinelearning.github.io/webmcp/"
     },
-    "fragment": "[Exposed=Window, SecureContext]\ninterface ToolManager {\n  Promise<undefined> registerTool(ToolManagerTool tool, optional ToolManagerRegisterToolOptions options = {});\n  undefined waitForToolsUntil(Promise<any> promise);\n};",
+    "fragment": "[Exposed=Window, SecureContext]\ninterface ToolManager {\n  Promise<undefined> registerTool(ToolManagerTool tool);\n  undefined waitForToolsUntil(Promise<any> promise);\n};",
     "href": "https://webmachinelearning.github.io/webmcp/#toolmanager"
   },
   "extended": [],
