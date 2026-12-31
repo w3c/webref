@@ -28,18 +28,15 @@
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "If <var data-type=\"Document\">document</var>'s <a data-link-type=\"dfn\" data-link-for=\"Document\" data-xref-for=\"Document\" data-cite=\"html\" data-cite-path=\"/interaction.html\" data-cite-frag=\"visibility-state\" href=\"https://html.spec.whatwg.org/multipage/interaction.html#visibility-state\">visibility state</a> is\n          \"hidden\", then abort these steps."
-        },
-        {
           "html": "Let <var>posture</var> be the result of invoking <a data-link-type=\"dfn|abstract-op|event\" href=\"https://w3c.github.io/device-posture/#dfn-calculate-the-device-posture-information\" class=\"internalDFN\" id=\"ref-for-dfn-calculate-the-device-posture-information-1\">calculate the device posture information</a> with <var data-type=\"Document\">document</var>."
         },
         {
-          "html": "If <var>posture</var> is equal to\n          <var data-type=\"Document\">document</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"Document\" data-xref-for=\"Document\" data-lt=\"[[CurrentPosture]]\" href=\"https://w3c.github.io/device-posture/#dfn-currentposture\" class=\"internalDFN\" id=\"ref-for-dfn-currentposture-3\"><code>[[CurrentPosture]]</code></a>, abort these steps."
-        },
-        {
           "html": "<a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"queue-a-global-task\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\">Queue a global task</a> on the <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"user-interaction-task-source\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#user-interaction-task-source\">user interaction task source</a>\n          with <var data-type=\"Document\">document</var>'s <a data-link-type=\"dfn\" data-cite=\"html\" data-cite-path=\"/webappapis.html\" data-cite-frag=\"concept-relevant-global\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\">relevant global object</a> to perform the following\n          steps:",
-          "rationale": "set",
+          "rationale": "if",
           "steps": [
+            {
+              "html": "If <var data-type=\"Document\">document</var>'s <a data-link-type=\"dfn\" data-link-for=\"Document\" data-xref-for=\"Document\" data-cite=\"html\" data-cite-path=\"/interaction.html\" data-cite-frag=\"visibility-state\" href=\"https://html.spec.whatwg.org/multipage/interaction.html#visibility-state\">visibility state</a> is \"hidden\" or\n              <var>posture</var> is equal to <var data-type=\"Document\">document</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"Document\" data-xref-for=\"Document\" data-lt=\"[[CurrentPosture]]\" href=\"https://w3c.github.io/device-posture/#dfn-currentposture\" class=\"internalDFN\" id=\"ref-for-dfn-currentposture-3\"><code>[[CurrentPosture]]</code></a>,\n              abort these steps."
+            },
             {
               "html": "Set <var data-type=\"Document\">document</var>.<a data-xref-type=\"attribute\" data-link-type=\"attribute\" data-link-for=\"Document\" data-xref-for=\"Document\" data-lt=\"[[CurrentPosture]]\" href=\"https://w3c.github.io/device-posture/#dfn-currentposture\" class=\"internalDFN\" id=\"ref-for-dfn-currentposture-4\"><code>[[CurrentPosture]]</code></a> to <var>posture</var>."
             },
