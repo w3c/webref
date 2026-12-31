@@ -1,13 +1,13 @@
 {
   "spec": {
-    "title": "WebUSB API",
+    "title": "WebUSB Standard",
     "url": "https://usb.spec.whatwg.org/"
   },
   "algorithms": [
     {
       "name": "match a device filter",
       "href": "https://usb.spec.whatwg.org/#match-a-device-filter",
-      "html": "A USB device <var>device</var> <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"match a device filter\" data-noexport=\"\" id=\"match-a-device-filter\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">matches a device\nfilter</dfn> <var>filter</var> if the following steps return <code>match</code>:",
+      "html": "A USB device <var>device</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"match a device filter\" data-noexport=\"\" id=\"match-a-device-filter\">matches a device\nfilter</dfn> <var>filter</var> if the following steps return <code>match</code>:",
       "rationale": "let",
       "steps": [
         {
@@ -42,7 +42,7 @@
     {
       "name": "matches the interface filter",
       "href": "https://usb.spec.whatwg.org/#matches-the-interface-filter",
-      "html": "A USB interface <var>interface</var> <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"matches the interface filter\" data-noexport=\"\" id=\"matches-the-interface-filter\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">matches\nan interface filter</dfn> <var>filter</var> if the following steps return\n<code>match</code>:",
+      "html": "A USB interface <var>interface</var> <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"matches the interface filter\" data-noexport=\"\" id=\"matches-the-interface-filter\">matches\nan interface filter</dfn> <var>filter</var> if the following steps return\n<code>match</code>:",
       "rationale": "let",
       "steps": [
         {
@@ -65,7 +65,7 @@
     {
       "name": "is not a valid filter",
       "href": "https://usb.spec.whatwg.org/#is-not-a-valid-filter",
-      "html": "A <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbdevicefilter\" id=\"ref-for-dictdef-usbdevicefilter②\">USBDeviceFilter</a></code> <var>filter</var>\n<dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"is not a valid filter\" data-noexport=\"\" id=\"is-not-a-valid-filter\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">is valid</dfn> if the following steps\nreturn <code>valid</code>:",
+      "html": "A <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbdevicefilter\" id=\"ref-for-dictdef-usbdevicefilter②\">USBDeviceFilter</a></code> <var>filter</var>\n<dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"is not a valid filter\" data-noexport=\"\" id=\"is-not-a-valid-filter\">is valid</dfn> if the following steps\nreturn <code>valid</code>:",
       "rationale": "if",
       "steps": [
         {
@@ -85,7 +85,7 @@
     {
       "name": "USB.getDevices()",
       "href": "https://usb.spec.whatwg.org/#dom-usb-getdevices",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USB\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usb-getdevices\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>getDevices()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USB\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usb-getdevices\"><code>getDevices()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -150,11 +150,11 @@
     {
       "name": "USB.requestDevice()",
       "href": "https://usb.spec.whatwg.org/#dom-usb-requestdevice",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USB\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usb-requestdevice\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>requestDevice(<var>options</var>)</code></dfn> method, when invoked,\nMUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USB\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usb-requestdevice\"><code>requestDevice(<var>options</var>)</code></dfn> method, when invoked,\nMUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/permissions/#dfn-request-permission-to-use\" id=\"ref-for-dfn-request-permission-to-use\">Request permission to use</a> the following descriptor,</p>\n<pre class=\"highlight\"><c- p=\"\">{</c->\n  name<c- o=\"\">:</c-> <c- u=\"\">\"usb\"</c->\n  filters<c- o=\"\">:</c-> <var>options</var><c- p=\"\">.</c-><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevicerequestoptions-filters\" id=\"ref-for-dom-usbdevicerequestoptions-filters\">filters</a>\n  exclusionFilters<c- o=\"\">:</c-> <var>options</var><c- p=\"\">.</c-><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevicerequestoptions-exclusionfilters\" id=\"ref-for-dom-usbdevicerequestoptions-exclusionfilters\">exclusionFilters</a>\n<c- p=\"\">}</c->\n</pre>\n      \nLet <var>permissionResult</var> be the resulting <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.github.io/ecma262/#sec-promise-objects\" id=\"ref-for-sec-promise-objects\">Promise</a></code>."
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://w3c.github.io/permissions/#dfn-request-permission-to-use\" id=\"ref-for-dfn-request-permission-to-use\">Request permission to use</a> the following descriptor,</p>\n<pre class=\"highlight\" data-language=\"javascript\">{\n  name: \"usb\",\n  filters: <var>options</var>.<a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevicerequestoptions-filters\" id=\"ref-for-dom-usbdevicerequestoptions-filters\">filters</a>,\n  exclusionFilters: <var>options</var>.<a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevicerequestoptions-exclusionfilters\" id=\"ref-for-dom-usbdevicerequestoptions-exclusionfilters\">exclusionFilters</a>\n}\n</pre>\n      \nLet <var>permissionResult</var> be the resulting <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.github.io/ecma262/#sec-promise-objects\" id=\"ref-for-sec-promise-objects\">Promise</a></code>."
         },
         {
           "html": "<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#upon-fulfillment\" id=\"ref-for-upon-fulfillment\">Upon fulfillment</a> of <var>permissionResult</var> with <var>result</var> run the\nfollowing steps:",
@@ -173,7 +173,7 @@
     {
       "name": "request the USB permission",
       "href": "https://usb.spec.whatwg.org/#request-the-usb-permission",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"request-the-usb-permission\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">request the \"usb\" permission</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code> <var>document</var>, a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage②\">USBPermissionStorage</a></code> <var>storage</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissiondescriptor\" id=\"ref-for-dictdef-usbpermissiondescriptor\">USBPermissionDescriptor</a></code> <var>options</var> and\na <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbpermissionresult\" id=\"ref-for-usbpermissionresult\">USBPermissionResult</a></code> <var>status</var>, the UA MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"request-the-usb-permission\">request the \"usb\" permission</dfn>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document①\">Document</a></code> <var>document</var>, a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage②\">USBPermissionStorage</a></code> <var>storage</var>, a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissiondescriptor\" id=\"ref-for-dictdef-usbpermissiondescriptor\">USBPermissionDescriptor</a></code> <var>options</var> and\na <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbpermissionresult\" id=\"ref-for-usbpermissionresult\">USBPermissionResult</a></code> <var>status</var>, the UA MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -247,7 +247,7 @@
     {
       "name": "add device to storage",
       "href": "https://usb.spec.whatwg.org/#add-device-to-storage",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"add device to storage\" data-noexport=\"\" id=\"add-device-to-storage\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">add an allowed <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device\">USB device</a></dfn>\n<var>device</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage③\">USBPermissionStorage</a></code> <var>storage</var>, the UA MUST run the following\nsteps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"add device to storage\" data-noexport=\"\" id=\"add-device-to-storage\">add an allowed <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device\">USB device</a></dfn>\n<var>device</var> to <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage③\">USBPermissionStorage</a></code> <var>storage</var>, the UA MUST run the following\nsteps:",
       "rationale": "abort these steps",
       "steps": [
         {
@@ -267,7 +267,7 @@
     {
       "name": "check permissions for device",
       "href": "https://usb.spec.whatwg.org/#check-permissions-for-device",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"check permissions for device\" data-noexport=\"\" id=\"check-permissions-for-device\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">check permissions for a new\n<a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device①\">USB device</a></dfn> <var>device</var>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage④\">USBPermissionStorage</a></code> <var>storage</var>,\nthe UA MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"check permissions for device\" data-noexport=\"\" id=\"check-permissions-for-device\">check permissions for a new\n<a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device①\">USB device</a></dfn> <var>device</var>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage④\">USBPermissionStorage</a></code> <var>storage</var>,\nthe UA MUST run the following steps:",
       "rationale": "let",
       "steps": [
         {
@@ -293,7 +293,7 @@
     {
       "name": "remove device from storage",
       "href": "https://usb.spec.whatwg.org/#remove-device-from-storage",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-lt=\"remove device from storage\" data-noexport=\"\" id=\"remove-device-from-storage\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">remove an allowed <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device②\">USB\ndevice</a></dfn> <var>device</var>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage⑤\">USBPermissionStorage</a></code> <var>storage</var>,\nthe UA MUST run the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-lt=\"remove device from storage\" data-noexport=\"\" id=\"remove-device-from-storage\">remove an allowed <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-device\" id=\"ref-for-usb-device②\">USB\ndevice</a></dfn> <var>device</var>, given a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbpermissionstorage\" id=\"ref-for-dictdef-usbpermissionstorage⑤\">USBPermissionStorage</a></code> <var>storage</var>,\nthe UA MUST run the following steps:",
       "rationale": "abort these steps",
       "steps": [
         {
@@ -321,7 +321,7 @@
           "html": "<p>Let <var>deviceObj</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice⑥\">USBDevice</a></code> object representing <var>device</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"ref-for-concept-event-fire\">Fire an event</a> named <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"connect\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">connect</dfn> on <var>device</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/system-state.html#navigator\" id=\"ref-for-navigator①\">Navigator</a></code> object’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-navigator-usb\" id=\"ref-for-dom-navigator-usb\">usb</a></code>, using\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbconnectionevent\" id=\"ref-for-usbconnectionevent\">USBConnectionEvent</a></code>, with the <code>device</code> attribute set to \n <var>deviceObj</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"ref-for-concept-event-fire\">Fire an event</a> named <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"connect\">connect</dfn> on <var>deviceObj</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global③\">relevant global object</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/system-state.html#navigator\" id=\"ref-for-navigator①\">Navigator</a></code> object’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-navigator-usb\" id=\"ref-for-dom-navigator-usb\">usb</a></code>, using\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbconnectionevent\" id=\"ref-for-usbconnectionevent\">USBConnectionEvent</a></code>, with the <code>device</code> attribute set to\n <var>deviceObj</var>.</p>"
         }
       ]
     },
@@ -342,17 +342,17 @@
           "html": "<p>If <code><var>allowedDevice</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-allowedusbdevice-serialnumber\" id=\"ref-for-dom-allowedusbdevice-serialnumber①\">serialNumber</a></code></code> is\n <code>undefined</code> and <var>allowedDevice</var>@<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-allowedusbdevice-devices-slot\" id=\"ref-for-dom-allowedusbdevice-devices-slot⑦\">[[devices]]</a></code> is empty remove\n <var>allowedDevice</var> from\n <code><var>storage</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbpermissionstorage-alloweddevices\" id=\"ref-for-dom-usbpermissionstorage-alloweddevices⑦\">allowedDevices</a></code></code>.</p>"
         },
         {
-          "html": "<p>Let <var>device</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice⑦\">USBDevice</a></code> object representing <var>device</var>.</p>"
+          "html": "<p>Let <var>deviceObj</var> be the <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice⑦\">USBDevice</a></code> object representing <var>device</var>.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"ref-for-concept-event-fire①\">Fire an event</a> named <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"disconnect\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">disconnect</dfn> on <var>device</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/system-state.html#navigator\" id=\"ref-for-navigator②\">Navigator</a></code> object’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-navigator-usb\" id=\"ref-for-dom-navigator-usb①\">usb</a></code>, using\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbconnectionevent\" id=\"ref-for-usbconnectionevent①\">USBConnectionEvent</a></code>, with the <code>device</code> attribute set to \n <var>device</var>.</p>"
+          "html": "<p><a data-link-type=\"dfn\" href=\"https://dom.spec.whatwg.org/#concept-event-fire\" id=\"ref-for-concept-event-fire①\">Fire an event</a> named <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"disconnect\">disconnect</dfn> on <var>deviceObj</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global④\">relevant global object</a>’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://html.spec.whatwg.org/multipage/system-state.html#navigator\" id=\"ref-for-navigator②\">Navigator</a></code> object’s <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-navigator-usb\" id=\"ref-for-dom-navigator-usb①\">usb</a></code>, using\n <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbconnectionevent\" id=\"ref-for-usbconnectionevent①\">USBConnectionEvent</a></code>, with the <code>device</code> attribute set to\n <var>deviceObj</var>.</p>"
         }
       ]
     },
     {
       "name": "find the device descriptor for the connected USB device",
       "href": "https://usb.spec.whatwg.org/#find-the-device-descriptor-for-the-connected-usb-device",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-device-descriptor-for-the-connected-usb-device\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the device descriptor for the connected USB device</dfn>,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-device-descriptor-for-the-connected-usb-device\">find the device descriptor for the connected USB device</dfn>,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -366,7 +366,7 @@
     {
       "name": "find a list of configuration descriptors for the connected USB device",
       "href": "https://usb.spec.whatwg.org/#find-a-list-of-configuration-descriptors-for-the-connected-usb-device",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-configuration-descriptors-for-the-connected-usb-device\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find a list of configuration descriptors for the connected USB device</dfn>,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-configuration-descriptors-for-the-connected-usb-device\">find a list of configuration descriptors for the connected USB device</dfn>,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -386,7 +386,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>descriptors</var> be the a list of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#descriptors\" id=\"ref-for-descriptors\">descriptors</a>\nby performing <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#get-descriptor\" id=\"ref-for-get-descriptor①\">Get Descriptor</a> with\n<code>DescriptorType</code> set to <code>CONFIGURATION</code> and\n<code>DescriptorIndex</code> set to <var>configurationIndex</var>.</p>"
+              "html": "<p>Let <var>descriptors</var> be the list of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#descriptors\" id=\"ref-for-descriptors\">descriptors</a>\nobtained by performing <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#get-descriptor\" id=\"ref-for-get-descriptor①\">Get Descriptor</a> with\n<code>DescriptorType</code> set to <code>CONFIGURATION</code> and\n<code>DescriptorIndex</code> set to <var>configurationIndex</var>.</p>"
             },
             {
               "html": "<p>If the <code>bDescriptorType</code> of the <var>descriptors</var>[0] is equal to <code>CONFIGURATION</code>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append\">append</a> <var>descriptors</var>[0] to <var>configurationDescriptors</var>.</p>"
@@ -404,7 +404,7 @@
     {
       "name": "abort transfers currently scheduled on an interface",
       "href": "https://usb.spec.whatwg.org/#abort-transfers-currently-scheduled-on-an-interface",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"abort-transfers-currently-scheduled-on-an-interface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">abort transfers currently scheduled on an interface</dfn> with the\ngiven <var>interface</var> object, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"abort-transfers-currently-scheduled-on-an-interface\">abort transfers currently scheduled on an interface</dfn> with the\ngiven <var>interface</var> object, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -442,7 +442,7 @@
     {
       "name": "find the interface index",
       "href": "https://usb.spec.whatwg.org/#find-the-interface-index",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-interface-index\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the interface index</dfn> with the given <var>interfaceNumber</var> and <var>configuration</var> object,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-interface-index\">find the interface index</dfn> with the given <var>interfaceNumber</var> and <var>configuration</var> object,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -468,7 +468,7 @@
     {
       "name": "find the alternate index",
       "href": "https://usb.spec.whatwg.org/#find-the-alternate-index",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-alternate-index\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the alternate index</dfn> with the given <var>alternateSetting</var> and <var>interface</var> object,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-alternate-index\">find the alternate index</dfn> with the given <var>alternateSetting</var> and <var>interface</var> object,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -494,7 +494,7 @@
     {
       "name": "find the current configuration",
       "href": "https://usb.spec.whatwg.org/#find-the-current-configuration",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-current-configuration\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the current configuration</dfn> with the given <var>device</var> object,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-current-configuration\">find the current configuration</dfn> with the given <var>device</var> object,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -514,7 +514,7 @@
     {
       "name": "find the endpoint",
       "href": "https://usb.spec.whatwg.org/#find-the-endpoint",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-endpoint\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the endpoint</dfn> with the given <var>endpointAddress</var> and <var>device</var> object,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-endpoint\">find the endpoint</dfn> with the given <var>endpointAddress</var> and <var>device</var> object,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -552,7 +552,7 @@
     {
       "name": "check if the device is configured",
       "href": "https://usb.spec.whatwg.org/#check-if-the-device-is-configured",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"check-if-the-device-is-configured\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">check if the device is configured</dfn> with the given <var>device</var>,\nperform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"check-if-the-device-is-configured\">check if the device is configured</dfn> with the given <var>device</var>,\nperform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -640,7 +640,7 @@
     {
       "name": "USBDevice.open()",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-open",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-open\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>open()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-open\"><code>open()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -651,6 +651,9 @@
         },
         {
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①③\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevice-opened\" id=\"ref-for-dom-usbdevice-opened③\">opened</a></code> is <code>true</code> return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-resolved-with\" id=\"ref-for-a-promise-resolved-with\">a promise resolved with</a> <code>undefined</code>.</p>"
+        },
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise②\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel②\">in parallel</a>.",
@@ -664,7 +667,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If the platform-specfic steps above failed for any reason <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①\">reject</a>\n<var>promise</var> with a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#networkerror\" id=\"ref-for-networkerror\">NetworkError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑦\">DOMException</a></code> and abort\nthese steps.</p>"
+                  "html": "<p>If the platform-specific steps above failed for any reason <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①\">reject</a>\n<var>promise</var> with a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#networkerror\" id=\"ref-for-networkerror\">NetworkError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑦\">DOMException</a></code> and abort\nthese steps.</p>"
                 },
                 {
                   "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this①④\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevice-opened\" id=\"ref-for-dom-usbdevice-opened④\">opened</a></code> to <code>true</code>.</p>"
@@ -684,7 +687,7 @@
     {
       "name": "USBDevice.close()",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-close",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-close\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>close()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-close\"><code>close()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -698,6 +701,9 @@
         },
         {
           "html": "<p>Abort all other algorithms currently running against this device and\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject②\">reject</a> their associated promises with an \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror①\">AbortError</a></code>\"\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException⑨\">DOMException</a></code>.</p>"
+        },
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise③\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel③\">in parallel</a>.",
@@ -731,7 +737,7 @@
     {
       "name": "USBDevice.forget()",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-forget",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-forget\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>forget()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-forget\"><code>forget()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -751,7 +757,7 @@
     {
       "name": "USBDevice.selectConfiguration(configurationValue)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-selectconfiguration",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-selectconfiguration\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>selectConfiguration(<var>configurationValue</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-selectconfiguration\"><code>selectConfiguration(<var>configurationValue</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -780,6 +786,9 @@
         },
         {
           "html": "<p>Let <var>activeConfiguration</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-current-configuration\" id=\"ref-for-find-the-current-configuration③\">finding the current configuration</a> with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this②④\">this</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise④\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel④\">in parallel</a>.",
@@ -837,7 +846,7 @@
     {
       "name": "USBDevice.claimInterface(interfaceNumber)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-claiminterface",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-claiminterface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>claimInterface(<var>interfaceNumber</var>)</code></dfn> method,\nwhen invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-claiminterface\"><code>claimInterface(<var>interfaceNumber</var>)</code></dfn> method,\nwhen invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -874,7 +883,7 @@
           "html": "<p>If <var>interfaces</var>[<var>interfaceIndex</var>].<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot\">[[isProtectedClass]]</a></code> is\n<code>true</code> and <var>unrestricted</var> is <code>false</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①②\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror①\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException①⑤\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise②\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑤\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑤\">in parallel</a>.",
@@ -908,7 +917,7 @@
     {
       "name": "USBDevice.releaseInterface(interfaceNumber)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-releaseinterface",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-releaseinterface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>releaseInterface(<var>interfaceNumber</var>)</code></dfn> method,\nwhen invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-releaseinterface\"><code>releaseInterface(<var>interfaceNumber</var>)</code></dfn> method,\nwhen invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -933,14 +942,14 @@
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this③⑧\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdevice-claimedinterface-slot\" id=\"ref-for-dom-usbdevice-claimedinterface-slot⑥\">[[claimedInterface]]</a></code>[<var>interfaceIndex</var>] is <code>false</code>,\nreturn <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-resolved-with\" id=\"ref-for-a-promise-resolved-with④\">a promise resolved with</a> <code>undefined</code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise③\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑥\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑥\">in parallel</a>.",
           "rationale": "perform",
           "steps": [
             {
-              "html": "<p>Perform the necessary platform-specific steps to reliquish exclusive\ncontrol over <var>interfaces</var>[<var>interfaceIndex</var>].</p>"
+              "html": "<p>Perform the necessary platform-specific steps to relinquish exclusive\ncontrol over <var>interfaces</var>[<var>interfaceIndex</var>].</p>"
             },
             {
               "html": "<a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task⑦\">Queue a global task</a> on the <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-task-source\" id=\"ref-for-usb-task-source⑦\">USB task source</a> given <var>global</var> to run\nthe following steps:",
@@ -967,7 +976,7 @@
     {
       "name": "USBDevice.selectAlternateInterface(interfaceNumber, alternateSetting)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-selectalternateinterface",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"selectAlternateInterface(interfaceNumber, alternateSetting)\" id=\"dom-usbdevice-selectalternateinterface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>selectAlternateInterface(<var>interfaceNumber</var>,\n<var>alternateSetting</var>)</code></dfn> method, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"selectAlternateInterface(interfaceNumber, alternateSetting)\" id=\"dom-usbdevice-selectalternateinterface\"><code>selectAlternateInterface(<var>interfaceNumber</var>,\n<var>alternateSetting</var>)</code></dfn> method, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1001,7 +1010,7 @@
           "html": "<p>If <var>alternateIndex</var> is equal to <code>-1</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑥\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror⑨\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⓪\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise④\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑦\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑦\">in parallel</a>.",
@@ -1038,7 +1047,7 @@
     {
       "name": "USBDevice.controlTransferIn(setup, length)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-controltransferin",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-controltransferin\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>controlTransferIn(<var>setup</var>, <var>length</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-controltransferin\"><code>controlTransferIn(<var>setup</var>, <var>length</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1051,7 +1060,7 @@
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#check-the-validity-of-the-control-transfer-parameters\" id=\"ref-for-check-the-validity-of-the-control-transfer-parameters\">check the validity of the control transfer parameters</a> with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this④⑧\">this</a>,\n<var>setup</var>, and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-in\" id=\"ref-for-dom-usbdirection-in\">\"in\"</a></code> returns a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.github.io/ecma262/#sec-promise-objects\" id=\"ref-for-sec-promise-objects⑤\">Promise</a></code>, return that value.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑤\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑧\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑧\">in parallel</a>.",
@@ -1068,7 +1077,7 @@
               "rationale": "let",
               "steps": [
                 {
-                  "html": "<p>Let <var>bytesTransferred</var> be the number of bytes written to <var>buffer</var>.</p>"
+                  "html": "<p>Let <var>bytesTransferred</var> be 0 if <var>length</var> is 0, and the number of\nbytes written to <var>buffer</var> otherwise.</p>"
                 },
                 {
                   "html": "<p>Let <var>result</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbintransferresult\" id=\"ref-for-usbintransferresult②\">USBInTransferResult</a></code>.</p>"
@@ -1097,7 +1106,7 @@
     {
       "name": "USBDevice.controlTransferOut(setup, data)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-controltransferout",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"controlTransferOut(setup, data)|controlTransferOut(setup)\" id=\"dom-usbdevice-controltransferout\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>controlTransferOut(<var>setup</var>, <var>data</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"controlTransferOut(setup, data)|controlTransferOut(setup)\" id=\"dom-usbdevice-controltransferout\"><code>controlTransferOut(<var>setup</var>, <var>data</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1110,10 +1119,13 @@
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#check-the-validity-of-the-control-transfer-parameters\" id=\"ref-for-check-the-validity-of-the-control-transfer-parameters①\">check the validity of the control transfer parameters</a> with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑤②\">this</a>,\n<var>setup</var>, and <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-out\" id=\"ref-for-dom-usbdirection-out\">\"out\"</a></code> returns a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.github.io/ecma262/#sec-promise-objects\" id=\"ref-for-sec-promise-objects⑦\">Promise</a></code>, return that value.</p>"
         },
         {
-          "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy\" id=\"ref-for-dfn-get-buffer-source-copy\">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>"
+          "html": "<p>Let <var>bytes</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#byte-sequence\" id=\"ref-for-byte-sequence\">byte sequence</a>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑥\">a new promise</a>.</p>"
+          "html": "<p>If <var>data</var> is not missing, set <var>bytes</var> to the result of\n<a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy\" id=\"ref-for-dfn-get-buffer-source-copy\">getting a copy of the buffer source</a> <var>data</var>.</p>"
+        },
+        {
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑨\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel⑨\">in parallel</a>.",
@@ -1153,7 +1165,7 @@
     {
       "name": "USBDevice.clearHalt(direction, endpointNumber)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-clearhalt",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-clearhalt\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>clearHalt(<var>direction</var>, <var>endpointNumber</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-clearhalt\"><code>clearHalt(<var>direction</var>, <var>endpointNumber</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1172,7 +1184,7 @@
           "html": "<p>If <var>endpoint</var> is <code>null</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑦\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror①⓪\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②③\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑦\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⓪\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①⓪\">in parallel</a>.",
@@ -1203,7 +1215,7 @@
     {
       "name": "USBDevice.transferIn(endpointNumber, length)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-transferin",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-transferin\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>transferIn(<var>endpointNumber</var>, <var>length</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-transferin\"><code>transferIn(<var>endpointNumber</var>, <var>length</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1225,7 +1237,7 @@
           "html": "<p>If <var>endpoint</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpoint-type\" id=\"ref-for-dom-usbendpoint-type\">type</a></code> is not equal to\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpointtype-bulk\" id=\"ref-for-dom-usbendpointtype-bulk\">\"bulk\"</a></code> or <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpointtype-interrupt\" id=\"ref-for-dom-usbendpointtype-interrupt\">\"interrupt\"</a></code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with①⑨\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidaccesserror\" id=\"ref-for-invalidaccesserror\">InvalidAccessError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException②⑥\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑧\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①①\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①①\">in parallel</a>.",
@@ -1271,7 +1283,7 @@
     {
       "name": "USBDevice.transferOut(endpointNumber, data)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-transferout",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-transferout\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>transferOut(<var>endpointNumber</var>, <var>data</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-transferout\"><code>transferOut(<var>endpointNumber</var>, <var>data</var>)</code></dfn>\nmethod, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1296,7 +1308,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy\" id=\"ref-for-dfn-get-buffer-source-copy①\">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise⑨\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①②\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①②\">in parallel</a>.",
@@ -1336,7 +1348,7 @@
     {
       "name": "USBDevice.isochronousTransferIn(endpointNumber, packetLengths)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-isochronoustransferin",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"isochronousTransferIn(endpointNumber, packetLengths)\" id=\"dom-usbdevice-isochronoustransferin\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>isochronousTransferIn(<var>endpointNumber</var>,\n<var>packetLengths</var>)</code></dfn> method, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"isochronousTransferIn(endpointNumber, packetLengths)\" id=\"dom-usbdevice-isochronoustransferin\"><code>isochronousTransferIn(<var>endpointNumber</var>,\n<var>packetLengths</var>)</code></dfn> method, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1358,7 +1370,7 @@
           "html": "<p>If <var>endpoint</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpoint-type\" id=\"ref-for-dom-usbendpoint-type②\">type</a></code> is not equal to\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpointtype-isochronous\" id=\"ref-for-dom-usbendpointtype-isochronous\">\"isochronous\"</a></code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②③\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidaccesserror\" id=\"ref-for-invalidaccesserror②\">InvalidAccessError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③②\">DOMException</a></code>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⓪\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①③\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①③\">in parallel</a>.",
@@ -1384,7 +1396,7 @@
                   "html": "<p>Let <var>data</var> be a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①⓪\">new</a> <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-ArrayBuffer\" id=\"ref-for-idl-ArrayBuffer②\">ArrayBuffer</a></code> initialized with <var>buffer</var>.</p>"
                 },
                 {
-                  "html": "<p>Set <var>result</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbisochronousintransferresult-data\" id=\"ref-for-dom-usbisochronousintransferresult-data\">data</a></code> to a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①①\">new</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DataView\" id=\"ref-for-idl-DataView⑧\">DataView</a></code> constructed over <var>buffer</var>.</p>"
+                  "html": "<p>Set <var>result</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbisochronousintransferresult-data\" id=\"ref-for-dom-usbisochronousintransferresult-data\">data</a></code> to a <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#new\" id=\"ref-for-new①①\">new</a>\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DataView\" id=\"ref-for-idl-DataView⑧\">DataView</a></code> constructed over <var>data</var>.</p>"
                 },
                 {
                   "html": "For each packet <var>i</var> from <code>0</code> to <code><var>packetLengths</var>.length - 1</code>:",
@@ -1422,7 +1434,7 @@
     {
       "name": "USBDevice.isochronousTransferOut(endpointNumber, data, packetLengths)",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-isochronoustransferout",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"isochronousTransferOut(endpointNumber, data, packetLengths)\" id=\"dom-usbdevice-isochronoustransferout\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>isochronousTransferOut(<var>endpointNumber</var>, <var>data</var>,\n<var>packetLengths</var>)</code></dfn> method, when invoked, MUST run the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" data-lt=\"isochronousTransferOut(endpointNumber, data, packetLengths)\" id=\"dom-usbdevice-isochronoustransferout\"><code>isochronousTransferOut(<var>endpointNumber</var>, <var>data</var>,\n<var>packetLengths</var>)</code></dfn> method, when invoked, MUST run the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1447,7 +1459,7 @@
           "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#dfn-get-buffer-source-copy\" id=\"ref-for-dfn-get-buffer-source-copy②\">Get a copy of the buffer source</a> <var>data</var> and let the result be <var>bytes</var>.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①①\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①④\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①④\">in parallel</a>.",
@@ -1499,7 +1511,7 @@
     {
       "name": "USBDevice.reset()",
       "href": "https://usb.spec.whatwg.org/#dom-usbdevice-reset",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-reset\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>reset()</code></dfn> method, when invoked, MUST run the\nfollowing steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBDevice\" data-dfn-type=\"method\" data-export=\"\" id=\"dom-usbdevice-reset\"><code>reset()</code></dfn> method, when invoked, MUST run the\nfollowing steps:\n\n\n    \n    <p class=\"XXX\" id=\"issue-0de671a3\"><a class=\"self-link\" href=\"https://usb.spec.whatwg.org/#issue-0de671a3\"></a> What configuration is the device in after it resets? <a href=\"https://github.com/whatwg/usb/issues/36\">[Issue #36]</a></p>",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1509,14 +1521,14 @@
           "html": "<p>If <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#check-if-the-device-is-configured\" id=\"ref-for-check-if-the-device-is-configured①⓪\">check if the device is configured</a> with <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑦⓪\">this</a> returns a\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://tc39.github.io/ecma262/#sec-promise-objects\" id=\"ref-for-sec-promise-objects①③\">Promise</a></code>, return that value.</p>"
         },
         {
-          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①②\">a new promise</a>.</p>"
+          "html": "<p>Let <var>promise</var> be <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-new-promise\" id=\"ref-for-a-new-promise①⑤\">a new promise</a>.</p>"
         },
         {
           "html": "Run the following steps <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/infrastructure.html#in-parallel\" id=\"ref-for-in-parallel①⑤\">in parallel</a>.",
           "rationale": "abort",
           "steps": [
             {
-              "html": "<p>Abort all operations on the device and <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task①⑥\">queue a global task</a> on the\n<a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-task-source\" id=\"ref-for-usb-task-source①⑥\">USB task source</a> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①③\">reject</a> their associated promises with an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror②\">AbortError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑦\">DOMException</a></code>.</p>"
+              "html": "<p>Abort all operations on the device and <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#queue-a-global-task\" id=\"ref-for-queue-a-global-task①⑥\">queue a global task</a> on the\n<a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-task-source\" id=\"ref-for-usb-task-source①⑥\">USB task source</a> given <var>global</var> to <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①③\">reject</a> their associated\npromises with an \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#aborterror\" id=\"ref-for-aborterror②\">AbortError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑦\">DOMException</a></code>.</p>"
             },
             {
               "html": "<p>Perform the necessary platform-specific operation to soft reset the\ndevice.</p>"
@@ -1526,7 +1538,7 @@
               "rationale": "if",
               "steps": [
                 {
-                  "html": "<p>If the soft reset failed, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①④\">reject</a> <var>promise</var> with a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#networkerror\" id=\"ref-for-networkerror①①\">NetworkError</a></code>\" and abort these steps.</p>"
+                  "html": "<p>If the soft reset failed, <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#reject\" id=\"ref-for-reject①④\">reject</a> <var>promise</var> with a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#networkerror\" id=\"ref-for-networkerror①①\">NetworkError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑧\">DOMException</a></code> and abort these steps.</p>"
                 },
                 {
                   "html": "<p><a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#resolve\" id=\"ref-for-resolve①⑥\">Resolve</a> <var>promise</var> with <code>undefined</code>.</p>"
@@ -1543,29 +1555,56 @@
     {
       "name": "check the validity of the control transfer parameters",
       "href": "https://usb.spec.whatwg.org/#check-the-validity-of-the-control-transfer-parameters",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"check-the-validity-of-the-control-transfer-parameters\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">check the validity of the control transfer parameters</dfn> with the\ngiven <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice①①\">USBDevice</a></code> <var>device</var>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbcontroltransferparameters\" id=\"ref-for-dictdef-usbcontroltransferparameters②\">USBControlTransferParameters</a></code> <var>setup</var>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#enumdef-usbdirection\" id=\"ref-for-enumdef-usbdirection①\">USBDirection</a></code> <var>direction</var>, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"check-the-validity-of-the-control-transfer-parameters\">check the validity of the control transfer parameters</dfn> with the\ngiven <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice①①\">USBDevice</a></code> <var>device</var>, <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbcontroltransferparameters\" id=\"ref-for-dictdef-usbcontroltransferparameters②\">USBControlTransferParameters</a></code> <var>setup</var>, and\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#enumdef-usbdirection\" id=\"ref-for-enumdef-usbdirection①\">USBDirection</a></code> <var>direction</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>Let <var>configuration</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-current-configuration\" id=\"ref-for-find-the-current-configuration⑦\">finding the current configuration</a>\nwith <var>device</var>.</p>"
         },
         {
-          "html": "<p>If <var>configuration</var> is <code>null</code>, return <code>undefined</code>.</p>"
+          "html": "<p>If <var>configuration</var> is <code>null</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑥\">a promise rejected with</a> an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror④\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑨\">DOMException</a></code>.</p>"
+        },
+        {
+          "html": "<p>Let <var>global</var> be <var>device</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/webappapis.html#concept-relevant-global\" id=\"ref-for-concept-relevant-global②⓪\">relevant global object</a>.</p>"
+        },
+        {
+          "html": "<p>Let <var>unrestricted</var> be <code>false</code>.</p>"
+        },
+        {
+          "html": "<p>Let <var>document</var> be <var>global</var>’s <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/nav-history-apis.html#concept-document-window\" id=\"ref-for-concept-document-window②\">associated Document</a>, or <code>null</code> if there is\nno associated <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document③\">Document</a></code>.</p>"
+        },
+        {
+          "html": "<p>If <var>document</var> is not <code>null</code> and <var>document</var> is <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#allowed-to-use\" id=\"ref-for-allowed-to-use①\">allowed to use</a> the\n<a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature①\">policy-controlled feature</a> named <code>\"usb-unrestricted\"</code>, set\n<var>unrestricted</var> to <code>true</code>.</p>"
         },
         {
           "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-requesttype\" id=\"ref-for-dom-usbcontroltransferparameters-requesttype②\">requestType</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrequesttype-standard\" id=\"ref-for-dom-usbrequesttype-standard\">\"standard\"</a></code>,\nperform the following steps:",
           "rationale": "if",
           "steps": [
             {
-              "html": "<p>If <var>direction</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-out\" id=\"ref-for-dom-usbdirection-out③\">\"out\"</a></code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑥\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror②\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑧\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>direction</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-out\" id=\"ref-for-dom-usbdirection-out③\">\"out\"</a></code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑦\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror②\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⓪\">DOMException</a></code>.</p>"
             },
             {
-              "html": "<p>If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-request\" id=\"ref-for-dom-usbcontroltransferparameters-request②\">request</a></code> is not one of\n<code>0x00</code> (GET_STATUS), <code>0x06</code> (GET_DESCRIPTOR), <code>0x08</code> (GET_CONFIGURATION),\n<code>0x0A</code> (GET_INTERFACE) or <code>0x0C</code> (SYNCH_FRAME), return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑦\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror③\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException③⑨\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-request\" id=\"ref-for-dom-usbcontroltransferparameters-request②\">request</a></code> is not one of\n<code>0x00</code> (GET_STATUS), <code>0x06</code> (GET_DESCRIPTOR), <code>0x08</code> (GET_CONFIGURATION),\n<code>0x0A</code> (GET_INTERFACE) or <code>0x0C</code> (SYNCH_FRAME), return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑧\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror③\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④①\">DOMException</a></code>.</p>"
             }
           ]
         },
         {
-          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-requesttype\" id=\"ref-for-dom-usbcontroltransferparameters-requesttype③\">requestType</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrequesttype-class\" id=\"ref-for-dom-usbrequesttype-class\">\"class\"</a></code>,\nperform the following steps:",
+          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-requesttype\" id=\"ref-for-dom-usbcontroltransferparameters-requesttype③\">requestType</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrequesttype-class\" id=\"ref-for-dom-usbrequesttype-class\">\"class\"</a></code>,\n<var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-recipient\" id=\"ref-for-dom-usbcontroltransferparameters-recipient②\">recipient</a></code> is either <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-device\" id=\"ref-for-dom-usbrecipient-device\">\"device\"</a></code>\nor <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-other\" id=\"ref-for-dom-usbrecipient-other\">\"other\"</a></code>, and <var>unrestricted</var> is <code>false</code>, perform the following steps:",
+          "rationale": "for",
+          "steps": [
+            {
+              "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑨\">For each</a> <var>interface</var> of\n<var>configuration</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-interfaces-slot\" id=\"ref-for-dom-usbconfiguration-interfaces-slot⑨\">[[interfaces]]</a></code>:",
+              "rationale": "if",
+              "steps": [
+                {
+                  "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot①\">[[isProtectedClass]]</a></code> is <code>true</code>,\nreturn <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑨\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror④\">SecurityError</a></code>\"\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④②\">DOMException</a></code>.</p>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-recipient\" id=\"ref-for-dom-usbcontroltransferparameters-recipient③\">recipient</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-interface\" id=\"ref-for-dom-usbrecipient-interface①\">\"interface\"</a></code>,\nperform the following steps:",
           "rationale": "let",
           "steps": [
             {
@@ -1575,55 +1614,31 @@
               "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index③\">finding the interface index</a>\nwith <var>interfaceNumber</var> and <var>configuration</var>.</p>"
             },
             {
-              "html": "If <var>interfaceIndex</var> is not <code>-1</code>, perform the following steps:",
-              "rationale": "let",
-              "steps": [
-                {
-                  "html": "<p>Let <var>interface</var> be\n<var>configuration</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-interfaces-slot\" id=\"ref-for-dom-usbconfiguration-interfaces-slot⑨\">[[interfaces]]</a></code>[<var>interfaceIndex</var>].</p>"
-                },
-                {
-                  "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot①\">[[isProtectedClass]]</a></code> is <code>true</code>,\nreturn <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑧\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror④\">SecurityError</a></code>\"\n<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⓪\">DOMException</a></code>.</p>"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-recipient\" id=\"ref-for-dom-usbcontroltransferparameters-recipient②\">recipient</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-interface\" id=\"ref-for-dom-usbrecipient-interface①\">\"interface\"</a></code>,\nperform the following steps:",
-          "rationale": "let",
-          "steps": [
-            {
-              "html": "<p>Let <var>interfaceNumber</var> be the lower 8 bits of\n<var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-index\" id=\"ref-for-dom-usbcontroltransferparameters-index②\">index</a></code>.</p>"
-            },
-            {
-              "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index④\">finding the interface index</a>\nwith <var>interfaceNumber</var> and <var>configuration</var>.</p>"
-            },
-            {
-              "html": "<p>If <var>interfaceIndex</var> is <code>-1</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with②⑨\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror①⑤\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④①\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>interfaceIndex</var> is <code>-1</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③⓪\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror①⑤\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④③\">DOMException</a></code>.</p>"
             },
             {
               "html": "<p>Let <var>interface</var> be\n<var>configuration</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-interfaces-slot\" id=\"ref-for-dom-usbconfiguration-interfaces-slot①⓪\">[[interfaces]]</a></code>[<var>interfaceIndex</var>].</p>"
             },
             {
-              "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot②\">[[isProtectedClass]]</a></code> is <code>true</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③⓪\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror⑤\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④②\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot②\">[[isProtectedClass]]</a></code> is <code>true</code> and\n<var>unrestricted</var> is <code>false</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③①\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror⑤\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④④\">DOMException</a></code>.</p>"
             },
             {
-              "html": "<p>If the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-if-the-interface-is-claimed\" id=\"ref-for-find-if-the-interface-is-claimed②\">finding if the interface is claimed</a> with\n<var>interface</var> is not <code>true</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③①\">a promise rejected with</a> an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror④\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④③\">DOMException</a></code>.</p>"
+              "html": "<p>If the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-if-the-interface-is-claimed\" id=\"ref-for-find-if-the-interface-is-claimed②\">finding if the interface is claimed</a> with\n<var>interface</var> is not <code>true</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③②\">a promise rejected with</a> an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑤\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑤\">DOMException</a></code>.</p>"
             }
           ]
         },
         {
-          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-recipient\" id=\"ref-for-dom-usbcontroltransferparameters-recipient③\">recipient</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-endpoint\" id=\"ref-for-dom-usbrecipient-endpoint\">\"endpoint\"</a></code>,\nperform the following steps:",
+          "html": "If <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-recipient\" id=\"ref-for-dom-usbcontroltransferparameters-recipient④\">recipient</a></code> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbrecipient-endpoint\" id=\"ref-for-dom-usbrecipient-endpoint\">\"endpoint\"</a></code>,\nperform the following steps:",
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>endpointAddress</var> be <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-index\" id=\"ref-for-dom-usbcontroltransferparameters-index③\">index</a></code>.</p>"
+              "html": "<p>Let <var>endpointAddress</var> be <var>setup</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbcontroltransferparameters-index\" id=\"ref-for-dom-usbcontroltransferparameters-index②\">index</a></code>.</p>"
             },
             {
               "html": "<p>Let <var>endpoint</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-endpoint\" id=\"ref-for-find-the-endpoint⑤\">finding the endpoint</a> with\n<var>endpointAddress</var> and <var>device</var>.</p>"
             },
             {
-              "html": "<p>If <var>endpoint</var> is <code>null</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③②\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror①⑥\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④④\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>endpoint</var> is <code>null</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③③\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#notfounderror\" id=\"ref-for-notfounderror①⑥\">NotFoundError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑥\">DOMException</a></code>.</p>"
             },
             {
               "html": "<p>Let <var>alternate</var> be <var>endpoint</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpoint-alternateinterface-slot\" id=\"ref-for-dom-usbendpoint-alternateinterface-slot\">[[alternateInterface]]</a></code>.</p>"
@@ -1632,10 +1647,10 @@
               "html": "<p>Let <var>interface</var> be <var>alternate</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbalternateinterface-interface-slot\" id=\"ref-for-dom-usbalternateinterface-interface-slot\">[[interface]]</a></code>.</p>"
             },
             {
-              "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot③\">[[isProtectedClass]]</a></code> is <code>true</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③③\">a promise rejected with</a> a \"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror⑥\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑤\">DOMException</a></code>.</p>"
+              "html": "<p>If <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-isprotectedclass-slot\" id=\"ref-for-dom-usbinterface-isprotectedclass-slot③\">[[isProtectedClass]]</a></code> is <code>true</code> and\n<var>unrestricted</var> is <code>false</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③④\">a promise rejected with</a> a\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#securityerror\" id=\"ref-for-securityerror⑥\">SecurityError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑦\">DOMException</a></code>.</p>"
             },
             {
-              "html": "<p>If the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-if-the-interface-is-claimed\" id=\"ref-for-find-if-the-interface-is-claimed③\">finding if the interface is claimed</a> with <var>interface</var>\nis <code>false</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③④\">a promise rejected with</a> an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑤\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑥\">DOMException</a></code>.</p>"
+              "html": "<p>If the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-if-the-interface-is-claimed\" id=\"ref-for-find-if-the-interface-is-claimed③\">finding if the interface is claimed</a> with <var>interface</var>\nis <code>false</code>, return <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#a-promise-rejected-with\" id=\"ref-for-a-promise-rejected-with③⑤\">a promise rejected with</a> an\n\"<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#invalidstateerror\" id=\"ref-for-invalidstateerror⑥\">InvalidStateError</a></code>\" <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://webidl.spec.whatwg.org/#idl-DOMException\" id=\"ref-for-idl-DOMException④⑧\">DOMException</a></code>.</p>"
             }
           ]
         },
@@ -1647,7 +1662,7 @@
     {
       "name": "find a list of descriptors for a configuration",
       "href": "https://usb.spec.whatwg.org/#find-a-list-of-descriptors-for-a-configuration",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-descriptors-for-a-configuration\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find a list of descriptors for a configuration</dfn> with the given <var>configurationValue</var>,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-descriptors-for-a-configuration\">find a list of descriptors for a configuration</dfn> with the given <var>configurationValue</var>,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1664,10 +1679,10 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>descriptors</var> be the a list of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#descriptors\" id=\"ref-for-descriptors①\">descriptors</a>\nby performing <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#get-descriptor\" id=\"ref-for-get-descriptor②\">Get Descriptor</a> with\n<code>DescriptorType</code> set to <code>CONFIGURATION</code> and\n<code>DescriptorIndex</code> set to <var>configurationIndex</var>.</p>"
+              "html": "<p>Let <var>descriptors</var> be the list of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#descriptors\" id=\"ref-for-descriptors①\">descriptors</a>\nobtained by performing <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#get-descriptor\" id=\"ref-for-get-descriptor②\">Get Descriptor</a> with\n<code>DescriptorType</code> set to <code>CONFIGURATION</code> and\n<code>DescriptorIndex</code> set to <var>configurationIndex</var>.</p>"
             },
             {
-              "html": "<p>If <code>bDescriptorType</code> of <var>descriptors</var>[0] is equal to <code>CONFIGURATION</code> and\n<code>bConfigurationValue</code> of <var>descriptors</var> is equal to <var>configurationValue</var>, return\n<var>descriptors</var>.</p>"
+              "html": "<p>If <code>bDescriptorType</code> of <var>descriptors</var>[0] is equal to <code>CONFIGURATION</code> and\n<code>bConfigurationValue</code> of <var>descriptors</var>[0] is equal to <var>configurationValue</var>, return\n<var>descriptors</var>.</p>"
             },
             {
               "html": "<p>Increment <var>configurationIndex</var> by 1.</p>"
@@ -1682,7 +1697,7 @@
     {
       "name": "USBConfiguration constructor",
       "href": "https://usb.spec.whatwg.org/#dom-usbconfiguration-usbconfiguration",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBConfiguration\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBConfiguration(device, configurationValue)|constructor(device, configurationValue)\" id=\"dom-usbconfiguration-usbconfiguration\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>USBConfiguration(<var>device</var>, <var>configurationValue</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBConfiguration\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBConfiguration(device, configurationValue)|constructor(device, configurationValue)\" id=\"dom-usbconfiguration-usbconfiguration\"><code>USBConfiguration(<var>device</var>, <var>configurationValue</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1698,7 +1713,7 @@
           "html": "<p>Let <var>seen</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#ordered-set\" id=\"ref-for-ordered-set\">ordered set</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate⑨\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①⓪\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
           "rationale": "if",
           "steps": [
             {
@@ -1734,7 +1749,7 @@
     {
       "name": "find if the interface is claimed",
       "href": "https://usb.spec.whatwg.org/#find-if-the-interface-is-claimed",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-if-the-interface-is-claimed\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find if the interface is claimed</dfn> with the given <var>interface</var>,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-if-the-interface-is-claimed\">find if the interface is claimed</dfn> with the given <var>interface</var>,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1747,7 +1762,7 @@
           "html": "<p>If <var>configuration</var> is not the same as the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-current-configuration\" id=\"ref-for-find-the-current-configuration⑧\">finding the current configuration</a>\nwith <var>device</var>, return <code>false</code>.</p>"
         },
         {
-          "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index⑤\">finding the interface index</a>\nwith <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber-slot\" id=\"ref-for-dom-usbinterface-interfacenumber-slot①\">[[interfaceNumber]]</a></code> and <var>configuration</var>.</p>"
+          "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index④\">finding the interface index</a>\nwith <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber-slot\" id=\"ref-for-dom-usbinterface-interfacenumber-slot①\">[[interfaceNumber]]</a></code> and <var>configuration</var>.</p>"
         },
         {
           "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert\">Assert</a>: <var>interfaceIndex</var> is not equal to <code>-1</code>.</p>"
@@ -1760,7 +1775,7 @@
     {
       "name": "find the alternate interface for the current alternate setting",
       "href": "https://usb.spec.whatwg.org/#find-the-alternate-interface-for-the-current-alternate-setting",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-alternate-interface-for-the-current-alternate-setting\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the alternate interface for the current alternate setting</dfn> with the given <var>interface</var>,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-alternate-interface-for-the-current-alternate-setting\">find the alternate interface for the current alternate setting</dfn> with the given <var>interface</var>,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1777,7 +1792,7 @@
           "rationale": "let",
           "steps": [
             {
-              "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index⑥\">finding the interface index</a>\nwith <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber-slot\" id=\"ref-for-dom-usbinterface-interfacenumber-slot②\">[[interfaceNumber]]</a></code> and <var>configuration</var>.</p>"
+              "html": "<p>Let <var>interfaceIndex</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-the-interface-index\" id=\"ref-for-find-the-interface-index⑤\">finding the interface index</a>\nwith <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber-slot\" id=\"ref-for-dom-usbinterface-interfacenumber-slot②\">[[interfaceNumber]]</a></code> and <var>configuration</var>.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#assert\" id=\"ref-for-assert①\">Assert</a>: <var>interfaceIndex</var> is not equal to <code>-1</code>.</p>"
@@ -1798,7 +1813,7 @@
     {
       "name": "USBInterface constructor",
       "href": "https://usb.spec.whatwg.org/#dom-usbinterface-usbinterface",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBInterface\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBInterface(configuration, interfaceNumber)|constructor(configuration, interfaceNumber)\" id=\"dom-usbinterface-usbinterface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>USBInterface(<var>configuration</var>, <var>interfaceNumber</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBInterface\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBInterface(configuration, interfaceNumber)|constructor(configuration, interfaceNumber)\" id=\"dom-usbinterface-usbinterface\"><code>USBInterface(<var>configuration</var>, <var>interfaceNumber</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1811,7 +1826,7 @@
           "html": "<p>Let <var>descriptors</var> be the result of\n<a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-a-list-of-descriptors-for-a-configuration\" id=\"ref-for-find-a-list-of-descriptors-for-a-configuration①\">finding a list of descriptors for a configuration</a> with\n<code>configurationValue</code> set to\n<var>configuration</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-configurationvalue-slot\" id=\"ref-for-dom-usbconfiguration-configurationvalue-slot③\">[[configurationValue]]</a></code>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①⓪\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①①\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
           "rationale": "if",
           "steps": [
             {
@@ -1880,14 +1895,14 @@
     {
       "name": "find a list of endpoint descriptors",
       "href": "https://usb.spec.whatwg.org/#find-a-list-of-endpoint-descriptors",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-endpoint-descriptors\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find a list of endpoint descriptors</dfn> with the given <var>alternateSetting</var>\n    , <var>interfaceNumber</var>, and <var>configurationValue</var>, perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-a-list-of-endpoint-descriptors\">find a list of endpoint descriptors</dfn> with the given <var>alternateSetting</var>\n    , <var>interfaceNumber</var>, and <var>configurationValue</var>, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
-          "html": "<p>Let <var>descriptors</var> as a result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-a-list-of-descriptors-for-a-configuration\" id=\"ref-for-find-a-list-of-descriptors-for-a-configuration②\">finding a list of descriptors for a configuration</a>\nwith <var>configurationValue</var>.</p>"
+          "html": "<p>Let <var>descriptors</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-a-list-of-descriptors-for-a-configuration\" id=\"ref-for-find-a-list-of-descriptors-for-a-configuration②\">finding a list of descriptors for a configuration</a>\nwith <var>configurationValue</var>.</p>"
         },
         {
-          "html": "<p>Let <var>endpointDescriptors</var> as an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①\">list</a>.</p>"
+          "html": "<p>Let <var>endpointDescriptors</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list①\">list</a>.</p>"
         },
         {
           "html": "<p>Let <var>index</var> be 0.</p>"
@@ -1903,32 +1918,32 @@
               "html": "<p>If <code>bDescriptorType</code> of <var>descriptor</var> is not equal to <code>INTERFACE</code>,\nincrement <var>index</var> by 1 and continue.</p>"
             },
             {
-              "html": "<p>if <code>bInterfaceNumber</code> of <var>descriptor</var> is not equal <var>interfaceNumber</var>,\nincrement <var>index</var> by 1 and continue.</p>"
+              "html": "<p>If <code>bInterfaceNumber</code> of <var>descriptor</var> is not equal to <var>interfaceNumber</var>,\nincrement <var>index</var> by 1 and continue.</p>"
             },
             {
-              "html": "<p>if <code>bAlternateSetting</code> of <var>descriptor</var> is not equal <var>alternateSetting</var>,\nincrement <var>index</var> by 1 and continue.</p>"
-            },
-            {
-              "html": "<p>If <code>bNumEndpoints</code> is equal to 0, return <var>endpointDescriptors</var>.</p>"
+              "html": "<p>If <code>bAlternateSetting</code> of <var>descriptor</var> is not equal to <var>alternateSetting</var>,\nincrement <var>index</var> by 1 and continue.</p>"
             },
             {
               "html": "<p>Let <var>numEndpoints</var> be <code>bNumEndpoints</code> of <var>descriptor</var>.</p>"
             },
             {
-              "html": "<p>Let <var>indexEndpoints</var> be 0.</p>"
+              "html": "<p>Increment <var>index</var> by 1.</p>"
             },
             {
-              "html": "<p>Let <var>offset</var> be <var>index</var> + 1</p>"
-            },
-            {
-              "html": "While <var>indexEndpoints</var> is less than <var>numEndpoints</var>:",
-              "rationale": "append",
+              "html": "While <var>index</var> is less than the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑤\">size</a> of <var>descriptors</var> and the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑥\">size</a> of\n<var>endpointDescriptors</var> is less than <var>numEndpoints</var>:",
+              "rationale": "let",
               "steps": [
                 {
-                  "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑤\">Append</a> <var>descriptors</var>[<var>indexEndpoints</var> + <var>offset</var>] to <var>endpointDescriptors</var>.</p>"
+                  "html": "<p>Let <var>candidate</var> be <var>descriptors</var>[<var>index</var>].</p>"
                 },
                 {
-                  "html": "<p>Increment <var>indexEndpoints</var> by 1.</p>"
+                  "html": "<p>If <code>bDescriptorType</code> of <var>candidate</var> is equal to <code>INTERFACE</code>,\nbreak.</p>"
+                },
+                {
+                  "html": "<p>If <code>bDescriptorType</code> of <var>candidate</var> is equal to <code>ENDPOINT</code>,\n<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑤\">append</a> <var>candidate</var> to <var>endpointDescriptors</var>.</p>"
+                },
+                {
+                  "html": "<p>Increment <var>index</var> by 1.</p>"
                 }
               ]
             },
@@ -1942,7 +1957,7 @@
     {
       "name": "USBAlternateInterface constructor",
       "href": "https://usb.spec.whatwg.org/#dom-usbalternateinterface-usbalternateinterface",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"USBAlternateInterface\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBAlternateInterface(deviceInterface, alternateSetting)|constructor(deviceInterface, alternateSetting)\" id=\"dom-usbalternateinterface-usbalternateinterface\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>USBAlternateInterface(<var>deviceInterface</var>, <var>alternateSetting</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBAlternateInterface\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBAlternateInterface(deviceInterface, alternateSetting)|constructor(deviceInterface, alternateSetting)\" id=\"dom-usbalternateinterface-usbalternateinterface\"><code>USBAlternateInterface(<var>deviceInterface</var>, <var>alternateSetting</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -1955,7 +1970,7 @@
           "html": "<p>Let <var>descriptors</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-a-list-of-endpoint-descriptors\" id=\"ref-for-find-a-list-of-endpoint-descriptors\">finding a list of endpoint descriptors</a> with\n<code>interfaceNumber</code> set to <var>deviceInterface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber\" id=\"ref-for-dom-usbinterface-interfacenumber③\">interfaceNumber</a></code>,\n<code>alternateSetting</code> set to <var>alternateSetting</var>,\nand <code>configurationValue</code> set to\n<var>deviceInterface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-configuration-slot\" id=\"ref-for-dom-usbinterface-configuration-slot④\">[[configuration]]</a></code>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-configurationvalue-slot\" id=\"ref-for-dom-usbconfiguration-configurationvalue-slot④\">[[configurationValue]]</a></code>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①①\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①②\">For each</a> <var>descriptor</var> of <var>descriptors</var>:",
           "rationale": "if",
           "steps": [
             {
@@ -1991,7 +2006,7 @@
     {
       "name": "find the endpoint descriptor",
       "href": "https://usb.spec.whatwg.org/#find-the-endpoint-descriptor",
-      "html": "To <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-endpoint-descriptor\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">find the endpoint descriptor</dfn> with the given <var>endpoint</var> object,\n    perform the following steps:",
+      "html": "To <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"find-the-endpoint-descriptor\">find the endpoint descriptor</dfn> with the given <var>endpoint</var> object,\n    perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
@@ -2007,7 +2022,7 @@
           "html": "<p>Let <var>endpointDescriptors</var> be the result of <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#find-a-list-of-endpoint-descriptors\" id=\"ref-for-find-a-list-of-endpoint-descriptors①\">finding a list of endpoint descriptors</a> with\n<code>alternateSetting</code> set to <var>alternateInterface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbalternateinterface-alternatesetting\" id=\"ref-for-dom-usbalternateinterface-alternatesetting②\">alternateSetting</a></code>,\n<code>interfaceNumber</code> set to <var>interface</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbinterface-interfacenumber\" id=\"ref-for-dom-usbinterface-interfacenumber④\">interfaceNumber</a></code>, and\n<code>configurationValue</code> set to <var>configuration</var>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbconfiguration-configurationvalue\" id=\"ref-for-dom-usbconfiguration-configurationvalue②\">configurationValue</a></code>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①②\">For each</a> <var>endpointDescriptor</var> of <var>endpointDescriptors</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①③\">For each</a> <var>endpointDescriptor</var> of <var>endpointDescriptors</var>:",
           "rationale": "if",
           "steps": [
             {
@@ -2018,16 +2033,16 @@
       ]
     },
     {
-      "name": "endpointNumber constructor",
-      "href": "https://usb.spec.whatwg.org/#dom-endpointnumber-endpointnumber",
-      "html": "The <dfn class=\"dfn-paneled idl-code has-dfn-panel\" data-dfn-for=\"endpointNumber\" data-dfn-type=\"constructor\" data-export=\"\" id=\"dom-endpointnumber-endpointnumber\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\"><code>endpointNumber(<var>alternate</var>, <var>endpointNumber</var>, <var>direction</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
+      "name": "USBEndpoint constructor",
+      "href": "https://usb.spec.whatwg.org/#dom-usbendpoint-usbendpoint",
+      "html": "The <dfn class=\"dfn-paneled idl-code\" data-dfn-for=\"USBEndpoint\" data-dfn-type=\"constructor\" data-export=\"\" data-lt=\"USBEndpoint(alternate, endpointNumber, direction)|constructor(alternate, endpointNumber, direction)\" id=\"dom-usbendpoint-usbendpoint\"><code>USBEndpoint(<var>alternate</var>, <var>endpointNumber</var>, <var>direction</var>)</code></dfn>\n    constructor MUST, when called, perform the following steps:",
       "rationale": ".algorithm",
       "steps": [
         {
           "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨④\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpoint-alternateinterface-slot\" id=\"ref-for-dom-usbendpoint-alternateinterface-slot②\">[[alternateInterface]]</a></code> to <var>alternate</var>.</p>"
         },
         {
-          "html": "<p>Set <var>endpointAddress</var> to <code><var>endpointNumber</var> | 0x80</code>\nIf <var>direction</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-in\" id=\"ref-for-dom-usbdirection-in⑤\">\"in\"</a></code>, and <var>endpointNumber</var> otherwise.</p>"
+          "html": "<p>Let <var>endpointAddress</var> be <code><var>endpointNumber</var> | 0x80</code>\nif <var>direction</var> is <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbdirection-in\" id=\"ref-for-dom-usbdirection-in⑤\">\"in\"</a></code>, and <var>endpointNumber</var> otherwise.</p>"
         },
         {
           "html": "<p>Set <a data-link-type=\"dfn\" href=\"https://webidl.spec.whatwg.org/#this\" id=\"ref-for-this⑨⑤\">this</a>.<code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dom-usbendpoint-endpointaddress-slot\" id=\"ref-for-dom-usbendpoint-endpointaddress-slot②\">[[endpointAddress]]</a></code> to <var>endpointAddress</var>.</p>"
@@ -2077,7 +2092,7 @@
     {
       "name": "parsing the blocklist",
       "href": "https://usb.spec.whatwg.org/#parsing-the-blocklist",
-      "html": "The result of <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parsing-the-blocklist\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">parsing the blocklist</dfn> at a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#url\" id=\"ref-for-url\">URL</a></code> <var>url</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②\">list</a>\nof <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbblocklistentry\" id=\"ref-for-dictdef-usbblocklistentry\">USBBlocklistEntry</a></code> objects produced by the following algorithm:",
+      "html": "The result of <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"parsing-the-blocklist\">parsing the blocklist</dfn> at a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://url.spec.whatwg.org/#url\" id=\"ref-for-url\">URL</a></code> <var>url</var> is a <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list②\">list</a>\nof <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbblocklistentry\" id=\"ref-for-dictdef-usbblocklistentry\">USBBlocklistEntry</a></code> objects produced by the following algorithm:",
       "rationale": "fetch",
       "steps": [
         {
@@ -2090,7 +2105,7 @@
           "html": "<p>Let <var>blocklist</var> be an empty <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list\" id=\"ref-for-list③\">list</a>.</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①③\">For each</a> <var>line</var> of <var>lines</var>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①④\">For each</a> <var>line</var> of <var>lines</var>:",
           "rationale": "set",
           "steps": [
             {
@@ -2103,7 +2118,7 @@
               "html": "<p>Let <var>components</var> be the result of <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#strictly-split\" id=\"ref-for-strictly-split①\">strictly splitting</a> <var>line</var>\n starting from the beginning of <var>line</var> on code point <code>':'</code>.</p>"
             },
             {
-              "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑤\">size</a> of <var>components</var> is not 2 or 3,\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①\">continue</a>.</p>"
+              "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑦\">size</a> of <var>components</var> is not 2 or 3,\n <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#iteration-continue\" id=\"ref-for-iteration-continue①\">continue</a>.</p>"
             },
             {
               "html": "<p>Let <var>idVendor</var> be the result of interpreting <var>components</var>[0] as a\n hexadecimal number.</p>"
@@ -2115,7 +2130,7 @@
               "html": "<p>Let <var>bcdDevice</var> be <code>0xFFFF</code>.</p>"
             },
             {
-              "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑥\">size</a> of <var>components</var> is 3, set <var>bcdDevice</var> to the\n result of interpreting <var>components</var>[2] as a hexadecimal number.</p>"
+              "html": "<p>If the <a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-size\" id=\"ref-for-list-size⑧\">size</a> of <var>components</var> is 3, set <var>bcdDevice</var> to the\n result of interpreting <var>components</var>[2] as a hexadecimal number.</p>"
             },
             {
               "html": "<p><a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-append\" id=\"ref-for-list-append⑦\">Append</a> a new <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#dictdef-usbblocklistentry\" id=\"ref-for-dictdef-usbblocklistentry①\">USBBlocklistEntry</a></code> with <var>idVendor</var>,\n <var>idProduct</var>, and <var>bcdDevice</var> to <var>blocklist</var>.</p>"
@@ -2130,14 +2145,14 @@
     {
       "name": "blocklisted",
       "href": "https://usb.spec.whatwg.org/#blocklisted",
-      "html": "A <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice①④\">USBDevice</a></code> <var>device</var> is <dfn class=\"dfn-paneled has-dfn-panel\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"blocklisted\" role=\"button\" aria-expanded=\"false\" tabindex=\"0\">blocklisted</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document③\">Document</a></code> <var>document</var>\nif the following steps return \"blocked\":",
+      "html": "A <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://usb.spec.whatwg.org/#usbdevice\" id=\"ref-for-usbdevice①④\">USBDevice</a></code> <var>device</var> is <dfn class=\"dfn-paneled\" data-dfn-type=\"dfn\" data-noexport=\"\" id=\"blocklisted\">blocklisted</dfn> for a <code class=\"idl\"><a data-link-type=\"idl\" href=\"https://dom.spec.whatwg.org/#document\" id=\"ref-for-document④\">Document</a></code> <var>document</var>\nif the following steps return \"blocked\":",
       "rationale": "if",
       "steps": [
         {
-          "html": "<p>If <var>document</var> is not <code>null</code> and <var>document</var> is <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#allowed-to-use\" id=\"ref-for-allowed-to-use①\">allowed to use</a>\n the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature①\">policy-controlled feature</a> named <code>\"usb-unrestricted\"</code>,\n return \"not blocked\".</p>"
+          "html": "<p>If <var>document</var> is not <code>null</code> and <var>document</var> is <a data-link-type=\"dfn\" href=\"https://html.spec.whatwg.org/multipage/iframe-embed-object.html#allowed-to-use\" id=\"ref-for-allowed-to-use②\">allowed to use</a>\n the <a data-link-type=\"dfn\" href=\"https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature\" id=\"ref-for-policy-controlled-feature②\">policy-controlled feature</a> named <code>\"usb-unrestricted\"</code>,\n return \"not blocked\".</p>"
         },
         {
-          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①④\">For each</a> <var>entry</var> of the <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-blocklist\" id=\"ref-for-usb-blocklist\">USB blocklist</a>:",
+          "html": "<a data-link-type=\"dfn\" href=\"https://infra.spec.whatwg.org/#list-iterate\" id=\"ref-for-list-iterate①⑤\">For each</a> <var>entry</var> of the <a data-link-type=\"dfn\" href=\"https://usb.spec.whatwg.org/#usb-blocklist\" id=\"ref-for-usb-blocklist\">USB blocklist</a>:",
           "rationale": "if",
           "steps": [
             {
