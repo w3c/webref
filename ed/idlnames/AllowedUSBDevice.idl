@@ -1,6 +1,6 @@
-// Source: WebUSB API (https://usb.spec.whatwg.org/)
+// Source: WebUSB Standard (https://usb.spec.whatwg.org/)
 dictionary AllowedUSBDevice {
-  required octet vendorId;
-  required octet productId;
+  required unsigned short vendorId;
+  required unsigned short productId;
   DOMString serialNumber;
 };

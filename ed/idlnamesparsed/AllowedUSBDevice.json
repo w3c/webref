@@ -3,10 +3,10 @@
   "type": "dictionary",
   "defined": {
     "spec": {
-      "title": "WebUSB API",
+      "title": "WebUSB Standard",
       "url": "https://usb.spec.whatwg.org/"
     },
-    "fragment": "dictionary AllowedUSBDevice {\n  required octet vendorId;\n  required octet productId;\n  DOMString serialNumber;\n};",
+    "fragment": "dictionary AllowedUSBDevice {\n  required unsigned short vendorId;\n  required unsigned short productId;\n  DOMString serialNumber;\n};",
     "href": "https://usb.spec.whatwg.org/#dictdef-allowedusbdevice"
   },
   "extended": [],

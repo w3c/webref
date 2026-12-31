@@ -1,7 +1,7 @@
 // GENERATED CONTENT - DO NOT EDIT
 // Content was automatically extracted by Reffy into webref
 // (https://github.com/w3c/webref)
-// Source: WebUSB API (https://usb.spec.whatwg.org/)
+// Source: WebUSB Standard (https://usb.spec.whatwg.org/)
 
 dictionary USBDeviceFilter {
   unsigned short vendorId;
@@ -243,8 +243,8 @@ dictionary USBPermissionDescriptor : PermissionDescriptor {
 };
 
 dictionary AllowedUSBDevice {
-  required octet vendorId;
-  required octet productId;
+  required unsigned short vendorId;
+  required unsigned short productId;
   DOMString serialNumber;
 };
 

@@ -1,6 +1,6 @@
 {
   "spec": {
-    "title": "WebUSB API",
+    "title": "WebUSB Standard",
     "url": "https://usb.spec.whatwg.org/"
   },
   "idlparsed": {
@@ -3113,7 +3113,7 @@
         "href": "https://usb.spec.whatwg.org/#dictdef-usbpermissiondescriptor"
       },
       "AllowedUSBDevice": {
-        "fragment": "dictionary AllowedUSBDevice {\n  required octet vendorId;\n  required octet productId;\n  DOMString serialNumber;\n};",
+        "fragment": "dictionary AllowedUSBDevice {\n  required unsigned short vendorId;\n  required unsigned short productId;\n  DOMString serialNumber;\n};",
         "type": "dictionary",
         "name": "AllowedUSBDevice",
         "inheritance": null,
@@ -3128,7 +3128,7 @@
               "generic": "",
               "nullable": false,
               "union": false,
-              "idlType": "octet"
+              "idlType": "unsigned short"
             },
             "default": null,
             "required": true,
@@ -3144,7 +3144,7 @@
               "generic": "",
               "nullable": false,
               "union": false,
-              "idlType": "octet"
+              "idlType": "unsigned short"
             },
             "default": null,
             "required": true,
